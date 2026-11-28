@@ -1,3 +1,23 @@
+# v1.6.9 · 2026-11-28
+
+### 中文
+
+- 开启 KOReader 边缘返回后，在文件浏览器从屏幕边缘向内滑动即可返回上级目录。
+- 修复源状态发生变化后，反复手动更新仍然失败的问题。
+- 当前源搜索要求浏览器验证时，可沿用关键词改搜全部源。
+- 更新失败、源被跳过和需要处理的问题会持续显示，点击后关闭。
+- 切换内容源时完整刷新主页，减少底部按钮栏缺失的情况。
+- 提高漫画锐化强度，让细线和文字边缘更清楚。
+
+### English
+
+- Swipe inward from the screen edge to open the parent folder when KOReader edge gestures are enabled.
+- Fixed repeated manual update failures after another operation changed the source settings.
+- When a source requires browser verification for search, you can retry the same query across all sources.
+- Failed updates, skipped sources, and messages that need your attention stay visible until dismissed.
+- Switching sources refreshes the entire home screen to keep the bottom controls visible.
+- Increased manga sharpening strength for clearer fine lines and text edges.
+
 # v1.6.8 · 2026-11-25
 
 ### 中文
@@ -51,19 +71,3 @@
 
 - Some large JPEG comic pages render faster in grayscale and can open with less available memory.
 - When memory has already recovered after a page turn, turning back can immediately show the previous page if it is still cached.
-
-# v1.6.4 · 2026-11-20
-
-### 中文
-
-- 黑白阅读大型渐进式 JPEG 漫画时，部分页面可减少重复解码，更快显示。
-- 分页漫画卡顿期间连续点击同一方向时，同一批积压的点击只翻一页，减少意外跳页。
-- 内存不足时，会跳过已确定无法完成的大图后台预处理，为当前页保留资源。
-- 阅读漫画或小说章节时，避免 Readest 在打开或唤醒时自动拉取数据，以及在退出时为自动同步检查 Wi-Fi；仍可手动同步。
-
-### English
-
-- Some large progressive JPEG comic pages display faster in grayscale thanks to fewer repeated decodes.
-- In paginated comics, repeated taps in the same direction that were queued together during a stall now turn just one page.
-- When memory is low, background processing skips large pages that cannot fit, leaving resources for the current page.
-- Readest now skips automatic pulls when opening or waking a comic or novel chapter and avoids checking Wi-Fi for automatic sync on exit. Manual sync remains available.
