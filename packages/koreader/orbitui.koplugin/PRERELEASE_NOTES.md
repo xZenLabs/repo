@@ -1,3 +1,24 @@
+# v1.5.0-beta.8 · 2026-11-28
+
+### Continue a series from the last page or Home
+
+Reaching the end of a book now marks it finished by default. The end dialog shows the cover and title of the next volume on your reader. If a volume is missing, the dialog tells you which one before offering the next available book.
+
+On Home, the finished book leaves **Ongoing books**. **Next in series** shows the next local cover with a label such as **Read volume 5**. The book stays unread until you open it. The local annual reading goal counts the finished book once, including after a restart.
+
+### Library and Manga
+
+OrbitUI can reuse the saved order of an unchanged folder shelf after restarting KOReader. On a HiBreak with 2,556 Manga files and a previously populated cache, the median first visit after restart fell from 2.06 seconds to 0.85 seconds across three paired runs. Opening a book from a series found through search now preserves the selected volume and the original search when you go back.
+
+### Hardcover and display settings
+
+- Open **Settings → Integrations → Hardcover → Hardcover activity** to follow or stop a library-wide ratings update or edition-link scan and reopen the last report. You can keep using the reader while the job runs.
+- Series names appear under series boxes by default. You can choose their position, and captions display colons from series metadata.
+- Translator credits use **(övers.)** when KOReader is set to Swedish.
+- After an OrbitUI update, the restart notice identifies the active OrbitUI version.
+
+Beta 8 was tested across two KOReader launches on the Swedish Tolino Vision Color emulator. The HiBreak shelf timings are from the preceding private build.
+
 # v1.5.0-beta.7 · 2026-11-27
 
 ### Faster Hardcover linking
@@ -57,23 +78,5 @@ When night mode is active, the button for switching back to Day Mode shows the S
 - Two finished books that share a partial file checksum keep separate entries. Moving one or marking it as reading again keeps the other book’s completion record.
 
 Verified in Swedish KOReader on an emulated Tolino Vision Color. Physical HiBreak testing is still pending.
-
-To update, enable **Include preview releases** under **OrbitUI → System & maintenance → Updates**, check for updates, install and restart KOReader. For manual installation, download **orbitui.koplugin.zip** below.
-
-# v1.5.0-beta.3 · 2026-11-24
-
-### Swap a dashboard card in place
-
-Long-press the heading or background of a card in the Reading dashboard, then choose its replacement. It keeps the same position and size. To bring back a built-in card, long-press its replacement and choose **Restore**.
-
-### Cards adapt to their space
-
-Book grids show more covers as a card grows. Small cards use short progress labels, clocks prioritize their first visible item, and action shortcuts show their icons. Fixed-size plugin widgets scale to fit, with taps mapped to their buttons and covers.
-
-### BookOrbit achievement medals
-
-The Home card and the achievement catalogue display BookOrbit’s icons and rarity colors. A small card can show three medals across or two in a vertical list. A larger card can show more when the data is available. Tap the card to browse earned and locked achievements. This uses your existing BookOrbit plugin connection.
-
-Tested in KOReader on an emulated Tolino Vision Color with 66 modules and shortcuts at three sizes. The same seven test books produced rows or grids of three, four and seven covers. A tap selected the expected book at each size. Physical HiBreak testing of these changes is still pending.
 
 To update, enable **Include preview releases** under **OrbitUI → System & maintenance → Updates**, check for updates, install and restart KOReader. For manual installation, download **orbitui.koplugin.zip** below.
