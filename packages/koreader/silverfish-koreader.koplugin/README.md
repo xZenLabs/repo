@@ -32,7 +32,7 @@ It runs on your e-reader with **no AI and no internet**. Everything it says is p
 - **Achievements and a bookshelf** with every book you finished together.
 - **It has company.** In the **brood**, more creatures can share your save, one awake at a time. The first new
   species is the **Ash Cat** (see below).
-- **Portuguese and English.** It follows KOReader's language, or you can choose.
+- **Portuguese, English and Spanish.** It follows KOReader's language, or you can choose.
 
 ![“After Dracula, I need a light on and a long silence.” “After Pride and Prejudice, I need a handkerchief and a long silence.” “After The Hound of the Baskervilles, I need a cigarette and a long silence.”](media/after-the-book.png)
 

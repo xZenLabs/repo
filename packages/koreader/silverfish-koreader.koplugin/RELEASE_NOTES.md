@@ -1,3 +1,50 @@
+# v2.0.1 · 2026-11-28
+
+- New: **Spanish.** The silverfish is now also *la Polilla*, and the Ash Cat *el Gato de Ceniza*: everything they
+  say and every screen, in neutral Latin American Spanish. It follows KOReader's language, or choose **Español** in
+  the settings. They read books in Spanish too: themes, events, characters, memorable words and the mood of each
+  page, tuned on 31 public-domain books. If Spanish is your language and something sounds off, please open an
+  issue.
+- New: **BookBrood** at the end of the settings (the gear). A lot of you asked for Silverfish on a phone: this page
+  tells you about BookBrood, the reading pet I'm building for iPhone and Android, with a QR code to join the
+  waitlist from your phone.
+- New: **33 niche obsessions.** Besides the big themes (love, war, the sea…), the creature can now fall for
+  something narrower: pirates, sermons, robots, the frontier and 29 more, each with its own vocabulary. It also
+  reads books more fairly: a niche counts towards its parent theme, and genre tags no longer get lost.
+- New: a **fairy-tale influence.** Read Grimm, Andersen or Perrault and the creature starts talking like a
+  fairy tale: witches, curses, giants, a third son. Both species have their own lines.
+- New: **the blend.** Besides its obsession, the creature carries a theme from the last few weeks of
+  reading. The Brood card shows both as tags, **OBSESSION [SPACE] [SERMONS]**, and the Diary shows
+  "OBSESSED WITH SPACE + SERMONS".
+- The creature writes in its Diary when the company arrives, changes or leaves, and says things only the
+  two themes together would make it say: 14 pairs have lines of their own (family + childhood, love + politics…),
+  every other pair has mixed lines. About one bubble in ten, on every screen, the Home included.
+- Every trait label is now one word, so they fit side by side: **NOCTURNAL** and **DAYTIME** instead of
+  NIGHT OWL and EARLY BIRD, and the cat is **UNAFRAID**, **WARY**, **LOYAL**…
+- In English, the silverfish is **it**: ITS MEMORIES, *What it noticed*, *in its sleep*, the stage notes
+  and the Lineage message. Its mother, grandmother and sisters, and the characters in your books, keep "she".
+- Fixed: with **Simple UI**, the Silverfish tab in the bottom bar disappeared after every restart. If you lost it,
+  add it once more and it stays.
+- Fixed: the counter under the stage says **1 PAGE EATEN** (and **1 PAGE FILED** for the cat), not "1 PAGES".
+- Fixed: in English, the sleep screen footer was in Portuguese ("letras comidas"). It now says **letters eaten**.
+- Fixed: in **night mode** the creature kept KOReader's inversion and came out in the opposite colours (the lilac
+  silverfish turned olive). It now shows its real colours, and, since the page is dark, it gets the white border
+  below. The sleep screen keeps its colours as before. Thanks to **titandrive** for the fix (#5).
+- Drawings on a background that isn't white, like the Bookshelf shelf: the shadow under the creature darkens what
+  is behind it instead of being a gray patch, and the white inside the drawing (eyes, a muzzle, white paws) stays
+  white instead of showing the wood. On a very dark background the creature gets a thin white border, so its
+  outline doesn't vanish.
+- Fixed: "He" at the start of a sentence counted as a character ("I survived He. Barely."). So did short words,
+  contractions like *I'd* or *It's*, and words of address like *Friend* or *Stranger*. They no longer do.
+- Fixed: with **Simple UI**, the clock in its top bar showed up over the creature's name every minute.
+  The creature's screen now repaints itself, so a stray clock lasts a few seconds at most.
+- Fixed: a quote that ends its sentence no longer takes a second full stop (“…as I am.”. Noted). The
+  Diary summary breaks into two lines when a long theme makes it too wide.
+
+Your creatures keep their progress: the save lives in `koreader/settings/traca.lua`, outside the plugin folder. To update, replace the `silverfish.koplugin` folder (see "Updating and backups" in the README), or update from Storefront.
+
+**Install:** download `silverfish-v2.0.1.zip` below, unzip it, and copy the `silverfish.koplugin` folder into KOReader's `plugins` folder.
+
 # v2.0.0 · 2026-11-07
 
 
