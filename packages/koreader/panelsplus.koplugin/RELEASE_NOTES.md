@@ -43,10 +43,10 @@ To enable these additional integration features, just install them along with Pa
     <tbody>
       <tr>
         <td width="50%" align="center" valign="middle">
-          <video src="REPLACE-THIS" controls width="100%"></video>
+          <video src="nothing" controls width="100%"></video>
         </td>
         <td width="50%" align="center" valign="middle">
-          <video src="REPLACE-THIS" controls width="100%"></video>
+          <video src="nothing" controls width="100%"></video>
         </td>
       </tr>
       <tr>
@@ -63,6 +63,10 @@ To enable these additional integration features, just install them along with Pa
             Both plugins now support each other.
             This was also the very first plugin I added support for!
           </p>
+          <div align="center">
+            <video src="https://github.com/user-attachments/assets/c78b06ce-66c8-45f0-a2fe-cb0789cea982" controls></video>
+          </div>
+           <em>Meguru's double page rendering working out of the box with panel zooming. Kinda cool.</em>
         </td>
         <td align="left" valign="top">
           <p>
@@ -71,10 +75,16 @@ To enable these additional integration features, just install them along with Pa
             What I particularly liked was that the lighting changes in real time, so... why not make this possible while zoomed in Panels+ too?
           </p>
           <p>
-            <strong><em>Why?</em></strong>: This one has some slightly more boring lore.
+            <strong><em>Why?</em></strong>This one has some slightly more boring lore.
             I found this plugin online, started using it on my e-reader, and then realized it didn't work while using Panels+.
             Well, now it does!
             This integration was mostly done on my side, since it's a fairly simple plugin.
+            <div align="center">
+             <video src="https://github.com/user-attachments/assets/19405e8a-a689-4c62-b89a-57713d915f91" controls width="100%"></video>
+            </div>
+           <em>As you can see works pretty well as a QOL while zooming. Previously you needed to have a custom shortcut to open light/warm config or simply close Panels+, change it then zoom in again.</em>
+           <br></br>
+            <strong>Wait, wasn't this in previous 'Moonlight' release?</strong>: Yes, but I didn't have it tested with the rest of plugins here, just alone by itself. And, I wanted to group all of them together in 1 release notes, kill 2 birds with 1 stone.
           </p>
         </td>
       </tr>
@@ -97,7 +107,7 @@ Besides offering a variety of brushes and drawing tools, it lets you create note
 You can also write directly on your books, with annotations that adapt to changes in text layout aaaannndd you can now draw
 while zoomed in Panels+!
 
-***Why?***: Definitively this has lore and it's a special case. I started to work in this integration 1+ month ago. I realized that, to make this work, it would require to modify Ink-Away internal code as well as Panels+ (obviously), so I started a small demo like 2-3 weeks ago I had to design, implement, [start the discussion with ink-away developer](https://github.com/EmirErtorer/ink-away.koplugin/discussions/69), open the [Pull Request](https://github.com/EmirErtorer/ink-away.koplugin/pull/80) and exchange some messages here and there. It was a shared effort between @EmirErtorer and [@Me](https://github.com/KristanLaimon). The result is the following:
+***Why?***: Definitively this has lore and it's a special case. I started to work in this integration 1+ month ago. I realized that, to make this work, it would require to modify Ink-Away internal code as well as Panels+ (obviously), so I started a small demo like 2-3 weeks ago, design, implement, [start the discussion with ink-away developer](https://github.com/EmirErtorer/ink-away.koplugin/discussions/69), open the [Pull Request](https://github.com/EmirErtorer/ink-away.koplugin/pull/80) and exchange some messages here and there. It was a shared effort between @EmirErtorer and [@Me](https://github.com/KristanLaimon). The result is the following:
 
 <div align="center">
   <table>
@@ -135,6 +145,8 @@ while zoomed in Panels+!
     </tr>
   </table>
 </div>
+
+> If you're .MOBI, .KEPUB, .EPUB user: Ink-Away integration is disabled because the implementation is way harder for those formats and it requires more intensive testing (my free time is getting smaller lately). I'd recommend you to convert your mangas to .CBZ, .CBR or .PDF as a workaround so you can take advantage of this. In a future release I'll be adding support for this, just.... not now; otherwise the release would've taken forever to be released. (Probably this would require to create another PR to Ink-Away repo)
 
 Of course it still has tested functionality with: 
 
@@ -253,6 +265,19 @@ I know its a "trust me bro benchmark" and probably its not a lot for you but I d
 In your e-reader, now you can select how frequent KOReader does a full refresh of your e-ink screen (therefore cleaning ghosting & artifacts) while reading with Panels+, by default it follows your KOReader settings, but now you can customize it to trigger on every panel, only on page change, every 'N' panels, etc...
 
 ---
+
+## 6. No refresh artifacts while moving between pages (.MOBI, .KEPUB, .EPUB & text-based formats) | @KristanLaimon 
+
+For my text-based format users, I know I stopped releasing features related to them since v1.4.0, that's because this format is more complicated to give support as they're not meant to be used with mangas/commics, imgs usually doesn't have a "constant" size, and other similar problems.
+
+Despite that. In this update I removed the "refresh screen" artifact KOReader produces when moving between pages, it was a little annoying.
+
+***Fun fact***: I knew this update was ready, when reading in my e-reader, it opened the manga from the showcase below, and started reading it (for the 5th time), and never noticed I was in a .MOBI file instead of the standard .CBZ file. Now Panel navigation looks exactly the same in all formats supported (.cbz, .cbr, .pdf, .mobi, .epub, .kepub).
+
+<div align="center">
+    <video src="https://github.com/user-attachments/assets/f378d734-a221-4da4-b108-d05e6bbf6068" controls></video>
+<div>
+<em>The first think you could probably notice, now smooth mode works between pages in text-based formats. In e-readers, now it doesnt render a "refresh" animation for each page between your actual page/img and the next one (usually 1, but worse if you have a lot of standard text between 2 images/pages</em>
 
 ---
 

@@ -1,3 +1,14 @@
+# v9.3.1 · 2026-11-28
+
+### New
+- Radar chart style for Week available in the Classic look too
+- Paging in the Classic look when sections really do not fit the screen
+- "Month as short text" date option (Nov, Dec...) for every date format and language
+-  Month as short text: long-pressing the setting (Settings > Date & time) now explains it: "Show the month in dates as its short name ("Nov") instead of a number." @NijatTagizada 
+
+### Changed
+- "Last 7 days" section is no longer hidden when there was no reading in the past week
+
 # v9.3.0 · 2026-11-27
 
 ### New
@@ -32,9 +43,3 @@
 ### Fixed
 
 -  Chapter count divider show only if the Dividers set to Normal
-
-# v8.7.11 · 2026-11-07
-
-### Fixed 
-
-- The white vertical line cutting through the day numbers in the Book progress calendar is gone, because the day number is now drawn on top of the “+%” and progress bar layer
