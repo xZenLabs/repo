@@ -1,3 +1,8 @@
+# v0.4.4 · 2026-11-29
+
+- Group Monokakido search results so each tabbed lookup occupies one spot in the dictionary popup.
+- Show search indexes such as Word, Phrase, and Example as native KOReader tabs. Switch panels in place, and return to the selected tab after opening a linked article.
+
 # v0.4.3 · 2026-11-15
 
 ## Fixed
@@ -73,24 +78,3 @@ See *Dictionary exporters* in the README for details.
 
 - From 0.2.0: *Search → Settings → MDict dictionaries → Updates → Check for updates*, or wait for the automatic offer. Then restart KOReader (on Android, exit KOReader and open it again).
 - From 0.1.0: unzip `mdict.koplugin-0.4.0.zip` into `koreader/plugins/`, replacing the `mdict.koplugin` folder, and restart KOReader.
-
-# v0.3.0 · 2026-11-10
-
-## Faster
-
-- Looking a word up in many dictionaries is much faster. Searching a dictionary's own key order normalised every key of each block it read; it now normalises only the dozen keys a search looks at. With 48 dictionaries on a Clear7, the search went from 0.45–0.8 s to 0.03–0.12 s per lookup.
-- The first lookup after KOReader starts no longer opens every dictionary again: the dictionaries opened at start stay open (with 48 dictionaries on a Clear7, 3.3 s → 0.14 s). Small dictionaries are no longer indexed in memory again in every session: their key order is remembered, or an index is built for them once in the background.
-- On WebViews older than Chromium 125 (such as WebView 109 on Android 14 e-readers), stylesheets that use CSS `round()` are rewritten once and saved, instead of in every lookup. For a dictionary with a 1.6 MB stylesheet, that is about 0.9 s less per lookup on a Clear7.
-- Pronunciation links play at once. The first tap on one could wait seconds while the next result was being laid out ahead.
-
-## Fixed
-
-- An entry that took longer than 8 s to lay out (for example one whose embedded fonts were being extracted for the first time) made every later entry of the session use the built-in renderer (MuPDF). Time spent extracting resources no longer counts, and the WebView is given up only when two entries in a row time out.
-- When MuPDF showed MDict results, every result of a lookup was prepared before the popup opened, extracting every resource its dictionary's stylesheets name. With dictionaries that embed font subsets (thousands of `@font-face` rules with a `unicode-range`), this could extract hundreds of MB, use over 1 GB of memory and leave KOReader unresponsive. Results are now prepared one at a time when shown, and MuPDF, which cannot use such subsets, no longer gets them.
-- A tap a few pixels beside a small link, such as a pronunciation icon, turned the page or moved to another result. A tap within 2.5 mm of a link now opens it.
-- KOReader's "Searching dictionary for…" message did not appear while MDict dictionaries were searched or the first entry was laid out, so a slow lookup looked like KOReader had stopped responding. It now appears when a lookup takes more than half a second.
-
-## Install
-
-- From 0.2.0: *Search → Settings → MDict dictionaries → Updates → Check for updates*, or wait for the automatic offer. Then restart KOReader (on Android, exit KOReader and open it again).
-- From 0.1.0: unzip `mdict.koplugin-0.3.0.zip` into `koreader/plugins/`, replacing the `mdict.koplugin` folder, and restart KOReader.

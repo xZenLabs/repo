@@ -1,3 +1,41 @@
+# v0.10.1 · 2026-11-29
+
+## What's Changed
+
+* Point the MCP registry entry at the website; bump to 0.10.1 by @laughedelic in https://github.com/laughedelic/mcp.koplugin/pull/29
+
+The registry entry now links to the website (https://laughedelic.github.io/mcp.koplugin/) and has a shorter description. The plugin itself is unchanged from 0.10.0.
+
+**Full Changelog**: https://github.com/laughedelic/mcp.koplugin/compare/v0.10.0...v0.10.1
+
+# v0.10.0 · 2026-11-29
+
+## What's Changed
+
+* Add end-to-end tests in a real KOReader, and fix two bugs they found by @laughedelic in https://github.com/laughedelic/mcp.koplugin/pull/26
+* Finish relay HTTP responses at Content-Length; make e2e run in cloud sessions by @laughedelic in https://github.com/laughedelic/mcp.koplugin/pull/28
+* Simpler setup: pairing codes, connected apps, directory listing prep by @laughedelic in https://github.com/laughedelic/mcp.koplugin/pull/23
+* Add a landing page and docs site on GitHub Pages by @laughedelic in https://github.com/laughedelic/mcp.koplugin/pull/24
+
+### Easier setup
+- **Connect an AI app** shows a one-time 6-digit code (like `482 913`) on the reader. Enter it when your AI app asks you to sign in. There is no permanent passcode to keep track of any more. Needs the public relay, which supports this already; older relays keep the device ID and passcode screens.
+- When the AI app finishes signing in, the code screen closes and the reader tells you which app connected.
+- **Connected apps** lists the apps connected to your reader. Tap one to disconnect it.
+- The first-run screen shows a pairing code, and the setup instructions are rewritten to match.
+- The sign-in page on the relay splits the code into 3+3 digits and shows that it is connecting when you press Enter.
+
+### Directory listings
+- The server is described for the official MCP Registry (`io.github.laughedelic/koreader`), published automatically with each release.
+- New privacy policy (`PRIVACY.md`), app icon, and a title on every tool. `annotate` is marked as able to overwrite an existing note.
+- New website with setup guides: https://laughedelic.github.io/mcp.koplugin/
+
+### Fixes
+- In PDF and DjVu books, `get_reading_context`, `get_book_metadata` and `search_book` no longer fail.
+- The local server can be restarted right away without "address already in use".
+- Relay requests no longer wait for the connection to close once the full response has arrived.
+
+**Full Changelog**: https://github.com/laughedelic/mcp.koplugin/compare/v0.9.0...v0.10.0
+
 # v0.9.0 · 2026-11-28
 
 ## What's Changed
@@ -56,21 +94,3 @@
 - CI compiles every Lua file with LuaJIT; releases are published by the Release workflow.
 
 **Full Changelog**: https://github.com/laughedelic/mcp.koplugin/compare/v0.7.0...v0.8.0
-
-# v0.7.0 · 2026-02-04
-
-## What's Changed
-* feat: OAuth 2.0 authentication by @laughedelic in https://github.com/laughedelic/mcp.koplugin/pull/11
-
-
-**Full Changelog**: https://github.com/laughedelic/mcp.koplugin/compare/v0.6.0...v0.7.0
-
-# v0.6.0 · 2026-02-01
-
-## What's Changed
-* feat: add bidirectional communication to relay by @laughedelic in https://github.com/laughedelic/mcp.koplugin/pull/7
-* feat: add client features (sampling, elicitation, logging) by @laughedelic in https://github.com/laughedelic/mcp.koplugin/pull/9
-* feat: add resource subscription notifications by @laughedelic in https://github.com/laughedelic/mcp.koplugin/pull/10
-
-
-**Full Changelog**: https://github.com/laughedelic/mcp.koplugin/compare/v0.5.1...v0.6.0

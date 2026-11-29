@@ -1,3 +1,7 @@
+# v2.2.16 · 2026-11-29
+
+**2.2.16:** Translations (Português (Brasil), a Tamil draft) with Language and Translation Diagnostics; gestures for Reading Stats and All Time (this device or BookOrbit); the hero's Manage Downloads and Book Icon Opens; Bulk Download / Remove's new picker (Two columns, Detailed, Covers; From / Sort / View); Edit Cards with presets and a book's own stats rows; Get Setup reworked; Side Panel / Reading Log / Quick Shelf work with Use BookOrbit off; saved BookOrbit stats open at once and refresh in the background; the stats tiles sized to fit, with friendlier device names. Tested as 2.2.1–2.2.16. Nothing you set is changed by the update.
+
 # v2.2.0 · 2026-11-26
 
 ## 2.2.0 (2026-11-26)
@@ -68,15 +72,3 @@ Spines need Bookshelf 6.4 (or its feat-588 test branch) — until 6.4 lands for 
 1.2.25
 - Shelf > Mark Books Not On Device (off by default): BookOrbit's download mark on the bottom-left of a BookOrbit cover whose book isn't on the device; books on the device stay as they are. Covers view only.
 - Footer > Home Button (off by default): a house in the footer corner opposite the close X / hamburger, back to page 1. Home Goes To: This Shelf or a shelf you pick.
-
-# v1.2.24 · 2026-11-10
-
-1.2.24 — Extras menu: Bulk Download, Bulk Remove, Reading Status, Next In Series. Shelf filter (On Device / Not On Device). Download progress %.
-
-Bulk Download / Remove: hold a book, tap Bulk Download… or Bulk Remove…, tick books from that shelf (All, Same Series, Same Author or None). Downloads check size and free space first, then go one at a time. Off by default.
-Reading Status: set a book's BookOrbit status (Read, Reading, Want To Read …) from its hold menu. Off by default.
-Next In Series: finish a book and, back on the home screen, get asked whether to download the next one in the series. Off by default.
-Show On Device / Not On Device: a shelf can show only the books on the device, or only the ones that aren't.
-Download progress: big downloads show their % in the corner.
-
-Note: Spines (Series / Authors / Genres shelves as runs of book spines) needs Bookshelf 6.4 — on older Bookshelf everything works as before, the option just isn't there.

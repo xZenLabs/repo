@@ -1,3 +1,22 @@
+# v1.5.0-beta.9 · 2026-11-29
+
+### Choose your text selection menu
+
+FingerTips 0.2.0 lets you keep the line of text above your finger while dragging and open KOReader’s full highlight menu as soon as you release. Actions from plugins such as KOAssistant are available there. Turn off **Use FingerTips menu** under **OrbitUI settings → Integrations → Reader panel & X-Ray** to try it. The compact menu with your six shortcuts is still the default.
+
+### Home and series
+
+- Long-press a Reading dashboard card to try a replacement in its actual slot. Choose **Keep** or **Undo** after seeing how it fits.
+- Long-press a cover in the ongoing books fan and choose **Where was I?** to see saved details such as your chapter and most recent highlight. **Continue reading** reopens that book at your saved position.
+- Open a numbered series box to see which volumes you have finished and open the next one. If a volume is missing, you can view details for the next available volume before deciding whether to skip ahead.
+- Home now respects gestures assigned in KOReader’s file manager. The SimpleUI library banner can show a reading icon or the default percentage.
+
+### Silverfish
+
+The module library offers Silverfish 2.0.1 for new installations. Home supports companions from 2.0.0 and 2.0.1. Dock shortcuts for plugins that register their actions late are retained across restarts.
+
+To update, open **OrbitUI → System & maintenance → Updates**, enable **Include preview releases**, check for updates and restart KOReader after installing.
+
 # v1.5.0-beta.8 · 2026-11-28
 
 ### Continue a series from the last page or Home
@@ -61,22 +80,3 @@ Fresh installations start with Cover fan. If you already have OrbitUI and your R
 The book displays and Silverfish footer were tested on a physical HiBreak. The invitation was tested in Swedish and English in KOReader on an emulated Tolino Vision Color, including a 600 × 800 screen.
 
 To install, enable **Include preview releases** under **OrbitUI → System & maintenance → Updates**, check for updates and restart KOReader after installation. For manual installation, download **orbitui.koplugin.zip**.
-
-# v1.5.0-beta.4 · 2026-11-25
-
-### Dashboard long presses
-
-Long-press a card to open its usual menu. Choose **Replace module…** to swap the card in place. **BookOrbit achievements** is on the first screen of the picker. Holding a book cover still opens its book actions.
-
-### A sun for Day Mode
-
-When night mode is active, the button for switching back to Day Mode shows the Solar Colour sun. You can pick separate icons for Day Mode and Night Mode. An existing Day Mode choice takes precedence.
-
-### Library search and finished books
-
-- Bookshelf search now matches uppercase and lowercase accented and Cyrillic letters. Searching for `ångström` finds `ÅNGSTRÖM`.
-- Two finished books that share a partial file checksum keep separate entries. Moving one or marking it as reading again keeps the other book’s completion record.
-
-Verified in Swedish KOReader on an emulated Tolino Vision Color. Physical HiBreak testing is still pending.
-
-To update, enable **Include preview releases** under **OrbitUI → System & maintenance → Updates**, check for updates, install and restart KOReader. For manual installation, download **orbitui.koplugin.zip** below.

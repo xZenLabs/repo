@@ -1,3 +1,19 @@
+# v2.0.2 · 2026-11-29
+
+- Fixed: **slow page turns** (#8). Silverfish was saving its whole memory during the page turn, and with the sleep
+  screen off it did it on almost every page. It now saves in the pause after the page appears. Thanks to tmvu1.
+- Books you stopped reading take less room: they keep their main characters and drop the rest of the clues, and
+  pick up from there if you go back to them.
+- Fixed: after an update, Silverfish could run old and new files together and trip on every screen (thanks to the
+  Kobo reader who sent the log). Now it only loads its own files, tells you when KOReader needs a restart or a
+  reinstall, and ignores older copies of itself.
+
+**After updating, restart KOReader** (Storefront's "Restart now"), so the old and new files don't run together.
+
+Your creatures keep their progress: the save lives in `koreader/settings/traca.lua`, outside the plugin folder. To update, replace the `silverfish.koplugin` folder (see "Updating and backups" in the README), or update from Storefront.
+
+**Install:** download `silverfish-v2.0.2.zip` below, unzip it, and copy the `silverfish.koplugin` folder into KOReader's `plugins` folder.
+
 # v2.0.1 · 2026-11-28
 
 - New: **Spanish.** The silverfish is now also *la Polilla*, and the Ash Cat *el Gato de Ceniza*: everything they

@@ -22,13 +22,15 @@ day, how much you read this week and your activity over the last twelve weeks.
 Add the optional **BookOrbit achievements** card to browse badges and track your next goal. You can also choose the first six actions in the text selection
 menu. Library and Manga do less work when opening large shelves.
 
-**[Try 1.5.0-beta.8](https://github.com/komadorirobin/orbitui.koplugin/releases/tag/v1.5.0-beta.8)** · Finish a book, then open the next local volume from the end dialog or Home. Follow library-wide Hardcover updates while you keep reading.
+**[Try 1.5.0-beta.9](https://github.com/komadorirobin/orbitui.koplugin/releases/tag/v1.5.0-beta.9)** · Keep the FingerTips text preview with KOReader’s full highlight menu. Preview a replacement dashboard card in place and check your reading order in a series box.
 
 FingerTips is included on touchscreens. While you
 select text, you can see the line above your finger. Lift your finger and drag
 either handle to adjust the selection. The floating menu uses your six OrbitUI
-shortcuts. To turn it off, open **OrbitUI settings → Integrations → Reader
-panel & X-Ray → FingerTips text selection**. An active standalone FingerTips
+shortcuts. Under **OrbitUI settings → Integrations → Reader panel & X-Ray**,
+turn off **Use FingerTips menu** to keep the lifted text and open KOReader's
+full highlight menu on release. **FingerTips text selection** controls the
+entire feature. An active standalone FingerTips
 installation takes priority. Both versions use your existing FingerTips settings.
 
 The beta also adds a monthly chart and goal pace to the Reading log.
@@ -176,8 +178,8 @@ and positions; extra content gets dashboard pages rather than ever-smaller
 text. Removing a card removes its placement, not the plugin or its data.
 Third-party cards still depend on their own plugin and supported APIs.
 
-**Get more modules…** opens a small curated **Module library**, initially with
-the pinned official **Silverfish 2.0.0** release. Installation requires explicit
+**Get more modules…** opens a small curated **Module library**, with
+the pinned official **Silverfish 2.0.1** release. Installation requires explicit
 confirmation and restart. Existing plugin folders are never overwritten;
 updates/removal stay manual. A compatibility badge describes the reviewed
 version and adapter tests, not a guarantee that arbitrary later versions or
@@ -376,7 +378,7 @@ Redact tokens, account details and private paths; do not upload settings backups
 - **Bookshelf:** [AndyHazz and contributors](https://github.com/AndyHazz/bookshelf.koplugin),
   [AGPL-3.0 license](components/bookshelf/LICENSE).
 - **FingerTips** by David Friedman provides the touchscreen selection preview and
-  handles. [Upstream v0.1.0](https://github.com/ironicsans/fingertips.koplugin/tree/v0.1.0)
+  handles. [Upstream v0.2.0](https://github.com/ironicsans/fingertips.koplugin/tree/v0.2.0)
   · [AGPL-3.0 license](components/fingertips/LICENSE).
 - **OrbitUI integration and customizations:** [komadorirobin](https://github.com/komadorirobin),
   [AGPL-3.0](LICENSE). Independent project, not an upstream endorsement.

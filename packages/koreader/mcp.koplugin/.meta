@@ -3,7 +3,7 @@
 # zenpm:auto-scraped
 id=mcp
 name=Mcp
-version=0.9.0
+version=0.10.1
 description=MCP server for KOReader
 author=laughedelic
 category=utility
@@ -11,12 +11,12 @@ platforms=koreader
 dependencies=
 source=https://github.com/laughedelic/mcp.koplugin
 stars=7
-updated_at=2026-11-29T02:01:07Z
-published_at=2026-11-28T00:41:11Z
+updated_at=2026-11-29T16:44:26Z
+published_at=2026-11-29T16:23:39Z
 readme_url=packages/koreader/mcp.koplugin/README.md
 readme_hash=ec433f6e3e3269ee54ed96fcf017ee9643251ef7
 release_notes_url=packages/koreader/mcp.koplugin/RELEASE_NOTES.md
-release_notes_hash=04a6defd4f5f7e40fe00ab5da87e44bd994d52bfe48deec1851de086cac85880
-releases=[{"tag_name":"v0.9.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/laughedelic/mcp.koplugin/zipball/v0.9.0"}],"name":"v0.9.0"},{"tag_name":"v0.8.1","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/laughedelic/mcp.koplugin/zipball/v0.8.1"}],"name":"v0.8.1"},{"tag_name":"v0.8.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/laughedelic/mcp.koplugin/zipball/v0.8.0"}],"name":"v0.8.0"},{"tag_name":"v0.7.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/laughedelic/mcp.koplugin/zipball/v0.7.0"}],"name":"v0.7.0"},{"tag_name":"v0.6.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/laughedelic/mcp.koplugin/zipball/v0.6.0"}],"name":"v0.6.0"},{"tag_name":"v0.5.1","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/laughedelic/mcp.koplugin/zipball/v0.5.1"}],"name":"v0.5.1"},{"tag_name":"v0.5.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/laughedelic/mcp.koplugin/zipball/v0.5.0"}],"name":"v0.5.0"},{"tag_name":"v0.4.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/laughedelic/mcp.koplugin/zipball/v0.4.0"}],"name":"v0.4.0"},{"tag_name":"v0.3.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/laughedelic/mcp.koplugin/zipball/v0.3.0"}],"name":"v0.3.0"},{"tag_name":"v0.2.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/laughedelic/mcp.koplugin/zipball/v0.2.0"}],"name":"v0.2.0"},{"tag_name":"v0.1.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/laughedelic/mcp.koplugin/zipball/v0.1.0"}],"name":"v0.1.0"}]
+release_notes_hash=0d2d179fe5407533d044d102b24d2ed42886e0c0cdb99ce2d164974f17afa123
+releases=[{"tag_name":"v0.10.1","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/laughedelic/mcp.koplugin/zipball/v0.10.1"}],"name":"v0.10.1"},{"tag_name":"v0.10.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/laughedelic/mcp.koplugin/zipball/v0.10.0"}],"name":"v0.10.0"},{"tag_name":"v0.9.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/laughedelic/mcp.koplugin/zipball/v0.9.0"}],"name":"v0.9.0"},{"tag_name":"v0.8.1","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/laughedelic/mcp.koplugin/zipball/v0.8.1"}],"name":"v0.8.1"},{"tag_name":"v0.8.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/laughedelic/mcp.koplugin/zipball/v0.8.0"}],"name":"v0.8.0"},{"tag_name":"v0.7.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/laughedelic/mcp.koplugin/zipball/v0.7.0"}],"name":"v0.7.0"},{"tag_name":"v0.6.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/laughedelic/mcp.koplugin/zipball/v0.6.0"}],"name":"v0.6.0"},{"tag_name":"v0.5.1","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/laughedelic/mcp.koplugin/zipball/v0.5.1"}],"name":"v0.5.1"},{"tag_name":"v0.5.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/laughedelic/mcp.koplugin/zipball/v0.5.0"}],"name":"v0.5.0"},{"tag_name":"v0.4.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/laughedelic/mcp.koplugin/zipball/v0.4.0"}],"name":"v0.4.0"},{"tag_name":"v0.3.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/laughedelic/mcp.koplugin/zipball/v0.3.0"}],"name":"v0.3.0"},{"tag_name":"v0.2.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/laughedelic/mcp.koplugin/zipball/v0.2.0"}],"name":"v0.2.0"},{"tag_name":"v0.1.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/laughedelic/mcp.koplugin/zipball/v0.1.0"}],"name":"v0.1.0"}]
 source_type=source
 source_url=https://codeload.github.com/laughedelic/mcp.koplugin/zip/refs/heads/main

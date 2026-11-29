@@ -1,3 +1,33 @@
+# v1.6.11 · 2026-11-29
+
+### 中文
+
+- 打开在线漫画时，自动判断版式可以同时加载第一页或续读页。图片就绪后，缓存容量检查分批在后台执行。
+- 更新禁漫天堂源至 1.1.6 后，较早章节的漫画页会按原顺序显示。
+- 源保存了账号时，首页会显示「账号」。打开账号页可自动恢复登录，同时打开多个页面会共用一次恢复。
+- 修复提交图片验证码后，等待搜索结果时 KOReader 可能闪退的问题。
+- 主程序回退时会保留兼容源版本。再次升级主程序后，可以更新源，也可以在源详情中重试以前加载失败的版本。
+
+### English
+
+- When opening an online comic, the reader can load your first or resumed page while it determines the layout. Cache size checks now run in the background in small batches.
+- Updating the JM source to 1.1.6 restores the original row order on pages from older chapters.
+- The home screen shows Account when a saved login is available. Opening it restores the session, and concurrent pages share one sign-in.
+- Fixed a crash while waiting for search results after submitting an image verification code.
+- Rolling back the plugin keeps a compatible source available. After upgrading the plugin again, you can update the source or retry a previously failed version from its settings.
+
+# v1.6.10 · 2026-11-29
+
+### 中文
+
+- 哔哩轻小说源 1.0.7 支持游客在阅读器上输入图片验证码。点击「换一张」会在原处更新图片，保留键盘和已输入的文字；换图失败可直接重试，全部源搜索会保留其他源的结果。
+- 在详情页收藏或取消收藏时保留当前章节屏。刷新详情和离开页面时更及时地释放图像和封面请求，前台请求超时也能及时显示失败提示。
+
+### English
+
+- Bilinovel source 1.0.7 supports guest image verification in the reader. Refreshing the image keeps the keyboard and entered text in place. Failed refreshes can be retried, and searches across sources retain results from other sources.
+- Adding or removing a favorite keeps your place in the chapter list. Refreshing or leaving the detail page releases images and cover requests sooner, and foreground requests can show a timeout promptly.
+
 # v1.6.9 · 2026-11-28
 
 ### 中文
@@ -45,29 +75,3 @@
 - Cached novel chapters open with fewer repeated reads while preserving your reading position.
 - Success notices appear for one second. Error notices explain the problem and show a tap-to-close hint so you can dismiss them when ready.
 - The new interface disables the restore button after a rollback. If you restore 1.6.6, its older interface still lets you use the button to switch back.
-
-# v1.6.6 · 2026-11-22
-
-### 中文
-
-- 漫画单页加载较慢时仍会提前下载下一页。连续下载失败后会尝试恢复预取，翻过大图后也会重新判断下一页可用的内存。
-- 点列表封面可放大查看，再点屏幕任意位置关闭。点标题仍可进入详情。
-- 返回、关闭和更新失败等提示改为短暂显示，操作提前完成时立即收起返回提示。
-
-### English
-
-- Manga preloading continues after a slow page. The reader can resume preloading after consecutive download failures and reassesses available memory after you turn past a large image.
-- Tap a list cover to enlarge it, then tap anywhere to close it. Tap the title to open details.
-- Return, close, and update error notices now appear briefly. The return notice closes as soon as navigation finishes.
-
-# v1.6.5 · 2026-11-21
-
-### 中文
-
-- 黑白阅读时，部分大型 JPEG 漫画页显示更快，在可用内存较少时也能直接打开。
-- 翻页后若可用内存已经恢复，回翻时可以直接显示仍在缓存中的上一页。
-
-### English
-
-- Some large JPEG comic pages render faster in grayscale and can open with less available memory.
-- When memory has already recovered after a page turn, turning back can immediately show the previous page if it is still cached.
