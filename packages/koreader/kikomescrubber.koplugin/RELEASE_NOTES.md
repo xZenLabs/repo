@@ -1,3 +1,29 @@
+# v2.6.0 · 2026-11-29
+
+## v2.6 — What's New
+
+### Added
+
+- **New press-and-hold / More menu** — Holding a book, a folder, or a collection, or tapping More, now opens a bottom sheet with a darkened background behind it, echoing how Google Play Books does it. A handle sits on top, and a header shows exactly what you're opening — a book's cover, title and author; a folder's or collection's cover and item count — right above the list of actions. Dismiss it with a swipe down, a tap outside, or Back.
+- That same darkened background now also sits behind Book details and every other sheet in the app, tying the whole look together.
+- **Library folders and collections, redesigned**:
+  - **Files** and **Collections** get a Kindle-style card — name on top, the first book's cover below, and a pill showing the folder/collection icon with its item count.
+  - **Authors**, **Series**, and **Genres** trade their single icon for a 3-cover mosaic — one big cover beside two stacked ones.
+- **Home's folders** now show their stack of covers bigger and bolder: the second one peeks out behind the first, and in list view they're cut off right at the row's edge for a punchier look.
+- **Landscape mode, reworked across the app** — Book details makes better use of the width (more room for its body, a two-column Details tab, a side-by-side Statistics tab), and both Home's and Library's book lists now show two columns instead of stacking everything in one.
+
+### Improved
+
+- The "To be read" collection is now recognized — and created automatically when needed — in more languages, instead of only working if it already existed.
+- Faster Statistics loading for books KOReader already has totals for.
+
+## Installation
+1. Download `KiKomeScrubber.koplugin.zip` from the **Assets** section below (not "Source code").
+2. Unzip it and copy the `KiKomeScrubber.koplugin` folder into `koreader/plugins/`.
+3. Restart KOReader.
+
+To update, use **Check for updates** in KiKome's Settings, or replace the folder. To uninstall, delete it.
+
 # v2.5.0 · 2026-11-26
 
 ## Summary
@@ -176,36 +202,6 @@ With no choice made, KiKome follows KOReader's own setting. Turning stable pages
 
 ### Fixes
 - **Start with > KiKome** now opens KiKome directly, which avoids glitches at startup.
-
-## Installation
-1. Download `KiKomeScrubber.koplugin.zip` from the **Assets** section below (not "Source code").
-2. Unzip it and copy the `KiKomeScrubber.koplugin` folder into `koreader/plugins/`.
-3. Restart KOReader.
-
-To update, use **Check for updates** in KiKome's Settings, or replace the folder. To uninstall, delete it.
-
-# v2.1.0 · 2026-11-06
-
-## v2.1
-
-### New
-- **Select button** in edit mode.
-- **Customizable clock**: pick a preset layout (time, weekday + time, time + date, two lines...) or write your own custom pattern, e.g. `%K, %a %e %b` shows `22:42, Thu 5 Nov`. Find it in Settings > General > Status bar.
-
-### Keyboard
-- More responsive: fewer missed keys when typing fast.
-- Slide your finger over the **space bar** to move the cursor: slide right and the cursor moves right, slide left and it moves left, following your finger.
-- New symbol: `%`
-
-### Translations
-- The plugin is now translatable.
-- Available in:
-  - Español
-  - Português (BR)
-
-### Fixes
-- Fixed a bug: tapping **Exit KOReader** now closes KOReader normally.
-- New Home button 
 
 ## Installation
 1. Download `KiKomeScrubber.koplugin.zip` from the **Assets** section below (not "Source code").
