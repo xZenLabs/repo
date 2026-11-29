@@ -1,3 +1,20 @@
+# v1.36 · 2026-11-29
+
+Automated release for commit 4adfb261b8adfb2a1b3edb98d73633dbf0bef0e0.
+
+Document distribution, release, and store procedures
+
+
+
+## Installation
+
+1. Download the `mahjong.koplugin-v1.36.zip` asset from this release.
+2. Extract the ZIP file directly into KOReader's `plugins/` directory. The archive already contains the complete `mahjong.koplugin/` folder, so it should create `plugins/mahjong.koplugin/`.
+3. Do not copy only the Lua files; keep the entire plugin folder and its `icons/` directory intact.
+4. Fully restart KOReader, because plugins are loaded during startup.
+5. Open **Tools -> Mahjong Solitaire** from the KOReader menu.
+6. Or install it from **Tools -> App Store** or **Tools -> Storefront** by searching for "Mahjong".
+
 # v1.35 · 2026-11-29
 
 Automated release for commit fd9cab276514bd6eb4366ae8da82d20f0c5baa96.
@@ -115,22 +132,6 @@ Pause timer during device suspend
 ## Installation
 
 1. Download the `mahjong.koplugin-v1.32.zip` asset from this release.
-2. Extract the ZIP file directly into KOReader's `plugins/` directory. The archive already contains the complete `mahjong.koplugin/` folder, so it should create `plugins/mahjong.koplugin/`.
-3. Do not copy only the Lua files; keep the entire plugin folder and its `icons/` directory intact.
-4. Fully restart KOReader, because plugins are loaded during startup.
-5. Open **Tools -> Mahjong Solitaire** from the KOReader menu.
-
-# v1.31 · 2026-08-20
-
-Automated release for commit b6295dcf78d3fa91359610337455a817aebc4ca0.
-
-Fix PW12 win headline overflow
-
-
-
-## Installation
-
-1. Download the `mahjong.koplugin-v1.31.zip` asset from this release.
 2. Extract the ZIP file directly into KOReader's `plugins/` directory. The archive already contains the complete `mahjong.koplugin/` folder, so it should create `plugins/mahjong.koplugin/`.
 3. Do not copy only the Lua files; keep the entire plugin folder and its `icons/` directory intact.
 4. Fully restart KOReader, because plugins are loaded during startup.
