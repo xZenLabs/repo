@@ -532,6 +532,89 @@ class PluginScraperTests(unittest.TestCase):
             self.assertIn("name=New Name\n", meta)
             self.assertIn("source=https://github.com/owner/new-name.koplugin\n", meta)
 
+    def test_renamed_repository_is_not_added_as_a_second_package(self):
+        repo = {
+            "owner": {"login": "owner"},
+            "name": "new-name.koplugin",
+            "full_name": "owner/new-name.koplugin",
+            "html_url": "https://github.com/owner/new-name.koplugin",
+            "default_branch": "main",
+            "stargazers_count": 15,
+            "description": "Renamed plugin",
+            "topics": ["koplugin"],
+            "archived": False,
+            "fork": False,
+        }
+
+        with tempfile.TemporaryDirectory() as temp_dir:
+            original_root = scrape_common.REPO_ROOT
+            original_common_koreader_dir = scrape_common.KOREADER_DIR
+            original_plugin_koreader_dir = scrape_koplugins.KOREADER_DIR
+            scrape_common.REPO_ROOT = temp_dir
+            scrape_common.KOREADER_DIR = os.path.join(
+                temp_dir, "packages", "koreader"
+            )
+            scrape_koplugins.KOREADER_DIR = scrape_common.KOREADER_DIR
+            package_dir = os.path.join(scrape_common.KOREADER_DIR, "old-name.koplugin")
+            os.makedirs(package_dir)
+            meta_path = os.path.join(package_dir, ".meta")
+            with open(meta_path, "w", encoding="utf-8") as fh:
+                fh.write(
+                    "# zenpm:auto-scraped\n"
+                    "id=old-name\n"
+                    "name=Old Name\n"
+                    "version=source\n"
+                    "description=Plugin\n"
+                    "author=owner\n"
+                    "category=utility\n"
+                    "platforms=koreader\n"
+                    "dependencies=\n"
+                    "source=https://github.com/owner/old-name\n"
+                )
+            try:
+                # The old name redirects to the renamed repository, which
+                # discovery also returns under its new name.
+                with mock.patch.object(scrape_koplugins, "discover", return_value={
+                    repo["full_name"]: repo,
+                }), mock.patch.object(
+                    scrape_koplugins, "fetch_repo", return_value=repo
+                ), mock.patch.object(
+                    scrape_koplugins, "fetch_releases", return_value=[]
+                ), mock.patch.object(
+                    scrape_koplugins, "cache_release_notes",
+                    return_value=(None, None, False, True),
+                ), mock.patch.object(
+                    scrape_koplugins, "cache_readme",
+                    return_value=(None, None, False, True),
+                ), mock.patch.object(
+                    scrape_koplugins, "load_blacklist", return_value=set()
+                ), mock.patch.object(
+                    scrape_koplugins, "load_category_cache", return_value={}
+                ), mock.patch.object(
+                    scrape_koplugins, "save_category_cache"
+                ), mock.patch.object(
+                    scrape_koplugins, "write_results"
+                ) as write_results, mock.patch.object(
+                    sys, "argv", ["scrape_koplugins.py"]
+                ):
+                    self.assertEqual(scrape_koplugins.main(), 0)
+            finally:
+                scrape_common.REPO_ROOT = original_root
+                scrape_common.KOREADER_DIR = original_common_koreader_dir
+                scrape_koplugins.KOREADER_DIR = original_plugin_koreader_dir
+
+            self.assertEqual(
+                os.listdir(os.path.join(temp_dir, "packages", "koreader")),
+                ["old-name.koplugin"],
+            )
+            with open(meta_path, encoding="utf-8") as fh:
+                meta = fh.read()
+            self.assertIn("id=old-name\n", meta)
+            self.assertIn("source=https://github.com/owner/new-name.koplugin\n", meta)
+            added, updated = write_results.call_args.args
+            self.assertEqual(added, [])
+            self.assertEqual([item["id"] for item in updated], ["old-name"])
+
 
 if __name__ == "__main__":
     unittest.main()
