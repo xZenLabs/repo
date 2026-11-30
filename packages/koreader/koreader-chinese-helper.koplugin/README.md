@@ -109,7 +109,7 @@ two lines ([MOE Always](#moe-always)).
 |---|---|---|---|---|
 | CC-CEDICT | CEDICT | 125,000 | bundled | modern vocabulary, in English |
 | Wiktionary | Wikt | 61,000 | bundled | historical and literary terms, chengyu, technical terms, some slang |
-| CBDB | CBDB | 59,400 | [optional](#optional-dictionaries) | well-known historical people (dates, 字, 號, home town, 進士), office titles of every dynasty, book titles in 《》 ([CBDB](#cbdb)) |
+| CBDB | CBDB | 59,400 | bundled, [CC BY-NC-SA 4.0](#cbdb) | well-known historical people (dates, 字, 號, home town, 進士), office titles of every dynasty, book titles in 《》 ([CBDB](#cbdb)) |
 | MOE dictionary | 國語辭典 | 90,500 (of its 161,000) | bundled, [unmodified](#moes-dictionaries) | historical and literary vocabulary (in Chinese) |
 | MOE idioms | 成语典 | 3,700\* | bundled, [unmodified](#moes-dictionaries) | chengyu, with source texts and stories (in Chinese) |
 | Xinhua idioms | 新华 | 23,500\* | [optional](#optional-dictionaries) | chengyu and set phrases, with classical sources (in Chinese) |
@@ -137,8 +137,8 @@ Tested on a Boox Go 7 (Android, 300 dpi) with KOReader v2026.07.1.
 1. Download `chinesehelper.koplugin.zip` from the
    [latest release](https://github.com/scartoon/koreader-chinese-helper/releases/latest) and unzip
    it. You get a `chinesehelper.koplugin` folder, which includes the database
-   (`data/chinesehelper.sqlite`, about 54 MB) and MOE's two dictionaries (`data/moe/`, about
-   79 MB).
+   (`data/chinesehelper.sqlite`, about 54 MB), MOE's two dictionaries (`data/moe/`, about
+   79 MB) and CBDB (`data/cbdb/`, about 8 MB).
 2. Copy that folder into KOReader's `plugins` folder:
    - **Android** (Boox and others): `/sdcard/koreader/plugins/`, which appears as
      `koreader/plugins` in the device's internal storage over USB. With adb:
@@ -146,7 +146,7 @@ Tested on a Boox Go 7 (Android, 300 dpi) with KOReader v2026.07.1.
    - Other devices: the `plugins` folder inside KOReader's own folder.
 3. Restart KOReader.
 4. Optional: [build the optional dictionaries](#optional-dictionaries) on a computer: Xinhua
-   idioms, CBDB and Moegirlpedia slang.
+   idioms and Moegirlpedia slang.
 
 The folder must keep its name, `chinesehelper.koplugin`. To install from a clone instead, [build
 the database](#building-the-database) first: the repository doesn't contain it.
@@ -178,7 +178,7 @@ Tools menu). Settings apply to all books.
 | Underline the tapped character on the page | On (default) / off. See [The popup](#the-popup) |
 | Try to match the book's font | On (default) / off: show the popup's Chinese text in the book's font. See [The popup](#the-popup) |
 | Dictionaries | A submenu: see the table below |
-| Status | The plugin's version, its data versions and load times, each fallback dictionary (version, entries, on, off or not installed; for MOE, its modes, its attribution and licence, and any MOE file you built before 2.28.0 that can now be deleted), and the work the current page needed |
+| Status | The plugin's version, its data versions and load times, each fallback dictionary (version, entries, on, off or not installed; for MOE and CBDB, their modes and licences, and any MOE or CBDB file you built before it came with the plugin, which can now be deleted), and the work the current page needed |
 
 The **Dictionaries** submenu:
 
@@ -986,8 +986,8 @@ common characters).
 ### CBDB
 
 The [China Biographical Database](https://cbdb.hsites.harvard.edu/) documents about 650,000 people
-of imperial China and the offices they held. Built from it ([Optional
-dictionaries](#optional-dictionaries)), the CBDB dictionary adds three kinds of entry:
+of imperial China and the offices they held. The CBDB dictionary built from it comes with the
+plugin (`data/cbdb/`, licence below) and adds three kinds of entry:
 
 - **Well-known people.** 曾国藩: *Qing · 1811–1872 · 字 伯涵 · 號 求闕齋 · 諡 文正 · 湘鄉 · 進士
   1838*. A name is there only when another dictionary of the plugin also knows it and CBDB has at
@@ -1030,6 +1030,33 @@ official appears on every page); and places (太平军 is a Song prefecture in C
 
 </details>
 
+<details>
+<summary>Its licence, and what was changed</summary>
+
+The file, `data/cbdb/chinesehelper-cbdb.sqlite`, is licensed
+[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/), not under the plugin's GPL
+or the CC BY-SA licence of its other data: you may share and adapt it for non-commercial use,
+crediting CBDB (Harvard University, Academia Sinica and Peking University), under the same
+licence. It is built from CBDB's standalone release CBDB_20250520, all of it within the current
+standalone release (CBDB BJ 20260602, 649,533 people), which section 1 of
+[CBDB's data licensing terms](https://cbdb.hsites.harvard.edu/cbdb-data-licensing-terms) puts
+under that licence. `tools/build_cbdb.py` builds it ([The sources](#the-sources)).
+
+Changed from CBDB's data:
+
+- only a selection: the people, office titles and book titles above;
+- each name condensed into one entry (a person's dynasty, dates, 字, 號, 諡, home town and 進士
+  year on one line; an office title's English with its dynasties, cut at 50 characters);
+- tones added to CBDB's pinyin from CC-CEDICT;
+- simplified headwords and text added for **Dictionary text → Simplified**.
+
+`data/cbdb/LICENSE.txt`, next to the file, says the same and gives the source file's checksum;
+**Status** names the licence and the release. Until 2.30.0 CBDB was a file you built yourself; a
+`chinesehelper-cbdb.sqlite` left in KOReader's data folder is no longer read, and **Status** says
+you can delete it.
+
+</details>
+
 ### Coverage on one book
 
 Tested on 临高启明, a novel that mixes Ming officialdom, early-industrial technology and internet slang: 81% of simulated taps landed on a word or character the dictionaries have, and another 11.5% on an everyday combination of such words.
@@ -1050,23 +1077,21 @@ technical compounds are covered in part (典史 and 红夷大炮 are in; 赵老�
 
 ## Optional dictionaries
 
-Three of the dictionaries can't come with the plugin: their licences let you copy them for your
+Two of the dictionaries can't come with the plugin: their licences let you copy them for your
 own use, but don't let this project distribute them. Instead, you build each one on a computer
 with a script from this repository, then copy the file to the e-reader. The plugin works without
 them; Xinhua idioms takes the share of chengyu in the 46 test books that get an entry to 100%
-([Chengyu](#chengyu)). The screenshots on this page were taken with all three installed. (MOE's
-two dictionaries were optional files too until 2.28.0; they now come with the plugin:
-[MOE's dictionaries](#moes-dictionaries).)
+([Chengyu](#chengyu)). The screenshots on this page were taken with both installed. (MOE's
+two dictionaries were optional files too until 2.28.0, and CBDB until 2.30.0; they now come with
+the plugin: [MOE's dictionaries](#moes-dictionaries), [CBDB](#cbdb).)
 
-**Which to build.** For most readers: Xinhua idioms. Add CBDB if you read history or historical
-novels. Moegirlpedia slang adds only 350 internet-slang
+**Which to build.** For most readers: Xinhua idioms. Moegirlpedia slang adds only 350 internet-slang
 words but needs a 1.4 GB download and an extra library ([below](#moegirlpedia-slang)), so skip
 it unless you read web fiction.
 
 | Dictionary | Script | Download | File | Licence |
 |---|---|---|---|---|
 | Xinhua idioms | `tools/build_xinhua.py` | 10 MB | 14.9 MB | none for the text ([below](#the-sources)) |
-| CBDB | `tools/build_cbdb.py` | 146 MB (1.75 GB unpacked) | 8.4 MB | [CBDB Data Licensing Terms](https://cbdb.hsites.harvard.edu/cbdb-data-licensing-terms) |
 | Moegirlpedia slang | `tools/build_moegirl.py` | 1.4 GB | 0.1 MB | [CC BY-NC-SA 3.0 CN](https://creativecommons.org/licenses/by-nc-sa/3.0/cn/) |
 
 The downloads go into `build/sources/` in your copy of the repository, and you can delete them
@@ -1094,18 +1119,17 @@ One command builds the recommended one, Xinhua idioms:
 ```
 
 It first tells you how much it will download and how much disk space it needs, and at the end
-lists each file it wrote and where it goes on the device. `--all` adds CBDB, and
-`--only xinhua,cbdb` builds just the ones you name (`xinhua`, `cbdb`, `moegirl`).
+lists each file it wrote and where it goes on the device. `--only xinhua,moegirl` builds just the
+ones you name (`xinhua`, `moegirl`).
 Files that are already built are skipped; `--force` builds them again.
 
 The scripts also need the plugin's database, to leave out words CC-CEDICT already has. It isn't in
 the repository, so the first time they download it from the latest release (22 MB).
 
-Or run one script for each dictionary you want:
+Or run the script for each dictionary you want:
 
 ```sh
 .venv/bin/python tools/build_xinhua.py
-.venv/bin/python tools/build_cbdb.py
 ```
 
 Each writes `build/chinesehelper-NAME.sqlite` (`chinesehelper-xinhua.sqlite` and so on).
@@ -1147,7 +1171,7 @@ and copy the file as in step 3. Reading every page of the 1.4 GB snapshot takes 
 ### The sources
 
 <details>
-<summary>Where each optional dictionary comes from</summary>
+<summary>Where each optional dictionary, and CBDB, comes from</summary>
 
 - **Xinhua idioms**: `data/idiom.json` of [chinese-xinhua](https://github.com/pwxcoo/chinese-xinhua).
   The repository's MIT licence covers its code; the text was scraped from a published
@@ -1159,8 +1183,8 @@ and copy the file as in step 3. Reading every page of the 1.4 GB snapshot takes 
   (`build_cbdb.py` pins it, and stops on any copy whose people count isn't the current standalone
   release's, CBDB BJ 20260602: 649,533). Data within the standalone release is CC BY-NC-SA 4.0;
   CBDB's newer weekly snapshots are under CBDB's own no-derivatives, no-redistribution terms, so
-  they aren't used. The file adds tones from CC-CEDICT and simplified text, and is for your own
-  non-commercial reading.
+  they aren't used. The bundled file is built from it with `tools/build_cbdb.py`
+  ([its licence and changes](#cbdb)).
 - **Moegirlpedia slang**: from the offline snapshot
   [zhmoegirl-20230507-alpha.slob](https://github.com/aisuneko/dicts_for_aard2/releases/tag/moegirl-alpha)
   (listed on the [slob project's dictionary page](https://github.com/itkach/slob/wiki/Other-projects))
@@ -1175,7 +1199,7 @@ Whatever the licence, the files you build are for your own reading: don't share 
 
 ### Bundled data
 
-Everything the plugin needs is in one SQLite database (about 54 MB): CC-CEDICT, the Wiktionary and Wikipedia fallback dictionaries, the Classical dictionary, character components and the reading tables. MOE's two dictionaries are a second, separate folder, `data/moe/` (about 79 MB, [MOE's dictionaries](#moes-dictionaries)), built by `tools/build_moe.py` from MOE's own downloads.
+Everything the plugin needs is in one SQLite database (about 54 MB): CC-CEDICT, the Wiktionary and Wikipedia fallback dictionaries, the Classical dictionary, character components and the reading tables. MOE's two dictionaries are a second, separate folder, `data/moe/` (about 79 MB, [MOE's dictionaries](#moes-dictionaries)), built by `tools/build_moe.py` from MOE's own downloads, and CBDB a third, `data/cbdb/` (about 8 MB, [CBDB](#cbdb)), built by `tools/build_cbdb.py` from CBDB's standalone release (a 146 MB download, 1.75 GB unpacked). Both read the database, so run them after rebuilding it.
 
 <details>
 <summary>What the database holds</summary>
@@ -1304,7 +1328,7 @@ Measured on a Boox Go 7:
 - **A tap**: from the tap to the finished popup, a median 21.5 ms, or 25 ms with
   [MOE Always](#moe-always) (measured in 2.5.0). Each fallback dictionary adds at most one
   database query per tap, and each idiom file up to one more (not timed). The first tap after
-  opening a book takes 20–30 ms, because MOE's data and the optional files are only opened when
+  opening a book takes 20–30 ms, because MOE's and CBDB's data and the optional files are only opened when
   first needed (MOE's in 1–3 ms).
 - **Memory**: the dictionaries are read from the database as needed, not loaded into memory, and
   add about 2 MB (KOReader uses about 133 MB in all).
@@ -1411,7 +1435,8 @@ like WordGloss.
 
 The data (the database and the files in `data/`) is derived from sources under, and distributed
 under, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), except as noted below for
-Make Me a Hanzi and yi-bai/ids, and except MOE's dictionaries in `chinesehelper.koplugin/data/moe/`:
+Make Me a Hanzi and yi-bai/ids, and except MOE's dictionaries in `chinesehelper.koplugin/data/moe/`
+and CBDB in `chinesehelper.koplugin/data/cbdb/`:
 
 **MOE's dictionaries** are not under the plugin's GPL or the CC BY-SA licence. They are
 中華民國教育部《[重編國語辭典修訂本](https://dict.revised.moe.edu.tw/)》 and
@@ -1425,6 +1450,12 @@ with MOE's usage notes (使用說明), from MOE's
 
 The usage notes, the licence and the source files' checksums are in `data/moe/`
 ([MOE's dictionaries](#moes-dictionaries)).
+
+**CBDB** is not under the plugin's GPL or the CC BY-SA licence either. It is built from the
+[China Biographical Database](https://cbdb.hsites.harvard.edu/) (Harvard University, Academia
+Sinica and Peking University), standalone release CBDB_20250520, and distributed under
+[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) with our changes listed in
+`data/cbdb/LICENSE.txt` ([CBDB's licence](#cbdb)).
 
 <details>
 <summary>The bundled data's sources and licences</summary>
@@ -1474,8 +1505,6 @@ links each licence):
 <details>
 <summary>The optional dictionaries' sources and licences</summary>
 
-- CBDB (people, office titles, book titles), from the China Biographical Database (Harvard University, Academia Sinica
-  and Peking University), CBDB Data Licensing Terms and CC BY-NC-SA 4.0 (`tools/build_cbdb.py`);
 - Xinhua idioms, from chinese-xinhua's `data/idiom.json` (text scraped from a published
   dictionary) (`tools/build_xinhua.py`);
 - Moegirlpedia slang, from 萌娘百科 by its contributors, CC BY-NC-SA 3.0 CN, via a third party's

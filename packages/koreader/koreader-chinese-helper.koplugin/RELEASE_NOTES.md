@@ -1,3 +1,19 @@
+# v2.30.0 · 2026-11-30
+
+CBDB comes with the plugin (#91)
+- The CBDB dictionary (398 well-known people, 25,667 office titles, 33,323 book titles, 8.4 MB) is
+  now in the release zip, in the plugin's `data/cbdb/`, so you no longer build it yourself. It is
+  built from CBDB's standalone release CBDB_20250520 and licensed CC BY-NC-SA 4.0 (non-commercial,
+  share-alike), not under the plugin's GPL; `data/cbdb/LICENSE.txt` credits CBDB (Harvard
+  University, Academia Sinica, Peking University), names the release and its checksum, and lists
+  what we changed. Status names the licence and the release.
+- A `chinesehelper-cbdb.sqlite` you built before, in KOReader's data folder, is no longer read,
+  and Status says you can delete it. The entries are the same as 2.29.1's.
+- `tools/build_optional.py` no longer builds CBDB (`--all` is gone; `--only` takes `xinhua` and
+  `moegirl`). `tools/build_cbdb.py` builds the bundled file and its `LICENSE.txt` for a release.
+- README: CBDB is listed as bundled everywhere, with its licence and changes under
+  [CBDB](https://github.com/scartoon/koreader-chinese-helper#cbdb).
+
 # v2.29.1 · 2026-11-30
 
 - `tools/build_cbdb.py`: office glosses that CBDB cut at 50 characters are completed from a longer
@@ -87,21 +103,3 @@ Learner-mode accuracy on the reader's own books (#35)
   rank title 五大夫 *wǔ dà fū*, and the name 李泌 *Lǐ Bì*.
 - g2pW (a neural model) was compared over 262,634 sampled occurrences. Most of its
   disagreements were its own Taiwan readings (和 *hàn*, 包括 *guā*), so no other fixes came from it.
-
-# v2.26.0 · 2026-11-25
-
-Neutral tones of everyday words in learner mode (#83)
-- Learner mode now draws the neutral tone of common words the dictionary gives one: 时候
-  *shí hou*, 事情 *shì qing*, 回来 *huí lai*, 明白 *míng bai*, 名字 *míng zi*, 朋友 *péng you*
-  (447 words). Before, a word whose characters each have only one reading had no reading of
-  its own, so 时候 was drawn *shí hòu*.
-- Also inside longer words that the dictionary writes with full tones: 做生意 *zuò shēng yi*,
-  到时候, 儿媳妇, 发脾气, 晒太阳, 做买卖 and a few more.
-- Only learner mode is affected: the other settings never draw these characters.
-
-Reduplicated words (#77)
-- Repeated characters that no dictionary lists as a word now take one reading instead of the
-  uncertainty pair: 尽尽 *jìn jìn*, 撇撇嘴 *piě piě*, 写写画画 *xiě xiě*, 咋咋呼呼 *zhā zhā*
-  (it showed *zǎ/zé*), 长长的 *cháng cháng*, 晕晕乎乎, 挑挑拣拣 and about 40 more, found in
-  the reader's own books.
-- Repeats that are not one word keep their readings: 都得得罪 (*děi dé*), 吐蕃蕃部.
