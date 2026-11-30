@@ -1,3 +1,27 @@
+# v2.8.1 · 2026-11-30
+
+Tomo v2.8.1
+
+A small, honest fix.
+
+**Leave Tomo now truly leaves.** Until now, choosing *Leave Tomo* in Settings cleared Tomo from your e-reader but did not remove your name and profile from the server, and opening Tomo again brought you back. That was a mistake, and it is put right: leaving now deletes your name, profile, shelf, rooms, pen pal bond and sign-in from the server at once. Words you wrote in shared rooms stay for the readers you were talking with, without your name. If Tomo cannot reach the server it now says so plainly, and nothing is forgotten until it can.
+
+If you chose *Leave Tomo* in the past and would like everything removed, open Tomo once more and choose it again, or write to admin@lightwards.com.
+
+Everything from v2.8.0 is included: *Link a phone* in Settings, ready for the Tomo app for iPhone, iPad and Mac that is on its way.
+
+---
+
+**To install for the first time:** download `tomo.koplugin-v2.8.1.zip` below, unzip it, and copy the `tomo.koplugin` folder into KOReader's `plugins` folder. Full step-by-step instructions are in the README.
+
+**Already have Tomo?** It updates itself over Wi-Fi the next time you open it.
+
+Requires KOReader 2024.07 or later.
+
+---
+
+Tomo is free and made by one person. If it has given you something, you can buy me a coffee at https://buymeacoffee.com/Tokeloshe
+
 # v2.8.0 · 2026-11-30
 
 Tomo v2.8.0
@@ -88,7 +112,3 @@ Also in this release: messages no longer duplicate in rooms, pen pal letters kee
 Requires KOReader 2024.07 or later.
 
 # v2.7.0 · 2026-04-16
-
-# v2.6.6 · 2026-04-06
-
-Crash report dedup and upload fix, Kindle device ID fallback, crash log parser, crash-loop detection, full crash field population, atomic OTA with rollback, last_seen tracking, postcrossing debounce, penpal matching fix, reading presence reporting.
