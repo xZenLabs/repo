@@ -1,3 +1,42 @@
+# v3.1.0 · 2026-11-30
+
+# v3.1.0 ([#55](https://github.com/imanubdesigner/tomedown.koplugin/pull/55))
+
+### Added
+
+- **InkAway handwritten notes support (`tomedown_handwritten.lua`, `tomedown_export.lua`)**:
+  - Automatic discovery and parsing of `ink-away.koplugin` data (`<sdr>/inkaway.lua`, `.old` fallback, and linked `.inkaway` book/highlight notebooks) inside a zero-global Lua 5.1/5.4 sandbox.
+  - Pure Lua vector SVG generation supporting freehand strokes, rectangles, circles, arrows, highlighters, alpha blending, eraser operations, and content-digest hashing.
+  - Chapter resolution from book TOC and XPointer positions across both fixed-page PDFs and reflowable EPUBs, with unified multi-word EPUB annotation grouping and `^hl-` block IDs.
+- **Highlight colours & semantic aliases (`tomedown_shared.lua`, `tomedown_render.lua`, `tomedown_menu.lua`, [#53](https://github.com/imanubdesigner/tomedown.koplugin/issues/53))**:
+  - Optional `Highlight color` toggle (global and per-book) appending the highlight colour name to metadata lines across book notes, `00 - Reading Digest.md`, and `.txt` exports.
+  - `Color aliases` submenu to map each KOReader highlight colour (*Yellow*, *Red*, *Orange*, *Green*, *Blue*, *Purple*, *Pink*, *Gray*, *Olive*, *Cyan*) to a custom semantic label or tag, with one-tap reset.
+- **Highlight separators & Editorial attribution (`tomedown_render.lua`, `tomedown_menu.lua`, `tomedown_shared.lua`)**:
+  - New `Highlight separator` setting (globally under `Settings → Notes & highlights` and per-book under `Current book → Format & layout → Notes & highlights`) with five modes: `None` (default), `Line (---)`, `Dots (· · ·)`, `Editorial + Dots (· · ·)`, and `Editorial + Line (---)`.
+  - Automatic chapter heading promotion to `##` when `---` separators are active to preserve document hierarchy, and inline blockquote attribution (`> — *p. ...*`) for *Editorial* modes across Obsidian, Standard, and CommonMark profiles.
+- **Static documentation search (`site/build.py`)**:
+  - Zero-dependency client-side full-text search across all documentation pages with a build-time `search-index.json` and `Ctrl/Cmd+K` modal.
+
+### Changed
+
+- **Three-way merge structural token handling (`tomedown_merge.lua`)**:
+  - Recognized `· · ·` highlight dividers, handwritten image embeds, and editorial blockquote attribution lines (`> — *...*`) as structural export tokens so user commentary in `Keep my notes` is preserved cleanly without duplication.
+- **Localization & documentation (`languages/*.po`, `docs/`, `site/`)**:
+  - Updated translations across Italian (`it`), French (`fr`), German (`de`), Spanish (`es`), and Brazilian Portuguese (`pt_BR`).
+  - Added visual walkthroughs, dual-device KOReader/Obsidian guides, and specimen previews for InkAway drawings, highlight colours/aliases, and highlight separators.
+
+### Fixed
+
+- **InkAway stability & ordering (`tomedown_handwritten.lua`, `tomedown_export.lua`)**:
+  - Guarded `CreDocument:getToc()` / `getPageFromXPointer()` lookups against unrendered `libkoreader-cre.so` C++ null dereferences (`SIGSEGV`).
+  - Applied InkAway eraser operations to prior strokes and sorted handwritten notes right after their linked text highlights.
+- **Per-book overrides (`tomedown_menu.lua`)**:
+  - Exposed `Color aliases` and `Highlight separator` in `Current book → Format & layout` with accurate `Global` / `Custom` status indicators and `highlight_separator` override parity.
+
+---
+
+**Full Changelog**: https://github.com/imanubdesigner/tomedown.koplugin/compare/v3.0.0...v3.1.0
+
 # v3.0.0 · 2026-11-26
 
 # Tomedown v3.0.0
@@ -148,18 +187,3 @@ Fix
 • Under-the-hood stability: verified with 2,130 automated assertions passing on Lua 5.4, LuaJIT, and Kindle's luac5.1 bytecode compiler.
 
 Install it from Check for updates inside the plugin, or download the zip below.
-
-# v1.4.1 · 2026-11-08
-
-New
-
-• Customizable covers folder name: choose any destination folder name for extracted book covers (e.g. `_covers`, `_assets`, or whatever you prefer) under **Settings → Style → Covers folder**. Perfect for Obsidian vaults where leading underscores hide asset directories from note listings. Thanks to @arcanaemia for the suggestion (#41)!
-• Seamless automatic migration: changing the folder name automatically migrates existing covers to the new directory and cleans up the old folder. All frontmatter paths (`cover: "_covers/..."`) and Markdown image links are automatically updated on export.
-
-Improvement
-
-• Updated documentation across all settings guides.
-• Full localization in Italian, German, French, Spanish, and Brazilian Portuguese.
-• Verified with 1,954 automated assertions passing on Lua 5.4, LuaJIT, and Kindle's Lua 5.1 bytecode check.
-
-Install it from **Check for updates** inside the plugin, or download the zip below.
