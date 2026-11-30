@@ -1,3 +1,20 @@
+# v0.11.1 · 2026-11-30
+
+## What's Changed
+
+* Tool titles in annotations; document the public demo reader by @laughedelic in https://github.com/laughedelic/mcp.koplugin/pull/31
+
+### Improvements
+- AI apps now get a better hint when you say "this page", "this passage" or "what I selected": they check KOReader first. Starting your first message with "in KOReader" still helps.
+- Each tool now has a display title in its annotations, so AI apps and connector directories show friendly names.
+
+### Website and docs
+- ChatGPT is now tested, with setup steps next to Claude and Gemini.
+- Try it before installing: on the relay's sign-in page, **Try it with a sample book** connects your AI app to a demo reader with *Alice's Adventures in Wonderland*. The reader opens in a browser tab, and **Switch to my own reader** there moves the connector over to your reader.
+- The privacy policy describes what the demo reader keeps.
+
+**Full Changelog**: https://github.com/laughedelic/mcp.koplugin/compare/v0.11.0...v0.11.1
+
 # v0.11.0 · 2026-11-30
 
 ## What's Changed
@@ -74,14 +91,3 @@ The registry entry now links to the website (https://laughedelic.github.io/mcp.k
 - Removed the deprecated `name` field from `_meta.lua`, so KOReader 2026.03+ no longer logs a warning about it.
 
 **Full Changelog**: https://github.com/laughedelic/mcp.koplugin/compare/v0.8.1...v0.9.0
-
-# v0.8.1 · 2026-11-27
-
-## What's Changed
-
-* Report the real plugin version by @laughedelic in https://github.com/laughedelic/mcp.koplugin/pull/18
-
-### Fixes
-- The plugin now reports its real version to the relay and to MCP clients. Until now, every release said 0.3.0. The version is read from `_meta.lua`.
-
-**Full Changelog**: https://github.com/laughedelic/mcp.koplugin/compare/v0.8.0...v0.8.1

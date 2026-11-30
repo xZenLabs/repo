@@ -109,7 +109,7 @@ two lines ([MOE Always](#moe-always)).
 |---|---|---|---|---|
 | CC-CEDICT | CEDICT | 125,000 | bundled | modern vocabulary, in English |
 | Wiktionary | Wikt | 61,000 | bundled | historical and literary terms, chengyu, technical terms, some slang |
-| CBDB | CBDB | 61,500 | [optional](#optional-dictionaries) | well-known historical people (dates, 字, 號, home town, 進士), office titles of every dynasty, book titles in 《》 ([CBDB](#cbdb)) |
+| CBDB | CBDB | 59,400 | [optional](#optional-dictionaries) | well-known historical people (dates, 字, 號, home town, 進士), office titles of every dynasty, book titles in 《》 ([CBDB](#cbdb)) |
 | MOE dictionary | 國語辭典 | 90,500 (of its 161,000) | bundled, [unmodified](#moes-dictionaries) | historical and literary vocabulary (in Chinese) |
 | MOE idioms | 成语典 | 3,700\* | bundled, [unmodified](#moes-dictionaries) | chengyu, with source texts and stories (in Chinese) |
 | Xinhua idioms | 新华 | 23,500\* | [optional](#optional-dictionaries) | chengyu and set phrases, with classical sources (in Chinese) |
@@ -985,19 +985,19 @@ common characters).
 
 ### CBDB
 
-The [China Biographical Database](https://cbdb.hsites.harvard.edu/) documents about 660,000 people
+The [China Biographical Database](https://cbdb.hsites.harvard.edu/) documents about 650,000 people
 of imperial China and the offices they held. Built from it ([Optional
 dictionaries](#optional-dictionaries)), the CBDB dictionary adds three kinds of entry:
 
 - **Well-known people.** 曾国藩: *Qing · 1811–1872 · 字 伯涵 · 號 求闕齋 · 諡 文正 · 湘鄉 · 進士
   1838*. A name is there only when another dictionary of the plugin also knows it and CBDB has at
-  least 10 records for the person: 381 names. Several people with one name are listed best
+  least 10 records for the person: 398 names. Several people with one name are listed best
   documented first, at most three, then "+N more in CBDB".
 - **Office titles** of three or more characters, from every dynasty, with CBDB's English where it
   has one: 侍讲学士, *office title · Ming, Qing: Academician Expositor-in-waiting*. Modern titles
-  (副总裁, 副局长) are left out: 25,822 titles.
+  (副总裁, 副局长) are left out: 25,667 titles.
 - **Book titles**, only when the tapped text is exactly a title in 《》 (or the book before a ·, as
-  in 《新唐书·地理志》), with its authors: 35,297 titles.
+  in 《新唐书·地理志》), with its authors: 33,323 titles.
 
 **CBDB** under CBDB's switch in the **Dictionaries** menu is **always** by default: CBDB's entry
 comes right after CC-CEDICT's for the same word, even when CC-CEDICT has the word, collapsed like
@@ -1013,7 +1013,8 @@ reading whose letters match CBDB's (单 *Shàn*, 解 *Xiè* as surnames).
 <summary>What was left out, and how accurate it is</summary>
 
 Before it was built, CBDB was tested on 150,000 simulated taps in 50 books, and 1,358 of the
-matches were judged in context (`tools/measure_cbdb.py`). Without filters every category was
+matches were judged in context (`tools/measure_cbdb.py`; the table below is the same on the
+standalone release the file is now built from). Without filters every category was
 mostly wrong, because CBDB's names include ordinary words: 知道 and 皇帝 are both somebody's 字, and
 美国 is a place. With the filters above:
 
@@ -1065,7 +1066,7 @@ it unless you read web fiction.
 | Dictionary | Script | Download | File | Licence |
 |---|---|---|---|---|
 | Xinhua idioms | `tools/build_xinhua.py` | 10 MB | 14.9 MB | none for the text ([below](#the-sources)) |
-| CBDB | `tools/build_cbdb.py` | 140 MB (590 MB unzipped) | 8.7 MB | [CBDB Data Licensing Terms](https://cbdb.hsites.harvard.edu/cbdb-data-licensing-terms) |
+| CBDB | `tools/build_cbdb.py` | 146 MB (1.75 GB unpacked) | 8.4 MB | [CBDB Data Licensing Terms](https://cbdb.hsites.harvard.edu/cbdb-data-licensing-terms) |
 | Moegirlpedia slang | `tools/build_moegirl.py` | 1.4 GB | 0.1 MB | [CC BY-NC-SA 3.0 CN](https://creativecommons.org/licenses/by-nc-sa/3.0/cn/) |
 
 The downloads go into `build/sources/` in your copy of the repository, and you can delete them
@@ -1153,9 +1154,12 @@ and copy the file as in step 3. Reading every page of the 1.4 GB snapshot takes 
   dictionary. The build puts back punctuation lost in scraping where that is reliable
   (首鼠鼠性多疑 → 首鼠：鼠性多疑) and shows symbols standing for lost text as …; typos stay.
 - **CBDB**: from the [China Biographical Database](https://cbdb.hsites.harvard.edu/)'s
-  [SQLite release](https://huggingface.co/datasets/cbdb/cbdb-sqlite). Its terms are CC BY-NC-SA
-  4.0 for the standalone release's data and CBDB's own non-commercial, no-derivatives,
-  no-redistribution terms beyond it; this project follows the stricter: the file is for your own
+  standalone release CBDB_20250520, as SQLite from its
+  [Hugging Face history folder](https://huggingface.co/datasets/cbdb/cbdb-sqlite/tree/main/history/CBDB_20250520)
+  (`build_cbdb.py` pins it, and stops on any copy whose people count isn't the current standalone
+  release's, CBDB BJ 20260602: 649,533). Data within the standalone release is CC BY-NC-SA 4.0;
+  CBDB's newer weekly snapshots are under CBDB's own no-derivatives, no-redistribution terms, so
+  they aren't used. The file adds tones from CC-CEDICT and simplified text, and is for your own
   non-commercial reading.
 - **Moegirlpedia slang**: from the offline snapshot
   [zhmoegirl-20230507-alpha.slob](https://github.com/aisuneko/dicts_for_aard2/releases/tag/moegirl-alpha)

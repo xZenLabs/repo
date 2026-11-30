@@ -1,3 +1,19 @@
+# v2.29.1 · 2026-11-30
+
+- `tools/build_cbdb.py`: office glosses that CBDB cut at 50 characters are completed from a longer
+  gloss of the same title (or the only one in CBDB) where there is one (同中书门下平章事, Tang:
+  "Jointly Manager of Affairs with the Secretariat-Chancellery", not "...Secretariat-Ch"), and
+  end in "…" where they are visibly cut. Stray "=" and "/" at the end of glosses are gone
+  (392 office titles change; rebuild the CBDB file to get them) (#89).
+- `tools/build_cbdb.py` builds from CBDB's standalone release CBDB_20250520 (146 MB download,
+  1.75 GB unpacked, into `build/sources/cbdb-standalone/`) instead of the newest weekly snapshot,
+  because only data within the standalone release is CC BY-NC-SA 4.0 and may be adapted. It stops
+  on any copy whose people count isn't the standalone release's (649,533), and the file's `meta`
+  names the release, the licence and what the build changes. The file now has 398 people (was 381,
+  none lost), 25,667 office titles (was 25,822) and 33,323 book titles (was 35,297); in the 52
+  test books, 45 of 6,979 《》 book-title taps lose their entry. Rebuild the CBDB file to get
+  it (#92).
+
 # v2.29.0 · 2026-11-26
 
 
@@ -89,43 +105,3 @@ Reduplicated words (#77)
   (it showed *zǎ/zé*), 长长的 *cháng cháng*, 晕晕乎乎, 挑挑拣拣 and about 40 more, found in
   the reader's own books.
 - Repeats that are not one word keep their readings: 都得得罪 (*děi dé*), 吐蕃蕃部.
-
-# v2.25.0 · 2026-11-24
-
-One popup on screen at a time (#82)
-- A popup opened from another (a character tapped in a popup, or Origin & Usage) now takes its
-  place instead of being drawn on top of it, so there is only ever one **Close** row on the
-  screen. It is placed like the first popup, away from the character tapped on the page.
-- **Close** (and the Back key) goes back one step: the popup below comes back as you left it,
-  scrolled where it was, with its title-bar buttons and Translate row. A tap outside still
-  closes them all.
-- A nested popup's title shows the way you came: 崇 › 莞, cut from the left with … when it is
-  too long.
-
-Headwords that follow the text you tapped (#80)
-- **Show traditional in headwords** is replaced by **Headwords**, with four choices:
-  **Simplified • traditional** (the default, as before: **头发** • 頭髮 for any tap),
-  **As written • other form** (the form the text uses first: **頭髮** • 头发 in a traditional
-  book, **髮** • 发 for a single character), **As written only** (頭髮 in a traditional book,
-  头发 in a simplified one) and **Simplified only**.
-- It applies to every head line: the tapped character, the words around it, 文言 Mode and MOE
-  entries, and popups opened from a popup.
-- If you had turned **Show traditional in headwords** off, Headwords starts on Simplified only.
-- Suggested by Generalhooha in #78.
-
-Popup text size in 10% steps (#81)
-- **Popup text size** now offers every 10% from 40 to 120% of the book's text size (50, 70, 90
-  and 110% are new). The default stays 60%.
-- Suggested by Generalhooha in #78.
-
-Word choice by segmentation (#75)
-- The word that decides a character's reading (the pinyin on the page and the popup's "likely
-  here") now comes from the most probable split of the surrounding text into words, using every
-  CC-CEDICT word's frequency, instead of the longest word through the character. 到了 is read
-  dào le (not liǎo from 到了 "finally"), 手中的诏书 zhōng de (not zhòng dì from 中的 "hit the
-  target"), 一个劲敌 yī ge jìngdí (not 一个劲).
-- Checked on three books and the two samples with every character drawn: 3,122 readings change
-  in about 560,000 characters; of 30 checked by hand, 25 are better, 4 the same and 1 worse
-  (占梦). The regression set has no regressions.
-- A learner-mode page (pinyin on every character) builds in about 56 ms on a Boox Go 7, 8 ms
-  more than 2.24.0. The database grows from 53 to 56 MB.
