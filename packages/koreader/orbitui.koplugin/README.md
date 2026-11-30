@@ -11,18 +11,20 @@ Their code, interfaces and features are OrbitUI's foundation, not just
 inspiration. OrbitUI adds a shared workflow and its own optional features on
 top. Please support and credit the original creators.
 
-**[Download OrbitUI 1.4.0](https://github.com/komadorirobin/orbitui.koplugin/releases/tag/v1.4.0)**
+**[Download OrbitUI 1.5.0](https://github.com/komadorirobin/orbitui.koplugin/releases/tag/v1.5.0)**
 | [Installation](#installation)
 | [What OrbitUI adds](#what-orbitui-adds)
 | [Feature guide](docs/FEATURES.md)
 | [Report a problem](https://github.com/komadorirobin/orbitui.koplugin/issues)
 
-**New in 1.4** · Tap **Reading streak** to see which books you read on a given
-day, how much you read this week and your activity over the last twelve weeks.
-Add the optional **BookOrbit achievements** card to browse badges and track your next goal. You can also choose the first six actions in the text selection
-menu. Library and Manga do less work when opening large shelves.
+**New in 1.5** · The Reading dashboard opens with a fan of your ongoing books.
+The book in front is the one you can resume. Long-press the card to switch to
+**Book in focus** or a straight cover row. Long-press another dashboard card
+to preview a replacement in its actual space.
 
-**[Try 1.5.0-beta.10](https://github.com/komadorirobin/orbitui.koplugin/releases/tag/v1.5.0-beta.10)** · Hide the dock in Bookshelf for more room for book details. Open the shelf Start menu to bring it back for one shortcut.
+For a taller book details panel, turn off **Show dock in Bookshelf** under
+**OrbitUI → Dock & interface → Edit dock**. The shelf keeps its page controls.
+Open its Start menu and choose **Show dock temporarily** whenever you need a shortcut.
 
 FingerTips is included on touchscreens. While you
 select text, you can see the line above your finger. Lift your finger and drag
@@ -33,7 +35,7 @@ full highlight menu on release. **FingerTips text selection** controls the
 entire feature. An active standalone FingerTips
 installation takes priority. Both versions use your existing FingerTips settings.
 
-The beta also adds a monthly chart and goal pace to the Reading log.
+The Reading log includes a monthly chart and shows how your reading goal is progressing.
 Bookshelf’s optional **Vocab Word** start-menu card revisits saved Vocabulary
 Builder words with definitions from your installed dictionaries.
 
@@ -44,33 +46,31 @@ Builder words with definitions from your installed dictionaries.
 
 ## A look around
 
-| Reading dashboard | Book shelves | Manga series |
-| --- | --- | --- |
-| [![Reading dashboard with cover rows, Silverfish, a streak and weekly reading stats](docs/screenshots/reading-dashboard.jpg)](docs/screenshots/reading-dashboard.jpg) | [![Fiction shelf with Record of a Night Too Brief by Hiromi Kawakami in the book panel](docs/screenshots/book-shelves.jpg)](docs/screenshots/book-shelves.jpg) | [![Manga series boxes with volume counts, ratings and a transparent alphabet strip](docs/screenshots/manga-series.jpg)](docs/screenshots/manga-series.jpg) |
+The Reading dashboard offers two ways to put your current book first. Tap a cover to resume reading. Long-press the card to change its presentation.
 
-| Book overview | Library search | Reader panel |
-| --- | --- | --- |
-| [![Book overview with the cover and English synopsis for Record of a Night Too Brief](docs/screenshots/book-overview.jpg)](docs/screenshots/book-overview.jpg) | [![Search OrbitUI showing a result for Record of a Night Too Brief](docs/screenshots/library-search.jpg)](docs/screenshots/library-search.jpg) | [![OrbitUI reader panel with book tools and a shortcut to KOReader reading settings](docs/screenshots/reader-panel.jpg)](docs/screenshots/reader-panel.jpg) |
-
-Click a screenshot to view it full-size. See also the
-[book actions](docs/screenshots/book-actions.jpg) and
-[module picker](docs/screenshots/module-picker.jpg). These screenshots were taken in
-KOReader on a Bigme B7 Pro with customized shelves and wallpaper. Silverfish,
-ornaments and manga ratings are optional. Manga ratings use the separate
-[MyAnimeList Manga Sync plugin](https://github.com/komadorirobin/myanimelist.koplugin).
-
-| OrbitUI menu | Dock editor |
+| Cover fan | Book in focus |
 | --- | --- |
-| [![OrbitUI tab beside Quick Actions with Home, Library and Dock settings](docs/screenshots/orbitui-menu.jpg)](docs/screenshots/orbitui-menu.jpg) | [![Dock editor with reorder arrows, remove buttons and Add shortcut](docs/screenshots/dock-editor.jpg)](docs/screenshots/dock-editor.jpg) |
+| [![The Reading dashboard with Record of a Night Too Brief at the front of five covers](docs/screenshots/reading-dashboard.jpg)](docs/screenshots/reading-dashboard.jpg) | [![A large cover and reading progress beside the other ongoing books](docs/screenshots/book-in-focus.jpg)](docs/screenshots/book-in-focus.jpg) |
 
-The menu and dock editor above were captured in the Kobo emulator.
+The Library shelf below shows its dock. The Manga shelf uses that space for book details and keeps the pagination bar at the bottom.
+
+| Fiction shelf | Manga shelf | Book overview |
+| --- | --- | --- |
+| [![Record of a Night Too Brief above the Fiction shelf](docs/screenshots/book-shelves.jpg)](docs/screenshots/book-shelves.jpg) | [![Akira, Vol. 1 above two rows of manga series with the dock hidden](docs/screenshots/manga-series.jpg)](docs/screenshots/manga-series.jpg) | [![The cover, synopsis and reading status of Record of a Night Too Brief](docs/screenshots/book-overview.jpg)](docs/screenshots/book-overview.jpg) |
+
+| Library search | Reader panel | Shelf Start menu |
+| --- | --- | --- |
+| [![A library search for Record of a Night Too Brief](docs/screenshots/library-search.jpg)](docs/screenshots/library-search.jpg) | [![Reading tools and bookmarks for the current book](docs/screenshots/reader-panel.jpg)](docs/screenshots/reader-panel.jpg) | [![Show dock temporarily in the shelf Start menu](docs/screenshots/shelf-start.jpg)](docs/screenshots/shelf-start.jpg) |
+
+Tap **Reading streak** on Home to open the Reading log. Select a day in the calendar to see which books you read.
 
 | Reading log | Reading calendar |
 | --- | --- |
-| [![Weekly reading time, pages, current streak and recent books](docs/screenshots/reading-log.jpg)](docs/screenshots/reading-log.jpg) | [![Twelve-week reading calendar with daily activity and a reading-time legend](docs/screenshots/reading-calendar.jpg)](docs/screenshots/reading-calendar.jpg) |
+| [![Reading time, pages and recent books over the past seven days](docs/screenshots/reading-log.jpg)](docs/screenshots/reading-log.jpg) | [![Twelve weeks of daily reading activity](docs/screenshots/reading-calendar.jpg)](docs/screenshots/reading-calendar.jpg) |
 
-These views show example reading sessions in KOReader on an emulated Tolino
-Vision Color. Open them from the **Reading streak** card on Home.
+More views · [Book actions](docs/screenshots/book-actions.jpg) · [Replace a dashboard card](docs/screenshots/module-picker.jpg) · [Dock and interface settings](docs/screenshots/orbitui-menu.jpg) · [Edit dock](docs/screenshots/dock-editor.jpg).
+
+Click any image for the full-size screenshot. The Home, shelf and reader views were captured in English on a Bigme HiBreak with a separate sample library. The Reading log and calendar show example sessions on an emulated Tolino Vision Color.
 
 ## What OrbitUI adds
 
@@ -292,7 +292,7 @@ recommended by Bookshelf. Keep KOReader's **Cover browser** plugin enabled.
 2. Disable standalone **SimpleUI and Bookshelf**, if installed, and restart
    KOReader. Keep their files and settings for rollback.
 3. Download **`orbitui.koplugin.zip`** from the
-   [stable 1.4.0 release](https://github.com/komadorirobin/orbitui.koplugin/releases/tag/v1.4.0).
+   [stable 1.5.0 release](https://github.com/komadorirobin/orbitui.koplugin/releases/tag/v1.5.0).
    Do not use **Code → Download ZIP**, **Source code**, checksum files or an
    ornament-only release.
 4. Fully exit KOReader. Extract the ZIP and copy **`orbitui.koplugin`** into
@@ -336,7 +336,7 @@ disable OrbitUI and restart before re-enabling the old plugins. Never run both.
 ### Community app stores
 
 Independent stores can find **`komadorirobin/orbitui.koplugin`**. Choose the
-**v1.4.0** release and **`orbitui.koplugin.zip`**, not a repository/source ZIP
+**v1.5.0** release and **`orbitui.koplugin.zip`**, not a repository/source ZIP
 or an add-on release. Their listing is not an endorsement or compatibility
 certification; refresh a stale catalog or install manually.
 
@@ -348,17 +348,7 @@ installation. For subsequent updates, prefer OrbitUI's own updater; consult
 [external-update recovery](docs/OTA.md#external-updates-beta-2-and-later) before
 manually overwriting an existing OTA installation.
 
-## Svenska
-
-Öppna rutnätsikonen **OrbitUI** bredvid snabbåtgärderna för att ändra **Hem**,
-**Bibliotek** eller **Docka och gränssnitt**. Långtryck på en dockikon för att
-lägga till, byta eller ta bort en genväg. Vid nyinstallation är **Historik** en
-av standardgenvägarna. Dina sparade genvägar följer med vid uppgradering och
-Manga går att lägga till från genvägsväljaren.
-
-I 1.4 öppnar du läsloggen genom att trycka på **Lässvit** på hemskärmen.
-Kalendern visar tolv veckor. Tryck på en dag för att se vilka böcker du läste.
-[Versionshistorik](docs/OTA.md#orbitui-140).
+## Testing and feedback
 
 Automated Lua/LuaJIT, native-fixture, packaging and update/rollback checks
 complement user testing. Stable does not certify every device, third-party
