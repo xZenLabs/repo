@@ -1,3 +1,18 @@
+# v3.1.1 · 2026-11-30
+
+# v3.1.1 ([#57](https://github.com/imanubdesigner/tomedown.koplugin/pull/57))
+
+### Added
+
+- **KOReader renamed highlight colors fallback (`tomedown_shared.lua`, `tomedown_export.lua`)**:
+  - Automatically detects highlight color labels renamed in KOReader (for example via user patches overriding `ReaderHighlight.highlight_colors` or `ReaderHighlight:getHighlightColorString`) and uses them as a fallback during export across book notes, `00 - Reading Digest.md`, and `.txt` files.
+  - Compares against KOReader's own localized defaults so untouched stock colors keep their normal labels.
+  - Preserves strict precedence: explicit aliases set in **Settings -> Notes & highlights -> Color aliases** always take priority over KOReader custom names, and KOReader fallbacks are never written into Tomedown's saved alias map.
+
+---
+
+**Full Changelog**: https://github.com/imanubdesigner/tomedown.koplugin/compare/v3.1.0...v3.1.1
+
 # v3.1.0 · 2026-11-30
 
 # v3.1.0 ([#55](https://github.com/imanubdesigner/tomedown.koplugin/pull/55))
@@ -160,30 +175,3 @@ Fix
 Install it from Check for updates inside the plugin, or download the zip below.
 
 Full Changelog: https://github.com/imanubdesigner/tomedown.koplugin/compare/v2.0.0...v2.0.1
-
-# v2.0.0 · 2026-11-11
-
-New
-
-• Per-book style & frontmatter overrides: customize frontmatter visibility, export formats (.md / .txt / both), footnote styles, chapter headings, and highlight metadata for a single volume under Current book → Style & format.
-• Modular YAML frontmatter: hide any optional standard key (e.g. progress, status, pages, special) to keep git diffs noise-free.
-• Custom frontmatter fields: check [x] Custom fields to define arbitrary key-value pairs (e.g. genre, project, doi, rating). Custom keys automatically turn into individual toggleable checkboxes in both global and per-book menus.
-• Book-only custom metadata: define custom fields isolated strictly to the volume you're reading without polluting other notes.
-• Custom frontmatter key ordering: control the exact sequence of YAML keys with a comma-separated list (Frontmatter key order…).
-• Multi-format export: export notes as rich Obsidian-ready Markdown (.md), clean minimalist Plain Text (.txt), or Both simultaneously.
-• Native Top Bar icon: optional dedicated [M↓] tab in KOReader's top reading navigation bar for instant 1-tap access to Tomedown actions.
-• 3-Slot rolling safety backups: merge engine rotates hand-edited backups through three timestamped slots (.bak.1 → .bak.2 → .bak.3) so earlier edits are never buried.
-• Highlight context capture: optionally capture surrounding text before and after each highlight.
-
-Improvement
-
-• In-place menu disclosure: toggling Custom fields or adding keys updates menus dynamically without reloads.
-• Instant cache flush: modifying style or metadata immediately invalidates the in-memory book cache for Export this book.
-• Full localization: complete and updated translations for Italian, German, Spanish, French, and Brazilian Portuguese.
-
-Fix
-
-• Single-book export cache: resolved an issue where Export this book could reuse a cached book model after changing settings.
-• Under-the-hood stability: verified with 2,130 automated assertions passing on Lua 5.4, LuaJIT, and Kindle's luac5.1 bytecode compiler.
-
-Install it from Check for updates inside the plugin, or download the zip below.
