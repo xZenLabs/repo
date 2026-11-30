@@ -1,3 +1,24 @@
+# v0.11.0 · 2026-11-30
+
+## What's Changed
+
+* Offline memory: keep a saved copy on the relay for when the reader is away by @laughedelic in https://github.com/laughedelic/mcp.koplugin/pull/25
+
+### Offline memory (new, optional, off by default)
+- Your AI app can keep answering about your book while the reader is asleep or WiFi is off. Turn it on in **Settings → Network → MCP server → Offline memory** (remote mode with the public relay).
+- Choose **Save my place, highlights and notes**, or **Also save the pages around my place** (the current page, 2 before and 10 after). Keep the copy for 1, 7 or 30 days after its last update. The reader asks before it starts sending, and again before it adds page text.
+- The relay keeps the copy encrypted, and can open it only while one of your connected AI apps asks with its valid sign-in. It never includes the book's file name, and is updated while you read with WiFi on, also with the MCP server off. It also saves when you open or close a book, turn WiFi off in KOReader, or put the reader to sleep. It never turns WiFi on.
+- Turning it off deletes the copy; switching back to place and notes deletes the copy with page text.
+- While the reader is offline, AI apps keep their tools and are told the reader is offline and when it was last seen. Page turns and notes are refused with a clear message.
+
+### Fixes
+- Large requests to the relay are sent correctly when the connection takes them in pieces.
+- A "%" in a highlight or note no longer breaks how it is shown in page text.
+
+The privacy policy (`PRIVACY.md`) and the website describe what offline memory stores.
+
+**Full Changelog**: https://github.com/laughedelic/mcp.koplugin/compare/v0.10.1...v0.11.0
+
 # v0.10.1 · 2026-11-29
 
 ## What's Changed
@@ -64,33 +85,3 @@ The registry entry now links to the website (https://laughedelic.github.io/mcp.k
 - The plugin now reports its real version to the relay and to MCP clients. Until now, every release said 0.3.0. The version is read from `_meta.lua`.
 
 **Full Changelog**: https://github.com/laughedelic/mcp.koplugin/compare/v0.8.0...v0.8.1
-
-# v0.8.0 · 2026-11-27
-
-## What's Changed
-
-* Authenticate relay polling, validate Origin, fix protocol handling by @laughedelic in https://github.com/laughedelic/mcp.koplugin/pull/14
-* Support stateless MCP 2026-07-28 and ask before overwriting notes by @laughedelic in https://github.com/laughedelic/mcp.koplugin/pull/15
-* Set the plugin version to 0.8.0 by @laughedelic in https://github.com/laughedelic/mcp.koplugin/pull/16
-* Add CI checks and a release workflow by @laughedelic in https://github.com/laughedelic/mcp.koplugin/pull/17
-
-### Security
-- The plugin now verifies the relay's TLS certificate and host name before sending anything. If verification fails, check the device's date and time. For a self-signed development relay, set `mcp_relay_tls_verify = false`.
-- The device generates a secret that authenticates its connection to the relay, so knowing the device ID is no longer enough to receive requests. This needs the updated relay; the default relay is updated.
-- Credentials come only from `/dev/urandom`. The plugin refuses to register rather than use weak randomness.
-- The local server checks `Origin` to block DNS-rebinding attacks from web pages.
-
-### MCP
-- Supports MCP 2026-07-28 (stateless) as well as 2025-03-26, 2025-06-18 and 2025-11-25.
-- `annotate` no longer silently overwrites an existing note. Clients with forms ask the user directly. Other clients get a question to relay and pass `if_note_exists` (`replace`, `append` or `keep`).
-- Removed sampling, logging and resource subscriptions, which no current client used.
-
-### Fixes
-- `search_book`, and `annotate` by text, work for non-Latin scripts. Previously, a Cyrillic query matched almost anything.
-- The passcode is shown after a first registration that had to retry.
-
-### For developers
-- `scripts/push-to-device.sh <reader-ip>` installs a checkout over KOReader's SSH server.
-- CI compiles every Lua file with LuaJIT; releases are published by the Release workflow.
-
-**Full Changelog**: https://github.com/laughedelic/mcp.koplugin/compare/v0.7.0...v0.8.0
