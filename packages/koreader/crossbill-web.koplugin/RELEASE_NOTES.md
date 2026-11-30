@@ -1,5 +1,27 @@
 # v0.34.0 · 2026-11-30
 
+
+<img width="1402" height="1122" alt="image" src="https://github.com/user-attachments/assets/622cd277-46fb-4834-83ad-d5a2a59e9572" />
+
+# Improved reading progress tracking
+This release adds more exact reading progress tracking with updated Koreader plugin. Plugin now tracks each page turn in your Koreader and web reader. Each chapter will get marked as read only by having >80% of its pages viewed. Additionally each page has to be viewed for some time to be counted to avoid quick skimming marking pages as read. 
+
+The book page progress bar still reflects your current position in the book and will update if you jump back and forth in the book but read chapters persist as read.
+
+## (Kinda) Breaking change
+Because of how the chapter tracking has changed all your previous read chapters in the book view will appear as not read and either do not have circle/checkmark icon (until you sync) or have empty circle. Backfilling them from existing data would have been pain and error prone so hopefully you can deal with that. Any future read chapters will get their checkmarks as you finish the chapter.
+
+# Flashcard review and edit tools
+Big feature update is Anki style FSRS based flash card review system. While for a long time I maintained an opinion that Anki does it better (it does) I found it more practical to have the flashcard reviews in the Crossbill itself though you can still import your cards to Anki.
+
+You can now see your unreviewed cards in the landing page and start a review or go to Flashcards page to manage your cards and review them. If you don't like your cards or don't want to review them, just click Suspend on them to pause them from your review queue.
+
+## Koreader review
+On flashcard page you can toggle new `Review due flashcards when I start reading` option on for each book. If you do so, the Koreader plugin will prompt you once in 8 hours to review your possible pending cards of the book you are reading when you open the book. Idea here is that you can create flash cards during your reading and refresh your memory of the past content using your cards. This should be nice for both manually created cards or by creating flash cards from chapter using AI button.
+
+
+
+
 ## Docker Image
 ```bash
 docker pull tumetsu/crossbill:v0.34.0
