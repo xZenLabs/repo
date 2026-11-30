@@ -1,3 +1,29 @@
+# v2.8.0 · 2026-11-30
+
+Tomo v2.8.0
+
+One quiet addition, and a safer Tomo underneath.
+
+**Link a phone.** A Tomo app for iPhone, iPad and Mac is on its way. Settings now has *Link a phone*, which shows a short code. When the app arrives, typing that code there makes you the same reader in both places: the same name, the same rooms, the same pen pal. The code works once and lasts ten minutes. Until the app is out there is nothing you need to do.
+
+**Looking after the rooms.** Behind the scenes, Tomo can now act on reports of unkind messages, and readers can be kept from being matched with someone they would rather not hear from. Reporting and blocking from the e-reader itself come in a later update.
+
+**Safer sign-in.** The way each e-reader proves who it is has been tightened on the server. Nothing changes for you.
+
+Also in this release: Settings shows the right version number.
+
+---
+
+**To install for the first time:** download `tomo.koplugin-v2.8.0.zip` below, unzip it, and copy the `tomo.koplugin` folder into KOReader's `plugins` folder. Full step-by-step instructions are in the README.
+
+**Already have Tomo?** It updates itself over Wi-Fi the next time you open it.
+
+Requires KOReader 2024.07 or later.
+
+---
+
+Tomo is free and made by one person. If it has given you something, you can buy me a coffee at https://buymeacoffee.com/Tokeloshe
+
 # v2.7.4 · 2026-10-25
 
 <!-- © 2026 James Edward Honiball. All Rights Reserved. -->
@@ -66,7 +92,3 @@ Requires KOReader 2024.07 or later.
 # v2.6.6 · 2026-04-06
 
 Crash report dedup and upload fix, Kindle device ID fallback, crash log parser, crash-loop detection, full crash field population, atomic OTA with rollback, last_seen tracking, postcrossing debounce, penpal matching fix, reading presence reporting.
-
-# v2.6.5 · 2026-03-31
-
-Fixed OTA updater failing silently. Update now retries on failure and always re-prompts until successful. OTA failures now report to crash telemetry.
