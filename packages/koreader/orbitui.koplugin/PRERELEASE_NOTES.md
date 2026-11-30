@@ -1,3 +1,11 @@
+# v1.5.0-beta.10 · 2026-11-30
+
+Library and Manga can now give the dock’s space to the book details panel. Open **OrbitUI settings → Dock & interface → Edit dock** and turn off **Show dock in Bookshelf**. The dock is visible by default.
+
+While it is hidden, open the Bookshelf **☰ Start menu → Show dock temporarily**. Tap a shortcut to use it, or tap anywhere outside the dock to return to the same shelf page. The regular pagination controls and your custom Start menu remain available.
+
+To install this beta, enable **Include preview releases** under **OrbitUI → System & maintenance → Updates**, then check for updates and restart KOReader after installation.
+
 # v1.5.0-beta.9 · 2026-11-29
 
 ### Choose your text selection menu
@@ -62,21 +70,3 @@ The regular auto-link action still starts with unlinked books. Its confirmation 
 - The finished-books list shows the author ahead of the dates and offers a button for book actions. Tabs have larger default labels and more vertical spacing. French, Polish and Simplified Chinese translations have been updated.
 
 To install, enable **Include preview releases** in **OrbitUI → System & maintenance → Updates**, check for updates and restart KOReader after installation. For manual installation, download **orbitui.koplugin.zip**.
-
-# v1.5.0-beta.5 · 2026-11-25
-
-### Pick how your current books look on Home
-
-Hold the ongoing-books card and choose **Ongoing book display**. **Cover fan** places your selected book in front. Swipe through the fan or tap a smaller cover to bring it forward. **Book in focus** pairs a large cover with the author, reading progress and time remaining. **Straight cover row** keeps several books side by side. If you use Silverfish, the footer can also show your pet’s reading days, books and generation.
-
-Fresh installations start with Cover fan. If you already have OrbitUI and your Reading dashboard is off, a one-time invitation shows a screenshot before you choose whether to add it. Existing dashboard users keep their chosen layout.
-
-### Dock, shelves and dashboard fixes
-
-- Hold a dock shortcut to make its destination your startup view.
-- Large Library and Manga shelves reuse sort orders and book details across visits and background index refreshes.
-- Fixed a redraw error that could leave part of Home visible again beneath the dock after replacing a dashboard card. BookOrbit achievement medals now blend into the card in day and night modes.
-
-The book displays and Silverfish footer were tested on a physical HiBreak. The invitation was tested in Swedish and English in KOReader on an emulated Tolino Vision Color, including a 600 × 800 screen.
-
-To install, enable **Include preview releases** under **OrbitUI → System & maintenance → Updates**, check for updates and restart KOReader after installation. For manual installation, download **orbitui.koplugin.zip**.
