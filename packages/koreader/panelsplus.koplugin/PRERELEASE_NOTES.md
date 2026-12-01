@@ -1,3 +1,12 @@
+# nightly · 2026-12-01
+
+Panels+ development commit: eb950710b6d734de5e060ff35bce7da3502bb514
+Panels+ development branch: main-nightly
+
+Build: `v1.7.0-8-geb95071`
+
+[View the source commit](https://github.com/KristanLaimon/PanelsPlus/commit/eb950710b6d734de5e060ff35bce7da3502bb514).
+
 # v1.7.0-nightly · 2026-11-01
 
 > “A ship in harbor is safe, but that is not what ships are built for.”
