@@ -1,3 +1,22 @@
+# 26.12.1-beta · 2026-12-01
+
+
+## Memory Conductor improvements
+
+This update makes the Memory Conductor, which protects Kindles from running out of memory, safer for the other plugins on your device.
+
+- **KOReader's own plugins are left alone.** Auto-suspend, auto-turn, auto-warmth, KOSync and the rest of the built-in plugins now run on their normal schedule and never wait in line.
+- **Other plugins' timers are no longer dropped.** If memory was very low or the device went to sleep, a plugin's background timer could be lost for good. Now it just waits and runs once things settle down.
+- **Fewer false alarms.** The Conductor no longer mistakes some of KOReader's own timers, like notification timeouts, for a plugin's background work.
+- **Stuck background tasks get stopped** instead of overlapping with the next one.
+- **Slightly lighter on the device.** Less time spent checking memory and fewer extra timers.
+- **Small fix:** a plugin named something like "sink" is no longer confused with an unrelated window that happens to contain that word.
+
+*If you saw odd delays in auto-sleep or page turning on a recent beta, this should fix it.*
+
+
+**Full Changelog**: https://github.com/ultimatejimmy/storefront.koplugin/compare/26.11.24-beta...26.12.1-beta
+
 # 26.11.24-beta · 2026-11-24
 
 ### Memory Conductor v2 — Hardening & API Upgrades
@@ -46,10 +65,3 @@ De-duplicate repos with the same name for likes
 Fix a bug with the likes not always updating
 
 **Full Changelog**: https://github.com/ultimatejimmy/storefront.koplugin/compare/26.11.17-beta...26.11.18-beta
-
-# 26.11.17-beta · 2026-11-17
-
-- Update font catalog logic to make it more efficient
-- Show the version number of plugins on the installed tab
-
-**Full Changelog**: https://github.com/ultimatejimmy/storefront.koplugin/compare/26.11.15-beta...26.11.17-beta
