@@ -1,3 +1,55 @@
+# v9.1.0 · 2026-12-01
+
+# PageScrubber: What's New? 
+
+## Summary
+**Search**, for finding words inside the open book, is redesigned with a new prompt, filters and results list. The Quick menu gets a **dogear picker** to change your bookmark's look. **Scrubber Actions** are now added by KOReader category, and ordering rows in Settings use a grip and drag-and-drop instead of arrows.
+
+## Search (redesigned)
+- **New prompt:** a KiKome-style panel on top of the KiKome keyboard, with Cancel, a title, an **All** pill, a text pill and previous/next arrows.
+- **Options on demand:** a filter-style button opens KOReader's options: **Case sensitive**, **Ignore diacritics and accents** and **Regular expression**.
+- **New results list:** full screen, with the chapter, the page number and the matched word in bold, plus a **Filter** pill (all results, current chapter, current page, original page). Landscape no longer shows one giant row.
+- **Search always starts from the origin page**, even after bookmarking another page in the grid.
+- **New toggle:** Settings > Reading Pop-Ups > **Search** (on by default). Turn it off, or if anything fails, you get KOReader's own search.
+- Notices ("Searching…", "No results…") now use the plugin's toast.
+
+## Quick menu
+- **Dogear picker:** choose a design (Solid, Folded, Bookmark, Ribbon, Award, Pin, Clip, Star) or your own SVG, plus size and margins, with a reset.
+- **Brightness toggle redesigned,** and the More list toggles share the new look.
+
+## Scrubber Actions
+- **+ Add action** shows KOReader's categories first (General, Device, Screen and lights, Reader, Reflowable documents, Fixed layout documents), each with its count.
+- **File browser** is hidden, since its actions do nothing inside a book or PDF. Uncategorized actions go to **Other**.
+- Saved actions and the blacklist are unchanged.
+
+## Settings: ordering rows
+- Rows have a **grip** on the left and the **switch** on the right (a trash icon for actions and fonts). Hold and drag to reorder; physical keys still work.
+- Applies to Scrubber Actions, Favorite Fonts and the Quick Menu buttons.
+- **Favorite Fonts** is now paged (8 per page), and holding a dragged row at the first or last row turns the page.
+
+## Index
+- The origin chapter row has a soft gray background, and page numbers are dark gray.
+- **Fixed:** titles no longer break mid-word with "…"; very long words wrap instead.
+
+## Other improvements
+- **Export notes** uses the same panel as Search, with the cursor before `.md`.
+- The selection cursor lost its white outline.
+- Menu text sizes are now consistent, and long titles shrink to fit.
+
+## Removed
+- **"KiKome keyboard" option:** dialogs always use it. Turn off **Notes menu** for KOReader's note editor.
+- **Appearance > Text size:** text is always automatic. Use **UI Scale (%)**, which now also applies to the plugin's menus.
+
+## Translations
+- Portuguese (pt, pt_BR)  and Spanish updated. 
+
+## Installation
+1. Download the zip named `page_scrubber.koplugin-<version>.zip` from the **Assets** section below (not "Source code").
+2. Unzip it and copy the `page_scrubber.koplugin` folder into `koreader/plugins/`.
+3. Restart KOReader.
+
+To update, replace the folder. To uninstall, delete it (and `koreader/patches/2--page-scrubber-font.lua` if you used the system font).
+
 # v9.0.1 · 2026-11-26
 
 ## Translations & dates
@@ -153,35 +205,6 @@ A new picker opens for each option in the Aa tab and its submenus:
 ## Quick Menu visual refresh
 
 A more subtle and elegant design, with buttons on a soft gray background, and icons at the start of the submenu entries.
-
-## Installation
-1. Download the zip named `page_scrubber.koplugin-<version>.zip` from the **Assets** section below (not "Source code").
-2. Unzip it and copy the `page_scrubber.koplugin` folder into `koreader/plugins/`.
-3. Restart KOReader.
-
-To update, replace the folder. To uninstall, delete it (and `koreader/patches/2--page-scrubber-font.lua` if you used the system font).
-
-# v8.5.0 · 2026-11-13
-
-## What's new
-
-### Quick menu redesign
-- New **brightness bar** with percentage.
-- **Aa** menu: for EPUBs, choose 1 or 2 columns; for PDFs, switch between paged and continuous view. New **rotate** button.
-
-### New option: Rounded style
-- New **Rounded style** submenu in Appearance, with one toggle per view: Grid, Simple Grid, Multi Grid and Split menu. Enabled by default.
-- Turn a toggle off to get square page corners in that view.
-
-### Split menu
-- Redesigned split menu.
-- Icons in the right-hand list now show the highlight color as a background when the style uses several colors.
-
-### Compatibility
-- The dictionary popup now shows buttons registered by plugins loaded before Page Scrubber, such as OfflineTranslate's "Learned" button. Thanks to: #9 
-
-### Fixes
-- Fixed the "!" placeholder that could appear on grid thumbnails after returning from the split menu. Thumbnails whose request got stuck are now retried in the background.
 
 ## Installation
 1. Download the zip named `page_scrubber.koplugin-<version>.zip` from the **Assets** section below (not "Source code").
