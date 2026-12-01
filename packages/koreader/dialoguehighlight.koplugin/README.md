@@ -1,6 +1,6 @@
 # Dialogue Highlight (`dialoguehighlight.koplugin`)
 
-**Version 0.2.1** — A KOReader plugin that visually distinguishes spoken dialogue in reflowable ebooks without altering the book file or breaking reflow.
+**Version 0.2.2** — A KOReader plugin that visually distinguishes spoken dialogue in reflowable ebooks without altering the book file or breaking reflow.
 
 ## Previews (Simulated Renders)
 
@@ -17,13 +17,14 @@
 
 ## Features
 
-- **Six visual styles:**
+- **Seven visual styles:**
   - **Embolden (e-ink):** Enhances stroke weight of dialogue text directly on the framebuffer using a fast LuaJIT FFI `TYPE_BB8` lookup table + `+1px` horizontal ink shift with a noise floor (`d < 12`) so e-ink backgrounds remain crisp. Automatically adapts to light, sepia, and dark (night) modes and all 4 screen rotations, with a generic fallback for 4-bit grayscale and RGB buffers.
   - **Text tint (color):** Tints dialogue text on RGB screens using anti-aliasing-preserving color interpolation between the detected background and the chosen color preset (with light/sepia and dark-mode palettes), falling back safely to emboldening on grayscale e-ink screens.
   - **Text tint + embolden:** Combines RGB text color tinting with stroke emboldening on color screens, with a grayscale embolden fallback on e-ink.
   - **Background shade:** Draws a subtle, medium, or strong background tint behind dialogue spans (using the selected color preset on RGB screens, or grayscale shading on e-ink).
   - **Underline:** Draws a clean underline beneath dialogue spans.
   - **Dim narration:** Keeps spoken dialogue and saved highlights at full contrast while softening surrounding narration inside the page content area (respecting page margins, header, and footer).
+  - **Dim dialogue:** Inverse of `Dim narration` — softens spoken dialogue toward the background while keeping narration and saved highlights at full contrast.
 - **Six color presets:** `Navy`, `Warm brown`, `Forest green`, `Burgundy`, `Slate`, and `Amber` (used by `Text tint`, `Text tint + embolden`, `Background shade`, and `Underline` on color screens).
 - **Configurable strength levels:** `Subtle`, `Medium`, `Strong`, and `Custom` (configurable contrast gain `1.00–2.00` and stroke shift `0.00–1.00`).
 - **Seven configurable quotation styles:**
@@ -61,7 +62,7 @@
 Open the top menu while reading a book and go to **Tools → Dialogue highlight**:
 
 - **Enable:** Turn dialogue highlighting on or off globally.
-- **Style:** Choose `Embolden (e-ink)`, `Text tint (color)`, `Text tint + embolden`, `Background shade`, `Underline`, or `Dim narration`.
+- **Style:** Choose `Embolden (e-ink)`, `Text tint (color)`, `Text tint + embolden`, `Background shade`, `Underline`, `Dim narration`, or `Dim dialogue`.
 - **Color preset:** Choose `Navy`, `Warm brown`, `Forest green`, `Burgundy`, `Slate`, or `Amber`.
 - **Strength:** Choose `Subtle`, `Medium`, `Strong`, or `Custom…` (configure contrast gain `1.00–2.00` and stroke shift `0.00–1.00`).
 - **Quote styles:** Enable or disable individual quotation mark sets (edits per-book quote styles when a per-book quote override is active, or global defaults otherwise).

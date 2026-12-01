@@ -1,3 +1,8 @@
+# v0.2.2 · 2026-12-01
+
+### Added
+- **Dim dialogue (`dim_dialogue`)**: Inverse of `Dim narration` — softens spoken dialogue toward the background while keeping narration, margins, footer, and saved highlights at full contrast. Works across light, sepia, and dark modes on both grayscale e-ink (fast `TYPE_BB8` path, all 4 rotations) and color RGB screens, and is included in the Style menu and `Cycle dialogue highlight style` Dispatcher action.
+
 # v0.2.1 · 2026-11-30
 
 ### Fixed
