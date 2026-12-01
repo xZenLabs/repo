@@ -1,3 +1,12 @@
+# v3.2.0-beta.1 · 2026-12-01
+
+> **Note:** Supersedes `v3.1.2-beta.1` — bumped to **v3.2.0** with the addition of Local Wi-Fi QR Cloud Pairing (PR #58).
+
+### What's new
+- **Local Wi-Fi QR Cloud Pairing** (*Settings → Cloud upload → Setup cloud via phone (QR)…*): starts a temporary local HTTP server with a one-time token and displays a QR code on the e-reader so you can configure **Koofr**, **Nextcloud**, **WebDAV**, **Dropbox**, or **FTP** directly from your phone without typing URLs or app passwords on an e-ink keyboard.
+- **List-item highlights for Obsidian Dataview** (Discussion #56, off by default): exports each highlight as a blockquote list item (`> - …`) with colour/tag outside italics on an indented continuation line (`>   #tag — *p. …* ^hl-…`) and nested `Context:` / `Note:` sub-items, available globally and per-book.
+- **3-way merge (Keep my notes)**: preserves personal comments under list-item highlights and across classic/list-item format switches.
+
 # v3.1.2-beta.1 · 2026-12-01
 
 Test build for **List-item highlights** (Discussion #56, PR #58).
@@ -41,15 +50,5 @@ You can install or update directly in KOReader via **Tomedown > Settings > App &
 - **Stable drawing IDs & automatic orphan cleanup**: reflowable EPUB notes keep stable anchor-based filenames and Obsidian block IDs across font/window resizes, and stale drawing files are automatically pruned on re-export.
 - **Complete InkAway tool support**: translucent highlighter/marker/watercolor opacity, eraser-split strokes (`breaks`), sticker & paint-bucket `fill_color` interiors + outlines, flood-fill runs, symmetry modes (`vert`/`horiz`/`quad`), rich-text bullets/checkboxes, and multi-page `Book notes` chapter continuations.
 - **Includes all features from `v3.1.0-beta.5`**: direct TOC chapter lookup for PDFs & EPUBs, CReEngine offscreen safety, and optional highlight color labels & custom aliases (#53).
-
-You can install or update directly in KOReader via **Tomedown > Settings > App & updates > Release channel > Beta > Check for beta updates**.
-
-# v3.1.0-beta.5 · 2026-11-28
-
-### Beta Pre-Release: Safe TOC Chapter Lookup & Crash Fix (#55)
-
-- **Fixed crash when exporting/indexing closed EPUBs with handwritten notes**: prevents KOReader's CReEngine (`libkoreader-cre.so`) from calling `getToc()` on an unrendered offscreen `CreDocument` during Index/Digest/batch exports.
-- **In-memory TOC caching & XPointer lookup**: caches the live Table of Contents when closing a book so delayed auto-exports on close and subsequent exports resolve EPUB `DocFragment` chapters without re-opening documents, and opens closed fixed-layout PDFs at most once per session.
-- **Includes all features from `v3.1.0-beta.4`**: direct TOC chapter lookup for InkAway & stylus notes and optional highlight color labels & custom aliases (#53).
 
 You can install or update directly in KOReader via **Tomedown > Settings > App & updates > Release channel > Beta > Check for beta updates**.
