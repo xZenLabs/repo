@@ -1,3 +1,20 @@
+# v1.2.1 · 2026-12-01
+
+## Email to KOReader 1.2.1
+
+### Fixed
+- **Check Inbox freezing on a large Gmail inbox** (#17). Over IMAP, Gmail's INBOX also contains the Promotions, Social and Updates tabs, so a few dozen unread emails in the web view can be thousands to the plugin, and 1.2.0 looked at them one at a time while the screen was blocked.
+  - On Gmail, the plugin now asks the server only for unread emails that have attachments.
+  - It asks about 50 emails at a time instead of one.
+  - A long check shows its progress (`Checking inbox... 150 / 1200`) instead of a frozen message.
+
+### Changed
+- KOReader's `crash.log` now records how many unread emails were checked and how many books were found, which helps with bug reports.
+- README: new troubleshooting entry for slow checks. Pointing the plugin at a Gmail label such as `Books` is still the fastest setup.
+
+### Upgrading
+Download `Email.to.KOReader.v1.2.1.zip`, replace the plugin folder in `koreader/plugins/` and keep your `config.lua`. Restart KOReader.
+
 # v1.2.0 · 2026-11-11
 
 ## Email to KOReader 1.2.0
