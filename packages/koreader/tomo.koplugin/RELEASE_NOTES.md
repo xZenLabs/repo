@@ -1,3 +1,41 @@
+# v2.9.0 · 2026-12-01
+
+Tomo v2.9.0
+
+The Conservatory has seeds.
+
+Until now the Conservatory waited for two readers to be in the same book in the same weeks, and for most books that never happened. So it was quiet. Now there is something to do there alone, and something to find.
+
+**A seed is one thought left in a book.** Open the Conservatory while you are reading something and choose *Plant a seed*. Write a thought, and it stays in that book for whoever reads it next. Their seeds are waiting there for you.
+
+**Nothing is given away.** A seed remembers how far into the book you were when you planted it, and other readers see it only once they have read that far. You can also plant one about the whole book, for every reader of it.
+
+**Plant a line without typing.** While reading in KOReader, select a line you love and choose *Plant in Tomo*. Add a thought if you like, or plant the line as it is.
+
+**Answer a seed, and the room blooms.** If a seed speaks to you, answer it. The book's room opens with the seed as its first line and your answer after it, and the reader who planted it finds the room waiting the next time they open Tomo, even if they planted the seed months ago.
+
+**It works without Wi-Fi.** Most reading happens offline. A seed planted then is kept, and planted the next time Tomo is online.
+
+A seed is words only. It is dated by the season it was planted in, and it fades after a year.
+
+Also in this version:
+
+- When you finish a book, Tomo asks once whether you would like to leave a seed for the next reader.
+- You can now report something that should not be here, or block a reader, from the e-reader itself: on a seed's page, or by holding your finger on a message in a room.
+- A book room now stays open while anyone has spoken in it within thirty days.
+
+---
+
+**To install for the first time:** download `tomo.koplugin-v2.9.0.zip` below, unzip it, and copy the `tomo.koplugin` folder into KOReader's `plugins` folder. Full step-by-step instructions are in the README.
+
+**Already have Tomo?** It updates itself over Wi-Fi the next time you open it.
+
+Requires KOReader 2024.07 or later.
+
+---
+
+Tomo is free and made by one person. If it has given you something, you can buy me a coffee at https://buymeacoffee.com/Tokeloshe
+
 # v2.8.1 · 2026-11-30
 
 Tomo v2.8.1
@@ -110,5 +148,3 @@ Also in this release: messages no longer duplicate in rooms, pen pal letters kee
 **Already have Tomo?** It updates itself over Wi-Fi the next time you open it.
 
 Requires KOReader 2024.07 or later.
-
-# v2.7.0 · 2026-04-16

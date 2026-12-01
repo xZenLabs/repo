@@ -2,10 +2,10 @@
 
 **Unofficial test build** — full asset set from an untagged CI run, for testing only.
 
-- built: 2026-12-01 00:57 UTC
-- source: `afc0442ec5df21531a640185a51c86903f75f3d5`
+- built: 2026-12-01 01:24 UTC
+- source: `96bf96a1080ae224642d73465a57b901d38653ba`
 - EPUBs: 263
-- epubcheck: passed
+- epubcheck: SKIPPED this run (unvalidated test assets)
 - KOReader OPDS (test): `https://zeeyado.github.io/quran-ebook/test/opds/root.xml`
 
 Assets are reconciled in place (the tag may point at an older commit; `source` above is authoritative).
