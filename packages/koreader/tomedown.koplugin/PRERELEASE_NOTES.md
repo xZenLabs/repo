@@ -1,3 +1,12 @@
+# v3.1.2-beta.1 · 2026-12-01
+
+Test build for **List-item highlights** (Discussion #56, PR #58).
+
+### What's new
+- Added optional **List-item highlights** setting (off by default), available both globally (*Settings -> Notes & highlights*) and per-book (*Current book -> Format & layout -> Notes & highlights*).
+- Exports each highlight as a blockquote list item (`> - ...`) with indented continuation lines, color/tag outside italics on a continuation line (`>   #tag — *p. ...* ^hl-...`), and nested `Context:` / `Note:` sub-items for plain Obsidian Dataview queries (`FLATTEN file.lists AS L`).
+- Updated 3-way merge (**Keep my notes**) to preserve personal comments under list-item highlights and across format switches.
+
 # v3.1.0-beta.8 · 2026-11-28
 
 ### Beta Pre-Release: Highlight Separators (Global & Per-Book) (#55)
@@ -42,15 +51,5 @@ You can install or update directly in KOReader via **Tomedown > Settings > App &
 - **Fixed crash when exporting/indexing closed EPUBs with handwritten notes**: prevents KOReader's CReEngine (`libkoreader-cre.so`) from calling `getToc()` on an unrendered offscreen `CreDocument` during Index/Digest/batch exports.
 - **In-memory TOC caching & XPointer lookup**: caches the live Table of Contents when closing a book so delayed auto-exports on close and subsequent exports resolve EPUB `DocFragment` chapters without re-opening documents, and opens closed fixed-layout PDFs at most once per session.
 - **Includes all features from `v3.1.0-beta.4`**: direct TOC chapter lookup for InkAway & stylus notes and optional highlight color labels & custom aliases (#53).
-
-You can install or update directly in KOReader via **Tomedown > Settings > App & updates > Release channel > Beta > Check for beta updates**.
-
-# v3.1.0-beta.4 · 2026-11-28
-
-### Beta Pre-Release: Chapter Association for Handwritten Notes (#55)
-
-- **Direct Table of Contents (TOC) chapter lookup for InkAway & stylus notes**: handwritten notes on PDFs and EPUBs are now automatically grouped under their actual book chapters using KOReader's Table of Contents (live reader TOC, custom handmade TOC, or embedded document TOC when exporting closed books), even in chapters without any text highlights.
-- **Reflowable EPUB & Book notes chapter alignment**: prioritizes XPointer document order (`DocFragment`) over shifted reflow page numbers and aligns InkAway `Book notes` chapter pages directly inside their matching chapter section.
-- **Includes all features from `v3.1.0-beta.3`**: InkAway handwritten notes support and optional highlight color labels & custom aliases (#53).
 
 You can install or update directly in KOReader via **Tomedown > Settings > App & updates > Release channel > Beta > Check for beta updates**.
