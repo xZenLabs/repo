@@ -1,6 +1,7 @@
 # v1.0.6 · 2026-12-01
 
 修复 9 处稳定性与显示问题：无数据时打开阅读分析会卡住、反复开关后书单列宽跑偏、日历翻月弹窗跑到下层、只有表头没有图的年份整块消失、读旧统计库时整屏 0；顺带修好柱图基线与总柱高度、热力图小屏底部被裁。
+更新记录见 [CHANGELOG](https://github.com/seaneasysaid/readingstats.koplugin/blob/main/CHANGELOG.md)
 
 # v1.0.5 · 2026-11-08
 
