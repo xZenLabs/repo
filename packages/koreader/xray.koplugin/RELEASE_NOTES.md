@@ -1,3 +1,23 @@
+# 26.11.30 · 2026-12-01
+
+## New Features
+
+- Custom HTTP headers for Custom APIs: Added custom1_headers and custom2_headers options to xray_config.lua so you can pass extra headers (one Header-Name: value per line) with your requests. Handy if your self-hosted endpoint or proxy sits behind something like Cloudflare Access.
+
+## Improvements
+
+- Better memory management and background task coordination: Added optional integration with Storefront's Memory Conductor. When Storefront is installed, X-Ray coordinates its background scans, catch-up fetches, and update checks to avoid memory spikes on low-RAM e-readers, clears caches when memory gets tight, and cleanly cancels background work when your device goes to sleep.
+- Translation updates: Updated UI translations and localized AI prompts across all supported languages.
+
+## What's Changed
+* Translate Polish UI strings and fix README duplication by @Pepe-PL in https://github.com/ultimatejimmy/xray.koplugin/pull/171
+* Fix https://github.com/ultimatejimmy/xray.koplugin/issues/172 for Kobo readers
+
+## New Contributors
+* @Pepe-PL made their first contribution in https://github.com/ultimatejimmy/xray.koplugin/pull/171
+
+**Full Changelog**: https://github.com/ultimatejimmy/xray.koplugin/compare/26.11.20...26.11.30
+
 # 26.11.20 · 2026-11-20
 
 This release includes a major behind-the-scenes cleanup of the plugin, a fix for underlines not showing up on Kobo devices, and several fixes for spoiler gating, character detection, and unit conversion.
@@ -148,31 +168,3 @@ Thanks to our contributors for their help with this release:
 * [@Gargoyle-Gecko](https://github.com/Gargoyle-Gecko) in [#148](https://github.com/ultimatejimmy/xray.koplugin/pull/148)
 
 **Full Changelog**: https://github.com/ultimatejimmy/xray.koplugin/compare/26.10.20...26.10.22
-
-# 26.10.8 · 2026-10-08
-
-This release focuses on memory optimizations and stability to keep X-Ray running smoothly, especially on older or lower-RAM e-ink devices like earlier Kindles and Kobos, along with new language support and several bug fixes.
-
-### Memory & Performance Improvements
-
-* **Low-memory protection**: X-Ray now monitors available device RAM. When free memory is critically low, non-essential background tasks (like automatic chapter fetches and update checks) quietly pause to prevent crashes and freezes. Manual lookups from the menu continue to work as usual.
-* **Smoother book opening**: Background tasks and unit scans are deferred for a few moments after opening a book, giving KOReader room to render pages and load fonts without competing for resources.
-* **Unit scanner memory cleanup**: Searching books for units now releases temporary search data in stages, noticeably reducing peak memory usage.
-* **Leaner network handling**: Background network requests now clean up raw download buffers and temporary structures immediately after parsing book details.
-
-### New Features & Improvements
-
-* **Slovak and Czech translations**: Added Slovak and Czech language support with declension-aware lookups ([#138](https://github.com/ultimatejimmy/xray.koplugin/pull/138)) by [@misko903](https://github.com/misko903).
-
-### Bug Fixes
-
-* **Unit underlines**: Restored unit underlines from cache when reopening books ([#147](https://github.com/ultimatejimmy/xray.koplugin/pull/147)) by [@Gargoyle-Gecko](https://github.com/Gargoyle-Gecko).
-* **Ukrainian unit conversion**: Fixed unit conversion handling for Ukrainian ([#146](https://github.com/ultimatejimmy/xray.koplugin/pull/146)) by [@Gargoyle-Gecko](https://github.com/Gargoyle-Gecko).
-* Resolved issues [#143](https://github.com/ultimatejimmy/xray.koplugin/issues/143), [#144](https://github.com/ultimatejimmy/xray.koplugin/issues/144), and [#145](https://github.com/ultimatejimmy/xray.koplugin/issues/145).
-
-### New Contributors
-
-Thanks to our new contributors for helping improve the plugin:
-* [@misko903](https://github.com/misko903) in [#138](https://github.com/ultimatejimmy/xray.koplugin/pull/138)
-* [@Gargoyle-Gecko](https://github.com/Gargoyle-Gecko) in [#146](https://github.com/ultimatejimmy/xray.koplugin/pull/146)
-**Full Changelog**: https://github.com/ultimatejimmy/xray.koplugin/compare/26.9.30.1...26.10.8
