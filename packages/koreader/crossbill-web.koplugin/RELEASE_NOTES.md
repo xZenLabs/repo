@@ -1,7 +1,8 @@
 # v0.34.0 · 2026-11-30
 
 
-<img width="1402" height="1122" alt="image" src="https://github.com/user-attachments/assets/622cd277-46fb-4834-83ad-d5a2a59e9572" />
+<img width="990" height="735" alt="image" src="https://github.com/user-attachments/assets/444a09fd-0175-4876-a8cf-fbf24f39252e" />
+
 
 # Improved reading progress tracking
 This release adds more exact reading progress tracking with updated Koreader plugin. Plugin now tracks each page turn in your Koreader and web reader. Each chapter will get marked as read only by having >80% of its pages viewed. Additionally each page has to be viewed for some time to be counted to avoid quick skimming marking pages as read. 
