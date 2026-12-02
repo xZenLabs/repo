@@ -1,3 +1,17 @@
+# v1.6.0-beta.1 · 2026-12-02
+
+## Home wallpaper text
+
+Choose **Light text**, **Dark text**, or **Automatic** in Home's wallpaper settings. The choice now applies to labels such as Quick Actions and Cover Deck captions, and takes effect while Home is open. Automatic checks the wallpaper behind each label, so the two sides of a light-and-dark picture can use different text colors. Thanks for [reporting this](https://github.com/komadorirobin/orbitui.koplugin/issues/3)!
+
+## Home and Bookshelf
+
+- Home can refresh individual modules and reuse reading statistics when returning from a book. Library views also reuse more folder and metadata work.
+- Bookshelf 6.6.2 restores the shelf when opened from a quick action, improves series-box reopening, and handles long shelf headings and manga volume titles more gracefully.
+- Bookshelf reading-time and page totals follow KOReader's statistics, including books whose page counts have changed.
+
+This is a preview release. Select the beta update channel in OrbitUI or download the attached ZIP. The stable channel continues to offer 1.5.0.
+
 # v1.5.0-beta.10 · 2026-11-30
 
 Library and Manga can now give the dock’s space to the book details panel. Open **OrbitUI settings → Dock & interface → Edit dock** and turn off **Show dock in Bookshelf**. The dock is visible by default.
@@ -55,18 +69,3 @@ If your books already contain a Hardcover edition ID, OrbitUI can now link up to
 In **Settings → Integrations → Hardcover**, choose **Auto-link all books → Auto-link editions** to link books that are still unlinked. To check the entire library, choose **Re-scan all books with edition IDs → Auto-link editions**. This also corrects links pointing to a different edition. Matching links are checked locally. If Hardcover leaves an edition out of a batch, OrbitUI retries it individually.
 
 On a Tolino Vision Color emulator with simulated Hardcover replies, linking 25 EPUBs went from **50 requests and 66 seconds in beta 6** to **one request and 11 seconds with this release ZIP**. A repeat scan made zero requests. A separate 1,000-book test of the batch lookup took about 18 minutes and 40 requests. Checking those 1,000 links again took 37 seconds with zero requests. Times on a physical reader and the live service will vary.
-
-# v1.5.0-beta.6 · 2026-11-27
-
-### Check Hardcover links across your library
-
-Open **OrbitUI settings → Integrations → Hardcover book information → Re-scan all books with edition IDs → Auto-link editions**. OrbitUI compares each book’s embedded Hardcover edition ID with its saved link, creates missing links and corrects links that point to the wrong edition. The report also counts books that already match and books without an edition ID. Previously this menu only checked unlinked books.
-
-The regular auto-link action still starts with unlinked books. Its confirmation now explains that a first pass on a large library can take hours. An edition ID avoids a title search, but new links still need Hardcover lookups and book details.
-
-### Bookshelf 6.6.1 and SimpleUI 3.1.1
-
-- Page counting moves on if rendering one book stalls for five minutes. KOReader menu search also handles accented and other multibyte characters when a book preview is shortened.
-- The finished-books list shows the author ahead of the dates and offers a button for book actions. Tabs have larger default labels and more vertical spacing. French, Polish and Simplified Chinese translations have been updated.
-
-To install, enable **Include preview releases** in **OrbitUI → System & maintenance → Updates**, check for updates and restart KOReader after installation. For manual installation, download **orbitui.koplugin.zip**.
