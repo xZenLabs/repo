@@ -1,3 +1,54 @@
+# v4.6.0 · 2026-12-01
+
+Ink Away 4.6.0 brings split screen, with a notebook beside the book you are reading, and highlights that go on over a page turn. It also adds covers and frames in Ink Away's own library, layer opacity, choosing several pages at once, merging notebooks and folders for your own stickers. Fixed: laggy drawing on layers, the lasso bringing back erased ink, notebook pages that slid under the hand, and night mode.
+
+Thanks to ideal-substance, rewdingway, breckstenson, AdroitArtificer, AlaneraStudio, MatiKast, THEbROCKoli, drewheddleston and Pemdas1991. Most of this release came straight from your issues.
+
+Highlights:
+- **Split screen (#98).** Choose Split screen under Book notes in Ink Away's menu or quick menu, or give it a gesture. A notebook opens in part of the screen and the book is laid out in the rest.
+  - **Which notebook:** the book's notes, or any notebook of your library. Each book remembers which.
+  - **The book:** turns its pages and opens its menus in its part as usual, and the page turn buttons turn the book.
+  - **Layout:** stacked or side by side, with the notes' toolbar across their top or down any side. A wide strip of notes gets a landscape page.
+  - **More room:** hold the line between the book and the notes and drag it.
+  - **Settings:** a gear in the notes' toolbar holds these choices. Works with reflowing books and PDFs.
+- **Highlights go on over a page turn (#60).** With the highlighter (the tool, or picked as a pen) or the pen's highlight button, a stroke that reaches the page's bottom right corner turns the page, as a finger's selection does in KOReader.
+  - **Same touch:** keep going on the new page. The text from the top to your finger is underlined, and the highlight ends where you lift.
+  - **Two touches:** lift in the corner, and your next highlighter stroke near the new page's top finishes the highlight.
+  - **Books and PDFs:** one highlight over both pages of a reflowing book, a highlight on each page of a PDF.
+- **Covers and frames in Ink Away's library**, no Bookshelf needed. Each notebook shows in its cover and each drawing in its frame; hold one for Cover… or Frame…. SolarUI's eight Art Nouveau boards join the six covers (the notebook's name on each board's plate), and its eight frames join the twelve.
+- **Layer opacity (#96).** A slider in a layer's menu makes it see-through, from 5% to 100%, to trace over a picture or a sketch. It is part of undo, and exports show it.
+- **Choose several pages (#93).** In Browse, tap Select, then tap pages. You can move them together to a page number, move or copy them to another notebook, make a new notebook of them, or delete them.
+- **Merge notebooks (#93).** Hold a notebook's tab for Merge into. It adds all the notebook's pages to another one and first asks which originals to keep: both, either one, or none.
+- **Type a value (#93).** Tap the number beside a slider and type any value in its range. A pen's size is typed in mm.
+- **See and change a highlight (#95).** While you draw with the highlighter, a line under the words shows what it will highlight. Tap a highlight to move its start and end a word at a time.
+- **Dog-ear while annotating (#95).** Tap the page's top right corner to add or remove its bookmark, without closing the toolbar.
+- **Sticker folders (#91).** Mine shows folders, + Folder makes one, and holding a sticker moves it into one. Folders made over USB show up too, and each folder can have a colour and an icon.
+- **Settings tabs** look like tabs now: Screen, Colour, Page and Files, the open one underlined.
+
+Fixes:
+- **Laggy drawing on layers (#97).** On a layer with others above it, every lift redrew the stroke's whole box from all the ink under it, so dense hatching got slower and slower. Now a lift on a lower layer costs what it does on the top layer.
+- **The lasso and erased ink (#102).** In a notebook or a drawing without layers, copying, cutting, moving, duplicating or bringing to front ink you had partly erased brought the erased part back. The lasso now takes only what shows.
+- **Notebook pages shown whole (#64).** With the toolbar and page bar on screen, a page ran past the bar and slid up and down under the hand. It now fits on every reader, in both orientations, with the toolbar on any side or hidden. Zoom still works; Settings, Page, Whole page on screen turns this off. Drawings are unchanged.
+- **Night mode (#89).** These now keep their colours, with Keep colours in night mode on (the default):
+  - pictures and your own stickers (they showed as negatives);
+  - paper colours;
+  - the Pan button;
+  - ink on a book while reading;
+  - pen and sticker previews.
+- **Convert to text (#94)** no longer says "The selection changed" when you tap Convert.
+- **Pen tiles on grey screens:** the saved pens and the kinds of pen showed empty frames on Kindles and black and white Kobos.
+- **Highlighter:**
+  - the underline preview no longer flashes whole lines of text on a Kindle while you draw;
+  - it no longer lands on the toolbar.
+- **Page turns:** a page turned mid-stroke no longer shows a square of the new page over the old one.
+- **Erasing on a scaled page** no longer leaves a line of ruling a pixel off until the next redraw.
+- **Split screen** opens straight beside the book, without showing the notes window first.
+- **Dark controls:** no light specks round rounded buttons, sheet corners and the slider's knob, and your own stickers' previews no longer sit on light squares.
+
+To update from inside Ink Away: Settings, Updates, Install, then restart KOReader. Or download `ink-away.koplugin-v4.6.0.zip` below, unzip it, and copy the `ink-away.koplugin` folder into KOReader's `plugins` folder, replacing the old one. Guide: https://ink-away-docs.vercel.app
+
+**Full changelog:** https://github.com/EmirErtorer/ink-away.koplugin/compare/v4.5.4...v4.6.0
+
 # v4.5.4 · 2026-11-26
 
 A fix that brings back the ink of books that showed up empty. **If a book you wrote a lot in opened with no ink, update and open it again: the ink comes back.** After updating from inside Ink Away, restart KOReader before opening the book.
@@ -47,42 +98,3 @@ A hotfix for exact-line rooms on KOReader 2026.07 and older.
 - A book could stop opening after its first exact-line room, on KOReader 2026.07 and older or with a book first opened before August 2026 ("invalid order function for sorting"). Places of both styles now move, a book already caught opens again with its highlights back where they were, and a highlight that points at nothing can no longer stop any book opening on an older KOReader.
 
 Full changelog: https://github.com/EmirErtorer/ink-away.koplugin/blob/main/CHANGELOG.md
-
-# v4.5.0 · 2026-11-14
-
-Ink Away 4.5.0 is the stable release of everything since 4.4.0: the 4.4.1 to 4.4.4 test builds, now tested on readers, plus rooms on any line, a quicker way to Make room and a folder path in the library. The big ones are cloud sync, Make room in a book's text, stickers, handwritten notes on highlights and the Boox pen layer.
-
-With work by Kristan Laimon (the integration API for viewer plugins, and fixes), Xinjie (lisontowind, the Boox Note X3 Pro), SimeDev42 (screen clips), jebbster88 (the panning map) and Sebas Moran (the pen plugin note). Thank you all.
-
-Highlights:
-- **Cloud sync with Dropbox or Google Drive.** Connect on the reader with a QR code and your phone. Choose what to sync (notebooks and drawings, book notes, ink on books, imported PDFs and pictures, exports, screen clips, your pens and preferences) and when (after closing a notebook, after a pause, on a timer, on sleep, or Sync now). It never loses work: backups for 30 days, conflicts kept twice, deletions never win over edits, earlier versions can come back, and every problem has a code that says what to do. Automatic syncing can cost battery, so the sheets say so and Manual only turns it all off. Notebooks made on another reader keep their page size.
-- **Make room in a book's text.** Draw a box and the text moves out of it, to the pixel, without changing the font, for stickers, pictures and notes. Anything selected has Make room in its menu too. Rooms keep their size at any font or Zoom, what is in them follows when the text moves, and the book's file is never changed. EPUB and other reflowing books.
-- **Exact lines** (an option in the Lasso's sheet): a room can start on any line, not only at a paragraph, using a private copy of the book in Ink Away's cache. Your book's file and its md5 stay as they are. Slower than ordinary rooms, as the book is loaded again when a room needs a new line.
-- **The Lasso button holds Make room.** A small triangle in its corner; hold it to choose the Lasso or Make room, and the button keeps your pick.
-- **Stickers:** post-its in many shapes and any colour, speech bubbles, marks, tape and your own pictures, with what you write on them moving along.
-- **Handwritten notes on highlights:** pick Handwritten note in KOReader's highlight menu or in the colour sheet and write in a small window; the note lives in the book's notes and shows as a note in KOReader's lists.
-- **Highlights:** tap one to change its colour, and give each colour a label ("Important", "Look this up").
-- **Pin to this page:** a pinned item stays on its page number when the text reflows.
-- **Screen clips:** copy part of a book page (Image tool, Clip the page, or a two-finger swipe) and paste it into a notebook. Old clips are cleared after a week, which you can change.
-- **Boox pen layer:** the firmware draws the ink while the pen moves, as Boox's own notes app does, also on the Note X3 Pro. Android only sends the part of the screen that changed.
-- **Ink Away in KOReader's top bar:** an icon with a quick menu for annotating, book notes, clips, the library and sync.
-- **Two pages side by side** for PDFs, comics and other fixed-page books, with ink staying on its page.
-- **Notebooks open on the page you left them on.**
-- **Bookmark a page** with a long press on the page number at the bottom, with any tool in hand.
-- **Library path:** the top bar shows Library › 2026 › November and you can tap any folder in it.
-- **Settings in four short tabs**, so it never scrolls.
-- **Panning on a colour reader** no longer lags: a small map shows where you are and the page is drawn when you stop.
-- **Viewer plugins** such as PanelsPlus can let Ink Away draw on their view (experimental, see docs/INTEGRATION.md).
-- Ink Away tells you when an old pen plugin has replaced KOReader's input.lua, and how to put it back.
-
-Fixes:
-- Kindle Scribe: finger taps no longer stop working or turn into undo after writing with the pen.
-- Kindle: the grey of a book page around a black pen stroke no longer flickers black or white while you draw.
-- Boox: Fast refresh no longer leaves the ink behind the pen, only what changed is redrawn after the pen rests, and the Note X3 Pro no longer freezes pages after writing.
-- Ink on the right page of the MuPDFtwoPages view no longer disappears, and Paper Dots keeps its texture while annotating.
-- Picture and folder pickers list hidden folders when KOReader shows them.
-- Comic books export as pictures, not as an editable PDF, and text fields work on readers with a D-pad.
-- Colour themes: no more pale squares on active icons, and no white corners on swatch rings.
-- Fixed during the test builds: the "Preparing this book for rooms" note stuck on Kobo, a crash from a late cloud sync answer, Google Drive sign-in on Android, sync safety copies on Kindles, and several Make room and screen clip glitches. The full list is in CHANGELOG.md.
-
-To update from inside Ink Away: Settings, Updates, Install. Or download `ink-away.koplugin-v4.5.0.zip` below and put the `ink-away.koplugin` folder in KOReader's plugins folder.

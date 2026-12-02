@@ -1,3 +1,15 @@
+# v6.6.2 · 2026-12-01
+
+- A Folder shelf on Spines shows books in folders the library scan skips, such as KOReader's own clipboard folder (#632)
+- KOReader's "Go to page" action opens the shelf's page dialog when the shelf is showing (#631)
+- With "Use E-ink refresh rate for shelf pages" on, a flashing page turn no longer flashes the edge of the shelf menu or top panel
+- The Reading stats card counts reading time and pages the way KOReader's statistics do, and books you've since deleted still count as read
+- Long series names in the top panel's pills are cut short but keep their number, and very long titles stop at three lines
+- Long names in the breadcrumb are cut short to fit
+- Swiping on the shelf editor turns its page instead of moving the window
+- Opening Bookshelf from a gesture or another plugin's quick action brings the shelf forward when it was left under the file browser
+- A rating or review added from the shelf or another plugin just after leaving a book is no longer lost when the book closes in the background
+
 # v6.6.1 · 2026-11-25
 
 ## Fixes
@@ -43,14 +55,3 @@
 - Changing the favourite icon (heart, star or rating) or a cover mark's "Show on spine shelves" switch now updates spine shelves straight away, instead of after a restart (#605)
 - Section and series labels on spine shelves no longer go missing or sit behind the books after turning a page (#606, thanks @tku137)
 - Kindle library: books marked as read on the Kindle now show as finished, and title and author corrections made in KOReader are kept (#607, thanks @bezlant)
-
-# v6.5.1 · 2026-11-14
-
-## New
-
-- Turkish translation
-- Favorites can be sorted by Collection order, then arranged by hand: long-press a book on the shelf to move it
-
-## Improvements
-
-- Hardcover ratings round to the nearest half star (3.9 now shows 4 stars, 3.3 shows 3½)
