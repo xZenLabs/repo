@@ -63,7 +63,8 @@ Kobo, Kindle, PocketBook, and Android devices such as Boox.
 
 All screenshots were taken on a Boox Go 7 in landscape, with the [sample book](#the-sample-book),
 default settings and every [optional dictionary](#optional-dictionaries) installed. The two
-learner-mode shots use All characters, and the second has 80 readings marked known.
+learner-mode shots use All characters, and the second has 80 readings marked known; the
+[tone marks](#tone-marks) shot is the first one's paragraph with Annotations set to tone marks.
 `tools/make_screenshots.py` retakes them all except KOAssistant's response, which has to be taken
 on its own because the AI's answer changes from run to run.
 
@@ -84,6 +85,9 @@ on its own because the AI's answer changes from run to run.
   (单 in 单于) get pinyin too ([Unusual readings](#unusual-readings-of-common-characters)).
 - **Mark readings known as you learn them**, with one tap in the popup: that reading loses its
   pinyin everywhere, in every book ([Known and remind-me readings](#known-and-remind-me-readings)).
+- **Tone marks instead of pinyin**: just ˉ ˊ ˇ ˋ (and · for the neutral tone) above the
+  characters, with their own known and remind-me list, and an optional corner tap that switches
+  between off, pinyin and tone marks ([Tone marks](#tone-marks)).
 - **The sentence at the top of every popup**, with the character marked, and the character
   underlined on the page while the popup is open ([The popup](#the-popup)).
 - **Classical Chinese**: the popup's 文言 Mode button puts the Classical dictionary's entries first,
@@ -158,15 +162,17 @@ Tools menu). Settings apply to all books.
 
 | Menu item | |
 |---|---|
-| Show pinyin | On / off (off when first installed); **Which characters** sets which ones get it |
+| Annotations | Off (when first installed) / Pinyin / Tone marks. **Which characters** sets which characters get them. With **Tone marks mode** off, this is the **Show pinyin** on/off item. See [Tone marks](#tone-marks) |
 | Tap characters for popup | On / off (on when first installed) |
+| Tone marks mode | On (default) / off. Off turns tone marks off entirely: the menu, the popup and the corner tap work as before 2.31.0 (your tone marks list is kept). See [Tone marks](#tone-marks) |
+| Bottom-left corner cycles annotations (2 cm) | Off (default) / on: a tap in a 2 cm square at the bottom-left corner of the screen switches Annotations: off, pinyin, tone marks. See [Tone marks](#tone-marks) |
 | Which characters | **All characters (learner mode)**, or pinyin for characters outside the 500 / 1,000 / 1,500 / 2,500 / 3,500 / 5,000 / 7,000 most common (default 3,500). See [Learner mode](#learner-mode) |
 | Frequency ranks | **Bundled: web, books, news, subtitles** (default) / **From my books**, once you have built your own file. See [Your own frequency ranks](#your-own-frequency-ranks) |
-| Pinyin size | 35–55% of the book's text size (default 40%) |
+| Pinyin size | 35–55% of the book's text size (default 40%); tone marks are drawn 1.5 times this size |
 | When the reading is uncertain | Show both readings (default) / show the most likely reading / don't annotate |
 | Spoken tones for 一 and 不 | In learner mode (default) / always / never: 一个 *yí gè*, 不是 *bú shì* in the pinyin, as beginners' textbooks write them. See [Readings](#readings) |
 | Mark unusual readings of common characters (names, historical terms) | On (default) / off. See [Unusual readings](#unusual-readings-of-common-characters) |
-| Known & remind-me readings | The counts; **Show marks** lists them (a tap clears one), **Clear all marks** (asks first). See [Known and remind-me readings](#known-and-remind-me-readings) |
+| Known & remind-me readings | The counts; **Show marks** lists them (a tap clears one), **Clear all marks** (asks first); with Tone marks mode on, the same for the tone marks list. See [Known and remind-me readings](#known-and-remind-me-readings) |
 | Edge pass-through width | 0 mm (off) / 2.5 mm / 5 mm (default) / 7.5 mm / 10 mm. See [What a tap does](#what-a-tap-does) |
 | Popup text size | 40 to 120% of the book's text size, in 10% steps (default 60%) |
 | Chinese text size | 100 / 115 / 130 (default) / 150 / 175% of the popup text size, for the Chinese dictionaries' text (MOE, 成語典, Xinhua, Moegirlpedia) and the line of text at the top of the popup. See [Tapping a character in the popup](#tapping-a-character-in-the-popup) |
@@ -199,7 +205,8 @@ The **Dictionaries** submenu:
 For beginners: pinyin above every Chinese character on the page, so you can read a real book
 from the start. As you learn, you take the pinyin away one reading at a time.
 
-1. Turn it on: **Tools (🔧) → Chinese helper → Show pinyin** on, then
+1. Turn it on: **Tools (🔧) → Chinese helper → Annotations → Pinyin** (**Show pinyin** with
+   Tone marks mode off), then
    **Which characters → All characters (learner mode)**.
 2. Read. Every character, every time it appears, shows the reading it has in that sentence (了 is
    *le* after a verb, *liǎo* in 了解; see [Readings](#readings)). 一 and 不 get their spoken
@@ -222,6 +229,41 @@ On a Boox Go 7 a page with pinyin on every character takes about 56 ms to prepar
 default level; see [Speed](#speed)). About one character in a hundred in 鲁迅's stories shows two
 readings, because nothing in the sentence decides between them (得 *de/děi*, 长 *cháng/zhǎng*).
 **When the reading is uncertain → Show the most likely reading** shows just the first.
+
+### Tone marks
+
+If you know a character but not its tone, the page can show only the tone: ˉ ˊ ˇ ˋ above the
+characters, and a dot · for the neutral tone, in place of pinyin. Choose **Annotations → Tone
+marks** in the menu. **Which characters**, spoken tones for 一 and 不 (一个 gets ˊ) and **When the
+reading is uncertain** work as they do for pinyin.
+
+![The paragraph of 阿Q正传 from the learner-mode shot, with only a tone mark above every character: ˋ over 那, ˊ over 还, a dot over 是 in 还是, ˋ ˇ over 上午, a dot over 的, and so on to ˉ ˊ over 宣德 and ˊ over 炉](docs/learner-tones.png)
+
+<details>
+<summary>The tone marks list, the corner tap, and switching it all off</summary>
+
+- **A list of their own**: with tone marks on the page, the popup's button marks the tone, not
+  the pinyin: **I know the tone of háng** (that tone mark is never drawn again) or **Remind me:
+  tone of háng** (always drawn). These marks are kept apart from your pinyin marks, in
+  `koreader/settings/chinesehelper_tone_marks.lua`: knowing 行 *háng*'s tone leaves its pinyin
+  mark alone, and the reverse. With pinyin on the page, the button works on pinyin marks as
+  before. **Known & remind-me readings** in the menu lists and clears each list on its own.
+- **The uncertainty pair**: when two readings are possible and both have the same tone (覃 *qín*
+  or *tán*), the one mark is drawn whatever the setting. When the tones differ (得 *de/děi*), the
+  setting decides: both marks side by side (· ˇ), the most likely one's, or none.
+- **The corner tap**: turn on **Bottom-left corner cycles annotations (2 cm)**, and a tap in a
+  2 cm square at the bottom-left corner of the screen switches Annotations: off, pinyin, tone
+  marks, then off again, with a brief notification (unless you've turned KOReader's
+  notifications off). While it's on, that square is reserved: a tap there never opens a popup,
+  follows a link, or does KOReader's own corner or status bar action, even on a character. It's
+  off when first installed, and then nothing is reserved.
+- **Tone marks mode** turns the whole feature off: the menu's item is **Show pinyin** again, the
+  popup's button is the pinyin one, the corner tap switches between off and pinyin, and the tone
+  marks list is hidden (kept on disk for when you turn it back on).
+- Tone marks take the same room between lines as pinyin, so a page looks the same apart from
+  what's above the characters.
+
+</details>
 
 ### Your own frequency ranks
 
@@ -289,6 +331,9 @@ Inside the text, every tap opens the popup for the nearest Chinese character, an
   KOReader, even on a character, so page turns stay reliable with small margins. The width is
   converted to pixels using the screen resolution KOReader reports (300 dpi if it reports none,
   where 5 mm is 59 px), follows the screen's rotation, and applies from the next tap.
+- With **Bottom-left corner cycles annotations** on, a tap in the 2 cm square at the bottom-left
+  corner always switches the annotations, before the band or anything else is checked
+  ([Tone marks](#tone-marks)).
 - KOReader's menu and corner zones are bigger than the band. Inside them, a tap on the text opens
   the popup; to open the menus, tap in the band or outside the text.
 - The plugin's **Status** screen shows what the last tap did: the character chosen, how far the
@@ -804,7 +849,9 @@ simplified form, so they apply to traditional books too.
 **Known & remind-me readings** in the menu lists your marks (`行  háng  known`). Tap one to clear
 it, or use **Clear all marks**, which asks first. The marks are stored in
 `koreader/settings/chinesehelper_marks.lua`, outside the plugin's folder, so updates and
-reinstalls keep them; back that file up, or copy it to another device. It's only written when a
+reinstalls keep them; back that file up, or copy it to another device. Tone marks have their
+own list, in `chinesehelper_tone_marks.lua` next to it, handled the same way
+([Tone marks](#tone-marks)). It's only written when a
 mark changes, and in a way that leaves the previous file intact if the write is interrupted. If
 the plugin can't read the file, it never overwrites it: it renames it
 (`chinesehelper_marks.lua.unreadable-<time>`) before saving the next mark.
