@@ -1,3 +1,40 @@
+# v0.8.4 · 2026-12-02
+
+## 月读 v0.8.4
+
+KOReader 插件包：`book.koplugin-v0.8.4.zip`
+
+输入法词库（整库，手动 sideload）：`dictionary.sqlite3 dictionary-wubi.sqlite3 dictionary-cangjie.sqlite3 dictionary-zhuyin.sqlite3`
+
+安装：解压后将 `book.koplugin` 复制到 `koreader/plugins/`，然后重启。
+
+词库 sideload：下载对应布局的词库，直接放入 `koreader/.moon/`
+（与 `book.sqlite3` 同级）。附件已使用最终文件名，无需重命名。
+
+### 更新内容
+
+相对上一版本 `v0.8.3`：
+
+#### 修复
+
+- :bug: (panel): 第三方菜单项 text 是数字时转成字符串，下拉菜单不再崩 (f740852e)
+- :bug: (azw3): 修复首个非正文记录为 0xFFFFFFFF 的漫画 mobi 打不开 (e533b8ce)
+- :bug: (mem): crengine 缓存上限同时受可用内存限制，低内存设备改边距不再被杀 (#185) (afb08342)
+- :bug: (webdav): Legado 进度文件名不再二次编码，书名取 epub 原文 (#157) (820c6a0a)
+- :bug: (reader): 按章书源切章不再无限等待预排版子进程，最多等 2 秒 (#184) (a43cabf2)
+- :bug: (workers): 可用内存不再扣 Mapped，与顶栏同口径；内存不足不再弹英文 toast (15d0260f)
+- :bug: (workers): 子进程自行 _exit 并兜住异常，避免漏网子进程变成第二个月读实例 (3dfbc06b)
+- :bug: (desktop): 退书关文档、建 FM、开桌面合回同一拍，不再闪出原生文件管理器 (109197db)
+- :bug: (wallpaper): 弹窗壁纸按弹窗自身尺寸取图，边框图不再错位 (5f0828b0)
+
+#### 变更
+
+- :fire: (reader): 删除切章预排版缓存，没有正向收益 (#184) (76d51e2f)
+
+### 完整对比
+
+https://github.com/AnkioTomas/moon/compare/v0.8.3...v0.8.4
+
 # v0.8.3 · 2026-12-02
 
 ## 月读 v0.8.3
@@ -312,38 +349,3 @@ KOReader 插件包：`book.koplugin-v0.8.0.zip`
 ### 完整对比
 
 https://github.com/AnkioTomas/moon/compare/v0.7.2...v0.8.0
-
-# v0.7.2 · 2026-11-19
-
-## 月读 v0.7.2
-
-KOReader 插件包：`book.koplugin-v0.7.2.zip`
-
-输入法词库（整库，手动 sideload）：`dictionary.sqlite3 dictionary-wubi.sqlite3 dictionary-cangjie.sqlite3 dictionary-zhuyin.sqlite3`
-
-安装：解压后将 `book.koplugin` 复制到 `koreader/plugins/`，然后重启。
-
-词库 sideload：下载对应布局的词库，直接放入 `koreader/.moon/`
-（与 `book.sqlite3` 同级）。附件已使用最终文件名，无需重命名。
-
-### 更新内容
-
-相对上一版本 `v0.7.1`：
-
-#### 新功能
-
-- :sparkles: feat: 锁屏海报墙可只用指定书源的书生成 (725b4242)
-- :sparkles: feat: 混合模式封面左上角显示书源，可在图书馆封面设置关闭 (372c70b6)
-- :sparkles: feat: 占位封面竖排书名中括号、标点与英文单词顺时针转 90° (45817db8)
-
-#### 修复
-
-- :bug: (toc): 空目录拉取失败不再每次翻页重试，目录重读加次数上限 (d5987fab)
-
-#### 性能
-
-- :zap: perf: 开书进度回调只重画弹窗面板，不再重复画遮罩与壁纸 (986f54f2)
-
-### 完整对比
-
-https://github.com/AnkioTomas/moon/compare/v0.7.1...v0.7.2
