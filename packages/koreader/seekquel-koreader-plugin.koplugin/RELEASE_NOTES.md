@@ -1,3 +1,15 @@
+# v1.18.3 · 2026-12-02
+
+### What's new
+
+- The add-on no longer waits on an open-ended connection check before syncing. On a network where that check stalled, the screen could stall with it. It now only checks that wifi is connected, so opening a book never waits on it.
+
+### Install
+
+Already paired? The add-on updates itself: open Seekquel in KOReader's menu and accept the update when it is offered.
+
+New install: download seekquel.koplugin-v1.18.3.zip below, unzip it, and copy the seekquel.koplugin folder into KOReader's plugins folder. Restart KOReader, then open Seekquel from the menu to pair.
+
 # v1.18.2 · 2026-11-22
 
 ### What's new
@@ -49,15 +61,3 @@ New install: download seekquel.koplugin-v1.18.0.zip below, unzip it, and copy th
 Already paired? The add-on updates itself: open Seekquel in KOReader's menu and accept the update when it is offered.
 
 New install: download seekquel.koplugin-v1.17.0.zip below, unzip it, and copy the seekquel.koplugin folder into KOReader's plugins folder. Restart KOReader, then open Seekquel from the menu to pair.
-
-# v1.16.0 · 2026-10-14
-
-### What's new
-
-- Putting a book on hold in KOReader now pauses it in Seekquel instead of marking it Did not finish. Picking it up again carries on with the same read, so your place and the time you have already spent on it stay together. Books you put on hold before this update are left as they are until you change their status again.
-
-### Install
-
-Already paired? The add-on updates itself: open Seekquel in KOReader's menu and accept the update when it is offered.
-
-New install: download seekquel.koplugin-v1.16.0.zip below, unzip it, and copy the seekquel.koplugin folder into KOReader's plugins folder. Restart KOReader, then open Seekquel from the menu to pair.
