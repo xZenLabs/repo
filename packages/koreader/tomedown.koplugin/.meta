@@ -4,14 +4,14 @@
 id=tomedown
 name=Tomedown
 version=3.2.0
-description=One Markdown file per book — export your KOReader/Kindle highlights with frontmatter and an index to a folder you choose; optional upload to WebDAV/Dropbox/FTP, readable in Obsidian or any Markdown...
+description=Tomedown extracts your KOReader highlights and notes into clean, portable Markdown, with dedicated output for Obsidian, CommonMark, and HTML-ready platforms.
 author=imanubdesigner
 category=productivity
 platforms=koreader
 dependencies=
 source=https://github.com/imanubdesigner/tomedown.koplugin
 stars=21
-updated_at=2026-12-02T20:01:09Z
+updated_at=2026-12-02T21:01:20Z
 published_at=2026-12-02T13:05:22Z
 prerelease_version=3.2.0-beta.1
 prerelease_published_at=2026-12-01T11:31:25Z
