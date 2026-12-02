@@ -1,3 +1,3 @@
 {
-  "releases": [{"tag_name":"v1.0.2","assets":[{"name":"fastreader.koplugin.zip","url":"https://github.com/karpushchenko/fastreader.koplugin/releases/download/v1.0.2/fastreader.koplugin.zip","size":464472,"digest":"sha256:865b39c4d355d15b33a349a73f4c6018bd712d712649008f45457f3f6f8a118f"}],"name":"FastReader v1.0.2"}]
+  "releases": [{"tag_name":"v1.0.3","assets":[{"name":"fastreader.koplugin.zip","url":"https://github.com/karpushchenko/fastreader.koplugin/releases/download/v1.0.3/fastreader.koplugin.zip","size":468404,"digest":"sha256:b79dd846b1d389f744e031bb66873c580c6f16e395c90e3ac3b23271cfde4da6"}],"name":"FastReader v1.0.3"},{"tag_name":"v1.0.2","assets":[{"name":"fastreader.koplugin.zip","url":"https://github.com/karpushchenko/fastreader.koplugin/releases/download/v1.0.2/fastreader.koplugin.zip","size":464472,"digest":"sha256:865b39c4d355d15b33a349a73f4c6018bd712d712649008f45457f3f6f8a118f"}],"name":"FastReader v1.0.2"}]
 }

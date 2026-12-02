@@ -1,3 +1,26 @@
+# v3.2.0 · 2026-12-02
+
+## What's New in v3.2.0
+
+### List-item Highlights for Obsidian Dataview
+- Added an optional **List-item highlights** setting (off by default, configurable globally and per-book) to export highlights as Markdown list items (`> - text [color/tag]`) with indented continuation metadata and nested `Context:` / `Note:` sub-items for Dataview queries.
+- Updated 3-way merge (`tomedown_merge.lua`), translations, tests, documentation, and Obsidian visual assets.
+
+### Local Wi-Fi QR Cloud Pairing
+- Added **Cloud QR Pairing** (`tomedown_qr_pairing.lua`): a temporary local HTTP micro-server over Wi-Fi with one-time token, `QRWidget`, and a light/dark mobile page with presets for **Koofr, Nextcloud, WebDAV, Dropbox, and FTP**, saving directly to `cloudstorage.lua` (`cs_servers`).
+- Added documentation and 20 unit tests (`tests/test_qr_pairing.lua`).
+
+### CI & Docs
+- Documented Cloud QR Pairing and added Dataview query examples (`docs/settings.md`, `docs/file-format.md`).
+- Retried Codeberg mirror push on concurrent tag lock race (`ci(mirror)`).
+
+---
+
+### Acknowledgements
+Special thanks to [@mountainhorizon](https://github.com/mountainhorizon) for proposing both Highlights and this **List-item highlights** feature in [Discussion #56](https://github.com/imanubdesigner/tomedown.koplugin/discussions/56)!
+
+**Full Changelog**: https://github.com/imanubdesigner/tomedown.koplugin/compare/v3.1.1...v3.2.0
+
 # v3.1.1 · 2026-11-30
 
 # v3.1.1 ([#57](https://github.com/imanubdesigner/tomedown.koplugin/pull/57))
@@ -155,23 +178,3 @@
 ---
 
 **Full Changelog**: https://github.com/imanubdesigner/tomedown.koplugin/compare/v2.0.1...v2.1.0
-
-# v2.0.1 · 2026-11-12
-
-If you have existing book notes, re-exporting the current book or running a library re-export is recommended to apply the new tag splitting rules and unbreakable badge formatting to your index and frontmatter.
-
-Improvement
-
-• Unbreakable tag badges across all index views: every tag pill in the index table is now rendered as a protected inline block (white-space: nowrap). Hyphenated subjects like #Horror-tales or #Psychological-fiction never break across lines mid-word, preserving clean spacing across Tags below title, Tags column, and Compact layouts.
-• Intelligent tag and conjunction splitting: subjects containing conjunctions ("and", "AND", "&") or Calibre hierarchical facets ("--") are now automatically separated into distinct, individual tags with proper first-letter capitalization (e.g. Detective and mystery stories becomes #Detective and #Mystery-stories).
-• Direct metadata keyword parsing: raw EPUB and Calibre subject metadata is passed directly to the tag normalization pipeline without preliminary space-to-hyphen replacement, preserving full compound phrases for intelligent splitting.
-• Smooth format transitions: switching between Markdown (.md) and Plain Text (.txt) automatically manages note visibility, safely backing up inactive notes as .bak files and restoring them when switching back without cluttering the active vault.
-
-Fix
-
-• Clean frontmatter tag removal: disabling book metadata tags cleanly strips the tomedown_book_tags key from frontmatter instead of leaving orphaned keys.
-• Test suite verification: all 2,012 automated assertions passing across 8 test suites on Lua 5.4, LuaJIT, and Kindle luac5.1 bytecode compiler.
-
-Install it from Check for updates inside the plugin, or download the zip below.
-
-Full Changelog: https://github.com/imanubdesigner/tomedown.koplugin/compare/v2.0.0...v2.0.1
