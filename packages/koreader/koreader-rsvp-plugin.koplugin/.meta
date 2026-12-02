@@ -1,18 +1,18 @@
-# Koreader Rsvp Plugin plugin for KOReader
-# https://github.com/karpushchenko/koreader-rsvp-plugin
+# Fastreader plugin for KOReader
+# https://github.com/karpushchenko/fastreader.koplugin
 # zenpm:auto-scraped
 id=koreader-rsvp-plugin
-name=Koreader Rsvp Plugin
+name=Fastreader
 version=source
 description=An RSVP (Rapid Serial Visual Presentation) plugin that enables speed reading with advanced features for KOReader.
 author=karpushchenko
 category=utility
 platforms=koreader
 dependencies=
-source=https://github.com/karpushchenko/koreader-rsvp-plugin
+source=https://github.com/karpushchenko/fastreader.koplugin
 stars=52
-updated_at=2026-12-02T07:01:03Z
+updated_at=2026-12-02T08:01:05Z
 readme_url=packages/koreader/koreader-rsvp-plugin.koplugin/README.md
-readme_hash=65a964e78e906ecbc7e2abee21ccd1e35aed0fbc
+readme_hash=f8e7393f9a0d4fce52adbf72e763549ded2f7e75
 source_type=source
-source_url=https://codeload.github.com/karpushchenko/koreader-rsvp-plugin/zip/refs/heads/main
+source_url=https://codeload.github.com/karpushchenko/fastreader.koplugin/zip/refs/heads/main

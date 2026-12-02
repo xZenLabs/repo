@@ -24,11 +24,17 @@ Reading at 400 words per minute
 
 ## Installation
 
-1. Run `make package` and extract `dist/fastreader.koplugin.zip` into KOReader's
-   `plugins/` directory. For a source installation, copy `main.lua`, `_meta.lua`
-   and the complete `fastreader/` directory into `plugins/fastreader.koplugin/`.
-2. Restart KOReader
-3. Enable the plugin in Settings → More Tools -> Plugins → FastReader
+From KOReader's `plugins/` directory, clone FastReader:
+
+```sh
+git clone https://github.com/karpushchenko/fastreader.koplugin.git
+```
+
+For installation without Git on the device, run `make package` from a local
+checkout and extract `dist/fastreader.koplugin.zip` into KOReader's `plugins/`
+directory. The ZIP already contains the `fastreader.koplugin/` folder.
+
+Restart KOReader and enable FastReader in Settings → More Tools → Plugins.
 
 ## Usage
 
@@ -112,10 +118,9 @@ MIT license and repository URL. KOReader uses the display metadata; ZenPM reads
 the literal version when identifying an installed plugin. A `-dev` suffix marks
 an unreleased development build.
 
-ZenPM's catalog metadata comes from its repository index. The plugin is already
-listed there as `koreader-rsvp-plugin`; adding fields locally does not publish a
-GitHub release or replace the catalog's source-package version. Release archives
-use a single `fastreader.koplugin/` directory with all runtime modules.
+ZenPM's catalog metadata comes from its repository index. The canonical
+repository is `karpushchenko/fastreader.koplugin`. Release archives use a single
+`fastreader.koplugin/` directory with all runtime modules.
 
 ## Contributing
 
