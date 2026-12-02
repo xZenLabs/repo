@@ -1,3 +1,23 @@
+# v0.2.8 · 2026-12-02
+
+## 翻页器 v0.2.8
+
+KOReader 插件包：`pageturner.koplugin-v0.2.8.zip`
+
+安装：解压后将 `pageturner.koplugin` 复制到 KOReader 的 `plugins` 目录，然后重启。
+
+### 更新内容
+
+相对上一版本 `v0.2.7`：
+
+#### 修复
+
+- :bug: (pageturner): 摘设备走 KOReader 关闭流程，修复重连后 EBADF 卡死触屏 (6835031)
+
+### 完整对比
+
+https://github.com/AnkioTomas/ko-pageturner/compare/v0.2.7...v0.2.8
+
 # v0.2.7 · 2026-11-17
 
 ## 翻页器 v0.2.7
@@ -81,24 +101,3 @@ KOReader 插件包：`pageturner.koplugin-v0.2.4.zip`
 ### 完整对比
 
 https://github.com/AnkioTomas/ko-pageturner/compare/v0.2.3...v0.2.4
-
-# v0.2.3 · 2026-10-30
-
-## 翻页器 v0.2.3
-
-KOReader 插件包：`pageturner.koplugin-v0.2.3.zip`
-
-安装：解压后将 `pageturner.koplugin` 复制到 KOReader 的 `plugins` 目录，然后重启。
-
-### 更新内容
-
-相对上一版本 `v0.2.2`：
-
-#### 修复
-
-- :bug: (pageturner): 不息屏不再写 preventScreenSaver，恢复手动休眠 (4e26bdc)
-- :bug: (pageturner): 不息屏改为会话闩，Click 断连不再误睡 (93ef7a2)
-
-### 完整对比
-
-https://github.com/AnkioTomas/ko-pageturner/compare/v0.2.2...v0.2.3

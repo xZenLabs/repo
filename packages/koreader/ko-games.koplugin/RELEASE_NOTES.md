@@ -1,3 +1,7 @@
+# v0.7.0 · 2026-12-02
+
+**Full Changelog**: https://github.com/AnkioTomas/ko-games/compare/v0.6.0...v0.7.0
+
 # v0.6.0 · 2026-11-28
 
 ## 变更
@@ -25,7 +29,3 @@
 # v0.4.1 · 2026-10-19
 
 **Full Changelog**: https://github.com/AnkioTomas/ko-games/compare/v0.4.0...v0.4.1
-
-# v0.4.0 · 2026-10-19
-
-**Full Changelog**: https://github.com/AnkioTomas/ko-games/compare/v0.2.1...v0.4.0
