@@ -1,3 +1,10 @@
+# v1.4.9-beta.1 · 2026-12-02
+
+## What's Changed
+
+- Merge: merge the picked words and the questions in annotationsviewer
+- Merge: M.merge_missing takes over a key that only the cloud side has
+
 # v1.4.5-beta.1 · 2026-09-02
 
 ## 更新说明
