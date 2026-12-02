@@ -1,3 +1,12 @@
+# v9.3.2 · 2026-12-02
+
+### New
+- Icons added for menu items. (Can be turned of in Settings -> Advanced settings -> Menu items) #120 (@NijatTagizada)
+- Color wheel: The brightness −/+ buttons were replaced with a draggable slider, a tap-to-type hex field. #123 
+
+### Fixed
+- Fixed an Android crash in the color wheel #122
+
 # v9.3.1 · 2026-11-28
 
 ### New
@@ -32,14 +41,3 @@
 - The date can be moved to another year if the statistics DB has reading data in that year. The book is then ticked as finished there and unticked in the original year.
 - "Restore last read date" button: goes back to the book's last reading entry in the statistics DB. If that entry is in another year, the book moves back to it.
 - Rows with a hand-set date carry the usual "*" marker.
-
-# v9.0.0 · 2026-11-18
-
-### New
-- **Cards look**: a new card-based appearance for the popups, switchable under Settings ▸ Appearance ▸ Look (Classic stays the default). It covers Reading insights, Book progress, Reading habits, the Reading calendar, the Book progress calendar, Achievements and the 8-week trend. Huge, huge thanks to: @NijatTagizada who created this layout #88 
-- Section order: arrange the sections of the Reading insights and Book progress popups, and switch individual sections on or off.
-- Optional reading speed row (pages/min | words/min) in Book progress. #108 
-
-### Fixed
-
--  Chapter count divider show only if the Dividers set to Normal

@@ -24,17 +24,19 @@ Reading at 400 words per minute
 
 ## Installation
 
-From KOReader's `plugins/` directory, clone FastReader:
+Download `fastreader.koplugin.zip` from the [latest release][releases] and
+extract it into KOReader's `plugins/` directory. The archive already contains the
+`fastreader.koplugin/` folder.
+
+To install from Git, run this command from KOReader's `plugins/` directory:
 
 ```sh
 git clone https://github.com/karpushchenko/fastreader.koplugin.git
 ```
 
-For installation without Git on the device, run `make package` from a local
-checkout and extract `dist/fastreader.koplugin.zip` into KOReader's `plugins/`
-directory. The ZIP already contains the `fastreader.koplugin/` folder.
-
 Restart KOReader and enable FastReader in Settings → More Tools → Plugins.
+
+[releases]: https://github.com/karpushchenko/fastreader.koplugin/releases/latest
 
 ## Usage
 
