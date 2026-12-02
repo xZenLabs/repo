@@ -1,3 +1,33 @@
+# v0.36.0 · 2026-12-02
+
+# Important data model changes
+I am currently in midst of data model refactoring involving reading positioning system which is used to calculate and store positions of highlights, reading sessions etc. As a part of this I am cleaning out old legacy data model and tightening the data requirements.
+
+This has some implications for you:
+- Really old highlights will be deleted along with everything depending on them. This affects to the highlights made before February 2025 so I think no one except me suffers from this. 
+- **You NEED to update to this version first, deploy the app and let its background process to fill the database offsets before upgrading further.**
+- In theory your library might contain epub files which are invalid or broken which past code accepted. 
+- Follow the migration steps below
+
+## Migration steps
+1. Take backup of your db just in case.
+2. Update to this version and start the server. Check the docker container logs to see if there are any messages of deleted highlights. Logs should show you book ids which highlights were deleted. 
+3. Take a note of any books reported of having bad epub etc. Remove them from your library as in the future they cannot be processed properly.
+
+## Docker Image
+```bash
+docker pull tumetsu/crossbill:v0.36.0
+```
+
+
+## What's Changed
+* Require both xpoints on every highlight (#1072) by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1077
+* Compute Character Offsets with crossbill-location and backfill them in the worker (#1067) by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1076
+* Store each chapter's Character Offset range (#1078) by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1080
+
+
+**Full Changelog**: https://github.com/Crossbill-App/crossbill-web/compare/v0.34.0...v0.36.0
+
 # v0.34.0 · 2026-11-30
 
 
@@ -98,20 +128,3 @@ docker pull tumetsu/crossbill:v0.33.1
 
 
 **Full Changelog**: https://github.com/Crossbill-App/crossbill-web/compare/v0.33.0...v0.33.1
-
-# v0.33.0 · 2026-10-07
-
-## Docker Image
-```bash
-docker pull tumetsu/crossbill:v0.33.0
-```
-
-
-## What's Changed
-* Centre the reader footer stats on both axes by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/959
-* Hand the device back the xpointers it sent by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/960
-* Let the reader turn hyphenation on or off by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/962
-* Let the reader choose the typeface the book is set in by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/961
-
-
-**Full Changelog**: https://github.com/Crossbill-App/crossbill-web/compare/v0.32.0...v0.33.0

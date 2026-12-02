@@ -1,3 +1,27 @@
+# v2.31.0 · 2026-12-02
+
+Tone marks instead of pinyin, and a corner tap to switch (#94)
+- **Annotations: Off / Pinyin / Tone marks** replaces Show pinyin. With Tone marks, each
+  annotated character shows only its tone: ˉ ˊ ˇ ˋ, and · for the neutral tone, centred above it
+  and drawn 1.5 times the pinyin size. Which characters, spoken tones for 一 and 不 and When the
+  reading is uncertain apply as for pinyin; an uncertain pair whose readings share a tone (覃
+  qín/tán) gets its one mark under every setting, one whose tones differ (得 de/děi) gets both
+  (· ˇ), the most likely one's, or none. Line spacing is the same as with pinyin.
+- Tone marks have their own known and remind-me list, in
+  `koreader/settings/chinesehelper_tone_marks.lua`: with tone marks on the page, the popup's
+  button reads **I know the tone of háng** / **Remind me: tone of háng** and changes only that
+  list. Known & remind-me readings in the menu shows, lists and clears each list on its own.
+- **Bottom-left corner cycles annotations (2 cm)**, off by default: when on, a tap in a 2 cm
+  square at the bottom-left corner of the screen switches off → pinyin → tone marks → off, even
+  on a character, a link or a highlight, and before KOReader's own corner and status bar taps,
+  with KOReader's brief notification. Off, nothing is reserved.
+- **Tone marks mode**, on by default: off, the plugin works as before (Show pinyin on/off, the
+  pinyin mark button, the corner tap switching only off ↔ pinyin); the tone marks list is kept.
+  Turning it off while tone marks are shown goes back to pinyin.
+- Settings from earlier versions keep working: Show pinyin on is Annotations: pinyin.
+- README: [Tone marks](README.md#tone-marks), with a new screenshot (`docs/learner-tones.png`,
+  taken by `tools/make_screenshots.py learner-tones`).
+
 # v2.30.0 · 2026-11-30
 
 CBDB comes with the plugin (#91)
@@ -90,16 +114,3 @@ MOE's dictionaries come with the plugin, unmodified (#86)
   but are not looked up, as before. 成語典 5,489 records, 5,474 looked up, 3,705 for idioms
   CC-CEDICT lacks (before: 5,473 and 3,704).
 - The reading tables are unchanged: MOE still never decides the pinyin drawn.
-
-# v2.27.0 · 2026-11-25
-
-
-Learner-mode accuracy on the reader's own books (#35)
-- Measured: 300 random occurrences of characters with several readings, from 10 held-out
-  books, judged by Claude. About 98.7% get the right letters and tone; 94.0% counting pairs
-  (得 *de/děi*) and neutral-tone differences as wrong. The README's Accuracy section has the
-  details.
-- Fixed the four errors it found: 咳咳 (a cough) *ké ké*, adverb + 地点头 *de diǎn tóu*, the
-  rank title 五大夫 *wǔ dà fū*, and the name 李泌 *Lǐ Bì*.
-- g2pW (a neural model) was compared over 262,634 sampled occurrences. Most of its
-  disagreements were its own Taiwan readings (和 *hàn*, 包括 *guā*), so no other fixes came from it.
