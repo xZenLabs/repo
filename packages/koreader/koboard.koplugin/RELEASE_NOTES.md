@@ -1,3 +1,19 @@
+# v0.6.6 · 2026-12-02
+
+## Keyboards no longer lose typed characters
+
+KOBoard v0.6.6 fixes characters (most often spaces) going missing while typing
+with some Android keyboards, such as the Boox keyboard.
+
+Some keyboards send certain characters as key presses instead of text. KOBoard
+passed those key presses on to KOReader, which ignores a plain character key, so
+the character was lost. KOBoard now types those characters into the text field.
+Enter, Backspace and the arrow keys behave as before. Thanks to bomberstudios
+for reporting this and pointing to the cause.
+
+The in-plugin updater also now unpacks updates with Android's own unzip first,
+which fixes updating on KOReader builds whose built-in unzip fails on some ZIPs.
+
 # v0.6.5 · 2026-08-15
 
 ## Android keyboard auto-capitalization
@@ -83,11 +99,3 @@ staged-installation path and can be used for subsequent releases.
 # v0.6.2 · 2026-07-27
 
 Fixes stale Android IME input snapshots carrying text or pending backspaces into a newly opened editor. KOBoard now clears pending input state when a keyboard session closes and before the next session begins.
-
-# v0.6.1 · 2026-07-18
-
-Fixes KOReader Text Editor not recognizing changes made through KOBoard.
-
-Allows the Android keyboard to reopen after it has been dismissed.
-
-Hardens the built-in updater using Syncest's protected install and archive fallback pattern, preventing installation errors from crashing KOReader.
