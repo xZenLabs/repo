@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v1.2","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/right9code/imagesearch.koplugin/zipball/v1.2"}],"name":"Image Search v1.2","prerelease":true},{"tag_name":"v1.1","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/right9code/imagesearch.koplugin/zipball/v1.1"}],"name":"ImageSearch v1.1"},{"tag_name":"v1.0","assets":[{"name":"imagesearch-v1.0.zip","url":"https://github.com/right9code/imagesearch.koplugin/releases/download/v1.0/imagesearch-v1.0.zip","size":24043,"digest":"sha256:e2e6dba99a0277026ee7c88a17510605f52a97389fc48798dcd68f348f2fe303"}],"name":"ImageSearch v1.0"}]
+}

@@ -1,0 +1,26 @@
+# Imagesearch plugin for KOReader
+# https://github.com/right9code/imagesearch.koplugin
+# zenpm:auto-scraped
+id=imagesearch
+name=Imagesearch
+version=1.1
+description=
+author=right9code
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/right9code/imagesearch.koplugin
+stars=5
+updated_at=2026-12-02T20:01:09Z
+published_at=2026-03-01T07:35:16Z
+prerelease_version=1.2
+prerelease_published_at=2026-05-14T14:23:55Z
+readme_url=packages/koreader/imagesearch.koplugin/README.md
+readme_hash=3e8d7ef75cfe0fe9d655ede30955a61c3445aad0
+release_notes_url=packages/koreader/imagesearch.koplugin/RELEASE_NOTES.md
+release_notes_hash=68ed608f5ea365e1f2c15b30ae00c3618dfb6d0facccbf36f41948bbf9a90d50
+prerelease_notes_url=packages/koreader/imagesearch.koplugin/PRERELEASE_NOTES.md
+prerelease_notes_hash=f56979c43fccc61ac7b934f89aed348698b366d3f5c5ffd0a86f5e18b7c30fbb
+releases=[{"tag_name":"v1.2","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/right9code/imagesearch.koplugin/zipball/v1.2"}],"name":"Image Search v1.2","prerelease":true},{"tag_name":"v1.1","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/right9code/imagesearch.koplugin/zipball/v1.1"}],"name":"ImageSearch v1.1"},{"tag_name":"v1.0","assets":[{"name":"imagesearch-v1.0.zip","url":"https://github.com/right9code/imagesearch.koplugin/releases/download/v1.0/imagesearch-v1.0.zip","size":24043,"digest":"sha256:e2e6dba99a0277026ee7c88a17510605f52a97389fc48798dcd68f348f2fe303"}],"name":"ImageSearch v1.0"}]
+source_type=source
+source_url=https://codeload.github.com/right9code/imagesearch.koplugin/zip/refs/heads/master
