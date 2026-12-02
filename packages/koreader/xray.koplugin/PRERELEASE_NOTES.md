@@ -1,3 +1,10 @@
+# 26.12.1-beta · 2026-12-02
+
+- Fix bug with updater #177 
+- Fix series cache bug #176 
+
+**Full Changelog**: https://github.com/ultimatejimmy/xray.koplugin/compare/26.11.30...26.12.1-beta
+
 # 26.11.24-beta2 · 2026-11-25
 
 Fix #172 for Kobo readers
@@ -37,10 +44,3 @@ Fix #172 for Kobo readers
 - some UI fixes
 
 **Full Changelog**: https://github.com/ultimatejimmy/xray.koplugin/compare/26.11.15-beta...26.11.17-beta
-
-# 26.11.15-beta · 2026-11-15
-
-- Various fixes
-- #166 
-
-**Full Changelog**: https://github.com/ultimatejimmy/xray.koplugin/compare/26.11.13-beta...26.11.15-beta
