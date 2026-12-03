@@ -1,3 +1,22 @@
+# 26.12.3 · 2026-12-03
+
+This release is all about picking up where you left off.
+
+### Fixed
+
+- **Jumping to your synced page now works for EPUBs.** Before, the page never moved, even if you tapped *Jump*.
+- Positions from other devices, such as an XTEink running CrossPoint, are now picked up when you open a book.
+- Opening or closing a book no longer overwrites a position another device saved to your sync server.
+- Sync now sends your current progress, not the percentage from earlier in the session. PDFs and other paged books send the right page number too.
+
+### Changed
+
+- **No more jump prompts.** Nimbus now takes you to a position that is further along or was read more recently, even if that means going back. To return, use KOReader's *go back to previous location*.
+- The **Auto-Jump to Latest Page** setting has been removed.
+- If **Sink** or KOReader's **Progress sync** is set to sync automatically, Nimbus lets it do the jumping and still saves your position to Nimbus Cloud.
+
+**Full Changelog**: https://github.com/ultimatejimmy/nimbus/compare/26.12.2.3...26.12.3
+
 # 26.12.2.3 · 2026-12-03
 
 ## Fixes
@@ -30,10 +49,3 @@ Fix bug that sets the start in value.
 Library browsing performance improvements
 
 **Full Changelog**: https://github.com/ultimatejimmy/nimbus/compare/26.12.1.2...26.12.2
-
-# calibre-26.12.1.2 · 2026-12-01
-
-### Calibre plugin
-- Syncing no longer overwrites a folder that was chosen in the web app or on a device.
-
-**Full Changelog**: https://github.com/ultimatejimmy/nimbus/compare/26.12.1...calibre-26.12.1.2
