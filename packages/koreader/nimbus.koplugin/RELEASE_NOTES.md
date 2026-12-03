@@ -1,3 +1,18 @@
+# 26.12.3.3 · 2026-12-03
+
+- Fixed books **keeping the wrong title**, or showing up as repeats of another book, after a cloud copy was removed. Your book list is rebuilt once after updating, so the first scan may take a bit longer.
+
+**Full Changelog**: https://github.com/ultimatejimmy/nimbus/compare/26.12.3.2...26.12.3.3
+
+# 26.12.3.2 · 2026-12-03
+
+- **Fixed:** the library could fail to load on some Android devices with a "Permission denied" error. Folders Nimbus isn't allowed to open are now skipped.
+- Nimbus no longer searches your *whole storage* for books when your book folder is somewhere inside it.
+
+
+
+**Full Changelog**: https://github.com/ultimatejimmy/nimbus/compare/26.12.3.1...26.12.3.2
+
 # 26.12.3.1 · 2026-12-03
 
 - Fix bug with transparent book covers (rare)
@@ -37,15 +52,3 @@ This release is all about picking up where you left off.
 - The reading statistics pages have been rebuilt, with weekly, monthly, yearly and all-time views, a calendar and **reading goals**.
 
 **Full Changelog**: https://github.com/ultimatejimmy/nimbus/compare/26.12.2.2...26.12.2.3
-
-# 26.12.2.2 · 2026-12-03
-
-fix bug when switching cloud providers
-
-**Full Changelog**: https://github.com/ultimatejimmy/nimbus/compare/26.12.2.1...26.12.2.2
-
-# 26.12.2.1 · 2026-12-02
-
-Fix bug that sets the start in value.
-
-**Full Changelog**: https://github.com/ultimatejimmy/nimbus/compare/26.12.2...26.12.2.1

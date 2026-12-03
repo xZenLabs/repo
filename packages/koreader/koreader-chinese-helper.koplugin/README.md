@@ -351,7 +351,7 @@ tap, a swipe, a long-press on a corner, a two-finger tap and so on.
 | Action | What it does |
 |---|---|
 | Chinese helper: cycle annotations | Off → pinyin → tone marks → off. With **Tone marks mode** off, off ↔ pinyin |
-| Chinese helper: set annotations | Off, pinyin or tone marks, chosen when you bind it. With Tone marks mode off, tone marks shows pinyin |
+| Chinese helper: set annotations | Off, pinyin or tone marks, chosen when you bind it. With Tone marks mode off, tone marks turns the mode back on |
 | Chinese helper: toggle tap popups | **Tap characters for popup** on or off |
 
 Each one saves the setting, redraws the page and shows KOReader's brief notification (unless
