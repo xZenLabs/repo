@@ -1,3 +1,15 @@
+# v1.6.0-beta.2 · 2026-12-03
+
+## Reading dashboard
+
+The cover fan brings the book title and italic author closer to the covers. A little more space separates them from reading progress and the **Read on** button. Longer titles can use two lines while keeping the button and Silverfish footer in view.
+
+## Library navigation
+
+**Go to Library** and **Toggle Homescreen / Library** now leave the built-in library in front when invoked by a gesture or custom quick action. Returning Home reuses the parked Home screen. Thanks to the [SimpleUI contributors](https://github.com/doctorhetfield-cmd/simpleui.koplugin/pull/693) for the navigation fixes.
+
+To install this preview, select the beta update channel in OrbitUI or download the attached ZIP. The stable channel offers 1.5.0.
+
 # v1.6.0-beta.1 · 2026-12-02
 
 ## Home wallpaper text
@@ -59,13 +71,3 @@ OrbitUI can reuse the saved order of an unchanged folder shelf after restarting 
 - After an OrbitUI update, the restart notice identifies the active OrbitUI version.
 
 Beta 8 was tested across two KOReader launches on the Swedish Tolino Vision Color emulator. The HiBreak shelf timings are from the preceding private build.
-
-# v1.5.0-beta.7 · 2026-11-27
-
-### Faster Hardcover linking
-
-If your books already contain a Hardcover edition ID, OrbitUI can now link up to 25 editions in one request. The same request retrieves the book details, including page counts, publication year and ratings.
-
-In **Settings → Integrations → Hardcover**, choose **Auto-link all books → Auto-link editions** to link books that are still unlinked. To check the entire library, choose **Re-scan all books with edition IDs → Auto-link editions**. This also corrects links pointing to a different edition. Matching links are checked locally. If Hardcover leaves an edition out of a batch, OrbitUI retries it individually.
-
-On a Tolino Vision Color emulator with simulated Hardcover replies, linking 25 EPUBs went from **50 requests and 66 seconds in beta 6** to **one request and 11 seconds with this release ZIP**. A repeat scan made zero requests. A separate 1,000-book test of the batch lookup took about 18 minutes and 40 requests. Checking those 1,000 links again took 37 seconds with zero requests. Times on a physical reader and the live service will vary.

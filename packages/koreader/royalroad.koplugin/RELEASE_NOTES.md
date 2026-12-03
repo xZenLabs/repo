@@ -1,3 +1,26 @@
+# v0.22.2 · 2026-12-03
+
+## 🐛 Bug Fixes
+- fix(ui): add missing refreshtype to the story hold and update dialogs (#16)
+- fix(ui): add missing refreshtype to showStoryOptions (#15)
+
+# v0.22.1 · 2026-12-03
+
+## 🚀 Features
+- feat(ui): draw Open book 1.5x taller in the story options
+
+## 🐛 Bug Fixes
+- fix(settings): flush a pending debounced save on exit
+- fix(http): shorten the 429 backoff so it does not freeze the UI
+- fix(updater): stop an update at the first chapter that fails
+- fix(epub): keep the existing book when a save fails
+- fix(ui): close the hamburger menu when Check for updates is tapped
+
+## 🧰 Maintenance
+- test: cover the parser, chapter identity and repair planning
+- refactor(epub): share the collection lookup between the two collection helpers
+- docs(readme): match the Coded with AI badge height to the release badge
+
 # v0.22.0 · 2026-11-27
 
 ## 🚀 Features
@@ -16,18 +39,3 @@
 
 ## 🐛 Bug Fixes
 - fix(updater): pick up a changed cover on update, even with no new chapters
-
-# v0.21.0 · 2026-09-02
-
-## 🚀 Features
-- feat(ui): show the reading-progress bar in list view too
-
-## 🐛 Bug Fixes
-- fix(epub): stop chapter titles accumulating HTML entities
-- fix(ui): repaint the screen when the chapter-range dialog closes
-- fix(ui): make the mosaic reading-progress bar actually show progress
-
-# v0.20.1 · 2026-09-02
-
-## 🐛 Bug Fixes
-- fix(epub): keep the contents out of the spine so reading positions survive
