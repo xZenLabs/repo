@@ -1,3 +1,33 @@
+# v2.2.6 · 2026-12-03
+
+## Bindings now know which device they belong to
+
+Bluetooth Configurator now remembers what kind of device each button was set up on, and only fires a binding from the right devices. This fixes controllers in keyboard mode taking over letters on a real keyboard (#4), and lets several page turners share one set of bindings.
+
+### What changed
+
+When you set up a button, the plugin notes which kind of device you pressed it on:
+
+- **Page turners and gamepads.** A button set up from one works from all of them. Use more than one page turner? Set the buttons up once on any of them and every turner follows the same bindings.
+- **Devices that act as a full keyboard.** This covers real keyboards and controllers in keyboard mode, such as the 8BitDo Micro's K mode. The binding works only from that one device, recognised by its name and model. The same key from any other keyboard keeps doing what it normally does. These bindings show the device's name next to the button in the list, for example `Key 35 · 8BitDo Micro`.
+
+### Fixed
+
+- **Keyboard letters blocked while typing (#4).** With an 8BitDo Micro in keyboard mode bound to letter keys, those letters (G, K, L and O in the report) could no longer be typed on a physical keyboard, for example through scrcpy. Previously a binding took over that key code from every device. Now the controller's key runs your action and the keyboard's key types the letter, so a controller and a keyboard can be used together.
+
+### Upgrading from v2.2.5 or earlier
+
+- **Your existing bindings keep working exactly as before**, from any device. Nothing needs redoing unless you have a conflict.
+- **If a controller in keyboard mode blocks letters on a real keyboard, set up its buttons again.** Open Bluetooth Configurator, tap each affected button in the binding list, and press it on the controller. The controller's name appears next to the button, and the keyboard types those letters normally again.
+- Buttons you set up again from a page turner or gamepad start working from all your page turners and gamepads.
+
+### Under the hood
+
+- The plugin's input handler now decides for each key press, including D-pad and trigger presses from gamepads, whether it belongs to a binding. Bound keys no longer replace KOReader's own key mapping globally, so a key you haven't bound, or one sent from a different device, reaches KOReader unchanged.
+- Devices are matched by name, vendor ID and product ID, not by Bluetooth address. A remote that reconnects under a new address keeps its bindings.
+
+Thanks to @druss67 for the detailed report and for testing the pre-release.
+
 # v2.2.4 · 2026-07-27
 
 Restores the Reflowable documents and Fixed layout documents categories in the Bluetooth action picker.\n\nThe release archive uses the updater-compatible single bluetoothconfigurator.koplugin/ wrapper layout.
@@ -19,16 +49,3 @@ Changes in this release:
 - Adds a general dispatcher action, "Open Bluetooth Configurator", for reader and file manager contexts.
 - Corrects the in-app version display to v2.2.1.
 - Refreshes README usage wording for reader and file manager bindings.
-
-# v2.2.0 · 2026-07-06
-
-Changes in this release:
-
-- Adds separate Reader and File Manager binding sets, matching KOReader's gesture behavior.
-- Enables bindings to fire while browsing the File Manager, not only while reading.
-- Lets the same physical button trigger different actions in Reader and File Manager contexts.
-- Filters the File Manager action picker to hide reader-only categories like Reader, Paging, Rolling, and Document.
-- Keeps existing bindings migrated into the Reader binding set automatically.
-- Flushes binding changes immediately so settings are less likely to be lost after restart.
-- Updates README and metadata for hardware keyboard support and Minimal Phone validation.
-- Cleans up debug logging and WIP hook code from the file-manager implementation.
