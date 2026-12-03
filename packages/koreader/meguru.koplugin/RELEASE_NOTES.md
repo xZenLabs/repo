@@ -1,3 +1,11 @@
+# v1.8.11 · 2026-12-03
+
+## Fixed
+
+- CBZ books now send the series number from ComicInfo.xml to KOReader, so the library can be sorted by series and volume. Books scanned before this update need "Extract and cache book information" with Refresh.
+
+**Full Changelog**: https://github.com/Craftwork2720/meguru/compare/v1.8.10...v1.8.11
+
 # v1.8.10 · 2026-11-27
 
 ## Added
@@ -58,11 +66,3 @@ Fixes some `.cbz` files not opening.
 - If a page can't be rendered at its full source size, it's retried at the lower density size instead of being left blank.
 
 **Full Changelog**: https://github.com/Craftwork2720/meguru/compare/v1.8.6...v1.8.7
-
-# v1.8.6 · 2026-11-13
-
-## Fixed
-
-- Blurry local `.cbz` pages on high-DPI images ([#13](https://github.com/Craftwork2720/meguru/issues/13)).
-
-**Full Changelog**: https://github.com/Craftwork2720/meguru/compare/v1.8.5...v1.8.6
