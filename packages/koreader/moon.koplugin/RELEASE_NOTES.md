@@ -1,3 +1,40 @@
+# v0.8.6 · 2026-12-03
+
+## 月读 v0.8.6
+
+KOReader 插件包：`book.koplugin-v0.8.6.zip`
+
+输入法词库（整库，手动 sideload）：`dictionary.sqlite3 dictionary-wubi.sqlite3 dictionary-cangjie.sqlite3 dictionary-zhuyin.sqlite3`
+
+安装：解压后将 `book.koplugin` 复制到 `koreader/plugins/`，然后重启。
+
+词库 sideload：下载对应布局的词库，直接放入 `koreader/.moon/`
+（与 `book.sqlite3` 同级）。附件已使用最终文件名，无需重命名。
+
+### 更新内容
+
+相对上一版本 `v0.8.5`：
+
+#### 新功能
+
+- :sparkles: feat(marks): X-Ray 与段评下划线支持波浪/双线样式及粗细、长度调整 (96404fcb)
+- :sparkles: feat(underline): 集成全局正文横线功能 (932f78d2)
+
+#### 修复
+
+- :bug: (fonts): 同族名的用户字体改名区分，Kindle 黑体 / 圆体 / 楷体粗不再被同名字体顶掉 (2598572f)
+- :bug: fix(wallpaper): 开着书改阅读背景立即生效 (0e1866c8)
+
+#### 性能
+
+- :zap: (fonts): 字体选择器扫描复用 FontList 缓存，用户字体优先显示中文文件名 (0febf8d8)
+- :zap: perf(marketplace): 目录刷新走 gzip、增量写库，商店版本未变时只拉首页 (02042a60)
+- :zap: perf(box): 圆角边框、滑轨和进度条改逐行 paintRect，快捷面板与菜单重绘不再逐像素走 Lua (97e405c3)
+
+### 完整对比
+
+https://github.com/AnkioTomas/moon/compare/v0.8.5...v0.8.6
+
 # v0.8.5 · 2026-12-03
 
 ## 月读 v0.8.5
@@ -255,37 +292,3 @@ KOReader 插件包：`book.koplugin-v0.8.2.zip`
 ### 完整对比
 
 https://github.com/AnkioTomas/moon/compare/v0.8.1...v0.8.2
-
-# v0.8.1 · 2026-11-26
-
-## 月读 v0.8.1
-
-KOReader 插件包：`book.koplugin-v0.8.1.zip`
-
-输入法词库（整库，手动 sideload）：`dictionary.sqlite3 dictionary-wubi.sqlite3 dictionary-cangjie.sqlite3 dictionary-zhuyin.sqlite3`
-
-安装：解压后将 `book.koplugin` 复制到 `koreader/plugins/`，然后重启。
-
-词库 sideload：下载对应布局的词库，直接放入 `koreader/.moon/`
-（与 `book.sqlite3` 同级）。附件已使用最终文件名，无需重命名。
-
-### 更新内容
-
-相对上一版本 `v0.8.0`：
-
-#### 修复
-
-- :bug: 修复模块加载器来源判断与数据源切换提示 (84daff3f)
-- :bug: 修复模块加载器来源判断与数据源切换提示 (ec3a0e4b)
-
-#### 界面
-
-- :lipstick: (update): 更新日志经 md2html 转 HTML 渲染 (aef5e6c8)
-
-#### 变更
-
-- :fire: (setting): 删除书库页第三方书源插件扫码入口 (378fd8f3)
-
-### 完整对比
-
-https://github.com/AnkioTomas/moon/compare/v0.8.0...v0.8.1
