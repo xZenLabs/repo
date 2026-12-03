@@ -1,3 +1,9 @@
+# 26.12.3.1 · 2026-12-03
+
+- Fix bug with transparent book covers (rare)
+
+**Full Changelog**: https://github.com/ultimatejimmy/nimbus/compare/26.12.3...26.12.3.1
+
 # 26.12.3 · 2026-12-03
 
 This release is all about picking up where you left off.
@@ -43,9 +49,3 @@ fix bug when switching cloud providers
 Fix bug that sets the start in value.
 
 **Full Changelog**: https://github.com/ultimatejimmy/nimbus/compare/26.12.2...26.12.2.1
-
-# 26.12.2 · 2026-12-02
-
-Library browsing performance improvements
-
-**Full Changelog**: https://github.com/ultimatejimmy/nimbus/compare/26.12.1.2...26.12.2

@@ -86,8 +86,9 @@ on its own because the AI's answer changes from run to run.
 - **Mark readings known as you learn them**, with one tap in the popup: that reading loses its
   pinyin everywhere, in every book ([Known and remind-me readings](#known-and-remind-me-readings)).
 - **Tone marks instead of pinyin**: just ˉ ˊ ˇ ˋ (and · for the neutral tone) above the
-  characters, with their own known and remind-me list, and an optional corner tap that switches
-  between off, pinyin and tone marks ([Tone marks](#tone-marks)).
+  characters, with their own known and remind-me list, and Gesture Manager actions to switch
+  between off, pinyin and tone marks from any gesture ([Tone marks](#tone-marks),
+  [Gestures](#gestures)).
 - **The sentence at the top of every popup**, with the character marked, and the character
   underlined on the page while the popup is open ([The popup](#the-popup)).
 - **Classical Chinese**: the popup's 文言 Mode button puts the Classical dictionary's entries first,
@@ -164,8 +165,7 @@ Tools menu). Settings apply to all books.
 |---|---|
 | Annotations | Off (when first installed) / Pinyin / Tone marks. **Which characters** sets which characters get them. With **Tone marks mode** off, this is the **Show pinyin** on/off item. See [Tone marks](#tone-marks) |
 | Tap characters for popup | On / off (on when first installed) |
-| Tone marks mode | On (default) / off. Off turns tone marks off entirely: the menu, the popup and the corner tap work as before 2.31.0 (your tone marks list is kept). See [Tone marks](#tone-marks) |
-| Bottom-left corner cycles annotations (2 cm) | Off (default) / on: a tap in a 2 cm square at the bottom-left corner of the screen switches Annotations: off, pinyin, tone marks. See [Tone marks](#tone-marks) |
+| Tone marks mode | On (default) / off. Off turns tone marks off entirely: the menu, the popup and the cycle action work as before 2.31.0 (your tone marks list is kept). See [Tone marks](#tone-marks) |
 | Which characters | **All characters (learner mode)**, or pinyin for characters outside the 500 / 1,000 / 1,500 / 2,500 / 3,500 / 5,000 / 7,000 most common (default 3,500). See [Learner mode](#learner-mode) |
 | Frequency ranks | **Bundled: web, books, news, subtitles** (default) / **From my books**, once you have built your own file. See [Your own frequency ranks](#your-own-frequency-ranks) |
 | Pinyin size | 35–55% of the book's text size (default 40%); tone marks are drawn 1.5 times this size |
@@ -179,6 +179,8 @@ Tools menu). Settings apply to all books.
 | Show character components | On (default) / off. See [Character components](#character-components) |
 | Words first | On (default): the words around the tapped character come before the character's own entry (and its MOE entry and components). Off: the character comes first. See [The popup](#the-popup) |
 | Show character frequency rank | On (default) / off. The small grey 字频 line on the tapped character's entry |
+| Show dictionary lookup buttons | Off (default) / on: one button per word at the bottom of the popup, for KOReader's own dictionary lookup. See [The popup](#the-popup) |
+| Show 成语 Origin & Usage buttons | Off (default) / on: a button for each chengyu with a classical source, story and examples. See [Chengyu](#chengyu) |
 | Headwords | How each entry's heading shows the two forms. Simplified • traditional (default): **头发** • 頭髮 / As written • other form: the book's form first, **頭髮** • 头发 in a traditional book / As written only: 頭髮 in a traditional book, 头发 in a simplified one / Simplified only |
 | Show the text around the character in the popup | On (default) / off; drawn at the Chinese text size. See [The popup](#the-popup) |
 | Underline the tapped character on the page | On (default) / off. See [The popup](#the-popup) |
@@ -240,7 +242,7 @@ reading is uncertain** work as they do for pinyin.
 ![The paragraph of 阿Q正传 from the learner-mode shot, with only a tone mark above every character: ˋ over 那, ˊ over 还, a dot over 是 in 还是, ˋ ˇ over 上午, a dot over 的, and so on to ˉ ˊ over 宣德 and ˊ over 炉](docs/learner-tones.png)
 
 <details>
-<summary>The tone marks list, the corner tap, and switching it all off</summary>
+<summary>The tone marks list, switching from a gesture, and switching it all off</summary>
 
 - **A list of their own**: with tone marks on the page, the popup's button marks the tone, not
   the pinyin: **I know the tone of háng** (that tone mark is never drawn again) or **Remind me:
@@ -251,14 +253,11 @@ reading is uncertain** work as they do for pinyin.
 - **The uncertainty pair**: when two readings are possible and both have the same tone (覃 *qín*
   or *tán*), the one mark is drawn whatever the setting. When the tones differ (得 *de/děi*), the
   setting decides: both marks side by side (· ˇ), the most likely one's, or none.
-- **The corner tap**: turn on **Bottom-left corner cycles annotations (2 cm)**, and a tap in a
-  2 cm square at the bottom-left corner of the screen switches Annotations: off, pinyin, tone
-  marks, then off again, with a brief notification (unless you've turned KOReader's
-  notifications off). While it's on, that square is reserved: a tap there never opens a popup,
-  follows a link, or does KOReader's own corner or status bar action, even on a character. It's
-  off when first installed, and then nothing is reserved.
+- **Switching from a gesture**: bind **Chinese helper: cycle annotations** (off, pinyin, tone
+  marks, then off again) or **Chinese helper: set annotations** to a corner tap, a swipe or any
+  other gesture in KOReader's Gesture Manager ([Gestures](#gestures)).
 - **Tone marks mode** turns the whole feature off: the menu's item is **Show pinyin** again, the
-  popup's button is the pinyin one, the corner tap switches between off and pinyin, and the tone
+  popup's button is the pinyin one, the cycle action switches between off and pinyin, and the tone
   marks list is hidden (kept on disk for when you turn it back on).
 - Tone marks take the same room between lines as pinyin, so a page looks the same apart from
   what's above the characters.
@@ -331,16 +330,44 @@ Inside the text, every tap opens the popup for the nearest Chinese character, an
   KOReader, even on a character, so page turns stay reliable with small margins. The width is
   converted to pixels using the screen resolution KOReader reports (300 dpi if it reports none,
   where 5 mm is 59 px), follows the screen's rotation, and applies from the next tap.
-- With **Bottom-left corner cycles annotations** on, a tap in the 2 cm square at the bottom-left
-  corner always switches the annotations, before the band or anything else is checked
-  ([Tone marks](#tone-marks)).
-- KOReader's menu and corner zones are bigger than the band. Inside them, a tap on the text opens
-  the popup; to open the menus, tap in the band or outside the text.
+- **Corners with a Gesture Manager action**: a single tap in one of KOReader's four tap corners
+  (each 1/8 of the screen's width and height) goes to KOReader whenever that corner has any
+  action bound in Gesture Manager, even on a character, before the band or anything else is
+  checked ([Gestures](#gestures)). A corner with nothing bound works like the rest of the text.
+- KOReader's menu zones are bigger than the band. Inside them, a tap on the text opens the popup;
+  to open the menus, tap in the band or outside the text.
 - The plugin's **Status** screen shows what the last tap did: the character chosen, how far the
   tap was from it, and how long it took (a few milliseconds).
 - PDF and DjVu aren't supported: in them, KOReader handles every tap and no pinyin is drawn.
 
 </details>
+
+### Gestures
+
+The plugin adds three actions to KOReader's Gesture Manager (**⚙ → Taps and gestures → Gesture
+manager**, with a book open), in its Reader list, so you can put them on any gesture: a corner
+tap, a swipe, a long-press on a corner, a two-finger tap and so on.
+
+| Action | What it does |
+|---|---|
+| Chinese helper: cycle annotations | Off → pinyin → tone marks → off. With **Tone marks mode** off, off ↔ pinyin |
+| Chinese helper: set annotations | Off, pinyin or tone marks, chosen when you bind it. With Tone marks mode off, tone marks shows pinyin |
+| Chinese helper: toggle tap popups | **Tap characters for popup** on or off |
+
+Each one saves the setting, redraws the page and shows KOReader's brief notification (unless
+you've turned KOReader's notifications for gestures off).
+
+**Corner taps**: the popup takes single taps on the text, and KOReader's four tap corners are
+mostly text. So a single tap in a corner that has **any** action bound (one of these, or one of
+KOReader's own, such as the bookmark toggle) always goes to KOReader, even on a character. In a
+corner with nothing bound, a tap on a character opens the popup as before. Other gestures
+(swipes, long-press, double and two-finger taps) never reach the popup, so their bindings always
+work.
+
+**The old bottom-left square**: 2.31.0's **Bottom-left corner cycles annotations (2 cm)** is
+gone. To get the same thing, bind **Chinese helper: cycle annotations** to **Tap corner → Bottom
+left**; KOReader's corner is a little bigger (1/8 of the screen each way). If you had the square
+turned on, the plugin tells you this once after the update.
 
 ### Line spacing
 
@@ -380,7 +407,8 @@ way. In more detail:
   at the Chinese text size (130% of the popup's by default), with the character in bold and
   underlined. It extends outwards from the character until it reaches the end of the sentence,
   a paragraph break or the edge of the page, and "…" shows where it was cut short. The KOReader
-  dictionary popups that the word buttons open show this line too, with the whole word marked.
+  dictionary popups that the word lookup buttons open (when they're on) show this line too, with
+  the whole word marked.
 - **The title bar**: the tapped character on the left and, in a popup opened from the page, a
   button on the right that marks its reading here: **I know …** or **Remind me: …**
   ([Known and remind-me readings](#known-and-remind-me-readings)).
@@ -427,10 +455,12 @@ way. In more detail:
 - **The word that decides the reading** is labelled **· decides X's reading**, even when
   CC-CEDICT doesn't have it. In that case it shows another dictionary's definition, the short
   note for an unusual reading (冒顿 *mòdú*), or just its reading (for a word from pypinyin's list).
-- **Buttons**: one for each entry, labelled with the character or word, which looks it up in
-  KOReader's dictionary; **成语 Origin & Usage** for a chengyu that has one; **Translate** on its
-  own row while Wi-Fi is connected ([below](#translating-the-sentence)); and **Close** on the
-  bottom row. Tapping outside the popup also closes it.
+- **Buttons**: **Translate** on its own row while Wi-Fi is connected
+  ([below](#translating-the-sentence)), and **Close** on the bottom row. Two more kinds are off
+  when first installed: turn on **Show dictionary lookup buttons** for one button per entry,
+  labelled with the character or word, which looks it up in KOReader's dictionary, and **Show 成语
+  Origin & Usage buttons** for a chengyu's [Origin & Usage](#chengyu) view. Tapping outside the
+  popup also closes it.
 - If no dictionary has the character or any word around it, the tap opens KOReader's own
   dictionary lookup instead.
 
@@ -495,7 +525,7 @@ the components, or the rest of the English definitions.
 - **Chinese text size**: the Chinese dictionaries' text (definitions, short lines, the Origin &
   Usage view) is drawn larger than the rest of the popup, 130% by default, so its characters are
   easier to tap. The line of text at the top of the popup uses the same size, including in the
-  KOReader dictionary popups opened from a word button. English definitions, source labels and
+  KOReader dictionary popups opened from a word lookup button. English definitions, source labels and
   buttons stay at the popup text size. On a Boox Go 7 (300 dpi) with 64 px book text and the
   default 60% popup text, that's 38 px (3.2 mm) for English and 49 px (4.2 mm) for Chinese.
 
@@ -556,7 +586,7 @@ Characters with none are mostly those whose only analyses use characters that ca
 
 ### Chengyu
 
-A chengyu gets a line of Chinese explanation from MOE idioms (bundled) or the optional Xinhua idioms file, and a **成语 Origin & Usage** button: its classical source, the story behind it, and examples. With MOE's two dictionaries and Xinhua idioms, every chengyu in the 46 test books gets an entry.
+A chengyu gets a line of Chinese explanation from MOE idioms (bundled) or the optional Xinhua idioms file, and, with **Show 成语 Origin & Usage buttons** on (off when first installed), a **成语 Origin & Usage** button: its classical source, the story behind it, and examples. With MOE's two dictionaries and Xinhua idioms, every chengyu in the 46 test books gets an entry.
 
 <details>
 <summary>What the idiom dictionaries add, and how much they cover</summary>
@@ -565,7 +595,8 @@ A chengyu gets a line of Chinese explanation from MOE idioms (bundled) or the op
   small label: 一毛不拔 → *形容人非常吝嗇。貶義。* (成语典). It comes from MOE idioms if it has the
   chengyu, and otherwise from Xinhua idioms. Entries that are already in Chinese don't get the
   extra line.
-- **A 成语 Origin & Usage button** opens a full-screen view in the larger Chinese text size. Its
+- **A 成语 Origin & Usage button** (turn on **Show 成语 Origin & Usage buttons** in the Chinese
+  helper menu) opens a full-screen view in the larger Chinese text size. Its
   only button, **Close**, takes you back to the popup, and any character in it can be tapped
   ([above](#tapping-a-character-in-the-popup)). From MOE idioms it shows 释义, the 典源 passage
   with its notes, 典故说明 (the story retold in modern Chinese), 书证, usage, examples, 辨识, and
