@@ -1,3 +1,10 @@
+# v1.3 · 2026-12-04
+
+## Installation
+1. Download `incognito.koplugin.zip`
+2. Extract to `koreader/plugins/`
+3. Restart KOReader
+
 # v1.2.2 · 2026-11-08
 
 ## Installation
@@ -33,7 +40,3 @@
 1. Download `incognito.koplugin.zip`
 2. Extract to `koreader/plugins/`
 3. Restart KOReader
-
-# v1.0.0 · 2026-03-16
-
-incognito.koplugin
