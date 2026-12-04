@@ -1,6 +1,21 @@
 # 26.12.4-beta · 2026-12-04
 
-- Fix #180 
+## 26.12.4-beta
+
+### Fixed
+- **No more long freezes after an X-Ray update.** On older e-ink devices, KOReader could stop responding for 10 to 30 seconds while new results were being added, especially in long books. Button presses made during that time would then all fire at once. ([#180](https://github.com/ultimatejimmy/xray.koplugin/issues/180))
+
+### What's changed behind the scenes
+- Figuring out where each *new* character, place or term first appears now happens **in the background**, so you can keep reading while it works.
+- Entries you already have keep their existing spoiler position, with no need to search the book again.
+
+### Good to know
+- For a short while after an update, a brand new name might show up a little before its first actual mention. This corrects itself once the background step finishes.
+- If your device is low on memory or you close the book early, the correction waits until your next X-Ray update.
+
+**This is a beta.** If you still see freezes, or names showing up too early, please [open an issue](https://github.com/ultimatejimmy/xray.koplugin/issues) and include your device and a log.
+
+Thanks to **@tramch** for the detailed report and timings.
 
 **Full Changelog**: https://github.com/ultimatejimmy/xray.koplugin/compare/26.12.1-beta...26.12.4-beta
 

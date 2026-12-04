@@ -1,3 +1,9 @@
+# 26.12.4-beta5 · 2026-12-04
+
+Fix #12 
+
+**Full Changelog**: https://github.com/ultimatejimmy/nimbus/compare/26.12.4-beta4...26.12.4-beta5
+
 # 26.12.4-beta4 · 2026-12-04
 
 This beta is for anyone whose books were already on their e-reader before adding them to Nimbus, especially from Calibre.
