@@ -1,3 +1,60 @@
+# v2.7.0 · 2026-12-04
+
+# What's New:
+
+## Summary
+
+This update brings scroll-style paging with a redesigned scrollbar to Home and Library, a Kindle-style Library list a redesign recent books's top of home, a new Top of Home pager, a reworked Actions Manager with a new KOReader menu action type, KOReader's own settings inside KiKome, and several fixes.
+
+---
+
+## Home
+
+- Recent books redesigned in Kindle style, with a **Your Books ›** header that opens Library. The cover row runs edge to edge and shows part of the previous book when scrolled.
+- **Top of Home – pager:** now inside Top of Home (top right), shown only when more than one mode is active, with `‹ ›` chevrons. Tap the left half for the previous mode and the right half for the next. 
+
+
+## Library
+
+- **List view (Kindle-style Layout):** rows show series (`Series · 3`), bold title, author, reading state, and a right column with the `…` menu, file type and size. Light grey dividers between rows.
+- **Filters:** a round X button clears all filters at once, and a new **Clear all** button in the Sort & Filter sheet clears every sort and filter, in Library and Home.
+- **Files:** now supports Status, Type, Language, Sort and A-Z / Z-A. 
+- **Collections, series, authors and genres:** the adjust sheet now includes Sort and A-Z / Z-A. Collections default to title A-Z, like Home.
+- **Group header:** inside a group, the tabs are replaced by a back button and the group name.
+- **Hold menu:** folders and collections show the list-view folder card, and folders show their first book's cover.
+
+## Scrollbar and paging
+
+- Home and the Library grid now use the same scrollbar as the Library list, always visible like on Kindle. The grid is a bit narrower to make room, with the same number of covers per row.
+- Swipe up for the next page and down for the previous one, in grids too. Swiping left or right no longer changes page.
+
+## Actions
+
+- "Your actions" is now **Actions Manager**, with **Your Actions** and **Show in** (Home chip, Action center).
+- KOReader actions are picked by category using KOReader's own names. You can pick several at once and run them as a menu or in sequence.
+- **New action type, KOReader menu:** browse KOReader's menus and pick a single setting or a whole menu. Settings run directly (switches toggle, radio options get selected), and menus open natively.
+
+## Settings
+
+- **KOReader Settings:** all of KOReader's menus inside KiKome's own pages, split into Library and Book when a book is open. Long-press a row to set it as default or see its help, and Menu search works.
+- **Reordering:** rows now have a grip on the left. Hold and drag to reorder instead of using arrows.
+
+## Fixes
+
+- The "Closing" pill no longer appears when rotating the screen in an EPUB opened from KiKome, and it closes on its own if it gets stuck after a reload.
+- The white backing behind the navbar mini cover now follows its rounded corners.
+
+## Translations
+
+- Added Spanish and Portuguese (BR) strings.
+
+## Installation
+1. Download `KiKomeScrubber.koplugin.zip` from the **Assets** section below (not "Source code").
+2. Unzip it and copy the `KiKomeScrubber.koplugin` folder into `koreader/plugins/`.
+3. Restart KOReader.
+
+To update, use **Check for updates** in KiKome's Settings, or replace the folder. To uninstall, delete it.
+
 # v2.6.0 · 2026-11-29
 
 ## v2.6 — What's New
@@ -163,45 +220,6 @@ Your actions are stored in KOReader's settings, so they survive plugin updates.
 - **Back gesture:** Back now steps back one level (closing menus, leaving selection mode) instead of dropping you out of the plugin.
 - **Exit confirmation:** KiKome now asks for confirmation before you leave it.
 - Technical improvements on the stable pages options.
-
-## Installation
-1. Download `KiKomeScrubber.koplugin.zip` from the **Assets** section below (not "Source code").
-2. Unzip it and copy the `KiKomeScrubber.koplugin` folder into `koreader/plugins/`.
-3. Restart KOReader.
-
-To update, use **Check for updates** in KiKome's Settings, or replace the folder. To uninstall, delete it.
-
-# v2.2.0 · 2026-11-09
-
-## What's new
-
-### Metadata
-- **Cover.** In *Edit > Metadata*, the Cover row opens a screen with three ways to change a book's cover:
-  - **Search online**: Apple Books, Open Library, Amazon and Google Books.
-  - **Search with other words**: for example a title in another language, or another author.
-  - **Choose from this device**: a JPG or PNG you already have.
-
-  Once a custom cover is set, a fourth option appears: **Use the book's own cover** removes it.
-- **More details.** A new page with **Publisher**, **Publication year**, **ISBN** and **Pages**.
-- **Search online.** Most fields (title, authors, series, language, keywords, description, publisher, year, ISBN, pages) have a *Search online* row. It lists what online sources say about the book and you pick a value. Nothing changes until you choose.
-
-### Stable pages
-Page numbers that stay the same whatever the font size, like in a printed book.
-
-1. **Optional:** set the book's page count in *Edit > Metadata > More details > Pages*.
-2. **Choose how books are numbered** in *Settings > General > Books > Stable pages*:
-   - **Off**: no stable pages.
-   - **KOReader numbering**: KOReader's own count.
-   - **Metadata page count**: uses *Pages* when the book has it, and KOReader's numbering when it doesn't.
-3. **Change it for one book** in *Edit > Book settings > Stable pages*, with the same three options.
-
-With no choice made, KiKome follows KOReader's own setting. Turning stable pages on for all books asks for confirmation first, because books you are already reading may show a different page number and total. Books update when you open them.
-
-### KiKome in the reader menu
-- Inside a book, a single **KiKome** row now sits in the **Tools** tab, with *Open KiKome Home* and *Configurations* inside it.
-
-### Fixes
-- **Start with > KiKome** now opens KiKome directly, which avoids glitches at startup.
 
 ## Installation
 1. Download `KiKomeScrubber.koplugin.zip` from the **Assets** section below (not "Source code").

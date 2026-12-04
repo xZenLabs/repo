@@ -1,3 +1,22 @@
+# v9.1.1 · 2026-12-04
+
+## Hot fix
+
+### Fixed
+- **X-Ray in the Selection Menu:** tapping the X-Ray button used to leave the selection menu open underneath, so it reappeared after leaving X-Ray. The menu now closes before the plugin runs, matching the dictionary popup behavior. The temporary text selection is also cleared from the page.
+
+### (New) Search menu now works in dictionary and selection menu 
+- **Search button (dictionary popup and Selection Menu):** when the custom search is enabled (the same one used by the Quick Menu), the button now opens its input box with the selected text prefilled. When it is disabled, it falls back to KOReader's native search as before. This covers the dictionary popup, the Selection Menu "More" row, and `invokeRow1Action`.
+
+
+
+## Installation
+1. Download the zip named `page_scrubber.koplugin-<version>.zip` from the **Assets** section below (not "Source code").
+2. Unzip it and copy the `page_scrubber.koplugin` folder into `koreader/plugins/`.
+3. Restart KOReader.
+
+To update, replace the folder. To uninstall, delete it (and `koreader/patches/2--page-scrubber-font.lua` if you used the system font).
+
 # v9.1.0 · 2026-12-01
 
 # PageScrubber: What's New? 
@@ -138,73 +157,6 @@ To update, replace the folder. To uninstall, delete it (and `koreader/patches/2-
 ## Notes
 - Both fixes are hardening based on code review. I couldn't reproduce the crashes, so please report back if they persist.
 - If they do, attach `crash.log` (in the KOReader folder) and the list of installed dictionaries.
-
-## Installation
-1. Download the zip named `page_scrubber.koplugin-<version>.zip` from the **Assets** section below (not "Source code").
-2. Unzip it and copy the `page_scrubber.koplugin` folder into `koreader/plugins/`.
-3. Restart KOReader.
-
-To update, replace the folder. To uninstall, delete it (and `koreader/patches/2--page-scrubber-font.lua` if you used the system font).
-
-# v8.6.0 · 2026-11-21
-
-# Patch Notes
-
-## Summary
-
-This update adds a **Swipe Up menu** to Reading Pop-Ups and unlocks every KOReader typography option in the Quick Menu, so replacing KOReader's own typography menu never leaves you without access to them. The **Aa tab** was redesigned for PDF/CBZ, gained a **More** button in EPUBs, and now lets you see the page behind it while you change settings.
-
----
-
-## Swipe Up menu in Reading Pop-Ups
-
-Choose what opens when you **swipe up from the bottom edge**, instead of KOReader's typography menu.
-
-**Settings > Reading Pop-Ups > Swipe up to:** Off *(default)*, Grid, Simple Grid, Index, Index (Table of Content), Multi-Grid, Quick Menu.
-
-Since this can replace KOReader's typography menu, the **Aa tab** now exposes all the format options KOReader has. If you cancel KOReader's own menu, you are never left without them.
-
----
-
-## Aa tab
-
-**Live preview:** opening the Aa tab now keeps the page visible in the background, so you can see your changes applied automatically.
-
-### PDF / CBZ
-
-A completely different tab, adapted to fixed documents: three submenus with icons and a summary of their current value, plus the view / rotate row.
-
-| Entry | Options |
-| --- | --- |
-| **Page** | Rotation, Page crop, Margin, Auto straighten, Fit zoom to, Fit, Rows, Zoom factor, Direction |
-| **Reflow** | Reflow on/off, Font size, Word gap, Line spacing, Alignment |
-| **Visual** | Contrast, Saturation, White threshold, Dewatermark, Background cleanup, Dithering, Render quality *(Reflow on)* |
-
-Order follows KOReader (Page first, Rotation first inside it). Options that don't apply to the current document are hidden.
-
-### EPUB: new More (⋮) button
-
-Placed at the right end of the bottom row, with every option that was missing:
-
-- **Main list:** Rotation, Margin L/R, Margin T/B.
-- **View options:** Render mode (how the layout engine renders the book), Zoom dpi (scales images and size-based CSS), Word spacing, Word expansion (how much words may stretch in justified text).
-- **Style options:** Contrast, Font weight, Font hinting, Font kerning, Embedded style (publisher's styles), Embedded fonts (the book's own fonts), Image scaling (fast or best quality).
-
----
-
-## Option picker
-
-A new picker opens for each option in the Aa tab and its submenus:
-
-- Shows a description of the option and of each value.
-- Includes a star to set the option as your default.
-- Toggles (Reflow, Background cleanup, Embedded style, Image scaling, ...) keep their switch in place; tapping the **name** opens the picker with the explanation.
-
----
-
-## Quick Menu visual refresh
-
-A more subtle and elegant design, with buttons on a soft gray background, and icons at the start of the submenu entries.
 
 ## Installation
 1. Download the zip named `page_scrubber.koplugin-<version>.zip` from the **Assets** section below (not "Source code").
