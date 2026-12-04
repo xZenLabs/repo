@@ -1,3 +1,17 @@
+# v3.2.2 · 2026-12-04
+
+## What's Changed in v3.2.2
+
+### Reliability and Security
+- Settings restore (`restoreSettingsFromFile`): reject Lua bytecode files and sanitize restored tables (maximum depth 8, stripping function, userdata, and thread values) before saving.
+- Update fallback (`curl`): add `--connect-timeout 10` and `-m 20` timeouts to both metadata and archive download requests.
+- Safe file writes (`replaceFile`): check the return value of `close()` on both temporary and direct writes, and remove leftover `.tmp` files if closing fails.
+
+### Documentation
+- Added the step-by-step Obsidian Sync guide (`docs/OBSIDIAN_SYNC.md`) with diagrams, a dedicated chapter in the web docs, and a summary section in `README.md`.
+- Added a note in `README.md` that cloud QR pairing uses plain HTTP over local Wi-Fi and should only be used on a trusted network.
+- Added a tip on KOReader custom highlight color name patches in the Universal Highlights web docs (Discussion #61).
+
 # v3.2.1 · 2026-12-03
 
 ## What's New in v3.2.1
@@ -89,54 +103,3 @@ Special thanks to [@mountainhorizon](https://github.com/mountainhorizon) for pro
 ---
 
 **Full Changelog**: https://github.com/imanubdesigner/tomedown.koplugin/compare/v3.0.0...v3.1.0
-
-# v3.0.0 · 2026-11-26
-
-# Tomedown v3.0.0
-
-### Added
-
-- **Dedicated 3-profile Markdown style selector (`tomedown_shared.lua`, `tomedown_render.lua`, `tomedown_cover.lua`)**:
-  - `Markdown style`: available both globally (`Settings → Export → Markdown style`) and per book (`Current book → Format & layout → Markdown style`), independent of `Export format` (`.md`, `.txt`, or `Both`), with three profiles: `Obsidian`, `Standard (GitHub / HTML)`, and `CommonMark (no HTML)`.
-  - **Standard (GitHub / HTML)**: renders book notes, `00 - Index.md`, and `00 - Reading Digest.md` with clean headings, lists, `<details>` synopses, sized `<img>` covers, and `[Title](file.md)` links, omitting Obsidian-only callouts (`[!book]`, `[!abstract]-`, `[!summary]`, `[!highlight]`), wikilinks, and `^hl-` block IDs.
-  - **CommonMark (no HTML)**: omits all inline HTML tags (`<details>`, `<img>`, `<br>`) and `&nbsp;` entities for Zettlr, Pandoc, Logseq, and iA Writer, rendering `###` + `>` synopses, nested Markdown index lists, underscore emphasis, and compact `260×390 px` covers via pure `![Title](covers/...)` syntax (automatically re-extracting `800×1200 px` covers when switched back to `Obsidian` or `Standard`).
-- **Nested vault asset folders (`tomedown_shared.lua`, `tomedown_cover.lua`, `tomedown_handwritten.lua`, `tomedown_upload.lua`)**:
-  - `Covers folder` and `Drawings folder` under `Settings → Export → File names & folders` now accept nested vault-relative paths up to 3 levels (such as `assets/covers` and `assets/drawings` for Logseq, Obsidian, and Zettlr), automatically migrating existing files, pruning empty old directories, creating multi-level WebDAV folders (`MKCOL`), and resolving relative links across subfolder layouts.
-- **Harmonized visual styles (`tomedown_render.lua`)**:
-  - Unified 4 visual themes across book header modules, `00 - Index.md`, and `00 - Reading Digest.md`: `Minimal symbols (● / ◐)`, `Emoji (🟢 / 🟡)`, `Code badges (READING)`, and `Editorial (Reading)`.
-  - **Independent catalog styling**: dedicated `Index style` and `Digest style` selectors with a `Follow book style` toggle enabled by default so one choice themes the entire vault, or configurable independently.
-- **Full per-book configuration parity (`tomedown_menu.lua`)**:
-  - **Unified per-book layout**: `Current book → Format & layout` mirrors all global visual and structural options onto a single 6-inch e-reader screen (`Export format`, `Markdown style`, `Notes & highlights`, `Book page`, `YAML frontmatter`, `Frontmatter fields`, and `Reset to global style settings`).
-  - **Granular per-book overrides**: every option defaults to `Follow global setting` (`Global` / `Custom` status indicator), including `Book cover`, `Personal notes format`, `Special highlight style` (all 6 markers), `Link IDs on highlights`, `Every highlight is special`, and individual `Book page` modules.
-- **In-reader dashboard cards and annotation browser (`tomedown_menu.lua`, `tomedown_upload.lua`)**:
-  - **Book summary card**: `Current book → Book summary` opens a rounded e-ink card showing title, author, 3 interactive KPI counters (**Highlights**, **Special**, **Notes**), effective format and style, sync status, tags, and a direct `Export this book` button.
-  - **Paginated annotation browser**: tapping any KPI counter opens a paginated card adapted to 6-inch Kindle and Kobo displays; short tap jumps directly to the passage (`GotoXPointer` / `GotoPage`), while long press toggles `Special` status or edits the note in place.
-  - **Last export dashboard**: redesigned `Tomedown → Last export` into a 3-column KPI card (`Exported`, `Skipped`, `Errors` / `Backups`) with literary timestamp, active configuration, recent book titles, cloud status, and quick sync actions.
-- **Personal note formats and highlight context (`tomedown_render.lua`, `tomedown_export.lua`)**:
-  - **Callout note style**: added `Callout ([!note])` alongside `Inline` and `Footnotes` under `Personal notes format`, rendering reader commentary inside a dedicated `> [!note]` block below the citation while keeping `^hl-xxxxxxxx` block IDs anchored to the quote.
-  - **Surrounding sentence context**: optional context extraction on reflowable documents (`Highlight context`) placing the surrounding passage directly beneath the highlight.
-
-### Changed
-
-- **Contextual e-ink menus (`tomedown_menu.lua`)**:
-  - Dependent rows (such as `Digest style` under `Reading digest` and `Synopsis display` under `Book synopsis`) appear only while their parent toggle is active, Obsidian-only options disable in `Standard` / `CommonMark` / `.txt` modes, and foldable synopsis options adapt automatically in `CommonMark` mode.
-- **Two-way vault merge and YAML serialization (`tomedown_merge.lua`, `tomedown_shared.lua`)**:
-  - Improved quote canonicalization and note block preservation in `Keep my notes` so personal commentary and manual edits survive re-exports without duplication.
-  - Native ISO date output (`YYYY-MM-DD`) and safe YAML quoting for colons, wikilinks, and commas inside custom frontmatter values for direct compatibility with Obsidian Bases and Dataview.
-- **Localization**:
-  - Updated and shortened single-line `TouchMenu` labels across Italian (`it`), French (`fr`), German (`de`), Spanish (`es`), and Brazilian Portuguese (`pt_BR`) to prevent truncation on 6-inch screens.
-- **Website and online documentation**:
-  - Redesigned homepage, About, Download, 404, and Documentation hub with an interactive live note specimen, `Obsidian` vs. `Standard` comparison slider, updated vault screenshots, `Current book` reference guide, and calm `100%` lightbox image inspection.
-
-### Fixed
-
-- **Cloud upload serialization on book close (`main.lua`, `tomedown_upload.lua`, `tomedown_export.lua`)**: coordinated pending-upload flushes across `ReaderUI` and `FileManager` plugin instances, serialized overlapping `uploadPaths` batches so transient covers and drawings are never deleted while still queued, and prevented pointless backoff retries when a local file is missing.
-- **Strict per-book override isolation (`tomedown_shared.lua`, `tomedown_export.lua`, `tomedown_menu.lua`)**: preserved empty-set `fm_hidden` overrides when re-enabling globally hidden frontmatter fields on a single book, respected per-book `Book cover` disabling in `00 - Index.md`, and synchronized `digest_dirty` on per-book style changes without invalidating other books.
-- **Per-book section style availability**: unlocked `Book style` under `Harmonize book styles` in `Current book → Format & layout → Book page → Section styles` even when optional header modules are disabled.
-- **Custom e-ink card repainting**: added `onShow` and `onCloseWidget` dirty refresh regions (`movable.dimen`), `show_parent` button wiring, and `DocSettings` offline fallback across all rounded cards.
-- **Kindle Lua 5.1 compatibility**: kept module upvalue counts below the 60-upvalue ceiling enforced by LuaJIT / Lua 5.1 on e-reader firmware.
-- **Website showcase and navigation**: locked showcase stage geometry to eliminate height jumps, restored smooth automatic slide rotation, and resolved broken internal documentation anchors.
-
----
-
-**Full Changelog**: https://github.com/imanubdesigner/tomedown.koplugin/compare/v2.1.0...v3.0.0

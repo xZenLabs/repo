@@ -24,6 +24,7 @@
   <a href="#why-tomedown">Why Tomedown</a> &bull;
   <a href="#output-profiles">Output Profiles</a> &bull;
   <a href="#features">Features</a> &bull;
+  <a href="#obsidian-sync">Obsidian Sync</a> &bull;
   <a href="#installation">Installation</a> &bull;
   <a href="https://imanubdesigner.github.io/tomedown.koplugin/docs/settings/">Configuration</a>
 </p>
@@ -63,7 +64,15 @@ For full layout details, frontmatter keys, and link IDs, see **[Formats & Output
 - **Visual & Handwritten Fidelity** — Export book covers, highlight colors (including custom renamed KOReader colors), area highlights (`*Area highlight*` on PDF, DjVu, and CBZ), and freehand stylus notes from `ink-away.koplugin` as self-contained vector `.svg` files in `drawings/`.
   - [Highlight Styles & Frontmatter](https://imanubdesigner.github.io/tomedown.koplugin/docs/universal-highlights/)
 - **Library & Sync Workflow** — Write locally first (`koreader/clipboard/tomedown/`) with optional cloud upload via WebDAV, Dropbox, or FTP, an automatic library index (`00 - Index.md`), and a chronological reading journal (`00 - Reading Digest.md`).
+  - Works with Obsidian Sync (via a two-way bridge).
   - [Reading Digest](https://imanubdesigner.github.io/tomedown.koplugin/docs/reading-digest/) · [Sync Direction](https://imanubdesigner.github.io/tomedown.koplugin/docs/sync-direction/) · [Cloud & Obsidian Tutorial](https://imanubdesigner.github.io/tomedown.koplugin/docs/tutorial/)
+  - Cloud QR pairing uses plain HTTP over your local Wi-Fi network, so use it only on a network you trust.
+
+## Obsidian Sync
+
+Obsidian Sync only syncs files that pass through an official Obsidian client, so your e-reader cannot upload to it directly.
+Tomedown uploads your notes to a cloud folder (WebDAV, Dropbox, or FTP), and a two-way bridge on your computer keeps that folder identical to your vault so edits merge safely.
+See the step-by-step setup in **[Using Tomedown with Obsidian Sync](https://imanubdesigner.github.io/tomedown.koplugin/docs/obsidian-sync/)**.
 
 ## Installation
 
