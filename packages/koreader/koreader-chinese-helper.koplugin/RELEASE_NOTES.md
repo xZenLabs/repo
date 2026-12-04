@@ -1,3 +1,28 @@
+# v2.32.0 · 2026-12-04
+
+
+Gesture Manager actions, and bound corner taps go to KOReader (#95)
+- Three actions in KOReader's Gesture Manager (reader only), for any gesture: **Chinese helper:
+  cycle annotations** (off → pinyin → tone marks → off, or off ↔ pinyin with Tone marks mode off),
+  **Chinese helper: set annotations** (off / pinyin / tone marks; tone marks turns Tone marks
+  mode back on if it's off) and **Chinese helper: toggle
+  tap popups**. Each saves the setting, redraws the page and shows KOReader's notification.
+- A single tap in one of KOReader's four tap corners that has any Gesture Manager action bound
+  (the plugin's or KOReader's own, such as the bookmark toggle) now goes to KOReader, even on a
+  character. Corners with nothing bound work as before.
+- **Removed: Bottom-left corner cycles annotations (2 cm)** (2.31.0). Bind Chinese helper: cycle
+  annotations to Tap corner → Bottom left instead. A reader who had the square on gets a
+  one-time message saying so.
+- README: [Gestures](README.md#gestures).
+
+The popup's lookup and Origin & Usage buttons are optional, off by default (#96)
+- **Show dictionary lookup buttons** and **Show 成语 Origin & Usage buttons**, two new menu items,
+  both **off by default**: with both off, the bottom of a popup is just Translate (while Wi-Fi is
+  connected) and Close. **If you used the word buttons or the Origin & Usage view, turn them back
+  on** in the Chinese helper menu; they work as before.
+- A tap that no dictionary has still goes straight to KOReader's dictionary.
+- README screenshots retaken with these defaults (the chengyu shot with Origin & Usage on).
+
 # v2.31.0 · 2026-12-02
 
 Tone marks instead of pinyin, and a corner tap to switch (#94)
@@ -84,33 +109,3 @@ CBDB on by default, right after CC-CEDICT, even for words CC-CEDICT has (#88)
 - CBDB is now first in the order after CC-CEDICT. **If you had saved your own order, CBDB is moved
   to its front once**; the rest of your order is kept, and you can move CBDB back with **Order**.
 - About 6 taps in 1,000 get a CBDB entry in the books it was tested on.
-
-# v2.28.0 · 2026-11-26
-
-
-MOE's dictionaries come with the plugin, unmodified (#86)
-- 教育部《重編國語辭典修訂本》 and 《成語典》 are now in the release zip (`data/moe/`): nothing to
-  build. They come straight from MOE's own downloads (2026-09-29), not g0v/moedict-data, and hold
-  every record and every field exactly as MOE publishes them. They ship with MOE's usage notes
-  (使用說明) and a `LICENSE.txt` with the CC BY-ND 3.0 TW licence and MOE's attribution, which
-  Status also shows.
-- MOE's text is always shown as MOE writes it, in traditional characters. **Dictionary text:
-  Simplified** no longer applies to MOE or the 成語典, since the licence doesn't allow changing
-  them.
-- A MOE definition now shows MOE's whole definition field, line by line: part-of-speech labels
-  ([名]), sense numbers, examples and quotations (until now: the bare sense from g0v's copy).
-  Collapsed to two lines under MOE Always, as before.
-- A related idiom's short line keeps MOE's own punctuation: 即「胸有成竹」。比喻處事有定見。
-  (it was 即「胸有成竹」：比喻…). A line of the 成語典 holding one of MOE's image codes
-  (&25cd1.jpg;) is now left out instead of shown as code (31 idioms).
-- MOE files you built yourself (`chinesehelper-moe.sqlite`, `chinesehelper-idioms.sqlite` in
-  KOReader's data folder) are no longer read. Status says they can be deleted.
-  `tools/build_idioms.py` is gone; `tools/build_moe.py` now builds the bundled folder.
-- Sizes: release zip 23.4 MB → 57.7 MB; `data/moe/moe.sqlite` 78.6 MB unzipped (the two
-  self-built files were 45.2 MB and 36.3 MB); the main database is unchanged.
-- Entries: 重編國語辭典 163,909 records, all of them in the file (before: 153,041 rows kept from
-  g0v's copy). The popup looks up 153,140, 90,519 of them for words CC-CEDICT lacks (before:
-  90,501); everyday combinations and headwords that are not 1–8 Han characters stay in the file
-  but are not looked up, as before. 成語典 5,489 records, 5,474 looked up, 3,705 for idioms
-  CC-CEDICT lacks (before: 5,473 and 3,704).
-- The reading tables are unchanged: MOE still never decides the pinyin drawn.

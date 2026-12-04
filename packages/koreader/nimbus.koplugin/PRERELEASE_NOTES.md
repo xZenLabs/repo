@@ -1,3 +1,41 @@
+# 26.12.4-beta4 · 2026-12-04
+
+This beta is for anyone whose books were already on their e-reader before adding them to Nimbus, especially from Calibre.
+
+## What's new
+
+- **Books link up on their own.** A copy on your device that isn't identical to the one in your cloud library is now matched by its Calibre ID, ISBN, or title and author.
+- **Your folders match.** After you sync your library, books move into the same folders they have in your cloud library, such as series folders. Your reading progress goes with them.
+
+## Fixed
+
+- Uploading a book that was already in your cloud library now shows it as linked right away, without restarting KOReader.
+
+## Good to know
+
+- Folder matching is **on by default**, so your first sync may move a lot of books. If you'd rather keep your own layout, turn off *Match Cloud Folders* in Nimbus Settings **right after updating**. Nimbus can also sync in the background, so do it first thing.
+- File names don't change, and nothing gets overwritten.
+- If you move a book yourself, it stays put unless its cloud folder changes.
+- If more than one cloud book could be a match, Nimbus leaves yours alone.
+- A different edition with the same title and author could get linked and share reading progress.
+
+This is a beta, so please let me know if a book ends up linked or moved somewhere it shouldn't.
+
+
+**Full Changelog**: https://github.com/ultimatejimmy/nimbus/compare/26.12.4-beta3...26.12.4-beta4
+
+# 26.12.4-beta3 · 2026-12-04
+
+## Web highlights now reach KOReader more reliably
+
+- Highlights made in the web app were being skipped if they crossed *italics*, a drop cap or two paragraphs. **They now show up**
+- Short words that appear only once in a book are picked up too
+- Any highlights that were skipped before get another try the next time you open the book
+
+**Still not supported:** web app highlights in PDFs.
+
+**Full Changelog**: https://github.com/ultimatejimmy/nimbus/compare/26.12.4-beta2...26.12.4-beta3
+
 # 26.12.4-beta2 · 2026-12-04
 
 Reading stats now sync **both ways**. Until now Nimbus only sent your KOReader stats up to the cloud. With this beta, reading you did on your other devices also shows up in KOReader's own statistics.
