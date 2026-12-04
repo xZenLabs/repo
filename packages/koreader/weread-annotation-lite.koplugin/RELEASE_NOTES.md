@@ -1,3 +1,11 @@
+# v0.2.4 · 2026-12-04
+
+## What's Changed
+* fix(api): don't abort on upgrade_info AND chore(protocol): bump SKILL_VERSION to 1.0.6 by @MsReverie in https://github.com/MsReverie/Weread_Annotation_Lite.koplugin/pull/20
+
+
+**Full Changelog**: https://github.com/MsReverie/Weread_Annotation_Lite.koplugin/compare/v0.2.3...v0.2.4
+
 # v0.2.3 · 2026-10-12
 
 ## What's Changed
@@ -34,7 +42,3 @@
 * 更换数据目录以符合koreader插件开发规范
 
 **Full Changelog**: https://github.com/MsReverie/Weread_Annotation_Lite.koplugin/compare/v0.1.0...v0.2.0
-
-# v0.1.0 · 2026-08-28
-
-HAPPY READING!!!
