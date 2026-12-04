@@ -1,3 +1,14 @@
+# v1.0.5 · 2026-12-04
+
+- **Browse by Folders (`librarycore.lua`, `libraryview.lua`).** Added a **Folders** switch alongside **Collections** and **Genres** on the **Collections** tab (`Collections | Genres | Folders`). Each subfolder under your Library root appears as its own visual shelf with stacked covers, book counts, search filtering, A–Z strip navigation, and per-folder sort/view memory — ideal if you organize your books into one folder per genre or category. Books sitting directly in the root folder are grouped under **Root** at the end.
+- **Refined button & chip design (`libraryview.lua`, `librarytile.lua`).** Footer icon buttons (`☰`, cover size, layout toggle, and active page arrows) and the header `Log` button now sit on soft, cohesive rounded pills with hairline borders that follow your active Colorsoft palette (or clean neutral grayscale in Monochrome / Library-only mode), paired with softer unselected filter and shelf chips for stronger active/inactive hierarchy. Thanks to u/Few_Hotel7407 (Reddit).
+
+**Kindle zip:** `library.koplugin-v1.0.5.zip`.
+
+SHA256: `03a3889f60a70b7b846ffcedbe657c3eb81168ff5d88addd2f4cd229f23d3cc4`
+
+Unzip into `koreader/plugins/`, replacing the old `library.koplugin`, or use ☰ → **Updates** in the Library.
+
 # v1.0.4 · 2026-12-03
 
 - **Keep SimpleUI's bottom navigation bar visible in Library GUI (`librarysimpleui.lua`, `libraryview.lua`).** When **Use as SimpleUI library page** is on and SimpleUI's bottom bar is enabled, Library GUI now docks SimpleUI's own native bottom bar right below the Library footer (highlighting **Library GUI** as the active tab, and reserving its height so nothing overlaps). Tapping **Home**, **History**, **Favorites**, or any other SimpleUI tab closes the Library and switches directly to that tab in one tap — no more `☰ → Close Library` detour. When SimpleUI's navpager arrows are enabled, they turn Library pages too. Zero impact when SimpleUI is absent or the setting is off. Thanks to u/Few_Hotel7407 (Reddit).
@@ -37,23 +48,5 @@ Unzip into `koreader/plugins/`, replacing the old `library.koplugin`, or use ☰
 **Kindle zip:** `library.koplugin-v1.0.1.zip`.
 
 SHA256: `8537b8bb7425488edee31117b4ab32284dd385c26825f4bd5e8a9bc6280016d5`
-
-Unzip into `koreader/plugins/`, replacing the old `library.koplugin`, or use ☰ → **Updates** in the Library.
-
-# v1.0.0 · 2026-12-02
-
-Colorsoft / Kaleido 3 Reading OS release — seven major pillars built on top of KOReader while keeping monochrome e-ink screens and v0.8.1 settings fully intact.
-
-- **Colorsoft / Kaleido 3 theme engine & Cover Vivid Boost (`librarytheme.lua`, `librarycovers.lua`).** Auto-enabled subtle jewel-tone colour accents (`theme_mode = "auto"`, palettes **Colorsoft** teal/amber/rose, **Forest**, **Terracotta**, **Ocean**, and **Monochrome**) on colour screens; B&W screens and night mode stay pure grayscale. Progress bars, Read/New badges, active tabs/chips, Controls sliders/toggles, Reading Log rings, A–Z scrubber highlight, and active reader-bar tiles all follow the active theme. **Cover vivid boost** (**Auto** / **Off** / **Subtle** / **Vivid**) gently lifts colour cover saturation without tinting B&W covers, stored under profile-scoped cache keys. Configurable in the Library's ☰ → **Theme** and under ☰ → Library → **Theme**.
-- **Editorial Book Details card & 1–5 star ratings (`librarydetails.lua`, `librarycore.lua`, `libraryindex.lua`).** Rounded two-column editorial card with a cover-sampled adaptive accent CTA pill (`Continue` / `Open`), interactive 1–5 star ratings saved back to KOReader's `summary.rating` (preserving status and notes, cached in `CACHE_VERSION = 4`), compact metadata pills (`EPUB · 312 pages · 420 KB`) plus relative Last read time, clickable author/series/genre/collection links, full-width paged synopsis, and rounded bottom action pills.
-- **Book Finished celebration & Next-Up modal (`libraryfinished.lua`).** Shown when you finish a book (toggleable via ☰ → Library → **Book finished celebration**): displays reading time, pages and pace, an interactive 1–5 star rating row, a one-tap **Read next** card for the next book in the series (or a smart unread pick), and **Back to Library**.
-- **Sleep Screen Studio & Smart Discovery widgets (`librarysleep.lua`, `librarywidgets.lua`).** Four sleep screen modes under ☰ → Library → **Sleep screen**: **Off**, **Book cover**, **Cover + progress** (live progress & time-left banner refreshed on suspend), and **Reading stats card** (streak, weekly hours, current book cover & progress). Adds three new smart home widgets: **Next in series**, **Finish tonight** (short books or books near completion), and **Forgotten gems** (dusty unread books).
-- **Multi-Profile Reading Presets (`libraryreadability.lua`, `libraryreaderpanel.lua`).** One tap on **Readability** in the top reader bar stays the instant Readability / Undo toggle; holding **Readability** (or opening ☰ → Library → **Reading presets**, or Dispatcher action `library_reading_presets`) opens the preset picker with **Daylight Crisp**, **Bedtime Warm**, **Comic / Manga** (every-page full refresh + bright cool light, works on PDFs/comics too), **Save current as Custom**, and **Restore original settings** (preserving manual edits made afterward).
-- **QR Wi-Fi "Send to Reader" (`librarytransfer.lua`).** Local on-device HTTP upload server under ☰ → **Receive books over Wi-Fi** (and ☰ → Library) showing a scannable QR code and LAN URL with a one-time `/dev/urandom` token, drag-and-drop mobile/desktop web drop page, atomic `.part` file writes with cleanup, auto-rescan on arrival, and automatic 10-minute idle shutdown.
-- **Color Highlights & Notes Hub (`libraryhighlights.lua`).** Full-screen hub accessible from the Library's ☰ menu, ☰ → Library → **Highlights**, and Dispatcher (`library_highlights`). Aggregates highlights and notes across your library with colour-coded accent bars (yellow, green, blue, pink, orange, gray), filter chips, live search, book jump-to-page, and Markdown export.
-
-**Kindle zip:** `library.koplugin-v1.0.0.zip`.
-
-SHA256: `49bed365631c25e8535afe83d67a650c2115d0928935ba73a55e328531021fb5`
 
 Unzip into `koreader/plugins/`, replacing the old `library.koplugin`, or use ☰ → **Updates** in the Library.
