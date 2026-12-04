@@ -1,3 +1,36 @@
+# v0.8.8 · 2026-12-04
+
+## 月读 v0.8.8
+
+KOReader 插件包：`book.koplugin-v0.8.8.zip`
+
+输入法词库（整库，手动 sideload）：`dictionary.sqlite3 dictionary-wubi.sqlite3 dictionary-cangjie.sqlite3 dictionary-zhuyin.sqlite3`
+
+安装：解压后将 `book.koplugin` 复制到 `koreader/plugins/`，然后重启。
+
+词库 sideload：下载对应布局的词库，直接放入 `koreader/.moon/`
+（与 `book.sqlite3` 同级）。附件已使用最终文件名，无需重命名。
+
+### 更新内容
+
+相对上一版本 `v0.8.7`：
+
+#### 新功能
+
+- :sparkles: (ui): 彩色显示下支持下划线线色与译文主题色 (79054a41)
+
+#### 重构
+
+- :recycle: (lint): 未用变量不再写裸 _，避免遮蔽 gettext (4aeaa79d)
+
+#### 变更
+
+- :children_crossing: (typeset): 内置预设默认首行缩进两格 (16be624c)
+
+### 完整对比
+
+https://github.com/AnkioTomas/moon/compare/v0.8.7...v0.8.8
+
 # v0.8.7 · 2026-12-04
 
 ## 月读 v0.8.7
@@ -165,36 +198,3 @@ KOReader 插件包：`book.koplugin-v0.8.4.zip`
 ### 完整对比
 
 https://github.com/AnkioTomas/moon/compare/v0.8.3...v0.8.4
-
-# v0.8.3 · 2026-12-02
-
-## 月读 v0.8.3
-
-KOReader 插件包：`book.koplugin-v0.8.3.zip`
-
-输入法词库（整库，手动 sideload）：`dictionary.sqlite3 dictionary-wubi.sqlite3 dictionary-cangjie.sqlite3 dictionary-zhuyin.sqlite3`
-
-安装：解压后将 `book.koplugin` 复制到 `koreader/plugins/`，然后重启。
-
-词库 sideload：下载对应布局的词库，直接放入 `koreader/.moon/`
-（与 `book.sqlite3` 同级）。附件已使用最终文件名，无需重命名。
-
-### 更新内容
-
-相对上一版本 `v0.8.2`：
-
-#### 修复
-
-- :bug: (remote): 远程管理页翻译加载慢时 1.5 秒后自动恢复显示，避免白屏 (36617c0e)
-- :bug: (lockscreen): 合成子进程保留封面位图，修复封面下半截全黑 (5d03f03f)
-- :bug: (http): GitHub 镜像返回 403 时立即拉黑，不再等同场有源成功 (da3ac420)
-
-#### 性能
-
-- :zap: (ui): 弹窗关闭时释放遮罩缓冲，退书后主动回收内存，补翻页耗时日志 (48bf967a)
-- :zap: (lockscreen): 锁屏组件按需加载，并修复 _ 遮蔽 gettext 导致的崩溃 (397e54df)
-- :zap: (workers): fork 余量降到 15MB，老内核估算可用内存，内存不足时用人话提示 (639bb0db)
-
-### 完整对比
-
-https://github.com/AnkioTomas/moon/compare/v0.8.2...v0.8.3
