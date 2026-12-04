@@ -145,9 +145,7 @@ The shots on this page were taken in the KOReader emulator (1264×1680) with the
 
 ## Install
 
-The current release is **[v0.8.1](https://github.com/voantony/koreader-library-gui/releases/tag/v0.8.1)**. Download **[library.koplugin-v0.8.1.zip](https://github.com/voantony/koreader-library-gui/releases/download/v0.8.1/library.koplugin-v0.8.1.zip)** and unzip it. You get a folder called `library.koplugin`. The same zip is on the [GitLab release](https://gitlab.com/antonyvo/koreader-library-gui/-/releases/v0.8.1) as a mirror.
-
-SHA256: `f477177fc10875bfc94d73f0d9883f3c43cd15b501c6f24ae3cf1718782325a2`
+Download the latest `library.koplugin` zip from the [latest release](https://github.com/voantony/koreader-library-gui/releases/latest) and unzip it. You get a folder called `library.koplugin`. The SHA256 is published on that release.
 
 1. Copy the `library.koplugin` folder into `koreader/plugins/` on your device, so you end up with `koreader/plugins/library.koplugin/main.lua`.
    - On a Kindle that is `/mnt/us/koreader/plugins/` (it shows as `koreader/plugins` when the Kindle is plugged in).
