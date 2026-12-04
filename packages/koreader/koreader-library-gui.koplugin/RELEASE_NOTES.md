@@ -1,3 +1,13 @@
+# v1.0.4 · 2026-12-03
+
+- **Keep SimpleUI's bottom navigation bar visible in Library GUI (`librarysimpleui.lua`, `libraryview.lua`).** When **Use as SimpleUI library page** is on and SimpleUI's bottom bar is enabled, Library GUI now docks SimpleUI's own native bottom bar right below the Library footer (highlighting **Library GUI** as the active tab, and reserving its height so nothing overlaps). Tapping **Home**, **History**, **Favorites**, or any other SimpleUI tab closes the Library and switches directly to that tab in one tap — no more `☰ → Close Library` detour. When SimpleUI's navpager arrows are enabled, they turn Library pages too. Zero impact when SimpleUI is absent or the setting is off. Thanks to u/Few_Hotel7407 (Reddit).
+
+**Kindle zip:** `library.koplugin-v1.0.4.zip`.
+
+SHA256: `34815083f58f4948414209c258cdea7f0907db95be7e0feb2ba6ca26c2d06498`
+
+Unzip into `koreader/plugins/`, replacing the old `library.koplugin`, or use ☰ → **Updates** in the Library.
+
 # v1.0.3 · 2026-12-02
 
 - **In-plugin updater now checks GitHub Releases (`libraryupdate.lua`).** Switched **☰ → Updates** from the old GitLab endpoint (which stopped at v0.8.1) to `voantony/koreader-library-gui` on GitHub Releases, reading `library.koplugin-v<version>.zip` and its SHA256 directly from the published release notes so future updates install directly on-device.
@@ -45,19 +55,5 @@ Colorsoft / Kaleido 3 Reading OS release — seven major pillars built on top of
 **Kindle zip:** `library.koplugin-v1.0.0.zip`.
 
 SHA256: `49bed365631c25e8535afe83d67a650c2115d0928935ba73a55e328531021fb5`
-
-Unzip into `koreader/plugins/`, replacing the old `library.koplugin`, or use ☰ → **Updates** in the Library.
-
-# v0.8.1 · 2026-11-28
-
-An optional SimpleUI library action. Nothing changes until you turn it on: SimpleUI keeps its own Library tab until you replace it with Library GUI.
-
-- **Use as SimpleUI library page.** Opt-in, off by default (including for a Library saved before this setting). The switch is under ☰ → Library, and in the Library's ☰ menu. When SimpleUI is installed, Library GUI adds a navigation action named **Library GUI**. Nothing is registered when SimpleUI is not installed.
-- **Swap the tab.** SimpleUI's own Library tab cannot be removed by another plugin, so take it off the bar yourself: SimpleUI's settings (the gear, or hold the bar) → **Bars** → **Navigation Bar** → **Tabs**, remove **Library**, and add **Library GUI**. Leave **Home** where it is. A Reading Log module on that home page stays.
-- **No SimpleUI code is included.** The switch only registers an action with SimpleUI's public hook. Library GUI stays MIT. Thanks to u/Aladris666 (Reddit), who asked for this.
-
-**Kindle zip:** `library.koplugin-v0.8.1.zip`.
-
-SHA256: `f477177fc10875bfc94d73f0d9883f3c43cd15b501c6f24ae3cf1718782325a2`
 
 Unzip into `koreader/plugins/`, replacing the old `library.koplugin`, or use ☰ → **Updates** in the Library.

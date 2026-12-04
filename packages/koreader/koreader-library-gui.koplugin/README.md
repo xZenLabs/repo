@@ -9,7 +9,7 @@ It sits alongside KOReader's file browser, History and Collections. It never mov
 
 <p align="center"><img src="docs/screenshots/v100-colorsoft-home.png" width="420" alt="Library GUI v1.0.0 on Kindle Colorsoft with Kaleido 3 teal accents, Cover Vivid Boost, progress bars, and amber-rimmed New pills"></p>
 
-The home-screen layout follows design ideas from [@drkhn1234](https://gitlab.com/drkhn1234), the first outside contributor. The current release is [v1.0.3](https://github.com/voantony/koreader-library-gui/releases/tag/v1.0.3) (2 December 2026). The shots below are from the KOReader emulator at the Kindle Colorsoft size (1264×1680).
+The home-screen layout follows design ideas from [@drkhn1234](https://gitlab.com/drkhn1234), the first outside contributor. The current release is [v1.0.4](https://github.com/voantony/koreader-library-gui/releases/tag/v1.0.4) (3 December 2026). The shots below are from the KOReader emulator at the Kindle Colorsoft size (1264×1680).
 
 ## What's new in v1.0.0 (Colorsoft / Kaleido 3)
 
