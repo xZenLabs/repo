@@ -1,3 +1,27 @@
+# 26.12.4-beta2 · 2026-12-04
+
+Reading stats now sync **both ways**. Until now Nimbus only sent your KOReader stats up to the cloud. With this beta, reading you did on your other devices also shows up in KOReader's own statistics.
+
+## What's new
+
+- Time read on your other e-readers and in the web app is added to KOReader's reading statistics.
+- It's **on by default**. You can turn it off with *Add Reading From Other Devices* under Reading Sync in Nimbus Settings.
+- The first time it brings anything over, you'll see a short message saying how much reading was added.
+- In the web app, the same reading that reaches two devices is only counted once.
+
+## Good to know
+
+- Update the plugin on **all your e-readers**. Reading from a device on an older version won't come across until it's updated.
+- A book has to be opened on a device before its history arrives there, which can take up to a day.
+- For reading done in the web app, the time is accurate but the exact pages are an estimate.
+- Your first sync after updating sends your past stats again, so it may take longer than usual.
+- Closing a book now also checks your other devices for new reading, so it uses a bit more data.
+
+This is a beta, so you may want to keep a copy of `statistics.sqlite3` from KOReader's settings folder before updating.
+
+
+**Full Changelog**: https://github.com/ultimatejimmy/nimbus/compare/26.12.4-beta...26.12.4-beta2
+
 # 26.12.4-beta · 2026-12-03
 
 This is a **beta** with two big additions: Nimbus inside Bookshelf, and highlight sync.

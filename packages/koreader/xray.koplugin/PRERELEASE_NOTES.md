@@ -1,3 +1,9 @@
+# 26.12.4-beta · 2026-12-04
+
+- Fix #180 
+
+**Full Changelog**: https://github.com/ultimatejimmy/xray.koplugin/compare/26.12.1-beta...26.12.4-beta
+
 # 26.12.1-beta · 2026-12-02
 
 - Fix bug with updater #177 
@@ -37,10 +43,3 @@ Fix #172 for Kobo readers
 * Some UI updates
 
 **Full Changelog**: https://github.com/ultimatejimmy/xray.koplugin/compare/26.11.17-beta...26.11.18-beta
-
-# 26.11.17-beta · 2026-11-17
-
-- Fix performance with entity underlines
-- some UI fixes
-
-**Full Changelog**: https://github.com/ultimatejimmy/xray.koplugin/compare/26.11.15-beta...26.11.17-beta
