@@ -1,3 +1,7 @@
+# v0.2.6 · 2026-12-04
+
+This update fixes an issue with the user agent sent to libgen and loading pages correctly.
+
 # v0.2.5 · 2026-11-23
 
 This update adds a cancel button to the search. In case you want to cancel a long running search you can press it and exit the search  process early on. The plugin will quit on cancel.
@@ -26,18 +30,3 @@ Since the DDoS guard seems to stay with us for a while the plugin will now direc
 Note that search filters might not work as well as on Annas.
 
 Also added Czech and Slovak language filters.
-
-# v0.2.0 · 2026-08-13
-
-This update separates the underlying code forked from the ZLibrary KOReader plugin and fixes issues with invalid server response handling:
-
-
-Fixes compatibility issues when both ZLibrary and Annas plugin are installed.
-Fixes issue where language filter is ignored. Thanks to @LaiKash
-Fixes issue where format filter is ignored.
-Fixes issue where format of search result is not shown.
-
-
-Please note that the associated plugins dispatcher action was renamed in this process, which might lead to your saved gestures / shortcuts connected to this plugin to be silently deleted. Please check and rebind them to this plugin.
-
-**Full Changelog**: https://github.com/fischer-hub/annas.koplugin/compare/v0.1.8...v0.2.0
