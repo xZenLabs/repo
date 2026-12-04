@@ -1,3 +1,14 @@
+# v0.2.3 · 2026-12-04
+
+### Performance
+- **Eliminated wasted full-book scans**: Pre-filters visible page text in Lua before calling CREngine's `findText`, gating `quotation_dash` and straight-quote `multiparagraph_english` on actual line-leading delimiters and triggering `curly_single` on opening `‘` (U+2018) rather than apostrophe `’` (U+2019).
+- **3-page lookahead span caching**: Caches XPointer spans returned across CREngine's 3-page forward search window so roughly 2 out of every 3 sequential forward page turns skip regex scanning altogether while preserving cross-page quotes, 2-page mode, and random jumps.
+- **Faster per-page detection & paint**: Skips redundant overlap sorting on single non-overlapping quote passes, caps `MAX_HITS` at `256`, and computes `dim_narration` content/highlight rects only when `Dim narration` is active.
+- **Faster e-ink `Dim narration` & color RGB rendering**: Adds alignment-safe 4-byte `uint32_t` background skipping for `dim_narration` on `TYPE_BB8` e-ink screens and direct LuaJIT FFI fast paths for `TYPE_BBRGB24`/`TYPE_BBRGB32` across `Text tint`, `Text tint + embolden`, `Dim narration`, and `Dim dialogue` (preserving night-mode colors across normal, Android, and software-invert RGB devices).
+
+### Fixed
+- Cleared CREngine's internal selection immediately after visible-text pre-checks, guarded against regex-complexity errors poisoning EOF caching, and preserved mid-paragraph continuations for `quotation_dash` and `multiparagraph_english` on scroll rescans and random page jumps.
+
 # v0.2.2 · 2026-12-01
 
 ### Added

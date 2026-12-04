@@ -1,6 +1,6 @@
 # Dialogue Highlight (`dialoguehighlight.koplugin`)
 
-**Version 0.2.2** — A KOReader plugin that visually distinguishes spoken dialogue in reflowable ebooks without altering the book file or breaking reflow.
+**Version 0.2.3** — A KOReader plugin that visually distinguishes spoken dialogue in reflowable ebooks without altering the book file or breaking reflow.
 
 ## Previews (Simulated Renders)
 
@@ -92,11 +92,13 @@ Run the local verification scripts from the plugin root (requires Python 3.10+ a
 ```bash
 python tests/check_lua.py
 python tests/test_quotes.py
+python tests/test_perf.py
 python tests/visual_embolden_test.py
 ```
 
 - `tests/check_lua.py` — Runs `luajit`/`luac` when available on `PATH` and performs a Python-based Lua 5.1/LuaJIT syntax, block-balance, `require`, and module-contract check.
 - `tests/test_quotes.py` — Tests dialogue quote patterns across curly double, straight double, guillemets, CJK brackets, curly single, quotation dash, multi-paragraph English, contractions/apostrophes, cross-page quotes, and nested/adjacent quotes.
+- `tests/test_perf.py` — Verifies v0.2.3 forward page-turn optimizations: static source contracts, CREngine `findText` pre-filter and 3-page lookahead span caching simulations, `TYPE_BB8` 4-byte alignment parity, and `TYPE_BBRGB24`/`TYPE_BBRGB32` FFI night-mode parity (plus a direct LuaJIT check when `luajit` is on `PATH`).
 - `tests/visual_embolden_test.py` — Renders visual verification panels for embolden, RGB text tint (all presets + tint+embolden), and dim narration across Light, Sepia, and Dark themes. Set `FONT_PATH` (or `DIALOGUE_TEST_FONT`) to test a specific `.ttf`/`.otf` font, or let it fall back to system serif fonts.
 
 ## License
