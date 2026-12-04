@@ -1,3 +1,206 @@
+# v3.5 · 2026-12-04
+
+# ennUI 3.5
+
+A minimal, text-based home screen for KOReader.
+
+## Install
+Copy the `ennui.koplugin` folder into KOReader's `plugins` folder (replacing your
+current version) and restart KOReader. Disable any other home screen plugin (for
+example Simple UI) while using ennUI. Your existing settings carry over.
+
+## What's new in 3.5
+Built from 3.4. Nothing here has been run on a device or in the emulator.
+
+1. **A saved picture for every view of the plugin entries.** Each page of the top level and each page of every folder
+   keeps its own picture (up to 24 pictures in all, the oldest dropped first), also across KOReader restarts, so
+   going back to a view you have seen needs no drawing. They count in the 10 MB limit and are deleted first if it is
+   reached. The date and weather keep one each, as before.
+2. **Warm-up in the background.** When the home screen is on top and nothing has been touched for a few seconds, the
+   views that are not saved yet (pages, folders, folders in folders, three levels down at most) are drawn off screen
+   and saved, one at a time with a pause between them; after a change only what changed is drawn again. Settings >
+   Extras > **Warm up in the background** (On by default) turns it off.
+3. **The next quote's glow is built ahead of time.** A little before the minute changes (and not in the last few
+   seconds, and not while the screen is in use) the quote for the coming minute is chosen and its glow is built, so
+   the new quote appears without waiting. Only with Glow on the clock and the clock updating every minute.
+4. Version 3.5.
+
+## From 3.4 (still true unless 3.5 says otherwise above)
+Built from 3.3. Nothing here has been run on a device or in the emulator.
+
+1. **The glow is back to how it was originally, which is much faster for the quote.** Glow halos are built again by
+   painting the text for each ring of the halo (3.2 and 3.3 built them from copies of a whole-line picture, which
+   was far slower for a big block of text on the Kindle), and the literary quote's halo is kept per quote again, so
+   the screen being drawn many times a minute no longer rebuilds it each time. The quote's layout memory and its
+   kept outline stay removed.
+2. Everything else from 3.3 is unchanged (the home screen cache and its On / Off switch, Tint icons and effects on
+   icons, timing log in the debug log).
+3. Version 3.4.
+
+## From 3.3 (still true unless 3.4 or 3.5 says otherwise above)
+Built from 3.2. Nothing here has been run on a device or in the emulator.
+
+1. **The home screen keeps pictures of its sections.** Each section has its own change code, made from its settings,
+   what it shows, where it sits, the wallpaper behind it, the screen size and the ennUI version. A section is drawn
+   again only when its code changes; the others are copied in from their saved picture. Pictures are kept in memory and
+   in `koreader/cache/ennUI/home` (counted in the 10 MB limit, and the first thing deleted when it is reached), so
+   they last across KOReader restarts. Kept: the plugin entries, the date and the weather. Not kept: the clock and
+   the literary quote (they change every minute), the covers (they load pictures as they arrive) and the Module Rack
+   (its own screen). A section whose effect (outline, shadow, glow) would reach into the section above or below it
+   is drawn live: with the default paddings that is usually only the date and the weather; the entries are kept.
+2. **The home screen appears at once at launch.** At the first start of a KOReader run the saved wallpaper and the saved
+   section pictures are shown straight away and the real, tappable screen is built right behind them (taps in those
+   first moments do nothing). Only if nothing about the look has changed since the pictures were saved.
+3. **Only what changed is refreshed.** A page turn rebuilds the entries and refreshes only the part of the screen from
+   the entries down; a reused date or weather frame is not built again.
+4. **Settings > Extras**: **Home screen cache** (On / Off, On by default; Off draws everything from scratch as before)
+   and **Clear home cache** (deletes the saved pictures and the saved wallpaper).
+5. **Icons follow the entries' text style.** New **Tint icons** (On / Off, Off by default; Settings > Layout > Plugin
+   entries): On draws an icon's shape in the entries' text color. The entries' outline, shadow or glow, and their
+   opacity, are drawn round the icon's visible shape (its transparent parts are left out), whether tinting is on or
+   not. An icon with no transparency is a solid shape.
+6. **The literary clock is never cached** (the layout memory and the kept halo and outline for the quote are gone).
+7. **Timing log**: with debug mode on, the debug log records how long each build, paint and picture took ("perf" lines).
+8. Horizontal entries are measured with plain lines and only the page shown is built in full.
+9. Version 3.3.
+
+## From 3.2 (still true unless 3.3, 3.4 or 3.5 says otherwise above)
+Built from 3.1. Nothing here has been run on a device or in the emulator. No feature was removed or changed; this
+version is about speed, and about the size of the cache folder.
+
+1. **The ennUI cache folder can never pass 10 MB.** `koreader/cache/ennUI` (quotes file, indexes, saved covers, the
+   icons folder) is checked before anything is saved to it and again a few seconds after the home screen opens.
+   When it would pass 10 MB, saved cover thumbnails are deleted first (oldest first), then the index files (they are
+   rebuilt when next needed). The quotes file and anything in the icons folder are never deleted: if those alone
+   are over the limit, nothing new is saved (covers stay in memory only) and a quotes download that would pass the
+   limit is refused with a message.
+2. **Faster drawing.** The wallpaper's darken / lighten is applied once when the picture is prepared (moving that
+   slider prepares it again) and the screen's white fill is skipped under a wallpaper that covers it; outlines are
+   made once and kept like glow halos instead of being painted again at every redraw; halos are built from copies of
+   one picture of the letters instead of repainting the text for each copy, and up to 64 are kept (it was 16, which
+   gave no benefit once more lines had a glow than that); the temporary buffers used for text opacity and full-color
+   text are reused instead of being made and freed for every line.
+3. **Faster rebuilds.** The literary quote's layout is remembered for each quote (a page turn no longer works it out
+   again), the list of books for Covers is remembered for a few seconds, and the cache folder is checked once every
+   30 seconds instead of on every file lookup.
+4. **Recent books scan** looks through several folders per turn (25 ms) instead of one every 50 ms, so it finishes
+   sooner with fewer wake-ups.
+5. Version 3.2.
+
+## From 3.1 (still true unless 3.2, 3.3, 3.4 or 3.5 says otherwise above)
+Built from 3.0. Nothing here has been run on a device or in the emulator.
+
+1. **Icons on plugin entries.** In Settings > Layout > Plugin entries:
+   - **Entry display**: Label (default), Icon or Both, one setting for all entries.
+   - **Entry layout**: Vertical (default, one entry per row) or Horizontal (entries side by side, wrapping onto more
+     rows when they do not fit on one). With Both, the icon sits beside the label in a vertical list and above it in
+     a horizontal layout.
+   - **Icon size**: 12 to 128 points, default 36.
+   - **Choosing an icon**: in Edit entries each entry (and each folder's entries) has a square showing its icon.
+     Tap it to pick a PNG or SVG with KOReader's file picker (it opens in `koreader/cache/ennUI/icons` or in the
+     folder of the current icon); hold it to remove the icon. The picked file is not copied: only its path is kept,
+     so moving or deleting the original loses the icon (a placeholder shape shows until you pick it again). None
+     are included with ennUI.
+   - An entry with no icon (or one that cannot be loaded) shows a generic placeholder shape in Icon / Both mode.
+2. **Effects no longer change line spacing.** The size and spacing of all home screen text (entries, date, clock,
+   quote, weather) come from the letters and the font alone. Glow, outline and shadow are drawn over the room round
+   the text instead of adding to it, so turning an effect on or changing its size does not move anything.
+3. **Page numbers.** Every ennUI list with more than one page (the settings screens, the font and other pickers, the
+   plugin entries lists) shows a small "Pg. 1 of 2" in the bottom right corner (above the tabs on the main settings
+   screen). Room is set aside for it, so no card runs underneath.
+4. Version 3.1.
+
+## From 3.0 (still true unless 3.1, 3.2, 3.3, 3.4 or 3.5 says otherwise above)
+- The quote's glow fades like every other glow (it was a solid smear); the 2.9 size scaling of the glow radius is
+  gone.
+- **Swap colors for time** (Settings > Clock, under Time size; On / Off, Off by default): the time's words in the
+  quote take the effect color for their letters and the text color for their outline, shadow or glow.
+
+## If the gear is ever lost
+The gear can't be switched off, kept below size 24 or moved off screen, but if Settings
+ever can't be reached: open `settings/ennui.lua` (in KOReader's folder) in a text editor
+while KOReader is closed, change `["settings_access"] = "gear"` to `"swipe"`, save, and
+start KOReader. Then swipe up from the bottom edge of the home screen.
+
+## Use
+- Open Settings with the gear icon (or by swiping up from the bottom edge of the home
+  screen, if Extras > Settings access is set to swipe), any time.
+- Settings lists, in three cards: General (Date, Clock, Weather, Plugin entries, Book
+  Cover module, Settings gear), Layout (Section order, Module Rack, Wallpaper, Extras) and
+  About (the version). Tapping any of the General entries opens: Enabled, Alignment,
+  Padding, Text Style (not for the Book Cover module or the gear), Drop Shadow / Outline
+  (not for the gear), plus whatever's specific to that item (the gear has no Enabled):
+  - Book Cover module: Books shown, Layout, Number of covers (1 to 12), Cover size (50 to
+    500 pixels tall) and Spacing (-100 to 100).
+  - Settings gear: Size, Alignment and Padding.
+  - Clock: Show AM/PM (the clock is always 12-hour).
+  - Weather: ZIP code, country, units, Show last refreshed, Update now. Tap
+    the weather line on the home screen to refresh it on the spot (Wi-Fi is
+    never turned on for you).
+  - Plugin entries: Add or remove plugins (including "Resume current book"
+    and File Manager), Edit entries (reorder, rename, folders — tap a folder
+    to edit what's inside; folders are one level deep), Row spacing (-40 to 40), Max
+    entries per page (shows "Auto-fit to page" when uncapped), and Show page
+    number. On the home screen, tapping a folder swaps the list for its
+    contents, with a "←" row to return; long-pressing a section (Build Mode
+    on) jumps straight to its settings.
+- Color settings (in Text Style, Drop Shadow / Outline and the rack's Colors) open the
+  color screen: the - and + buttons (or tap the bar), Copy color, Paste color.
+- Section order: reorder the sections with the arrows, and switch "Hide lower sections
+  in folders" on or off.
+- Wallpaper: enable, select image, fit (Fit / Fill / Stretch / Original size),
+  darken / lighten (-100% to +100%).
+- Module Rack: Enabled, Modules, Side, Width, Edge sensitivity, Colors and Font settings.
+  The modules are System (battery, frontlight, storage and used and total space, each
+  switchable), Reading stats, Highlights and Vocabulary; it opens with a swipe inward from
+  the chosen edge and closes with a tap outside it, a swipe back toward the edge, or Back.
+  Swipe up or down to page through the cards.
+- Extras: Build Mode, Settings access, Homescreen Presets, Module Rack presets and Refresh
+  cover cache.
+- The Settings menu also has Restart KOReader and Quit KOReader.
+- Pull down from the top edge for KOReader's own top menu at any time. It also
+  has Tools > ennUI, which opens the home screen.
+- Optional: assign the action "ennUI: home screen" to a gesture.
+
+## One-time tutorials
+Toasts, each shown once, ever:
+- Right after your first setup, a reminder of how to open Settings (the gear icon or the
+  swipe up, whichever is chosen; the other one is shown the first time you switch to it).
+- The first time you turn weather on, a reminder that tapping it refreshes it.
+
+## About the file-browser flash
+ennUI builds its screen the moment a book closes and reacts the instant
+KOReader shows the file browser, when that signal is available, so the switch
+back is close to instant on most setups. This is working within what a plugin
+can do without changing how KOReader's own file browser gets shown, so it
+isn't an absolute guarantee in every situation.
+
+## Safety
+- Errors while building or showing a screen leave the normal file browser in place.
+- If the gear can't be built, the swipe up from the bottom edge opens Settings anyway.
+- The loading splash (used only on the slower fallback path) closes itself
+  after 5 seconds if nothing replaces it.
+- If a start never finished drawing the home screen, the next start skips it once.
+- To remove ennUI: delete the `ennui.koplugin` folder (and `settings/ennui.lua`).
+
+## Known limits
+- Very high outline thickness still means more paint work than none at all —
+  it's linear in thickness, not free.
+- White text will be invisible against the default blank background unless
+  paired with an outline or a dark wallpaper.
+- Covers can only be read from books KOReader can open and that contain a cover
+  image. Opening a book to read its cover takes a moment on slower e-readers, which
+  is why it happens in the background, once per book.
+- Vertical covers fill all the height left on the screen when there are enough of them, so
+  sections below the Book Cover module get squeezed (put it last in Section order, or lower
+  the number or size of covers).
+- A see-through rack panel is shaded in as many gray levels as the screen has; on a
+  16-gray screen the blend is smooth in the framebuffer but shows in 16 steps.
+- The menus (the gear menu and the preset actions list), the image chooser and KOReader's own
+  entry box (used to type a number, a ZIP code or a name) are still KOReader's standard ones.
+- The outline/drop shadow effects won't apply to a character your font draws
+  as a picture-style glyph rather than a plain shape.
+
 # v3.0 · 2026-11-23
 
 
