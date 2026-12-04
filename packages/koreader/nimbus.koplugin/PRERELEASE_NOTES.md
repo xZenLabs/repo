@@ -1,3 +1,25 @@
+# 26.12.4-beta6 · 2026-12-04
+
+This beta fixes reading progress from the web app not showing up in KOReader.
+
+## Fixed
+
+- **Your latest web position is the one that gets saved.** Turning pages quickly, or a shaky connection, could leave an older spot in your cloud. *(web app)*
+- **Going back now syncs too.** If you flip back to an earlier page in the web reader, KOReader follows you there.
+- **Just peeking no longer counts.** Opening a book in the web app without reading it won't move your place on your e-reader. *(web app)*
+- **Books left open catch up.** KOReader now checks for newer progress when your device wakes up or reconnects.
+
+## Good to know
+
+- KOReader lands close to where you were in the web reader, usually within a page, rather than on the exact paragraph.
+- The web app updates on its own. Reload it (or close and reopen it) to get the new version.
+- If you use KOReader's built-in progress sync or Sink with automatic syncing, those still decide where your book opens.
+
+This is a beta, so please let me know if your place still doesn't carry over.
+
+
+**Full Changelog**: https://github.com/ultimatejimmy/nimbus/compare/26.12.4-beta5...26.12.4-beta6
+
 # 26.12.4-beta5 · 2026-12-04
 
 Fix #12 
@@ -65,39 +87,3 @@ This is a beta, so you may want to keep a copy of `statistics.sqlite3` from KORe
 
 
 **Full Changelog**: https://github.com/ultimatejimmy/nimbus/compare/26.12.4-beta...26.12.4-beta2
-
-# 26.12.4-beta · 2026-12-03
-
-This is a **beta** with two big additions: Nimbus inside Bookshelf, and highlight sync.
-
-## Bookshelf support
-
-If you use the [Bookshelf](https://github.com/AndyHazz/bookshelf.koplugin) plugin, Nimbus now fits right into it.
-
-- A new **Nimbus tab** shows your cloud books and the books on your device together
-- Books that are only in the cloud get a **cloud badge** on the cover, and you can download them from the tab
-- Use **Show** to switch between *All Books*, *Cloud Only* and *On Device*
-- Swipe down to sync your library
-- Long-press a book to **upload** it, **offload** it or **delete** it from Nimbus
-- A **Nimbus** entry in Bookshelf's start menu opens the full library
-
-You'll need a recent version of Bookshelf. If you don't use it, nothing changes.
-
-## Highlight sync
-
-Highlights weren't actually being uploaded successfully before, even though the setting was there. Sorry about that. Now they are.
-
-- **Highlights, notes and bookmarks** sync between your KOReader devices, including edits, deletions and colors
-- **Your existing highlights** upload the next time you sync your library, for books that are on the device
-- **Highlights from the web app** now show up in KOReader for EPUBs
-- PDF highlights carry over too, including ones that span pages
-
-## Good to know
-
-- A book needs to be in your Nimbus Cloud library for its highlights to sync
-- Web app highlights don't show in PDFs yet
-- A highlight is skipped if Nimbus can't tell where it belongs, such as a very short phrase that repeats
-
-*Since this is a beta, please let me know if anything looks off on your device, especially with highlights.*
-
-**Full Changelog**: https://github.com/ultimatejimmy/nimbus/compare/26.12.3.3...26.12.4-beta

@@ -1,3 +1,38 @@
+# v6.7.0 · 2026-12-04
+
+## MangaDex
+
+- **MangaDex shelves**: browse MangaDex from a shelf (Popular, Popular this month, Latest updates, Top rated, Seasonal, Staff picks, Featured by supporters, by tag, search, your follows and reading list when signed in). Volumes or chapters download as CBZ into a MangaDex folder in home, and Japanese manga read right to left. Reading syncs back to your MangaDex account. Turn it on under Settings > MangaDex. Content is Safe only until you change it, and a parent can lock the content level in `settings/bookshelf/mangadex.txt`
+- A new MangaDex shelf stands every book face out at one height, with each title as a series box
+- Books that aren't on your device yet show a cloud, which changes while one downloads. Download and open shows its progress, and tapping it lets you stop or carry on in the background
+- Long-press a MangaDex book for Bookshelf's own book popup, with its description, tags, reading status and download buttons. Downloaded books keep a MangaDex tab beside Edit
+- A title's dialog has its related titles, More like this and its authors
+- Download ahead fetches the next volumes or chapters while you read
+- Five MangaDex modules: **Continue reading**, **New chapters**, **Downloads**, **Reading list** and **Discover**
+- The search button on a MangaDex shelf searches MangaDex, and tapping a tag on a MangaDex book opens MangaDex's list for it
+
+## New
+
+- Comics (CBZ, CBR, CB7) with a **ComicInfo.xml** show their own title, writers, series and number, summary and genres instead of the file name (#482)
+- Manga are mirrored: comics and EPUBs marked as reading right to left stand as paperbacks with the spine on the right, face out the other way and open from the right, and so do their series boxes. Settings > Advanced > Detect manga turns it off
+- Books can **lie flat** on Spines: on a hand-ordered shelf, choose Lay flat from a book's hold menu, and neighbouring flat books pile into a stack you can pick books from.
+- A series box can keep its own **box style and colours** on every shelf, set from its hold menu
+- Colour settings that go together (a background and its text) are now one row with a single picker and a preview (#386)
+- The shelf menu can wrap onto **several rows** instead of turning pages, with optional rounded corners. "Edit shelves" is now "Edit shelf menu" (#514)
+- New Settings > Advanced > Performance tweaks > **Anti-ghosting**: Off, Auto (follows KOReader's full refresh rate, as "Use E-ink refresh rate for shelf pages" did) or Ghostbusters, which flashes away ghosting on page turns, shelf switches, closing menus and changing theme
+- Face out can pick books **at random** (about 1 in 4, 8, 12 or 20). The same books stay facing out from page to page until you tap Shuffle (#626)
+- With %quote in the top panel, tapping a quote too long to show whole opens the whole highlight, with its chapter and page and a View in book button (#599)
+- The shelf name dialog has a **Default** button that puts back the name the shelf would give itself
+- Marks on face-out covers (bookmark, heart, rating stars) are the same size on every cover, wide ones included, and rating stars wrap onto a second row rather than overlapping
+
+## Fixes
+
+- Books copied over USB (from calibre, for example) show up on their own a few seconds after the shelf opens or you unplug, without a refresh or re-index
+- The shelf no longer comes up over a lock screen such as screenlockpin's, or over any other dialog that should stay on top (#635)
+- A book with no cover no longer shows a placeholder cover in its book popup, leaving the title and details the full width (#601)
+- On Android, Extract page counts works again, where every book came back as "Could not be paginated" (#633)
+- On shelves of Kindle Virtual Library books (or another plugin's library), a series box opened again after reading or a restart keeps all its books, not just those in your main library, including Kindle books converted since (#634)
+
 # v6.6.2 · 2026-12-01
 
 - A Folder shelf on Spines shows books in folders the library scan skips, such as KOReader's own clipboard folder (#632)
@@ -47,11 +82,3 @@
 - Taps made while a book is opening no longer turn pages once it appears, on devices where opening a book is slow (#610)
 - Kavita: books downloaded over OPDS show their description instead of the file type (#613, thanks @Charliechin)
 - The analog clock's date is no longer cut off in the top panel on high-resolution screens set to Auto DPI (#615)
-
-# v6.5.2 · 2026-11-15
-
-## Fixes
-
-- Changing the favourite icon (heart, star or rating) or a cover mark's "Show on spine shelves" switch now updates spine shelves straight away, instead of after a restart (#605)
-- Section and series labels on spine shelves no longer go missing or sit behind the books after turning a page (#606, thanks @tku137)
-- Kindle library: books marked as read on the Kindle now show as finished, and title and author corrections made in KOReader are kept (#607, thanks @bezlant)
