@@ -1,3 +1,16 @@
+# v0.2.4 · 2026-12-04
+
+### Fixed
+- **Cross-page straight-quote parity**: Merges carryover and backward inline spans into the forward scan before overlap filtering so mid-block page breaks inside straight double quotes (`"..."`) never drop spoken dialogue or highlight inter-quote narration.
+- **HW-inverted color e-ink night mode & Kaleido waveforms**: Detects hardware-inverted night mode (`Screen.night_mode` with `bb:getInverse() == 0`) for RGB tint, shade, and underline presets, and sets `dithered` on Kaleido color e-ink devices so colored dialogue uses color refresh waveforms.
+- **Overlays, Dictionary, and Find All**: Checks the per-page box cache before overlay/search guards so menus, toasts, Find All, and Dictionary popups do not hide cached highlights or clear active selections.
+- **Multi-page quote jumps, scroll clamping, and nested single quotes**: Relaxes the mid-paragraph backward-scan trigger for full-page quote interiors, clamps the scroll-mode lookahead window when a pass is pre-filtered or truncated, and closes `curly_single` cleanly before `”`, `"`, `»`, and `}`.
+- **Per-book Enable toggle & menu summaries**: Top-level `Enable` checkbox now reflects and toggles the active per-book override when set; `Style`, `Color preset`, and `Strength` show current values in the menu, and `Color preset` is gated to color-capable screens and styles.
+
+### Performance
+- **Fast RGB embolden (`emboldenRGBFast`)**: Adds direct FFI `int32_t*` and byte fast paths with left-neighbor carry for `embolden` on `TYPE_BBRGB32` and `TYPE_BBRGB24` displays.
+- **Faster 32-bit ARM e-ink rendering**: Uses signed `int32_t*` background skipping and in-register byte extraction in `dimBB8ContiguousSpan`, reuses it in `dimDialogueBB8`, adds left-pixel carry and background early-skip in `emboldenBB8`, and hoists inner row-span helpers out of `dimNarrationBB8` and `dimNarrationRGBFast`.
+
 # v0.2.3 · 2026-12-04
 
 ### Performance
@@ -33,11 +46,3 @@
 - Fixed night-mode RGB color inversion on Android and software-invert color devices.
 - Fixed `Dim narration` content area in scroll view mode so top and bottom bands are not left undimmed.
 - Fixed menu update behavior on custom strength and per-book override items, and ignored hidden saved highlights.
-
-# v0.1.0 · 2026-11-29
-
-### Added
-- Initial release of `dialoguehighlight.koplugin` for reflowable CREngine ebooks (EPUB, FB2, MOBI, TXT, etc.).
-- Three highlight styles (`Embolden (e-ink)`, `Background shade`, `Underline`) at `Subtle`, `Medium`, and `Strong` strengths, adapting to light, sepia, and dark modes across all 4 screen rotations.
-- Configurable quote styles (`“…”`, `"…"`, `«…»`, `「…」` / `『…』`, and optional `‘…’`) with cross-page dialogue carryover and saved-highlight protection.
-- `Toggle dialogue highlight` Dispatcher action for gesture binding.
