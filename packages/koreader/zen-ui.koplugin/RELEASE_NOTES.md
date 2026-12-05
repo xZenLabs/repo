@@ -1,3 +1,31 @@
+# v4.4.0 · 2026-12-05
+
+## What's Changed
+
+- Add Reading Wrapped (Extras > Reading wrapped)
+- Add Bluetooth mapping (General > Bluetooth)
+- Android: map remote, keyboard, and controller buttons (General > Map buttons)
+- Add updated Battery page (General > Battery)
+- Add updated Stats page
+- Add option to hide wifi/bluetooth connection alerts (General > Advanced)
+- Add text size for cover badges and the opening banner (Library > Appearance > Covers > Badges)
+- Add back invert image option to Reader Controls
+- Improve performance of stats page
+- Allow batch deleting annotations
+- Make books settings 'set as default' apply globally (previously opened books)
+- Library opens faster: the listing is kept when switching tabs
+- Plugins can add books to the Authors, Series, Languages, and Tags views
+- CBZ books show title, author, series, tags, and description from their ComicInfo.xml
+- AI Dictionary plugin actions show in the highlight menu (Reader > Highlight / Lookup > Show AI Dictionary)
+- Setup guide: set the interface font size and the reading font for every book, with a live preview (About > Setup Guide) setting as default from inside a book also applies to all books
+- Setup guide: automatic scaling resets custom font sizes so ZenOS sizes text for your screen, e.g. on low-DPI devices
+- Page browser: tap the page number text above the slider to jump to a page
+- Fix: crash on Android when opening a footnote popup
+- Fix: long press did nothing on plugin buttons (Launcher, Controls) and in the plugin and KOReader menus they open
+- Fix: icon badges not centered if using a different font than default
+- Fix: page arrows sat too high in the book strip controls
+- Fix: crash on Kindle when a Wi-Fi scan ran right after waking the device
+
 # v4.3.2 · 2026-11-12
 
 ## What's Changed
@@ -52,23 +80,4 @@
 - Add accent color (Interface > Accent color)
 - Better support for icon packs
 - Scale opening banner and badge font
-- Bug fixes
-
-# v4.1.0 · 2026-10-11
-
-## What's Changed
-
-- Add end of book screen
-- Add Date added sorting to library and folder context menus
-- Add OPDS improvements
-- Add option to move Home button to Controls
-- Add setting to treat file updates as New status
-- Add hiding Reader Control buttons from Library
-- Improves organization in Settings
-- Group Authors view to also use series sub-groupings
-- Improve Rakuyomi integration from Zen home page
-- Update visual feedback on tap for UI elements
-- Use KOReader stats plugin offset if set
-- Fix reader settings not loading when starting with last file
-- Fix Airplane Mode control active state
 - Bug fixes
