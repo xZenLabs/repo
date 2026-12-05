@@ -1,3 +1,28 @@
+# 26.12.5-beta · 2026-12-05
+
+This beta gives you a say before Nimbus moves any books, and carries your ratings, reviews and covers between devices.
+
+## New
+
+- **Ratings, reviews and covers now sync.** Your star rating, review, custom cover and edited book details follow you to your other e-readers. They show up when you open the book. Turn off *Sync Ratings & Covers* under **Reading Sync** if you'd rather not.
+
+## Changed
+
+- **Nimbus asks before moving books.** After a sync, you'll see how many books would move and where. Choose **Move**, **Not now** or **Always move**.
+- **Tidier folders.** Folders left empty by a move are removed.
+- **You decide about leftovers.** If a folder only has hidden files or old reading data in it, Nimbus asks whether to keep or remove it.
+- **Nothing gets left behind.** Extra files in a book's `.sdr` folder now move with the book.
+
+## Good to know
+
+- Update all your e-readers so ratings and covers can sync between them.
+- The web app doesn't show ratings, reviews or custom covers yet.
+- Books that an earlier beta already moved stay where they are.
+
+This is a beta, so please let me know if anything moves, or doesn't, in a way you didn't expect.
+
+**Full Changelog**: https://github.com/ultimatejimmy/nimbus/compare/calibre-26.12.7...26.12.5-beta
+
 # calibre-26.12.6-beta · 2026-12-04
 
 This beta makes the Calibre plugin safer when Google Drive has trouble answering.
@@ -70,9 +95,3 @@ This is a beta, so please let me know if your place still doesn't carry over.
 
 
 **Full Changelog**: https://github.com/ultimatejimmy/nimbus/compare/26.12.4-beta5...26.12.4-beta6
-
-# 26.12.4-beta5 · 2026-12-04
-
-Fix #12 
-
-**Full Changelog**: https://github.com/ultimatejimmy/nimbus/compare/26.12.4-beta4...26.12.4-beta5
