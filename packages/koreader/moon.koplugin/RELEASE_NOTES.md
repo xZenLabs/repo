@@ -1,3 +1,28 @@
+# v0.8.10 · 2026-12-05
+
+## 月读 v0.8.10
+
+KOReader 插件包：`book.koplugin-v0.8.10.zip`
+
+输入法词库（整库，手动 sideload）：`dictionary.sqlite3 dictionary-wubi.sqlite3 dictionary-cangjie.sqlite3 dictionary-zhuyin.sqlite3`
+
+安装：解压后将 `book.koplugin` 复制到 `koreader/plugins/`，然后重启。
+
+词库 sideload：下载对应布局的词库，直接放入 `koreader/.moon/`
+（与 `book.sqlite3` 同级）。附件已使用最终文件名，无需重命名。
+
+### 更新内容
+
+相对上一版本 `v0.8.9`：
+
+#### 新功能
+
+- :sparkles: (bionic): 章节源支持仿生阅读，按书开关、每章现生成仿生章 (11a0e673)
+
+### 完整对比
+
+https://github.com/AnkioTomas/moon/compare/v0.8.9...v0.8.10
+
 # v0.8.9 · 2026-12-05
 
 ## 月读 v0.8.9
@@ -172,56 +197,3 @@ KOReader 插件包：`book.koplugin-v0.8.6.zip`
 ### 完整对比
 
 https://github.com/AnkioTomas/moon/compare/v0.8.5...v0.8.6
-
-# v0.8.5 · 2026-12-03
-
-## 月读 v0.8.5
-
-KOReader 插件包：`book.koplugin-v0.8.5.zip`
-
-输入法词库（整库，手动 sideload）：`dictionary.sqlite3 dictionary-wubi.sqlite3 dictionary-cangjie.sqlite3 dictionary-zhuyin.sqlite3`
-
-安装：解压后将 `book.koplugin` 复制到 `koreader/plugins/`，然后重启。
-
-词库 sideload：下载对应布局的词库，直接放入 `koreader/.moon/`
-（与 `book.sqlite3` 同级）。附件已使用最终文件名，无需重命名。
-
-### 更新内容
-
-相对上一版本 `v0.8.4`：
-
-#### 新功能
-
-- :sparkles: (marketplace): 插件列表显示「精选」徽章 (77ad9b3a)
-- :sparkles: (night): 主题色色板配夜间色，不再支持自定义主题色 (e1010fd2)
-- :sparkles: (night): 夜间模式不再整屏反色，桌面自绘夜间色，离开桌面交回 KOReader 反色 (bbc8e4d4)
-
-#### 修复
-
-- :bug: (charset): UTF-16 文本不再因缺 iconv 模块报无法识别编码 (10d7ee25)
-- :bug: (panel): 旧式 Menu 渲染入口把数字标题统一转成字符串，修复顶栏调起原生菜单崩溃 (#186) (31a8ad0a)
-- :bug: (progress): 章号加章内字符的进度不再每次开书都提示跳到 0.0% (3c817aed)
-- :bug: (night): 阅读页壁纸夜间不再先反色，并压得更暗以衬出浅色正文 (3bf1b8f2)
-- :bug: (local): Legado 进度文件名删掉控制字符，作者缺失时回退 OPF dc:creator (8472b0bd)
-- :bug: (night): 夜间壁纸也按界面壁纸里的透明度调，曲线放缓不至于全黑 (9bafa01a)
-- Revert ":bug: (night): 夜间壁纸透明度重新生效" (d5508d1c)
-- :bug: (night): 夜间「已读」斜条文字改用页底色，不再白字配浅灰条 (f0fb8d66)
-- :bug: (night): 夜间壁纸透明度重新生效 (01912c69)
-
-#### 界面
-
-- :lipstick: (panel): 夜间原生菜单页签整块反色，月读自家页签保持黑底白字 (ad98a8ac)
-
-#### 性能
-
-- :zap: perf(opds): 解析 feed 时首个元素取到即停，实体解码先查命名表 (b55485ba)
-- :zap: (perf): 推脏行按源错峰，切章提示关闭时不强制重绘 (d21b7236)
-
-#### 变更
-
-- :white_check_mark: test: 修复过时的测试桩，CI 离线测试恢复全绿 (2d5c5ea9)
-- fix(opds): 按需续载书城目录和搜索结果 (#188) (6d5c68cc)
-
-### 完整对比
-
-https://github.com/AnkioTomas/moon/compare/v0.8.4...v0.8.5
