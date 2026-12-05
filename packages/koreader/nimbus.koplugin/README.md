@@ -38,6 +38,8 @@ Browse your library in folders, select several items at once and move them, from
 
 ### Calibre Companion Plugin (`NimbusCalibre`)
 
+[Download the latest Calibre plugin](https://github.com/ultimatejimmy/nimbus/releases?q=calibre+prerelease%3Afalse&expanded=true) · [Installation instructions](https://github.com/ultimatejimmy/nimbus/wiki/Calibre-Plugin#installation)
+
 | Multi-Account & Custom Columns | Shared Login & Folder Templates |
 | :---: | :---: |
 | ![Calibre Nimbus Configuration](docs/screenshots/calibre-config.png) | ![Calibre Edit Account](docs/screenshots/calibre-account.png) |

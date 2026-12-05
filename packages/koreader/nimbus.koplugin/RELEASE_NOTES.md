@@ -1,3 +1,18 @@
+# calibre-26.12.6 · 2026-12-04
+
+This update protects your cloud library when Google Drive has trouble answering.
+
+## Fixed
+
+- **Your cloud library is protected from connection errors.** A failed Google Drive request could be mistaken for an empty library, which risked saving over your real one.
+- **No extra folders from failed requests.** A bad connection can no longer lead Nimbus to create a second copy of its folders.
+- **Clearer failures.** If Google Drive has a problem, the sync now stops and tells you, so you can try again.
+
+If you use Google Drive, please update.
+
+
+**Full Changelog**: https://github.com/ultimatejimmy/nimbus/compare/26.12.4-beta8...calibre-26.12.6
+
 # calibre-26.12.5 · 2026-12-04
 
 ## Fixes
@@ -34,9 +49,3 @@ This release also includes the *OneDrive 401* download fix from the previous one
 
 
 **Full Changelog**: https://github.com/ultimatejimmy/nimbus/compare/26.12.3.1...26.12.3.2
-
-# 26.12.3.1 · 2026-12-03
-
-- Fix bug with transparent book covers (rare)
-
-**Full Changelog**: https://github.com/ultimatejimmy/nimbus/compare/26.12.3...26.12.3.1

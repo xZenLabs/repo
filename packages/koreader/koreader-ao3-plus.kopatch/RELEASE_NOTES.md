@@ -1,3 +1,11 @@
+# 1.1.2 · 2026-12-04
+
+Fixes:
+- "Use scanned Additional Tags instead of genres" could be turned on
+  but not back off.
+- Word count, chapter count and completion status could be missing
+  even though the data was in the EPUB.
+
 # 1.1.1 · 2026-11-01
 
 Fixes:
@@ -45,5 +53,3 @@ Added new tokens:
 # 1.0.1 · 2026-10-16
 
 Fix: badges glitch when tapped to open in top panel.
-
-# 1.0.0 · 2026-10-16
