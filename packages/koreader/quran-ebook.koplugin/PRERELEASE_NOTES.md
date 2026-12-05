@@ -1,12 +1,16 @@
-# test-build · 2026-12-03
+# test-build · 2026-12-05
 
 **Unofficial test build, for testing only. Every test publish replaces it.**
 
-- built: 2026-12-03 21:16 UTC
-- source: `267b9863495b48eefd213614b78172f4cc69e97c`
+- built: 2026-12-05 13:47 UTC
+- source: `3c901c7f05a8dc7cbb08b870cb4c487176380438`
 - books: 262
 - epubcheck: not run in this build (the books are not validated)
 - OPDS for KOReader: `https://zeeyado.github.io/quran-ebook/test/opds/root.xml`
+
+### What changed in the books
+
+No book changed: all 262 are the same files as were published before, and keep their version.
 
 Official releases: see the [latest release](../../releases/latest).
 
