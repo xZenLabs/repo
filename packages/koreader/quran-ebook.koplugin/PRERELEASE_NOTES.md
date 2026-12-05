@@ -2,15 +2,19 @@
 
 **Unofficial test build, for testing only. Every test publish replaces it.**
 
-- built: 2026-12-05 13:47 UTC
-- source: `3c901c7f05a8dc7cbb08b870cb4c487176380438`
+- built: 2026-12-05 19:48 UTC
+- source: `42e6804378beae57fa277f68d628fe0ffca0bf54`
 - books: 262
 - epubcheck: not run in this build (the books are not validated)
 - OPDS for KOReader: `https://zeeyado.github.io/quran-ebook/test/opds/root.xml`
 
 ### What changed in the books
 
-No book changed: all 262 are the same files as were published before, and keep their version.
+262 of 262 books changed.
+
+- 262 book(s): Every book: the cover picture is drawn by the builder itself and is the same on every machine. To the eye it is as it was. On 35 covers a dot or an "&" in the second line now comes from the cover's own fonts, and the second line of the Arabic Al-Mukhtasar book is set in the font and at the size of the other Arabic-script covers (a font of the build machine drew these before).
+- 35 book(s): the cover picture's font file NotoSans-Regular.ttf added
+- 7 book(s): the cover picture's font file NotoSans-Regular.ttf removed
 
 Official releases: see the [latest release](../../releases/latest).
 
