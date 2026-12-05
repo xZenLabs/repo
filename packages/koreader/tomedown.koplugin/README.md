@@ -91,8 +91,8 @@ See the step-by-step setup in **[Using Tomedown with Obsidian Sync](https://iman
 Copy the plugin files to your e-reader's `plugins/` folder, excluding development and documentation directories:
 
 ```bash
-rsync -a --exclude tests --exclude site --exclude docs \
-      --exclude .git --exclude .github \
+rsync -a --exclude tests --exclude site --exclude docs --exclude tools \
+      --exclude .git --exclude .github --exclude .codegraph --exclude .projectmem \
       --exclude .gitattributes --exclude .gitignore \
       --exclude '*.md' \
       --exclude assets/menu --exclude assets/obsidian \
@@ -135,6 +135,17 @@ koreader/clipboard/tomedown/
 - **[Cloud & Obsidian Tutorial](https://imanubdesigner.github.io/tomedown.koplugin/docs/tutorial/)** — Step-by-step WebDAV + Remotely Save walkthrough
 - **[FAQ](https://imanubdesigner.github.io/tomedown.koplugin/docs/faq/)** — Common questions on formats, tags, stylus notes, and sync
 - **[Changelog & Updates](https://imanubdesigner.github.io/tomedown.koplugin/changelog/)** — Release history and version notes
+
+</details>
+
+<details>
+<summary>Running tests (for contributors)</summary>
+
+Run the full test suite with LuaJIT (the runtime KOReader ships) and check Lua 5.1 syntax:
+
+```bash
+LUA=luajit ./tests/run.sh
+```
 
 </details>
 

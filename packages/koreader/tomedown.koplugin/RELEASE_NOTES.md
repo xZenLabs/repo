@@ -1,3 +1,21 @@
+# v3.2.3 · 2026-12-05
+
+## What's Changed in v3.2.3
+
+This release hardens file operations, plugin self-updates, and local QR cloud pairing, and updates documentation and release packaging.
+
+### Fixed
+- **Handwritten drawing copy verification:** Verify copied drawing file sizes and `file:close()` results in `copyBinaryFile`, and remove partial files if `ffiUtil.copyFile` or the fallback write fails.
+- **QR pairing offline reliability and persistence:** Remove external Google Fonts links from the QR cloud pairing pages so setup works cleanly offline on local networks, and flush `G_reader_settings` immediately after saving pairing credentials.
+- **Plugin update curl fallback:** Properly shell-quote the download destination path in the `curl` fallback and configure sensible connection and stall timeouts (`--connect-timeout 10 --speed-limit 1000 --speed-time 20 -m 300`).
+
+### Documentation & Packaging
+- **README and Obsidian Sync guide:** Link to the online Obsidian Sync guide, align `rsync` excludes with `.gitattributes`, add contributor test instructions (`LUA=luajit ./tests/run.sh`), and document the Remotely Save ignore regex for nested Tomedown folders.
+- **Assets and release archive:** Add system font fallbacks and improve mobile legibility in `assets/banner-hero.svg`, and exclude it from release archives via `.gitattributes`.
+- **CI:** Retry Codeberg mirror pushes with backoff instead of failing on temporary outages.
+
+**Full Changelog**: https://github.com/imanubdesigner/tomedown.koplugin/compare/v3.2.2...v3.2.3
+
 # v3.2.2 · 2026-12-04
 
 ## What's Changed in v3.2.2
@@ -64,42 +82,3 @@ Special thanks to [@mountainhorizon](https://github.com/mountainhorizon) for pro
 ---
 
 **Full Changelog**: https://github.com/imanubdesigner/tomedown.koplugin/compare/v3.1.0...v3.1.1
-
-# v3.1.0 · 2026-11-30
-
-# v3.1.0 ([#55](https://github.com/imanubdesigner/tomedown.koplugin/pull/55))
-
-### Added
-
-- **InkAway handwritten notes support (`tomedown_handwritten.lua`, `tomedown_export.lua`)**:
-  - Automatic discovery and parsing of `ink-away.koplugin` data (`<sdr>/inkaway.lua`, `.old` fallback, and linked `.inkaway` book/highlight notebooks) inside a zero-global Lua 5.1/5.4 sandbox.
-  - Pure Lua vector SVG generation supporting freehand strokes, rectangles, circles, arrows, highlighters, alpha blending, eraser operations, and content-digest hashing.
-  - Chapter resolution from book TOC and XPointer positions across both fixed-page PDFs and reflowable EPUBs, with unified multi-word EPUB annotation grouping and `^hl-` block IDs.
-- **Highlight colours & semantic aliases (`tomedown_shared.lua`, `tomedown_render.lua`, `tomedown_menu.lua`, [#53](https://github.com/imanubdesigner/tomedown.koplugin/issues/53))**:
-  - Optional `Highlight color` toggle (global and per-book) appending the highlight colour name to metadata lines across book notes, `00 - Reading Digest.md`, and `.txt` exports.
-  - `Color aliases` submenu to map each KOReader highlight colour (*Yellow*, *Red*, *Orange*, *Green*, *Blue*, *Purple*, *Pink*, *Gray*, *Olive*, *Cyan*) to a custom semantic label or tag, with one-tap reset.
-- **Highlight separators & Editorial attribution (`tomedown_render.lua`, `tomedown_menu.lua`, `tomedown_shared.lua`)**:
-  - New `Highlight separator` setting (globally under `Settings → Notes & highlights` and per-book under `Current book → Format & layout → Notes & highlights`) with five modes: `None` (default), `Line (---)`, `Dots (· · ·)`, `Editorial + Dots (· · ·)`, and `Editorial + Line (---)`.
-  - Automatic chapter heading promotion to `##` when `---` separators are active to preserve document hierarchy, and inline blockquote attribution (`> — *p. ...*`) for *Editorial* modes across Obsidian, Standard, and CommonMark profiles.
-- **Static documentation search (`site/build.py`)**:
-  - Zero-dependency client-side full-text search across all documentation pages with a build-time `search-index.json` and `Ctrl/Cmd+K` modal.
-
-### Changed
-
-- **Three-way merge structural token handling (`tomedown_merge.lua`)**:
-  - Recognized `· · ·` highlight dividers, handwritten image embeds, and editorial blockquote attribution lines (`> — *...*`) as structural export tokens so user commentary in `Keep my notes` is preserved cleanly without duplication.
-- **Localization & documentation (`languages/*.po`, `docs/`, `site/`)**:
-  - Updated translations across Italian (`it`), French (`fr`), German (`de`), Spanish (`es`), and Brazilian Portuguese (`pt_BR`).
-  - Added visual walkthroughs, dual-device KOReader/Obsidian guides, and specimen previews for InkAway drawings, highlight colours/aliases, and highlight separators.
-
-### Fixed
-
-- **InkAway stability & ordering (`tomedown_handwritten.lua`, `tomedown_export.lua`)**:
-  - Guarded `CreDocument:getToc()` / `getPageFromXPointer()` lookups against unrendered `libkoreader-cre.so` C++ null dereferences (`SIGSEGV`).
-  - Applied InkAway eraser operations to prior strokes and sorted handwritten notes right after their linked text highlights.
-- **Per-book overrides (`tomedown_menu.lua`)**:
-  - Exposed `Color aliases` and `Highlight separator` in `Current book → Format & layout` with accurate `Global` / `Custom` status indicators and `highlight_separator` override parity.
-
----
-
-**Full Changelog**: https://github.com/imanubdesigner/tomedown.koplugin/compare/v3.0.0...v3.1.0
