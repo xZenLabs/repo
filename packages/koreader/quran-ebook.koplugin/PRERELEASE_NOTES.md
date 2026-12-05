@@ -2,19 +2,23 @@
 
 **Unofficial test build, for testing only. Every test publish replaces it.**
 
-- built: 2026-12-05 19:48 UTC
-- source: `42e6804378beae57fa277f68d628fe0ffca0bf54`
+- built: 2026-12-05 21:59 UTC
+- source: `fac1d9e6fe1259878fef30bf9bded1d9f61d4730`
 - books: 262
 - epubcheck: not run in this build (the books are not validated)
 - OPDS for KOReader: `https://zeeyado.github.io/quran-ebook/test/opds/root.xml`
 
 ### What changed in the books
 
-262 of 262 books changed.
+35 of 262 books changed. The other 227 are the same files as were published before, and keep their version.
 
-- 262 book(s): Every book: the cover picture is drawn by the builder itself and is the same on every machine. To the eye it is as it was. On 35 covers a dot or an "&" in the second line now comes from the cover's own fonts, and the second line of the Arabic Al-Mukhtasar book is set in the font and at the size of the other Arabic-script covers (a font of the build machine drew these before).
-- 35 book(s): the cover picture's font file NotoSans-Regular.ttf added
-- 7 book(s): the cover picture's font file NotoSans-Regular.ttf removed
+- 7 book(s): the translation Malay, Abdullah Muhammad Basmeih changed
+- 7 book(s): the translation Urdu, Fatah Muhammad Jalandhari changed
+- 5 book(s): the translation Dutch, Sofian S. Siregar changed
+- 5 book(s): the translation Filipino, Dar Al-Salam Center changed
+- 5 book(s): the translation Ukrainian, Dr. Mikhailo Yaqubovic changed
+- 3 book(s): the translation English, Muhammad Asad (The Message of the Quran) changed
+- 3 book(s): the translation English, Muhammad Asad (The Message of the Quran, Annotated) changed
 
 Official releases: see the [latest release](../../releases/latest).
 
