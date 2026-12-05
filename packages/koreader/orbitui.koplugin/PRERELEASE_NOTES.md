@@ -1,3 +1,17 @@
+# v1.6.0-beta.5 · 2026-12-05
+
+## Reading statistics across devices
+
+Choose **Statistics source → BookOrbit** in the Reading dashboard settings for **Reading streak**, **This week**, or **Reading today**. Each card defaults to KOReader and can be switched independently.
+
+Open the BookOrbit dashboard to sync. OrbitUI can then show today's saved account statistics offline, including after a restart. If today's data is unavailable or you sign out, the card shows the device's figures and adds “KOReader” to its heading. **Pages today** uses the device’s page count because BookOrbit supplies daily reading time only. [Issue #7](https://github.com/komadorirobin/orbitui.koplugin/issues/7)
+
+## Add shelves from other plugins
+
+**Add shelf** now lists sources registered by installed Bookshelf plugins. With OrbitShelf installed and BookOrbit signed in, choose **Add shelf → BookOrbit** to open OrbitShelf’s list picker. You can keep separate shelves for Series and Queue, give each its own name, and change either list later in its shelf settings. [Issue #8](https://github.com/komadorirobin/orbitui.koplugin/issues/8)
+
+To install the beta, enable **Include preview releases** in OrbitUI’s update settings or download the attached ZIP.
+
 # v1.6.0-beta.4 · 2026-12-05
 
 ## Hardcover follows your KOReader language
@@ -51,11 +65,3 @@ Choose **Light text**, **Dark text**, or **Automatic** in Home's wallpaper setti
 - Bookshelf reading-time and page totals follow KOReader's statistics, including books whose page counts have changed.
 
 This is a preview release. Select the beta update channel in OrbitUI or download the attached ZIP. The stable channel continues to offer 1.5.0.
-
-# v1.5.0-beta.10 · 2026-11-30
-
-Library and Manga can now give the dock’s space to the book details panel. Open **OrbitUI settings → Dock & interface → Edit dock** and turn off **Show dock in Bookshelf**. The dock is visible by default.
-
-While it is hidden, open the Bookshelf **☰ Start menu → Show dock temporarily**. Tap a shortcut to use it, or tap anywhere outside the dock to return to the same shelf page. The regular pagination controls and your custom Start menu remain available.
-
-To install this beta, enable **Include preview releases** under **OrbitUI → System & maintenance → Updates**, then check for updates and restart KOReader after installation.

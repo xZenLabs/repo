@@ -1,3 +1,19 @@
+# calibre-26.12.7 · 2026-12-05
+
+Nimbus can now tell you when there's a new version of the Calibre plugin.
+
+## New
+
+- **Update notifications.** When Calibre starts, Nimbus checks for a new plugin release and asks if you want to install it. It asks once per version, and after that you can install it from the Nimbus menu whenever you like.
+- **You can turn it off.** Untick *Check for plugin updates when Calibre starts* in the Nimbus settings.
+
+## Fixed
+
+- **Update checks keep finding Calibre releases.** A run of KOReader releases could push them out of view, making Nimbus say you were up to date when you weren't.
+
+
+**Full Changelog**: https://github.com/ultimatejimmy/nimbus/compare/calibre-26.12.6...calibre-26.12.7
+
 # calibre-26.12.6 · 2026-12-04
 
 This update protects your cloud library when Google Drive has trouble answering.
@@ -40,12 +56,3 @@ This release also includes the *OneDrive 401* download fix from the previous one
 - Fixed books **keeping the wrong title**, or showing up as repeats of another book, after a cloud copy was removed. Your book list is rebuilt once after updating, so the first scan may take a bit longer.
 
 **Full Changelog**: https://github.com/ultimatejimmy/nimbus/compare/26.12.3.2...26.12.3.3
-
-# 26.12.3.2 · 2026-12-03
-
-- **Fixed:** the library could fail to load on some Android devices with a "Permission denied" error. Folders Nimbus isn't allowed to open are now skipped.
-- Nimbus no longer searches your *whole storage* for books when your book folder is somewhere inside it.
-
-
-
-**Full Changelog**: https://github.com/ultimatejimmy/nimbus/compare/26.12.3.1...26.12.3.2
