@@ -1,3 +1,19 @@
+# v1.6.0-beta.3 · 2026-12-05
+
+## Bookshelf crash fix
+
+Bookshelf could crash while opening or paging through a shelf when a book in the **Kanzenban / large format** binding faced forward and its cover dimensions were missing. OrbitUI now uses the shelf’s default cover proportions until it knows the dimensions. Your existing binding choices are preserved.
+
+Thanks to @gabor-ghoul for the crash log in [issue #5](https://github.com/komadorirobin/orbitui.koplugin/issues/5). It helped reproduce the failure on the same Android KOReader nightly. The separately reported Android “isn’t responding” prompt is still under investigation.
+
+## Shelves and reading stats
+
+- **Bookshelf 6.7.0** adds optional MangaDex shelves and CBZ chapter downloads, right-to-left manga covers, and per-series box styles and colours. Explicit shelf and series binding choices take priority.
+- Books copied over USB now appear in Bookshelf without manual reindexing. A new e-ink refresh option helps clear lingering images.
+- SimpleUI’s statistics views now use a shared reading ledger. Long-press the frontlight controls in Quick Settings to jump to minimum or maximum brightness.
+
+To install, enable **Include preview releases** in OrbitUI’s update settings or download the attached ZIP. The stable channel offers 1.5.0.
+
 # v1.6.0-beta.2 · 2026-12-03
 
 ## Reading dashboard
@@ -50,24 +66,3 @@ FingerTips 0.2.0 lets you keep the line of text above your finger while dragging
 The module library offers Silverfish 2.0.1 for new installations. Home supports companions from 2.0.0 and 2.0.1. Dock shortcuts for plugins that register their actions late are retained across restarts.
 
 To update, open **OrbitUI → System & maintenance → Updates**, enable **Include preview releases**, check for updates and restart KOReader after installing.
-
-# v1.5.0-beta.8 · 2026-11-28
-
-### Continue a series from the last page or Home
-
-Reaching the end of a book now marks it finished by default. The end dialog shows the cover and title of the next volume on your reader. If a volume is missing, the dialog tells you which one before offering the next available book.
-
-On Home, the finished book leaves **Ongoing books**. **Next in series** shows the next local cover with a label such as **Read volume 5**. The book stays unread until you open it. The local annual reading goal counts the finished book once, including after a restart.
-
-### Library and Manga
-
-OrbitUI can reuse the saved order of an unchanged folder shelf after restarting KOReader. On a HiBreak with 2,556 Manga files and a previously populated cache, the median first visit after restart fell from 2.06 seconds to 0.85 seconds across three paired runs. Opening a book from a series found through search now preserves the selected volume and the original search when you go back.
-
-### Hardcover and display settings
-
-- Open **Settings → Integrations → Hardcover → Hardcover activity** to follow or stop a library-wide ratings update or edition-link scan and reopen the last report. You can keep using the reader while the job runs.
-- Series names appear under series boxes by default. You can choose their position, and captions display colons from series metadata.
-- Translator credits use **(övers.)** when KOReader is set to Swedish.
-- After an OrbitUI update, the restart notice identifies the active OrbitUI version.
-
-Beta 8 was tested across two KOReader launches on the Swedish Tolino Vision Color emulator. The HiBreak shelf timings are from the preceding private build.
