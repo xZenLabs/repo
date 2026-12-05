@@ -13107,10 +13107,10 @@
       "plugin_module_aliases": ["zen_ui"],
       "source_type": "release",
       "stars": "1019",
-      "updated_at": "2026-12-05T01:01:01Z",
+      "updated_at": "2026-12-05T01:17:45Z",
       "published_at": "2026-11-12T23:51:21Z",
-      "prerelease_version": "4.4.0-beta1",
-      "prerelease_published_at": "2026-12-03T21:00:56Z",
+      "prerelease_version": "4.4.0-beta2",
+      "prerelease_published_at": "2026-12-05T01:17:22Z",
       "alpha_version": "4.4.0-alpha45",
       "alpha_published_at": "2026-12-05T00:47:03Z",
       "readme_url": "packages/koreader/zen-ui.koplugin/README.md",
@@ -13118,7 +13118,7 @@
       "release_notes_url": "packages/koreader/zen-ui.koplugin/RELEASE_NOTES.md",
       "release_notes_hash": "1bdd2ad6ea182b49d005d49e696fd1d7362718498c0d43b02b7efbb1361462c5",
       "prerelease_notes_url": "packages/koreader/zen-ui.koplugin/PRERELEASE_NOTES.md",
-      "prerelease_notes_hash": "18d6be2330801f6c89882a7e318ac0e7049275560327258711e6ffae15eb3dad",
+      "prerelease_notes_hash": "1b44671a1e12683ced968c2eaa89dabd48af72a40475facbea2eac1f6230e1a1",
       "versions_url": "packages/koreader/zen-ui.koplugin/versions.json",
       "assets": [
         {

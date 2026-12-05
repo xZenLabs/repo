@@ -1,3 +1,31 @@
+# v4.4.0-beta2 · 2026-12-05
+
+## What's Changed
+
+- Add Reading Wrapped (Extras > Reading wrapped)
+- Add Bluetooth mapping (General > Bluetooth)
+- Android: map remote, keyboard, and controller buttons (General > Map buttons)
+- Add updated Battery page (General > Battery)
+- Add updated Stats page
+- Add option to hide wifi/bluetooth connection alerts (General > Advanced)
+- Add text size for cover badges and the opening banner (Library > Appearance > Covers > Badges)
+- Add back invert image option to Reader Controls
+- Improve performance of stats page
+- Allow batch deleting annotations
+- Make books settings 'set as default' apply globally (previously opened books)
+- Library opens faster: the listing is kept when switching tabs
+- Plugins can add books to the Authors, Series, Languages, and Tags views
+- CBZ books show title, author, series, tags, and description from their ComicInfo.xml
+- AI Dictionary plugin actions show in the highlight menu (Reader > Highlight / Lookup > Show AI Dictionary)
+- Setup guide: set the interface font size and the reading font for every book, with a live preview (About > Setup Guide) setting as default from inside a book also applies to all books
+- Setup guide: automatic scaling resets custom font sizes so ZenOS sizes text for your screen, e.g. on low-DPI devices
+- Page browser: tap the page number text above the slider to jump to a page
+- Fix: crash on Android when opening a footnote popup
+- Fix: long press did nothing on plugin buttons (Launcher, Controls) and in the plugin and KOReader menus they open
+- Fix: icon badges not centered if using a different font than default
+- Fix: page arrows sat too high in the book strip controls
+- Fix: crash on Kindle when a Wi-Fi scan ran right after waking the device
+
 # v4.4.0-beta1 · 2026-12-03
 
 ## What's Changed
@@ -250,17 +278,3 @@ Run PASS; screen 1236×1648; 2 warm-ups + 10 measured; spawn → UI ready 618 ms
 - Background OPDS downloads with queueing and Read now
 - Library and OPDS context menu icons follow custom icon packs
 - Fix startup crash loop on books whose cover extraction keeps crashing
-
-# v4.3.0-beta2 · 2026-10-30
-
-## What's Changed
-
-- Add pinned pages (Hold text or image to pin)
-- Add footnote quick view
-- Pan and zoom pinned images, including illustrations embedded in EPUBs
-- Keep the reader status bar visible behind reference popups
-- Better Rakuyomi settings (Extras > Rakuyomi)
-- Add customizable reader controls (bottom tab menu in a book) (Reader > Reader controls)
-- Update page browser (Reader > Page browser)
-- Update highlight function
-- Update highlight submenu (Reader > Lookup / Highlight)
