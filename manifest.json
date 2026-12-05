@@ -13088,7 +13088,7 @@
     {
       "id": "zen-ui",
       "name": "ZenOS",
-      "version": "4.4.0",
+      "version": "4.4.1",
       "description": "A clean, minimal E-Reader experience",
       "author": "ZenLabs",
       "category": "theme",
@@ -13099,7 +13099,7 @@
       "featured_image": "packages/koreader/zen-ui.koplugin/assets/featured.png",
       "featured": true,
       "featured_order": 3,
-      "size": "5113270",
+      "size": "5117448",
       "source": "https://github.com/xZenLabs/zen-os",
       "source_asset": "zenos.koplugin.zip",
       "source_asset_aliases": ["zen_ui.koplugin.zip"],
@@ -13107,8 +13107,8 @@
       "plugin_module_aliases": ["zen_ui"],
       "source_type": "release",
       "stars": "1026",
-      "updated_at": "2026-12-05T20:01:00Z",
-      "published_at": "2026-12-05T08:22:12Z",
+      "updated_at": "2026-12-05T20:15:40Z",
+      "published_at": "2026-12-05T20:15:18Z",
       "prerelease_version": "4.4.1-beta1",
       "prerelease_published_at": "2026-12-05T19:06:09Z",
       "alpha_version": "4.4.1-alpha2",
@@ -13116,7 +13116,7 @@
       "readme_url": "packages/koreader/zen-ui.koplugin/README.md",
       "readme_hash": "c76faa5fcb3c17e72aeb7150c68d4a17ecaec614",
       "release_notes_url": "packages/koreader/zen-ui.koplugin/RELEASE_NOTES.md",
-      "release_notes_hash": "50db2ea4f34668c349c93d39665e79e439b9ba4b2daae150a38c7cd9b617005f",
+      "release_notes_hash": "d883bff624e2aec19a7150de63d2bedd824f86c98f32db4a76cec75ba0a060cb",
       "prerelease_notes_url": "packages/koreader/zen-ui.koplugin/PRERELEASE_NOTES.md",
       "prerelease_notes_hash": "d481f1438ce97ddbb671f391b89071a87aada3bab18f26494d60509d97b62dd5",
       "versions_url": "packages/koreader/zen-ui.koplugin/versions.json",
@@ -13124,14 +13124,14 @@
         {
           "arch": "any",
           "asset": "zenos.koplugin.zip",
-          "url": "https://github.com/xZenLabs/zen-os/releases/download/v4.4.0/zenos.koplugin.zip",
-          "size": "5113270"
+          "url": "https://github.com/xZenLabs/zen-os/releases/download/v4.4.1/zenos.koplugin.zip",
+          "size": "5117448"
         },
         {
           "arch": "any",
           "asset": "zen_ui.koplugin.zip",
-          "url": "https://github.com/xZenLabs/zen-os/releases/download/v4.4.0/zen_ui.koplugin.zip",
-          "size": "5114678"
+          "url": "https://github.com/xZenLabs/zen-os/releases/download/v4.4.1/zen_ui.koplugin.zip",
+          "size": "5118858"
         }
       ]
     },

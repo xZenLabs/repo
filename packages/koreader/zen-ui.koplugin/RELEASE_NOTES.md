@@ -1,3 +1,10 @@
+# v4.4.1 · 2026-12-05
+
+## What's Changed
+
+- Kindle: choose between Kindle HID Passthrough and Zen Bluetooth on startup when the passthrough is installed
+- Brightness and warmth gestures show a slider at the top that you can tap or drag
+
 # v4.4.0 · 2026-12-05
 
 ## What's Changed
@@ -241,12 +248,3 @@ Run PASS; screen 1236×1648; 2 warm-ups + 10 measured; spawn → UI ready 663 ms
 - Fix startup crash loop on books whose cover extraction keeps crashing
 - End of book page forward key opens the next book in the series, or the library if none
 - Bug fixes & performance improvements
-
-# v4.2.0 · 2026-10-15
-
-## What's Changed
-
-- Add accent color (Interface > Accent color)
-- Better support for icon packs
-- Scale opening banner and badge font
-- Bug fixes
