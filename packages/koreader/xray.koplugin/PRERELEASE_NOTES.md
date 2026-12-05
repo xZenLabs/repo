@@ -1,3 +1,28 @@
+# 26.12.5-beta · 2026-12-05
+
+## Edit and delete X-Ray entries
+
+You can now fix the AI when it gets something wrong.
+
+- **Edit** descriptions, roles, status, occupation and gender. Your change applies from the page you're on, so earlier pages stay as they were.
+- **Delete** entries you don't want. Updates won't add them back, and you can restore them from *Maintenance > Deleted Entries*.
+- **Undo** your edits any time with the restore button on the edit screen.
+- A new full-page editor, with *Page up* and *Page down* for long descriptions.
+
+## Fixes
+
+- Long popups no longer run off the screen.
+- Enter and the D-pad centre button now work in popups and cards.
+- Touch devices no longer show a highlight until you use the arrow keys.
+
+## Good to know (beta)
+
+- If X-Ray had already read ahead, later pages show your edited text until it learns something new.
+- Names, aliases and timeline events can't be edited yet.
+- *Rebuild X-Ray Data* removes your edits. Deletions are kept.
+
+**Full Changelog**: https://github.com/ultimatejimmy/xray.koplugin/compare/26.12.4-beta...26.12.5-beta
+
 # 26.12.4-beta · 2026-12-04
 
 ## 26.12.4-beta
@@ -50,11 +75,3 @@ Fix #172 for Kobo readers
 * @Pepe-PL made their first contribution in https://github.com/ultimatejimmy/xray.koplugin/pull/171
 
 **Full Changelog**: https://github.com/ultimatejimmy/xray.koplugin/compare/26.11.20...26.11.24-beta
-
-# 26.11.18-beta · 2026-11-18
-
-## What's Changed
-
-* Some UI updates
-
-**Full Changelog**: https://github.com/ultimatejimmy/xray.koplugin/compare/26.11.17-beta...26.11.18-beta

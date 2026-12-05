@@ -1,3 +1,113 @@
+# v4.7.0 · 2026-12-05
+
+
+Handwritten flashcards with spaced repetition, the Board (a pinboard beside your book), stickers on the board, sharp ink when zoomed in, notes on the left in split screen, the Gel pen, a trash you can turn off, a new Guide, and fixes for Android flashing, see-through highlighter lines and highlight colours.
+
+### Added
+
+- Flashcards: handwritten cards to learn by heart, each asked again just before
+  you would forget it (the FSRS schedule Anki uses). Make a card by lassoing
+  writing and choosing Make card (then lasso its answer, or write it later), by
+  lassoing a diagram and choosing Cover-up card to hide its labels one at a
+  time, by writing straight into a deck on flashcard paper, from a book's
+  selection menu (Flashcard: the passage as the question, as the answer, or
+  with words hidden), or from a card on the Board. A card made with one side
+  can get the other from anything selected later: the next card menu offers
+  Answer to (or Question for) that card, and Add to a card lists every card
+  still missing a side. The Flashcards folder holds decks only, and starts with
+  a Review and study tile. Cards opens from the library (its Cards button), an
+  open deck's page bar, the quick menu, a book's Ink Away menu or a gesture: today's
+  reviews, a streak, decks as stacks in their own colour or the theme colour,
+  grouped by folder, and each deck's cards, numbers and week ahead. Review
+  shows each card as a ticket with its answer face down, with Write first to
+  answer by hand before looking, undo, and Study ahead. Decks are notebooks, so
+  they sync, move and go to the trash like any other, and a card leads back to
+  the page, passage or board it came from.
+- The Board: a pinboard for a book, beside it in split screen or over the whole
+  screen. Pin a passage from the book's selection menu (Add to board), add
+  sticky notes, typed notes, titles and pictures, write anywhere, and tie cards
+  together with string, with a word on it if you like. Pinned passages show a
+  pin in the book's margin; a tap peeks at the card, and a card leads back to
+  its page. Export a board as PDF pages, one large page or a picture. Boards
+  live in the library next to notebooks, and a board can be made without a book.
+- Stickers on the Board: Add (on the Board's toolbar) has Stickers, with the
+  whole sticker sheet, your own stickers (Mine) included. A built-in sticker
+  goes on as ink, to move, size and recolour; one of yours lies on the board as
+  it is, with no frame, and takes a pin when a string is tied to it. New cards
+  and stickers are put clear of the stickers already there.
+- Sharp ink when zoomed in (#44), in Settings, Screen, off by default. Zoomed
+  in, the ink is drawn again at that size once the page stops moving, so lines,
+  shapes and text stay smooth instead of showing their pixels. Nothing saved
+  changes, so older notes get sharper too. Pens keep their look: Pencil and the
+  textured brushes keep their own grain. The paper, its ruling, PDF pages,
+  pictures and paint bucket fills are still scaled as before, and a page with a
+  smudge, or a see-through pen drawn with symmetry, stays scaled. It works the
+  processor harder, so it is left off for older readers to choose.
+- The trash can be turned off (#104): "Keep deleted things in the trash" in the
+  trash (Library, its menu, Trash). When it is off, what you delete is gone at
+  once, and the question before deleting says it can't be brought back. It is on
+  by default, as before.
+- Notes on the left of the book in split screen, for left-handed writers, whose
+  arm otherwise lies over the book while writing. In the split screen settings,
+  Side by side now has "Notes side": Left or Right. With the notes on the left
+  the book is laid out in the right part; its taps, page turns, word selection
+  and footer work there as they do on the left. The Board beside a book has the
+  same choice, "Board side". Reported on Reddit.
+- Gel pen (Pens, Write): a fine pen with smooth, anti-aliased edges, for small
+  handwriting that looks stepped with the other pens. It draws live as a solid
+  pen does, as fast, and its edges are smoothed as the pen lifts; exports, the
+  lasso, layers and the eraser treat it as any pen. Not among the starting pens:
+  in the pen settings (tap the pen button again), add a pen or change a pen's
+  kind, and Gel pen is under Write, next to Fineliner. Asked for on Reddit.
+
+### Changed
+
+- The Guide (Settings, Guide) covers what came since it was written: new topics
+  for Flashcards, the Board and Beside the book (split screen, notes on the
+  left, Make room, pins, two pages), and cards for stickers, the Gel pen, sharp
+  zoom, covers, folder colours, the trash switch, handwritten notes on
+  highlights, highlight labels, screen clips, book export, sending to a phone
+  and cloud sync.
+
+### Fixed
+
+- A highlighter or marker line held still to straighten stays see-through
+  (#105). It became a shape when it snapped straight, and shapes are drawn
+  solid, so it covered the text under it. A see-through pen's line, box or
+  ellipse now stays ink of the same pen, with the straightened points.
+- The screen flashing on Android phones and tablets, seen on the colour wheel
+  (#103). "Lighter screen updates" (Pens and input) now starts off on screens
+  that are not e-ink, where the whole window is drawn anyway; Boox and other
+  e-ink readers keep it on. With it on, a window of another format or size was
+  sent once undrawn, showing an old frame, before the right one; it is now
+  drawn first.
+- Book notes written on another reader (a tablet, say) fit the notes window on
+  this one. The window used this screen's page size, so the page was cut off on
+  the right and a black band showed under it. It now shows the page whole, in
+  its own shape, as the app and the split screen already did.
+- Words picked out and looked up in the book while writing beside it in split
+  screen (Scribe). Palm rejection only kept the hand off the notes: a touch on
+  the book went straight to the reader. Now, while the pen is down, hovering
+  or just lifted, a finger touch on the book is kept from it for its whole
+  length, as on the notes. The pen tapping the book and a finger with the pen
+  away still work it. Reported on Reddit.
+- Highlights made with the highlighter coming out yellow whatever the pen's
+  colour. KOReader before 2025.08 saves a new highlight in its default colour
+  and ignores the one it is given; Ink Away now gives it the pen's colour
+  afterwards (writing a PDF's annotation again). Separately, a PDF exported
+  from a book drew grey highlights and ones in your own colours in yellow;
+  they keep their colour now. Reported on Reddit.
+- Scrolling the book in split screen does less work: the notes are painted
+  again with every step of the book, and filled their whole part with white
+  before drawing over it. They now fill only around the page: about a third
+  less per step (4 to 6 ms down to 3 to 4 ms on a desktop), the same pixels.
+  Lag on a Boox was reported on Reddit; the crash reported with it has not
+  been reproduced.
+- A stray line of ink a pixel off the end of a Ballpoint or Fountain stroke
+  (and the eraser's path) on a page shown smaller or bigger than its own size.
+  The part of the page drawn again as the pen lifted could stop a pixel short
+  of its edge, leaving the stroke's last row or column as it was drawn live.
+
 # v4.6.0 · 2026-12-01
 
 Ink Away 4.6.0 brings split screen, with a notebook beside the book you are reading, and highlights that go on over a page turn. It also adds covers and frames in Ink Away's own library, layer opacity, choosing several pages at once, merging notebooks and folders for your own stickers. Fixed: laggy drawing on layers, the lasso bringing back erased ink, notebook pages that slid under the hand, and night mode.
@@ -89,12 +199,3 @@ A fix for big notebooks that would no longer open, plus night mode, Kobo and Sim
 ### Added
 
 - **Your notebooks and drawings on SolarUI's shelf.** Ink Away now keeps the pictures of your notebooks and drawings for any home screen that asks for them, not only Bookshelf, so SolarUI's notebook shelf shows them in its own covers and opens each one on the page you left. Bookshelf keeps working as before.
-
-# v4.5.1 · 2026-11-16
-
-A hotfix for exact-line rooms on KOReader 2026.07 and older.
-
-### Fixed
-- A book could stop opening after its first exact-line room, on KOReader 2026.07 and older or with a book first opened before August 2026 ("invalid order function for sorting"). Places of both styles now move, a book already caught opens again with its highlights back where they were, and a highlight that points at nothing can no longer stop any book opening on an older KOReader.
-
-Full changelog: https://github.com/EmirErtorer/ink-away.koplugin/blob/main/CHANGELOG.md
