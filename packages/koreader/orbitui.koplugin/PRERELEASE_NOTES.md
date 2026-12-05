@@ -1,3 +1,15 @@
+# v1.6.0-beta.4 · 2026-12-05
+
+## Hardcover follows your KOReader language
+
+The Hardcover settings menu and its API key and refresh dialogs now use English when KOReader is set to English. Swedish readers get the Swedish labels from the translation catalogue.
+
+Both the full goal card and the compact row also use the selected language for book and page counts, dates, and progress messages. The Reading dashboard translates the default annual goal title and preserves any name you chose in Hardcover.
+
+Thanks to @alxhslm for tracking this down in [issue #6](https://github.com/komadorirobin/orbitui.koplugin/issues/6). The settings and both layouts were tested in English and Swedish on a Tolino Vision Color emulator.
+
+To install, enable **Include preview releases** in OrbitUI’s update settings or download the attached ZIP.
+
 # v1.6.0-beta.3 · 2026-12-05
 
 ## Bookshelf crash fix
@@ -47,22 +59,3 @@ Library and Manga can now give the dock’s space to the book details panel. Ope
 While it is hidden, open the Bookshelf **☰ Start menu → Show dock temporarily**. Tap a shortcut to use it, or tap anywhere outside the dock to return to the same shelf page. The regular pagination controls and your custom Start menu remain available.
 
 To install this beta, enable **Include preview releases** under **OrbitUI → System & maintenance → Updates**, then check for updates and restart KOReader after installation.
-
-# v1.5.0-beta.9 · 2026-11-29
-
-### Choose your text selection menu
-
-FingerTips 0.2.0 lets you keep the line of text above your finger while dragging and open KOReader’s full highlight menu as soon as you release. Actions from plugins such as KOAssistant are available there. Turn off **Use FingerTips menu** under **OrbitUI settings → Integrations → Reader panel & X-Ray** to try it. The compact menu with your six shortcuts is still the default.
-
-### Home and series
-
-- Long-press a Reading dashboard card to try a replacement in its actual slot. Choose **Keep** or **Undo** after seeing how it fits.
-- Long-press a cover in the ongoing books fan and choose **Where was I?** to see saved details such as your chapter and most recent highlight. **Continue reading** reopens that book at your saved position.
-- Open a numbered series box to see which volumes you have finished and open the next one. If a volume is missing, you can view details for the next available volume before deciding whether to skip ahead.
-- Home now respects gestures assigned in KOReader’s file manager. The SimpleUI library banner can show a reading icon or the default percentage.
-
-### Silverfish
-
-The module library offers Silverfish 2.0.1 for new installations. Home supports companions from 2.0.0 and 2.0.1. Dock shortcuts for plugins that register their actions late are retained across restarts.
-
-To update, open **OrbitUI → System & maintenance → Updates**, enable **Include preview releases**, check for updates and restart KOReader after installing.

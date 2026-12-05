@@ -1,3 +1,67 @@
+# v0.8.9 · 2026-12-05
+
+## 月读 v0.8.9
+
+KOReader 插件包：`book.koplugin-v0.8.9.zip`
+
+输入法词库（整库，手动 sideload）：`dictionary.sqlite3 dictionary-wubi.sqlite3 dictionary-cangjie.sqlite3 dictionary-zhuyin.sqlite3`
+
+安装：解压后将 `book.koplugin` 复制到 `koreader/plugins/`，然后重启。
+
+词库 sideload：下载对应布局的词库，直接放入 `koreader/.moon/`
+（与 `book.sqlite3` 同级）。附件已使用最终文件名，无需重命名。
+
+### 更新内容
+
+相对上一版本 `v0.8.8`：
+
+#### 新功能
+
+- :sparkles: (ime): 输入法设置新增安卓输入法与虚拟键盘开关 (aa1b546e)
+- :sparkles: (source): 网页书源可切换 User-Agent，新增逐本请求限速执行器 (87af736a)
+- :sparkles: feat(reader): 全书进度按章节字数加权，设置可选按字数或按章数 (7b2155a7)
+- :sparkles: feat(home): 首页新增阅读月历与当日阅读组件 (49c23e96)
+- :sparkles: feat(setting): 设置新增首页页，可管理并排组合、隐藏首页 (70872aa8)
+- :sparkles: feat(home): 首页原生支持组件并排组合 (e9f3de5b)
+- :sparkles: (vertical): 新增竖排阅读，开启时自动切换伪直排字体 (db272730)
+- :sparkles: (font): 本地字体选择器改用云端分类，新增伪直排栏与购物车入口 (a9ac3e69)
+- :sparkles: (bionic): 快捷面板新增仿生阅读，生成词首加粗的独立版本 (5c52a112)
+- :sparkles: (typeset): 排版页支持保存、套用、删除我的预设 (950d76f5)
+- :sparkles: (weather): 天气设置改表单，支持选择数据源 (86658f1f)
+- :sparkles: (panel): 添加动作窗口按分组分页，插件入口直接展开在「其他」，可删光动作 (5f4fd060)
+
+#### 修复
+
+- :bug: (wallpaper): 阅读页壁纸夜间按屏幕与图片反色设置补偿 (4fc398af)
+- :bug: (night): Android 整屏送显时已反色，图标、点阵与颜色块不再预反 (103d7f03)
+- :bug: (reader): 开书时先交还整屏反色，夜间首帧不再闪白 (3246583a)
+- :bug: (reviews): 没记来源的旧段评关联归 legacy 来源，不再依赖登记顺序 (2a34dc68)
+
+#### 界面
+
+- :lipstick: (home): 书架与统计组件设置改成表单 (671ce48d)
+
+#### 性能
+
+- :zap: (vertical): 竖排旋转页缓冲就地反色走 C，避免整页逐像素回退 (32d840da)
+
+#### 重构
+
+- :recycle: (reviews): 段评类型注解改用中性名，去掉 Wechat 前缀 (1892790a)
+
+#### 变更
+
+- :children_crossing: (tasks): 字体下载不再被同步、缓存等异类任务排队 (ce4ed860)
+- :children_crossing: (typeset): 保存/删除预设并入预设下拉，去掉我的预设分组 (ecbaa4fb)
+- :speech_balloon: (reflow): 「优化排版」改名「转为 EPUB」，说明讲清有损转换 (05b24c41)
+- :children_crossing: (panel): 设置页插件入口直接展开，去掉「添加插件入口」行 (b02169db)
+- :speech_balloon: (panel): 快捷动作补分组与一行说明，翻译同步 (f9ca74b5)
+- :speech_balloon: (reviews): 功能说明不再写死微信读书 (0f1db447)
+
+### 完整对比
+
+https://github.com/AnkioTomas/moon/compare/v0.8.8...v0.8.9
+
 # v0.8.8 · 2026-12-04
 
 ## 月读 v0.8.8
@@ -161,40 +225,3 @@ KOReader 插件包：`book.koplugin-v0.8.5.zip`
 ### 完整对比
 
 https://github.com/AnkioTomas/moon/compare/v0.8.4...v0.8.5
-
-# v0.8.4 · 2026-12-02
-
-## 月读 v0.8.4
-
-KOReader 插件包：`book.koplugin-v0.8.4.zip`
-
-输入法词库（整库，手动 sideload）：`dictionary.sqlite3 dictionary-wubi.sqlite3 dictionary-cangjie.sqlite3 dictionary-zhuyin.sqlite3`
-
-安装：解压后将 `book.koplugin` 复制到 `koreader/plugins/`，然后重启。
-
-词库 sideload：下载对应布局的词库，直接放入 `koreader/.moon/`
-（与 `book.sqlite3` 同级）。附件已使用最终文件名，无需重命名。
-
-### 更新内容
-
-相对上一版本 `v0.8.3`：
-
-#### 修复
-
-- :bug: (panel): 第三方菜单项 text 是数字时转成字符串，下拉菜单不再崩 (f740852e)
-- :bug: (azw3): 修复首个非正文记录为 0xFFFFFFFF 的漫画 mobi 打不开 (e533b8ce)
-- :bug: (mem): crengine 缓存上限同时受可用内存限制，低内存设备改边距不再被杀 (#185) (afb08342)
-- :bug: (webdav): Legado 进度文件名不再二次编码，书名取 epub 原文 (#157) (820c6a0a)
-- :bug: (reader): 按章书源切章不再无限等待预排版子进程，最多等 2 秒 (#184) (a43cabf2)
-- :bug: (workers): 可用内存不再扣 Mapped，与顶栏同口径；内存不足不再弹英文 toast (15d0260f)
-- :bug: (workers): 子进程自行 _exit 并兜住异常，避免漏网子进程变成第二个月读实例 (3dfbc06b)
-- :bug: (desktop): 退书关文档、建 FM、开桌面合回同一拍，不再闪出原生文件管理器 (109197db)
-- :bug: (wallpaper): 弹窗壁纸按弹窗自身尺寸取图，边框图不再错位 (5f0828b0)
-
-#### 变更
-
-- :fire: (reader): 删除切章预排版缓存，没有正向收益 (#184) (76d51e2f)
-
-### 完整对比
-
-https://github.com/AnkioTomas/moon/compare/v0.8.3...v0.8.4
