@@ -229,6 +229,23 @@ plugin's own reading-progress sync.
 | **Undo accidental opening** | A separate device patch and version-compatible server extension. Not bundled with or enabled by OrbitUI. |
 | **Hardcover single-writer compatibility** | A separate optional device patch lets BookOrbit remain the automatic Hardcover writer while retaining Hardcover linking/edition/metadata tools. |
 
+In the Reading dashboard, long-press a card and choose **Replace module** to
+add **Sync activity** or **A year ago**. Tap Sync activity for Hardcover jobs
+and BookOrbit sync details. A year ago shows the book with the most reading
+time within a week either side of last year's date. Tap its cover to reopen
+the local copy.
+
+In a series, open **Reader panel → Previously in this series** to revisit pins
+and highlights from the preceding local volume. A finished volume can also
+offer its saved KOAssistant summary. To name highlight colors, open **OrbitUI
+settings → Integrations → Reader panel & X-Ray → Customize text selection menu
+→ Highlight color names**. Clear a name to restore the usual color label.
+
+Tap a BookOrbit shelf card's heading, or long-press the BookOrbit Want to Read
+shelf in Bookshelf and choose **Browse all books in BookOrbit**. On a book's
+detail page, open the menu and choose **Files on this device** to open a local
+copy or choose a download or update in BookOrbit's download dialog.
+
 Local and BookOrbit Want to Read are **separate modules**, never silently
 substituted for one another. Shelf/smartscope rules run on the server; cards
 show cached results first and refresh visible cards asynchronously, at most
