@@ -1,3 +1,12 @@
+# v6.2 · 2026-12-06
+
+## Optimizations
+
+- **Background cache:** PaperBG now prunes old processed images from `cache/paperbg`, keeping only the newest few. 
+- **Memory:** the buffers used by page turn animations are now freed when a book is closed or when "No animation (avoid flash)" is selected, instead of staying allocated for the whole session.
+- **Page animation:** fixed an edge case where, if Koreader re-rendered the page while turning, the animation could start from a screenshot that already showed the new page.
+- **Cleanup:** removed an unused module load and unused variables.
+
 # v6.1 · 2026-12-06
 
 Ink Variation: Fixed an issue that could cause pages to appear excessively dark and speckled on e-ink devices.
@@ -38,14 +47,3 @@ fixed the frame flashing (disappearing and redrawing) on every page turn on e-in
 
 **Page animation:**
  removed the automatic step limits on e-ink (Wipe was capped at 5 steps and Blinds at 2). You can now choose any value up to 15 and decide what works best for your device, keep in mind that the higher the steps the higher the battery consumption (this is all in theory, you can do your own tests as I'm not really sure how much battery consumption each step will take).
-
-# v5.0 · 2026-11-19
-
-## What's new
-
-**Margin styles:** Decorative frames drawn around the page margins while you read.
-
-- 13 styles to choose from.
-- Adjustable line thickness and distance from the edge.
-- Custom frame color on color screens.
-- Custom gesture to toggle it on/off (gestures/general/toggle paper dots margins)
