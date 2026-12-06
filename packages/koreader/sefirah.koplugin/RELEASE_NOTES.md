@@ -1,3 +1,11 @@
+# v1.8.1 · 2026-12-06
+
+### Fixes
+- **Warmth by swipe**: swiping along the right edge did almost nothing on many e-readers (Kobo, Kindle) while the bubble showed a high percentage. Warmth is now set correctly and the bubble shows the value actually applied. On older e-readers without a light mixer, the light is turned on when needed.
+
+### Info
+- **Physical buttons**: confirmed on Kobo Libra 2 and Kindle Voyage. On the Kindle Voyage you also need to install the KOReader patch `2-voyage-pagekeys` (without it, the buttons don't work anywhere in KOReader).
+
 # v1.8 · 2026-12-06
 
 ### New
@@ -66,11 +74,3 @@ Translations: missing messages added in all languages.
 ### Changes
 
 No more sources bundled in the plugin: all of them are downloaded from Sefirah Source Hub (Sources tab › “Refresh the catalogue”, Wi-Fi required). The plugin is much lighter. Sources already on your e-reader keep working. Catalogue icons show up right in the Sources tab, and sources you had installed are restored automatically when the catalogue refreshes (if a plugin update wiped them).
-
-# v1.5 · 2026-10-28
-
-## English
-
-### New
-- **Sources**: the tab reads the Sefirah Source Hub catalogue. Tap the install icon to download and install a source, no manual copying. The antenna icon offers "Refresh the catalogue" or "Receive with a code". An "Update" button shows in the settings of a Hub source when a newer version exists.
-- **New extensions**: LNCrawler, MyDramaNovel, WordRain.
