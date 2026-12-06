@@ -1,3 +1,13 @@
+# v3.3.0-beta.2 · 2026-12-06
+
+- **Zotero-style `Capture area snapshot` tool** (draw, move, and resize a selection rectangle; `Capture` & `Capture + Note`) for both **PDF/DjVu/CBZ** and **EPUB**
+- **Per-highlight `Snapshot` toggle** in the highlight selection menu and quick edit popup for paged documents
+- **Simplified `Area snapshots` modes**: `Manual only` (default), `Auto (areas & equations)`, and `All PDF highlights`
+- **Gesture action**: `Tomedown: Capture area snapshot` under *Gesture manager → Reader*
+
+**SHA256** (`tomedown.koplugin-v3.3.0-beta.2.zip`):
+`2a1091531cf01cebb9ca011beda6518d1b4a072b53e15fb4f5e86165d65720f0`
+
 # v3.3.0-beta.1 · 2026-12-06
 
 ### Beta Preview: PDF, DjVu, and CBZ Area & Equation Snapshots
@@ -39,16 +49,5 @@ Test build for **List-item highlights** (Discussion #56, PR #58).
   - **Editorial + Line (`---`)**: combines inline quote attribution with `---` between highlights and `##` chapter headings.
 - **100% cross-profile & merge compatibility**: works across **Obsidian**, **Standard (GitHub / HTML)**, and **CommonMark**, with full support for `Inline`, `Callout ([!note])`, and `Footnotes` personal notes as well as `Keep my notes` (`preserve`) merges.
 - **Includes everything from `v3.1.0-beta.7`**: InkAway eraser fidelity, highlight-first sorting, unified multi-word EPUB/PDF annotations, stable anchor IDs, automatic orphan SVG cleanup, direct TOC chapter lookup, and highlight color labels & custom aliases (#53).
-
-You can install or update directly in KOReader via **Tomedown > Settings > App & updates > Release channel > Beta > Check for beta updates**.
-
-# v3.1.0-beta.7 · 2026-11-28
-
-### Beta Pre-Release: Eraser Fidelity, Highlight-First Ordering & Per-Book Color Aliases (#55)
-
-- **InkAway eraser fidelity inside handwritten notes**: `kind = "erase"` strokes inside `Book notes` (`.inkaway`) now remove/split prior erased strokes so erased letters never reappear in exported SVGs, while preserving strokes drawn afterwards.
-- **Handwritten notes sorted under their linked highlight**: when a handwritten note shares the same page and timestamp as a text highlight, the text highlight always appears first with the handwritten note directly underneath it.
-- **`Color aliases` in `Current book`**: added `Color aliases` directly under `Current book > Format & layout > Notes & highlights` alongside `Highlight color`.
-- **Includes everything from `v3.1.0-beta.6`**: unified multi-word EPUB/PDF annotations, stable anchor IDs, automatic orphan SVG cleanup, direct TOC chapter lookup, and highlight color labels (#53).
 
 You can install or update directly in KOReader via **Tomedown > Settings > App & updates > Release channel > Beta > Check for beta updates**.

@@ -1,3 +1,36 @@
+# v1.4.0 · 2026-12-06
+
+# Aleph 1.4.0
+
+The first release since 1.3.0. Aleph now reaches beyond the e-reader: your Calibre-Web library, a Dropbox sync of its own, and a lot more on the book pages.
+
+## New
+
+- **Calibre-Web in the Library.** Set your server in Settings → Library → Calibre-Web and the Library gets a **This device / Calibre-Web** switch. Browse with covers, sort (title, author, series, added, read, progress), filter (status, genre, format, language, pages, release year), search, see which books you already have, and open a book's page with description, genres, similar books and more by the author. **Download** one book, or hold and tap to **download up to 50 at once**. When Calibre changed a book you have, **Update** (or **Update all**) replaces it and keeps your place, highlights and notes. A Calibre-Web widget for Home.
+- **BookOrbit as the library (experimental).** The same screen can browse and download from a BookOrbit server. It has not been tried against a real BookOrbit server yet; please report what you find.
+- **Aleph sync through Dropbox** now also brings your **reading statistics, goals, highlights and notes**, with a **Sync status** screen (and widget) that says what last synced, what worked and what is waiting. Two copies of the same book are recognised by their Calibre or Goodreads ID, and positions sync wherever the text is the same.
+- **Book pages:** **Book N** and **Next: Book N** for a series, the time left and the day you would finish, and two new statuses, **Rereading** and **Skimmed**.
+- **Widget colours:** a colour picked in Customize Home now shows with Home's colours on Accents too: on the widget's bars, dots and icon, and Continue reading, the clocks and the moon take its dark shade instead of turning black (#6). Tinted still washes the whole tile.
+- **Home:** a **Pages** panel in Customize Home (go to, reorder, rename, reset), and new widgets.
+- **Library:** **Show series in the library** (a book of a series shows its number and series name, like "3. Series name"; asked for in #7), **Titles under covers** for the grid, and choosing several books to act on.
+- **X-Ray:** the previous book's names when you read a series.
+- **Reader:** a configurable highlight menu (colours and buttons), a configurable Controls tab, a "New button" picker.
+- **Check for updates** in Settings → About, and a **Check secure connections** test.
+- **Russian** translation (#10, thanks to alimanew777 for asking).
+
+## Downloads
+
+- **aleph.koplugin.zip**: the plugin. Unzip it into KOReader's `plugins` folder (it contains the `aleph.koplugin` folder).
+- **aleph-goodreads-cookie-1.0.4-chrome.zip**: a small browser extension for Chrome, Edge, Brave and Vivaldi. It sends your goodreads.com sign-in from your computer to Aleph on your e-reader, to sign in to Goodreads. See [Goodreads cookie extension](https://github.com/lara-2-ko/aleph.koplugin/wiki/Goodreads-Cookie-Extension).
+- **Firefox version of the extension** (zip or `.xpi`): the same, for Firefox 140 or newer.
+- **aleph-wallpapers.zip**: seven seasonal wallpapers made for Aleph at the Kindle Colorsoft's size. Copy them to an `images` folder on your e-reader. See [Wallpaper](https://github.com/lara-2-ko/aleph.koplugin/wiki/Wallpaper).
+
+## Notes
+
+- Install by replacing the `aleph.koplugin` folder (see [Updating](https://github.com/lara-2-ko/aleph.koplugin/wiki/Updating)); your settings and layouts are kept.
+- Tested on Kindle Paperwhite and Colorsoft with KOReader 2026.07.1.
+- Aleph is free. If you want to say thanks: [buy me a coffee](https://buymeacoffee.com/lara.2.ko).
+
 # v1.3.0 · 2026-11-20
 
 ## Aleph 1.3.0
@@ -393,16 +426,3 @@ The e-reader listens only while that screen is open, for at most 10 minutes. The
 Download **aleph.koplugin.zip** below, extract it and copy the `aleph.koplugin` folder into KOReader's `plugins` folder, replacing the old one. Then restart KOReader. Storefront users will get the update automatically.
 
 Not compatible with ZenOS or Simple UI. See the README for which other plugins work alongside Aleph.
-
-# v1.0.1 · 2026-11-10
-
-A small update with two fixes.
-
-## Fixes
-
-- **Night mode:** a book with a page colour chosen in **Style → Background** could turn white in night mode and flash on every page turn. In night mode, pages now use KOReader's normal colour, so they stay dark, and your chosen colour comes back when night mode is off. Colours too dark to read on can no longer be picked as a page colour.
-- **Top menu:** the round check marks no longer touch the text next to them.
-
-## Updating
-
-Replace the `aleph.koplugin` folder in KOReader's `plugins` folder with the one in **aleph.koplugin.zip** below, then restart KOReader. Your settings and data are kept. If you installed through Storefront, you can update from there.
