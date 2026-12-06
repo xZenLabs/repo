@@ -1,0 +1,23 @@
+# Units plugin for KOReader
+# https://github.com/liskin/units.koplugin
+# zenpm:auto-scraped
+id=units
+name=Units
+version=1.0.2
+description=lightweight units conversion plugin for KOReader
+author=liskin
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/liskin/units.koplugin
+stars=5
+updated_at=2026-12-06T09:01:04Z
+published_at=2026-10-17T14:12:13Z
+readme_url=packages/koreader/units.koplugin/README.md
+readme_hash=0da6706511d15c1254bb83e9dda9f0255b31b489
+release_notes_url=packages/koreader/units.koplugin/RELEASE_NOTES.md
+release_notes_hash=eb62eb86fd57e7a0cbaa71d02d87e7d490aeaf27c61bd3664d4ac7818a849bd3
+releases=[{"tag_name":"v1.0.2","assets":[{"name":"units.koplugin-v1.0.2.zip","url":"https://github.com/liskin/units.koplugin/releases/download/v1.0.2/units.koplugin-v1.0.2.zip","size":22070,"digest":"sha256:02189c3963ac1a06cf8ad0ecdb9b6193e105f7e681c5f298fd348de004a861c9"}],"name":"v1.0.2"},{"tag_name":"v1.0.1","assets":[{"name":"units.koplugin-v1.0.1.zip","url":"https://github.com/liskin/units.koplugin/releases/download/v1.0.1/units.koplugin-v1.0.1.zip","size":19865,"digest":"sha256:86095fc00b9b913da9369990cd6b9b5c4c9b9e9066423d4ea0fa5bf7dee3a429"}],"name":"v1.0.1"},{"tag_name":"v1.0.0","assets":[{"name":"units.koplugin-v1.0.0.zip","url":"https://github.com/liskin/units.koplugin/releases/download/v1.0.0/units.koplugin-v1.0.0.zip","size":19791,"digest":"sha256:22f783e2544678c65f0f88c25926fb003da925b1bb6bd95cef8d92fea8f67dfa"}],"name":"v1.0.0"}]
+source_type=release
+source_asset=units.koplugin-v1.0.2.zip
+size=22070
