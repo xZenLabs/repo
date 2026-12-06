@@ -1,3 +1,38 @@
+# v9.2.0 · 2026-12-06
+
+## New: Pin Browser
+
+A new gesture opens the **Pin Browser**: one small floating window that gathers everything you've pinned in the book, bookmarked pages and favorite images, in a single place. Assign **Page Scrubber: Pin Browser** to any gesture from KOReader's gesture manager.
+
+- **Viewer mode** (opens by default): bookmarks and your pin images are mixed together and sorted by page, starting at the entry closest to the page you're reading. Swipe or use the arrows to move between pins, and tap **Go to page** to jump to it.
+- **Zoom:** pinch to zoom images, drag to pan and double-tap to zoom in on a point. Images go up to 6x.
+- **Gallery mode:** a paginated grid of every pinned page and image, each card showing its type, page number and chapter. Tap a card to open it in the viewer.
+- **Remove a pin:** hold the image, page or card and tap **Remove pin** / **Remove bookmark**.
+- **Split menu shortcut:** from the gallery you can open the split menu on the visible entries, with your original page left untouched.
+- Images are only available in EPUB books. In night mode they're drawn correctly, not inverted.
+
+## New: pin images straight from the book
+
+Holding an image in the book now shows a small popup next to your finger with two buttons:
+
+- **Pin:** adds the image to your pins (the button turns into **Unpin** if it's already pinned). Pinned images show up in the Pin Browser and in the split menu's Images tab.
+- **Expand:** opens the image in KOReader's viewer to zoom in, like before.
+
+## Smaller changes and fixes
+
+- **Settings reorganized:** the notes submenus that used to live on their own are now inside **Reading Pop-Ups → Reading Menus**, and the search toggle moved there too.
+- **Change dogear (Quick Menu → Aa):** fixed the bookmark svg on Kindles in night mode, where the icon showed up with inverted colors.
+- **Search menu:** the **Go back to original page** button moved. It now sits apart from the filter buttons, underlined, so it no longer looks like another filter.
+- **Stars are now pins:** every svg that used to be a star, mostly in the split menu and also in a few places in Settings, is now a pin, to match the new Pin Browser.
+
+
+## Installation
+1. Download the zip named `page_scrubber.koplugin-<version>.zip` from the **Assets** section below (not "Source code").
+2. Unzip it and copy the `page_scrubber.koplugin` folder into `koreader/plugins/`.
+3. Restart KOReader.
+
+To update, replace the folder. To uninstall, delete it (and `koreader/patches/2--page-scrubber-font.lua` if you used the system font).
+
 # v9.1.1 · 2026-12-04
 
 ## Hot fix
@@ -134,29 +169,6 @@ Version 9.0 adds a new notes editor with the KiKome keyboard, a compact menu whe
 ### Other
 - Spanish strings for everything new.
 
-
-## Installation
-1. Download the zip named `page_scrubber.koplugin-<version>.zip` from the **Assets** section below (not "Source code").
-2. Unzip it and copy the `page_scrubber.koplugin` folder into `koreader/plugins/`.
-3. Restart KOReader.
-
-To update, replace the folder. To uninstall, delete it (and `koreader/patches/2--page-scrubber-font.lua` if you used the system font).
-
-# v8.6.1 · 2026-11-21
-
-## Bug Fixes
-
-### Text size (Appearance) crash
-- Changing **Text size** reopened the scrubber through `onClose()`, which left deferred tasks (page jump + full refresh) running while the new scrubber was being built. The old instance is now closed immediately without jumping, and the new one is created inside a protected call. A failure is logged instead of crashing KOReader.
-- The reopened scrubber now keeps its view mode, tab, page and origin. Before, it read fields that don't exist and fell back to the defaults.
-
-### Floating dictionary freeze (Kobo)
-- If the floating popup failed to build, the error was silently swallowed and no popup appeared, leaving the lookup stuck with the word still highlighted. It now falls back to KOReader's native popup and logs the error.
-- After 3 consecutive failures, the floating popup is skipped for the rest of the session.
-
-## Notes
-- Both fixes are hardening based on code review. I couldn't reproduce the crashes, so please report back if they persist.
-- If they do, attach `crash.log` (in the KOReader folder) and the list of installed dictionaries.
 
 ## Installation
 1. Download the zip named `page_scrubber.koplugin-<version>.zip` from the **Assets** section below (not "Source code").
