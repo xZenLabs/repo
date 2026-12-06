@@ -58,50 +58,43 @@ If this plugin is useful to you, you can [support my work on Ko-fi](https://ko-f
 
 ## Screenshots
 
-![Offline Library](images/orbitshelf-offline-library.png)
+On-device, OrbitShelf 2.2.17.
 
-Offline Library keeps every book's cover and details on the device — 130 of 130 books here.
+### Book Page
 
-![Check For New Books](images/orbitshelf-check-new-books.png)
+<table>
+<tr>
+<td valign="top" width="280"><img src="images/orbitshelf-book-description.png" alt="Book Description" width="240" height="324"><br>The Book Description popup, sized to the text.</td>
+<td valign="top" width="280"><img src="images/orbitshelf-hero-on-device.png" alt="On-device book" width="240" height="324"><br>A book on the device gets small Remove, Open In BookOrbit, and Sync icons instead.</td>
+<td valign="top" width="280"><img src="images/orbitshelf-book-page-similar.png" alt="Book Page — Similar books" width="240" height="324"><br>Similar books on the Book Page — BookOrbit’s picks, or by genre when it has none. Each cover shows its status and On device / Queued.</td>
+</tr>
+<tr>
+<td valign="top" width="280"><img src="images/orbitshelf-book-page-download.png" alt="Book Page — Download" width="240" height="324"><br>The Book Page for a book not on the device: Queue Download when Wi-Fi is off, with the series below — Codex Alera, 0 of 6 read.</td>
+<td valign="top" width="280"><img src="images/orbitshelf-genres-popup.png" alt="Genres popup" width="240" height="324"><br>The Genres popup: tap the +N pill for every genre, tap one for its Genres shelf.</td>
+<td valign="top" width="280"><img src="images/orbitshelf-queue.png" alt="Queue" width="240" height="324"><br>Queued for Wi-Fi: the book waits, with Queued badges on its series row.</td>
+</tr>
+<tr>
+<td valign="top" width="280"><img src="images/orbitshelf-downloaded.png" alt="Downloaded" width="240" height="324"><br>Downloaded — open it now or later.</td>
+</tr>
+</table>
 
-Check For New Books: On Wi-Fi Connect, On Refresh / Sync, Both, or Off (Update Now only).
+### Book Sheet
 
-![Hold menu](images/orbitshelf-hold-menu.png)
+<table>
+<tr>
+<td valign="top" width="280"><img src="images/orbitshelf-book-sheet-top.png" alt="Book sheet — cover Across The Top" width="240" height="324"><br>The book sheet, cover Across The Top: download, Book Page, and more in one place.</td>
+<td valign="top" width="280"><img src="images/orbitshelf-book-sheet-small.png" alt="Book sheet — Small cover" width="240" height="324"><br>The book sheet, Small cover: Wi-Fi off, so the download waits in the queue.</td>
+</tr>
+</table>
 
-Hold a BookOrbit book for Download, Open In BookOrbit, or its Book Description.
+### Settings
 
-![Book Description](images/orbitshelf-book-description.png)
-
-The Book Description popup, sized to the text.
-
-![Downloaded](images/orbitshelf-downloaded.png)
-
-Downloaded — open it now or later.
-
-![On-device book](images/orbitshelf-hero-on-device.png)
-
-A book on the device gets small Remove, Open In BookOrbit, and Sync icons instead.
-
-![Book Page — Series](images/orbitshelf-book-page-series.png)
-
-The Book Page: cover, status, progress and description, with the series below — Codex Alera, 0 of 6 read. Swipe left past it for Similar books.
-
-![Book Page — Similar books](images/orbitshelf-book-page-similar.png)
-
-Similar books on the Book Page — BookOrbit's picks, or by genre when it has none. Each cover shows its status and On device / Queued.
-
-![Book Page — Download](images/orbitshelf-book-page-download.png)
-
-The Book Page for a book not on the device: Download, Reading Status, Collection, BookOrbit. With Wi-Fi off the button reads Queue and the download waits.
-
-![Up Next](images/orbitshelf-up-next.png)
-
-Up Next: the next book in every series you've started — Academ's Fury (#2) and The Wicked King (#2) here.
-
-![Queue](images/orbitshelf-queue.png)
-
-The Queue shelf: books waiting to download, clock-marked, with their place in the series.
-
+<table>
+<tr>
+<td valign="top" width="280"><img src="images/orbitshelf-settings-offline.png" alt="Settings — Offline" width="240" height="324"><br>Settings › Offline: Keep Library Offline on, with Genres ready and Rebuild Genres.</td>
+<td valign="top" width="280"><img src="images/orbitshelf-check-new-books.png" alt="Check For New Books" width="240" height="324"><br>Check For New Books: On Wi-Fi Connect, On Refresh / Sync, Both, or Off (Update Now only).</td>
+</tr>
+</table>
 ---
 
 ## Install

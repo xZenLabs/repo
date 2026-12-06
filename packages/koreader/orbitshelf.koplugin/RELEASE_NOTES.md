@@ -1,6 +1,32 @@
 # v2.2.17 · 2026-12-06
 
-Everything in one folder, koreader/settings/orbitshelf/ (KOReader's settings file stays small: no more hangs on big libraries), a folder per BookOrbit library (renamed with it), genres asked from BookOrbit first, downloads with Wi-Fi off wait for the network; a book's popup with its cover, details and description (Look › Book Sheet Cover: Small or Across The Top, faded), no plain Cancel; every genre on the Book Page (+N) with a tap to its shelf; chips follow Popup Style; look-ups count only once read; Book Page and Stats from inside a book flash and say the book; Español, Tamil complete; going back to an older version keeps your settings. Nothing you set is changed by the update.
+New
+
+Everything OrbitShelf saves now lives in its own folder (koreader/settings/orbitshelf/) instead of KOReader's settings file. Big libraries no longer bloat that file or cause hangs when it saves. Each BookOrbit library gets its own folder and follows it if you rename the library.
+
+Book popups show the cover, year, format, size and a short description. There's an optional faded "cover across the top" look in Settings › Look › Book Sheet Cover.
+
+The Book Page shows every genre now. Tap one to open its shelf. (Only if opened inside BookShelf)
+
+Genre pills follow your Popup Style (Standard, Rainbow or Solid).
+
+Popups lost the extra Cancel button. Tap ✕ or anywhere outside to close.
+
+Opening the Book Page or Stats from inside a book flashes cleanly, and the back button shows the book's name.
+
+Español
+
+Side Panel: settings got a makeover and there's a gear at the bottom right to open them. It also has a Refresh Lists Now button, and it no longer freezes while it waits for BookOrbit.
+
+Fixes
+
+Genres come from BookOrbit first, so tag and genre edits you make there show up.
+
+Downloads started with Wi-Fi off now wait for the network instead of failing.
+
+BookOrbit collections no longer vanish from the Side Panel after a failed refresh.
+
+Going back to an older OrbitShelf keeps your settings.
 
 # v2.2.16 · 2026-11-29
 
