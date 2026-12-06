@@ -1,3 +1,15 @@
+# v1.0.7 · 2026-12-06
+
+自用插件记录 --本次重点：本次是阅读热力图的整页重做 + 一批审计修复。热力图改为整页自绘（四大数据 / 区间导航 / 26 周灰阶网格 / 双线折线 / 书目小结 / 每日一句），并修掉每日一句只有一半能抽到、对照线取到未来、换书次数恒为 0 等问题。
+
+详细更新记录见 [CHANGELOG](https://github.com/seaneasysaid/readingstats.koplugin/blob/main/CHANGELOG.md)
+
+下载文件说明：
+- readingstats.koplugin.zip —— 纯插件包，解压后把 readingstats.koplugin/ 整个目录放进 KOReader 的 plugins/ 目录，重启即可。
+
+新版阅读热力图：
+<img src="https://raw.githubusercontent.com/seaneasysaid/readingstats.koplugin/main/docs/screenshots/03-heatmap-26w-thumb.png" width="400" alt="阅读热力图">
+
 # v1.0.6 · 2026-12-01
 
 修复 9 处稳定性与显示问题：无数据时打开阅读分析会卡住、反复开关后书单列宽跑偏、日历翻月弹窗跑到下层、只有表头没有图的年份整块消失、读旧统计库时整屏 0；顺带修好柱图基线与总柱高度、热力图小屏底部被裁。
@@ -24,7 +36,3 @@ v1.0.4：修 bug + 内部重构
 **更新记录见 [CHANGELOG](https://github.com/seaneasysaid/readingstats.koplugin/blob/main/CHANGELOG.md)**
 
 <img src="https://raw.githubusercontent.com/seaneasysaid/readingstats.koplugin/main/docs/screenshots/02-calendar.png" width="360" alt="日历阅读统计">
-
-# v1.0.2 · 2026-09-23
-
-**更新记录见 [CHANGELOG](https://github.com/seaneasysaid/readingstats.koplugin/blob/main/CHANGELOG.md)**

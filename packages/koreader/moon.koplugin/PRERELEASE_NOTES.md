@@ -1,3 +1,61 @@
+# v0.8.11-native.2 · 2026-12-06
+
+## 月读 v0.8.11-native.2
+
+KOReader 插件包：`book.koplugin-v0.8.11-native.2.zip`
+
+输入法词库（整库，手动 sideload）：`dictionary.sqlite3 dictionary-wubi.sqlite3 dictionary-cangjie.sqlite3 dictionary-zhuyin.sqlite3`
+
+安装：解压后将 `book.koplugin` 复制到 `koreader/plugins/`，然后重启。
+
+词库 sideload：下载对应布局的词库，直接放入 `koreader/.moon/`
+（与 `book.sqlite3` 同级）。附件已使用最终文件名，无需重命名。
+
+### 更新内容
+
+相对上一版本 `v0.8.11-native.1`：
+
+#### 变更
+
+- :construction_worker: (native): 动态库不入库，Release CI 分平台编译打包 (c283f8f0)
+
+### 完整对比
+
+https://github.com/AnkioTomas/moon/compare/v0.8.11-native.1...v0.8.11-native.2
+
+# v0.8.11-native.1 · 2026-12-06
+
+## 月读 v0.8.11-native.1
+
+KOReader 插件包：`book.koplugin-v0.8.11-native.1.zip`
+
+输入法词库（整库，手动 sideload）：`dictionary.sqlite3 dictionary-wubi.sqlite3 dictionary-cangjie.sqlite3 dictionary-zhuyin.sqlite3`
+
+安装：解压后将 `book.koplugin` 复制到 `koreader/plugins/`，然后重启。
+
+词库 sideload：下载对应布局的词库，直接放入 `koreader/.moon/`
+（与 `book.sqlite3` 同级）。附件已使用最终文件名，无需重命名。
+
+### 更新内容
+
+相对上一版本 `v0.8.10`：
+
+#### 修复
+
+- :bug: (fonts): 下载字体使用在线名称并兼容旧文件 (2dbb32a1)
+
+#### 性能
+
+- :zap: (glyph): 乱序字体匹配可选原生加速 (#195) (ee6d424d)
+
+#### 变更
+
+- :green_heart: (native): freestanding 交叉编译，CI Linux 不再碰宿主头文件 (6b5bfdb1)
+
+### 完整对比
+
+https://github.com/AnkioTomas/moon/compare/v0.8.10...v0.8.11-native.1
+
 # test-126-refresh-diag-20261114 · 2026-11-14
 
 # #126 刷新诊断测试包
