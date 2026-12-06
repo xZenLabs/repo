@@ -1,3 +1,13 @@
+# v1.6.0-beta.6 · 2026-12-06
+
+- **Two new Reading dashboard cards.** Long-press a card and choose **Replace module** to add **Sync activity** or **A year ago**. Sync activity shows Hardcover background jobs and BookOrbit sync status. A year ago uses your local reading history to bring back a book you spent time with around this date last year.
+- **Your BookOrbit annual goal.** Select BookOrbit as the source for the existing reading goal card. It remembers your last synced target and completed count offline, including after a restart. It uses local figures if there is no valid goal for the current account, server and year.
+- **Pick up a series where you left off.** Open **Previously in this series** in the reader panel to revisit pins and highlights from the preceding volume. If you finished that volume and saved a KOAssistant summary, you can open it there too. You can also give highlight colors your own names in the text selection menu settings.
+- **Find your BookOrbit files.** Open **Files on this device** in a book's BookOrbit details to open a local copy or download the selected file. Tap a BookOrbit shelf heading to browse that shelf in the catalog.
+- **Bookshelf 6.8 and SimpleUI quick actions.** Series boxes now work at the top level of paged sources. The update also brings faded completed boxes, individual shelf poses, and the shared SimpleUI quick-action handling. Android's gallery now skips artwork in legacy Bookshelf cache folders.
+
+To update in KOReader, enable preview releases in OrbitUI's update settings and check for updates. For a manual installation, download the attached `orbitui.koplugin.zip`.
+
 # v1.6.0-beta.5 · 2026-12-05
 
 ## Reading statistics across devices
@@ -51,17 +61,3 @@ The cover fan brings the book title and italic author closer to the covers. A li
 **Go to Library** and **Toggle Homescreen / Library** now leave the built-in library in front when invoked by a gesture or custom quick action. Returning Home reuses the parked Home screen. Thanks to the [SimpleUI contributors](https://github.com/doctorhetfield-cmd/simpleui.koplugin/pull/693) for the navigation fixes.
 
 To install this preview, select the beta update channel in OrbitUI or download the attached ZIP. The stable channel offers 1.5.0.
-
-# v1.6.0-beta.1 · 2026-12-02
-
-## Home wallpaper text
-
-Choose **Light text**, **Dark text**, or **Automatic** in Home's wallpaper settings. The choice now applies to labels such as Quick Actions and Cover Deck captions, and takes effect while Home is open. Automatic checks the wallpaper behind each label, so the two sides of a light-and-dark picture can use different text colors. Thanks for [reporting this](https://github.com/komadorirobin/orbitui.koplugin/issues/3)!
-
-## Home and Bookshelf
-
-- Home can refresh individual modules and reuse reading statistics when returning from a book. Library views also reuse more folder and metadata work.
-- Bookshelf 6.6.2 restores the shelf when opened from a quick action, improves series-box reopening, and handles long shelf headings and manga volume titles more gracefully.
-- Bookshelf reading-time and page totals follow KOReader's statistics, including books whose page counts have changed.
-
-This is a preview release. Select the beta update channel in OrbitUI or download the attached ZIP. The stable channel continues to offer 1.5.0.
