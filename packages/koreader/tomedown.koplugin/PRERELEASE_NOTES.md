@@ -1,3 +1,14 @@
+# v3.3.0-beta.1 · 2026-12-06
+
+### Beta Preview: PDF, DjVu, and CBZ Area & Equation Snapshots
+
+- **PDF area snapshots**: Export high-DPI PNG crops of PDF/DjVu/CBZ area highlights and math equations into `snapshots/*.png` (`Off` by default, `Auto (areas & equations)`, or `All highlights`), available both globally (`Settings -> Notes & highlights`) and per book (`Current book -> Format & layout`).
+- **Customizable Snapshots folder**: Configure a custom folder (including nested paths) with automatic file migration.
+- **Non-destructive Obsidian merge**: User notes below highlights are preserved across mode switches (`off <-> auto <-> all`) and folder renames.
+- **Safe e-reader rendering**: Direct `Blitbuffer` allocation with `pcall` cleanup, atomic `.tmp` writes, locked-PDF protection, and automatic retry on failed renders.
+
+Please test with **Beta Releases** enabled in `Settings -> App & updates` and share feedback in PR #67.
+
 # v3.2.0-beta.1 · 2026-12-01
 
 > **Note:** Supersedes `v3.1.2-beta.1` — bumped to **v3.2.0** with the addition of Local Wi-Fi QR Cloud Pairing (PR #58).
@@ -39,16 +50,5 @@ You can install or update directly in KOReader via **Tomedown > Settings > App &
 - **Handwritten notes sorted under their linked highlight**: when a handwritten note shares the same page and timestamp as a text highlight, the text highlight always appears first with the handwritten note directly underneath it.
 - **`Color aliases` in `Current book`**: added `Color aliases` directly under `Current book > Format & layout > Notes & highlights` alongside `Highlight color`.
 - **Includes everything from `v3.1.0-beta.6`**: unified multi-word EPUB/PDF annotations, stable anchor IDs, automatic orphan SVG cleanup, direct TOC chapter lookup, and highlight color labels (#53).
-
-You can install or update directly in KOReader via **Tomedown > Settings > App & updates > Release channel > Beta > Check for beta updates**.
-
-# v3.1.0-beta.6 · 2026-11-28
-
-### Beta Pre-Release: Unified InkAway Annotations & Complete Tool Fidelity (#55)
-
-- **Natural unified EPUB & PDF annotations**: multi-word handwritten notes, arrows, shapes, dots, and margin marks drawn together on an EPUB or PDF page are now reconstructed in exact 2D layout and exported as a single cohesive SVG annotation instead of splitting word-by-word, while independent margin notes far apart vertically stay separate.
-- **Stable drawing IDs & automatic orphan cleanup**: reflowable EPUB notes keep stable anchor-based filenames and Obsidian block IDs across font/window resizes, and stale drawing files are automatically pruned on re-export.
-- **Complete InkAway tool support**: translucent highlighter/marker/watercolor opacity, eraser-split strokes (`breaks`), sticker & paint-bucket `fill_color` interiors + outlines, flood-fill runs, symmetry modes (`vert`/`horiz`/`quad`), rich-text bullets/checkboxes, and multi-page `Book notes` chapter continuations.
-- **Includes all features from `v3.1.0-beta.5`**: direct TOC chapter lookup for PDFs & EPUBs, CReEngine offscreen safety, and optional highlight color labels & custom aliases (#53).
 
 You can install or update directly in KOReader via **Tomedown > Settings > App & updates > Release channel > Beta > Check for beta updates**.
