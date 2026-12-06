@@ -1,3 +1,59 @@
+# v0.37.0 · 2026-12-06
+
+## Data model changes
+This release stands for rather large data model changes. Data model changes and new positioning system enable:
+- More accurate reading session tracking for tracking completed chapters, progress etc.
+- Epub parsing and location logic is simplified for future development. 
+
+Before updating a database backup is recommended though most likely everything should go smoothly especially if you are coming from 0.36.0.
+
+### Migration steps
+1. Take backup 
+2. Deploy the version and let migrations run. If deployment fails the error log should have information about problematic books, session rows etc. Resolve those as you like. Removing the book or deleting specific rows should resolve issues. Then try deploying again. That said, I did not encounter issues with my own library, so if you get any such errors, the root cause is probably invalid epub file.
+3. Let background job to do back fill and offset recompute after migration.
+
+### Minor data loss 
+**Because of data model changes you will lose some minor data.**
+- Old sessions do not have highlights linked to them anymore. This likely does not affect you in practice since UI has not shown highlights in recent versions anyway.
+- Chapters which could not be placed inside ebook will be dropped with all their associated data. This should happen only with chapters added to the app in its truly old versions. Likely you don't have such books/chapters.
+
+Rule of thumb is that if your data is after February 2026 you should be fine unless some of your epub files are invalid and the more lenient engine enabled upload for it.
+
+
+
+## Docker Image
+```bash
+docker pull tumetsu/crossbill:v0.37.0
+```
+
+
+## What's Changed
+* Replace Position with the Character Offset in every reader (#1068) by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1081
+* Drop the Position columns and require highlight offsets (#1068) by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1082
+* Drop the Locator source hashes and the Locator confidence (#1069) by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1083
+* Move the Locator port to crossbill-location and drop xpoint-cfi (#1088) by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1089
+* Read chapter text with crossbill-location (#1090) by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1092
+* Attribute a KOReader highlight to its chapter by Character Offset by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1098
+* Read chapters from the publication's table of contents (#1079) by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1099
+* Delete validate_epub (#1079) by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1100
+* Read the cover with the EPUB package parser and drop ebooklib (#1079) by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1101
+* Read an uploaded EPUB's package from one open archive (#1079) by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1103
+* Give every chapter a place at upload, and refuse an EPUB that yields none (#1079) by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1104
+* End a chapter's xpoints where its text ends, and keep a chapter the recompute cannot place (#1079) by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1105
+* Require a place in the text on every chapter (#1079) by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1106
+* Derive Locators again in the offsets recompute (#1094) by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1108
+* Require the EPUB and its length on every book, and the offset on every web reading position by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1111
+* Give every Reading Session without Page Views one synthetic Page View by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1117
+* Read pages read and read ranges from Page Views by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1118
+* KOReader sync: store a Reading Session as its Page Views by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1119
+* Web Reader: remove the jump-back split, the synthetic page and the furthest-reached end by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1120
+* Link a Reading Session to the highlights inside its Page Views by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1121
+* Drop the range and page columns from reading_sessions by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1122
+* Remove the welcome heading from the landing page by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1125
+
+
+**Full Changelog**: https://github.com/Crossbill-App/crossbill-web/compare/v0.36.0...v0.37.0
+
 # v0.36.0 · 2026-12-02
 
 # Important data model changes
@@ -112,19 +168,3 @@ docker pull tumetsu/crossbill:v0.33.2
 
 
 **Full Changelog**: https://github.com/Crossbill-App/crossbill-web/compare/v0.33.1...v0.33.2
-
-# v0.33.1 · 2026-10-30
-
-## Docker Image
-```bash
-docker pull tumetsu/crossbill:v0.33.1
-```
-
-
-## What's Changed
-* Pin the recent-captures day test to a zone without DST by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/966
-* Stop trusting the compromised eMudhra CAs by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/967
-* Combine Dependabot updates (Oct 2026) by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/968
-
-
-**Full Changelog**: https://github.com/Crossbill-App/crossbill-web/compare/v0.33.0...v0.33.1
