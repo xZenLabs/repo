@@ -5,8 +5,8 @@ dictionary popup next to its StarDict dictionaries. On Android, entries are
 laid out by the system WebView (Chromium); on Kindles with firmware 5.16 to
 5.18, by the Kindle's own browser. They are shown a page at a time, so complex
 dictionary layouts keep their original look, including vertical Japanese, and
-their scripts work (audio too, on Android). Elsewhere, entries fall back to
-KOReader's built-in HTML renderer.
+their scripts work. Audio plays on Android and supported Kindle firmware.
+Elsewhere, entries fall back to KOReader's built-in HTML renderer.
 
 ## Why
 
@@ -106,9 +106,18 @@ keep that file next to the `.mdx`.
   on each page.
 - Hold a word to look it up; hold and drag to select. *Find in definition*
   searches the whole entry.
-- Tap a speaker icon or an audio player to hear the recording (Android; AAC, MP3,
-  Ogg and WAV play, Speex does not). A recording the dictionary only links on the
-  web is downloaded when you tap it, once KOReader is online, and kept for the next time.
+- Select text in a book or enter a word or phrase in KOReader’s *Dictionary
+  lookup* or popup edit field. Each supported HKOUP or Monokakido dictionary
+  contributes one search page when the bundled index finds a match in any tab.
+  Monokakido uses **Equals** for this check regardless of the mode selected
+  on the search page. A dictionary whose index could not be checked stays in
+  the list. Use its tabs, HKOUP’s letter jumps, or Monokakido’s match modes to
+  find an article. This works with the Android WebView renderer and the
+  experimental Kindle browser renderer.
+- Tap a speaker icon or an audio player to hear the recording. AAC, MP3, Ogg and WAV
+  work on Android and on Kindles that provide the firmware GStreamer mixer. Pair a
+  Bluetooth audio device in the Kindle settings first. A recording the dictionary links
+  on the web is downloaded when you tap it, once KOReader is online, and kept for the next time.
   A player shows its progress while it plays, and a tap on it stops it; moving to another
   result or closing the popup stops the recording too.
 
@@ -196,19 +205,20 @@ install 0.2.0 by hand over 0.1.0).
 
 Releases are tagged `v<version>`, where `<version>` is the `version` in
 `mdict.koplugin/_meta.lua`, the only place it is set; `tools/release.sh` refuses
-a tag or version that differs. A release needs an asset named
-`mdict.koplugin-<version>.zip`.
+a tag or version that differs. Publish the `mdict.koplugin-<version>.zip` and the
+corresponding `ffmpeg-7.1.6.tar.xz` source archive staged by `tools/release.sh`.
 
 ## Limitations
 
 - MDict 3.0 files, and registered files whose records are encrypted, are not
   supported yet.
 - Speex audio does not play.
+- The Kindle player handles dictionary recordings up to about two minutes.
 - The WebView renderer works on Android, and on Kindles with firmware 5.16 to 5.18
   through the Kindle's own browser (see *Settings*). On other Kindles, Kobo, PocketBook and other
   devices, entries are laid out by KOReader's renderer (MuPDF) with the
   dictionary's CSS, as far as MuPDF supports it (no flexbox or grid). Vertical
-  text, scripts (such as buttons that open or close a section) and audio do not work.
+  text and scripts (such as buttons that open or close a section) need the WebView.
 - Some dictionaries' CSS is made for color phone screens; override files (above)
   can adapt it for e-ink.
 - On browsers before Chromium 105 (the Kindle's), CSS rules that need `:has()` do
@@ -259,6 +269,8 @@ test vectors in `spec/data/kosort-1.tsv`.
 - `kindle/`: the library the Kindle renderer and browser test preload into Amazon's browser (it
   opens the DevTools pipe, keeps the window off the screen and away from the Kindle's
   own software), built into `mdict.koplugin/kindle/kindle_shim.so` by `kindle/build.sh`.
+  `kindle/build-audio.sh` builds the standalone pronunciation decoder with Zig 0.15.2 and
+  stages its corresponding source archive for release.
 - `android/`: Java side of the Android bridge, built into
   `mdict.koplugin/android/mdict-bridge.dex` and loaded at runtime (no custom
   KOReader build needed).
