@@ -1,3 +1,27 @@
+# v6.0 · 2026-12-05
+
+## What's New
+
+### Ink Variation
+- Added **Ink Variation**, which introduces subtle variations to the appearance of the text ink for a more natural reading experience.
+
+### Background Images
+- Added support for custom background images, with adjustable opacity and blur.
+
+**Note:** If a background image does not appear, enable the **Remove EPUB CSS backgrounds** option in settings. Some EPUBs use their own CSS backgrounds that can prevent the custom background from showing correctly.
+
+### Warm Light
+- Added **Warm Light** support for background images.
+
+### Page-Turn Animations
+- Added **"No animation (No Flash)"** as an alternative page turn mode.
+- All PaperDots page turn modes are designed to reduce the flashing normally associated with page turns, especially when using background images.
+
+**Recommendation:** I recommend trying the **"No animation (No Flash)"** mode. Theoretically, it consumes less battery than koreader's standard page turn refresh, although this has not been established through power measurements. It may cause more ghosting, especially in night mode or when reading manga.
+
+### Margin Styles
+- Added independent top and bottom margin positioning.
+
 # v5.2 · 2026-11-21
 
 **New margin styles**
@@ -38,13 +62,3 @@ fixed the frame flashing (disappearing and redrawing) on every page turn on e-in
 - Keep in mind that page animations will consume additional battery power, regardless of how well optimized they are. If battery life is a concern, you can reduce the number of steps even further or disable the animation entirely.
 
 - I'm already working on version 5.0, it will include a new feature that I'm really excited about, and I hope you'll like it too. Stay tuned!
-
-# v4.0 · 2026-11-16
-
-## What's new
-
-- **Color mode:** dots can now be tinted. Pick a color from the palette (color screens only) under Tint; Neutral grey is still the default. 
-
-- **Page turn animations:** new Wipe and Blinds transitions that move toward the side you turn to. Configurable steps, optional skip for comics/manga, and a gesture to toggle them (general -> toggle paper dots page animation)
-
-- **Fast painting fixed:** it was silently failing because of a wrong buffer field, so it never actually ran. It now works, and it is enabled by default on supported screens.
