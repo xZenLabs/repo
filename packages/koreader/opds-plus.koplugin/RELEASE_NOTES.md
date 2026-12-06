@@ -1,3 +1,32 @@
+# v1.7.0 · 2026-12-06
+
+**Kindle, Kobo and other e-readers where KOReader runs from its own folder: install this release by hand once.** Up to 1.6.0, **Check for updates** fails there (#142); from 1.7.0 on, updates from within KOReader work. Elsewhere: **OPDS Plus Catalog → Settings → Updates → Check for updates**.
+Settings are now grouped into **Catalogs**, **Appearance**, **Covers**, **Downloads**, **Page streaming**, **Updates** and **Developer**; existing settings are kept.
+Download subfolders, and loading pages ahead on servers other than Kavita and Komga, are **off by default**. Offline copies are kept for catalogs without a username, password or custom headers; tick **Keep offline copies** in a catalog's **Edit** dialog for the others.
+
+### Added
+
+- **Downloaded Books Marked**: A book that is on the device has a ✓ in the corner of its cover in List and Grid View, and at the end of its row in a catalog without covers. Its details offer **Open**, which closes the catalog and opens the book; **Download** stays and asks before replacing the file. OPDS Plus remembers where it saved each book (single downloads, the **Downloads** list and sync) by its server and id or its download link, in `settings/opdsplus_library.lua` without the links themselves, and also looks where a download would save it now, so books downloaded before 1.7.0 count too. A book deleted from the device loses its mark. Turn the marks off with **Downloads → Mark downloaded books**.
+- **Download Subfolders**: **Downloads → Download subfolders** saves books in subfolders named after them, such as `Author/Series/`. Pick a ready-made layout or write a template with `{Catalog}`, `{Author}`, `{Series}`, `{SeriesIndex}`, `{Title}`, `{Language}` and `{Format}`; a part in `[ ]` is left out when the book has nothing for it. A catalog can have its own subfolders in its **Edit** dialog, which sync uses too. Folder names are made safe for FAT and Windows, and folders are only made inside a download or sync folder that exists. Off by default.
+- **Series and Language Saved with Downloads**: **Downloads → Save catalog metadata with downloads** (formerly **Save description with downloads**) also saves the series, the book's number in it and the language a catalog gives, so they show in KOReader's **Book information** and series views. Only properties the book leaves blank are filled; a series number is saved only when it is a plain number. Queued downloads and synced books get them too.
+- **Download Many Books at Once**: The menu at the top left of a catalog page with books offers **Download all books…** and **Select books…**; a long-press on a book also starts selecting, with that book ticked. While selecting, a tap or long-press ticks a book's box instead of opening it, and the menu downloads the books selected, selects all or none, or ends the selection. Before anything is fetched, OPDS Plus says how many books go where, offers the formats when the books come in more than one, and leaves out books already on the device unless you include them. **Download** fetches the books one after the other: tap the message to stop, and a book stopped halfway leaves no partial file. **Add to Downloads** queues them instead, and books that fail can be added to **Downloads** from the summary. In a catalog with more pages, **Download all books** takes the books loaded so far.
+- **Offline Copies of Catalog Pages**: Catalog pages you open are kept on the device, so they open at once next time and can be browsed with Wi-Fi off or the server down; the title then ends in **(Offline)**, and a page never opened still asks for Wi-Fi. A page shown from its copy is checked with the server in the background (one conditional request, using the page's `ETag` or `Last-Modified`), and redrawn once in place if it changed while you are still on its first page with nothing else open. Copies are kept in `cache/opds_plus/feeds` in KOReader's data folder, up to **Size limit** (10 MB by default, the oldest go first). They are on by default for catalogs without a username, password or custom headers; each catalog's **Edit** dialog has **Keep offline copies** to choose. **Settings → Catalogs → Offline copies** turns them off (which removes them), shows the server's page first instead (**Show saved pages first**), sets the size limit or clears them. Search results are never kept, and changing a catalog's address, credentials or headers removes its copies. On Android, pages are not checked in the background, so they always come from the server first and the copy stands in when it does not answer.
+- **Pinned Feeds**: Long-press a feed inside a catalog, such as a shelf, a series, a Calibre-Web Magic Shelf or Komga's Keep Reading, and tap **Pin**, or tap **Pin to catalog list** in the menu at the top left of the page you are on. The feed is then listed at the top of the list of catalogs, under **Downloads**, with the name of its catalog, and opens with one tap using that catalog's username, password and headers (sent only to that catalog's server). Long-press a pin to rename, move or unpin it, or manage them all in **Settings → Catalogs → Pinned feeds**. Editing a catalog keeps its pins; deleting it leaves them marked **Catalog removed**, with an offer to unpin. Search results can't be pinned. An OPDS 2.0 shelf is pinned by its place in the feed, so it may show another shelf if the server reorders them. A catalog page of plain links now has this menu at the top left too, instead of a + that only offered **Add catalog**.
+- **Search All Catalogs**: **Search all catalogs…** in the menu at the top left of the list of catalogs searches every catalog that has a search, one after the other, with each catalog's own username, password and headers. The results list one entry per catalog with the number of books found (**50+** when there are more), **0**, **no search**, **sign-in failed** or **failed**, catalogs that found books first. Tap an entry for that catalog's results, which work like any page of the catalog (downloads, details, more pages); Back returns to the list, and the menu searches again. The search each catalog offers is looked up on its start page (OpenSearch, an OPDS 2.0 `{?query}` link, or a catalog address with `%s` in it) and remembered for a week. **Settings → Catalogs → Search all catalogs** chooses which catalogs are searched. Search terms and results are not saved.
+- **Pages Loaded Ahead While Streaming**: When you stream a comic or book page by page, the next two pages are fetched in the background, one at a time, once a page is shown, so turning the page shows the next one at once. A page you turn to while it is still loading is waited for, not fetched twice. Jumping to another page, closing the book or suspending the device stops this. Pages loaded ahead don't count as read: only the page shown moves your reading position, locally and with **Sync streaming progress**. They are kept in memory only (at most 12 MB, the nearest pages ahead first; a page over 4 MB is not kept). This is on for Kavita, Komga and DiViNa comics, whose servers don't mark a page as read when it is fetched. **Settings → Page streaming** sets how many pages are loaded ahead (off, 1, 2 or 3) and can allow it on other servers, which may count the pages loaded ahead as read.
+- **DiViNa Comics from Komga's OPDS 2.0 Catalog**: Comics in Komga's OPDS 2.0 catalog (`/opds/v2/catalog`) can now be streamed page by page, like in its OPDS 1.2 catalog. OPDS Plus reads the pages from the book's DiViNa manifest (`application/divina+json`) with the catalog's credentials, sent only to the catalog's server. Local resume works as for other streams, and **Sync streaming progress** works with these books too. PDF books, and EPUB books made of page images, which Komga also gives a DiViNa manifest, stream the same way, with their position kept on the device only. A page in a format KOReader can't show, such as AVIF or JPEG XL, is fetched as the JPEG Komga converts it to.
+
+### Changed
+
+- **Settings Menu Stays Open**: Closing the dialog of a setting (cover cache size and TTL, list cover size, grid layout and borders, title and info fonts and sizes) returns to the menu instead of leaving it closed. Thanks to @iav.
+- **Regrouped Settings**: **Settings** is now grouped into **Catalogs**, **Appearance** (display mode, list and grid views, fonts & text, navigation thumbnails), **Covers** (with a **Cover cache** submenu), **Downloads**, **Page streaming**, **Updates** and **Developer**. Entries show their current value, such as **Cache size: 64 MB** or **Title font: Default UI**, and update it as soon as a dialog applies a change. Labels use sentence case. Existing settings are kept.
+
+### Fixed
+
+- **Resume in Book Details**: The details of a streamed book whose catalog gives the page last read show **Resume (N)** again. The row was added without its button, so nothing was drawn.
+- **Updates on Kindle and Kobo**: **Check for updates** no longer answers "OPDS Plus can't tell where it is installed" where KOReader runs from its own folder (Kindle, Kobo and other e-readers), whose plugin and data paths are relative. The updater now resolves them against KOReader's working directory before its strict path checks. Versions up to 1.6.0 can't update themselves on these devices: install this release by hand once. Fixes #142.
+- **Downloads List Credentials**: **Download** on a single book in the **Downloads** list now sends the username and password of the catalog the book was queued from. It used to check them against the catalog opened last instead, so a book from a protected catalog failed with an authentication error when no catalog had been opened yet, or the last one was on another server. **Download all** was not affected.
+
 # v1.6.0 · 2026-11-11
 
 **Update from within KOReader**: **OPDS Plus Catalog → Settings → Updates → Check for updates**, or install by hand.
@@ -109,42 +138,6 @@ A bug-fix release: you can now reach the rest of a long feed after jumping to th
 
 ### Notes
 - If you never chose a download folder, new downloads now go to your home folder instead of the last folder you browsed. Tap **Choose folder** in the download dialog to pick another.
-
-Full changelog:
-https://github.com/greywolf1499/opds_plus.koplugin/blob/main/CHANGELOG.md
-
-# v1.3.0 · 2026-11-09
-
-# OPDS Plus v1.3.0
-
-A feature release: custom HTTP headers for catalogs behind a gateway, series info, a default catalog, parallel cover downloads, keyboard and D-pad navigation and more, with fixes for covers after switching views and for books with several authors.
-
-### Added
-- **Custom HTTP Headers**: A catalog can send extra headers with its requests, such as the `CF-Access-Client-Id` and `CF-Access-Client-Secret` headers that a server behind Cloudflare Access (Zero Trust) asks for. Tap **Headers** when adding or editing a catalog and write one `Name: value` per line. They go with the catalog's feeds, covers, downloads and sync, and only to that catalog's own server. They are saved as plain text, like the password (Issue #94).
-- **Series Info**: Books show their series and their number in it, such as "❖ Dune Chronicles #2", in list view and in the book info dialog. Read from the `SERIES:` line that Calibre and Calibre-Web put in the description, from `dc:series`, and from the collection metadata that Grimmory sends (Issue #70).
-- **Description Saved with Downloads**: The description a catalog gives for a book is saved with the downloaded file as KOReader custom book metadata, so it shows in Book information. This covers single downloads, the download queue and sync. A description the book already has, or one you edited yourself, is never replaced (Issue #85).
-- **Thumbnails on Navigation Entries**: Entries that only open a sub-catalog, such as a series in a comic server's feed, show their thumbnail in list and grid view when the server provides one (Issue #24).
-- **Default Catalog**: Settings > Default Catalog picks the catalog that opens as soon as you browse catalogs. Back returns to the list of catalogs (Issue #89).
-- **Parallel Cover Downloads**: Covers are downloaded in background processes, two at a time, so pages of covers fill in faster and a slow server no longer freezes the screen. Where a background process can't be started, covers are downloaded one at a time as before (PR #98).
-- **Keyboard and D-pad Navigation**: Devices with hardware keys can browse without the touchscreen. Back walks up one catalog level, Home closes the browser, the D-pad moves the focus item by item (cell by cell in the grid), and Enter opens the focused item (PR #93).
-
-### Changed
-- Switching between list and grid view keeps you on the same item instead of reloading the catalog (PR #93).
-- The page counter in the footer is KOReader's own button again (PR #93).
-- Paging forward no longer asks the server for another page on every tap. The next page is requested when you are one screen from the end of what has been loaded (PR #92).
-
-### Fixed
-- Covers no longer turn into coloured noise after you switch between list and grid view and then page through or switch back.
-- A book with more than one author lists all of them, such as "Robert Louis Stevenson, Lloyd Osbourne", in the list, the book info dialog and the file name, instead of only the last.
-
-### Notes
-- Parallel Cover Downloads, Thumbnails on Navigation Entries and Save Description with Downloads are on by default. Each can be turned off under Settings.
-- A Force sync downloads books with several authors once more, under their new file names.
-
-### Thanks
-Special thanks to these contributors for their work in this release cycle:
-- @iav (keyboard and D-pad navigation, switching views and fetching ahead, #92 and #93)
-- @demrom (parallel cover downloads, #98)
 
 Full changelog:
 https://github.com/greywolf1499/opds_plus.koplugin/blob/main/CHANGELOG.md
