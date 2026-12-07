@@ -1,3 +1,19 @@
+# v3.3.0-beta.3 · 2026-12-07
+
+### What's new in `v3.3.0-beta.3` (since `beta.2`)
+- **Book summary & jump accuracy**: PDF/EPUB area snapshots (`[Area snapshot]`) and native area highlights (`[Area highlight]`) now appear in *Current book → Book summary → Highlights / Notes / Special*, and tapping any entry jumps accurately to the exact region across single-page mode, continuous scroll mode, and cropped PDFs.
+- **Crisper text & math snapshots**: automatically trims excess vertical whitespace and MuPDF edge-bleed slivers on text/math highlights while keeping manual Zotero-style area captures pixel-exact.
+- **Documentation & site**: updated area snapshot guides and device illustrations, added *Options reference* and *Style compatibility* docs, and refreshed website visuals.
+
+### All `v3.3.0` Beta Features
+- **Zotero-style `Capture area snapshot` tool**: draw, move, and resize a selection rectangle directly on the page (`Capture` or `Capture + Note`) for **PDF, DjVu, CBZ** (up to 4× DPI PNG) and **EPUB/reflowable** books.
+- **Per-highlight `Snapshot` toggle**: mark or unmark any highlight on paged documents directly from the selection menu or quick edit popup.
+- **3-mode `Area snapshots` selector**: `Manual only` (default), `Auto (areas & equations)`, and `All PDF highlights` (global & per-book).
+- **Gesture action**: `Tomedown: Capture area snapshot` under *Gesture manager → Reader*.
+
+**SHA256** (`tomedown.koplugin-v3.3.0-beta.3.zip`):
+`3099928e563b4b3b018e39148f81c4a8e3cc9a2d0a70fc2cadca9613943e3069`
+
 # v3.3.0-beta.2 · 2026-12-06
 
 - **Zotero-style `Capture area snapshot` tool** (draw, move, and resize a selection rectangle; `Capture` & `Capture + Note`) for both **PDF/DjVu/CBZ** and **EPUB**
@@ -36,18 +52,3 @@ Test build for **List-item highlights** (Discussion #56, PR #58).
 - Added optional **List-item highlights** setting (off by default), available both globally (*Settings -> Notes & highlights*) and per-book (*Current book -> Format & layout -> Notes & highlights*).
 - Exports each highlight as a blockquote list item (`> - ...`) with indented continuation lines, color/tag outside italics on a continuation line (`>   #tag — *p. ...* ^hl-...`), and nested `Context:` / `Note:` sub-items for plain Obsidian Dataview queries (`FLATTEN file.lists AS L`).
 - Updated 3-way merge (**Keep my notes**) to preserve personal comments under list-item highlights and across format switches.
-
-# v3.1.0-beta.8 · 2026-11-28
-
-### Beta Pre-Release: Highlight Separators (Global & Per-Book) (#55)
-
-- **Configurable highlight separators** (*Settings → Notes & highlights → Highlight separator* and per-book under *Current book → Format & layout → Notes & highlights → Highlight separator*):
-  - **None** *(default)*: blank line between highlights (`---` only between chapters).
-  - **Line (`---`)**: horizontal rule `---` between highlights, automatically promoting `#` chapter headings to `##` to preserve visual hierarchy.
-  - **Dots (`· · ·`)**: light typographic `· · ·` divider between highlights, keeping `---` for chapter breaks.
-  - **Editorial + Dots (`· · ·`)**: folds page/date/color metadata directly inside the blockquote (`> — *p. 3 · 23 Nov 2026 | 22:17 · Yellow*`) with `· · ·` between highlights.
-  - **Editorial + Line (`---`)**: combines inline quote attribution with `---` between highlights and `##` chapter headings.
-- **100% cross-profile & merge compatibility**: works across **Obsidian**, **Standard (GitHub / HTML)**, and **CommonMark**, with full support for `Inline`, `Callout ([!note])`, and `Footnotes` personal notes as well as `Keep my notes` (`preserve`) merges.
-- **Includes everything from `v3.1.0-beta.7`**: InkAway eraser fidelity, highlight-first sorting, unified multi-word EPUB/PDF annotations, stable anchor IDs, automatic orphan SVG cleanup, direct TOC chapter lookup, and highlight color labels & custom aliases (#53).
-
-You can install or update directly in KOReader via **Tomedown > Settings > App & updates > Release channel > Beta > Check for beta updates**.
