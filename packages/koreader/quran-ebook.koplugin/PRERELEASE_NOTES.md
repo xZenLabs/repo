@@ -1,24 +1,18 @@
-# test-build · 2026-12-06
+# test-build · 2026-12-07
 
 **Unofficial test build, for testing only. Every test publish replaces it.**
 
-- built: 2026-12-06 21:01 UTC
-- source: `544d33052d0b214b795479477e64ac4125c9a31c`
+- built: 2026-12-07 21:55 UTC
+- source: `4db4e9a0caca1624635c0f70f4cfbceb9948c12c`
 - books: 262
 - epubcheck: not run in this build (the books are not validated)
 - OPDS for KOReader: `https://zeeyado.github.io/quran-ebook/test/opds/root.xml`
 
 ### What changed in the books
 
-18 of 262 books changed. The other 244 are the same files as were published before, and keep their version.
+5 of 262 books changed. The other 257 are the same files as were published before, and keep their version.
 
-- 10 book(s): the book's own settings changed
-- 5 book(s): the translation Amharic, Sadiq and Sani changed
-- 5 book(s): the translation Thai, King Fahad Quran Complex added
-- 5 book(s): the translation Thai, King Fahad Quran Complex removed
-- 5 book(s): the translation Ukrainian, Dr. Mikhailo Yaqubovic added
-- 5 book(s): the translation Ukrainian, Dr. Mikhailo Yaqubovic removed
-- 3 book(s): The three Arabic-only books with one ayah per block: the cover is grey, as the cover of every book of that layout, with the riwayah as its one line and the title centred. It was black and gold, with the layout's name as a second line.
+- 5 book(s): the translation Thai, King Fahad Quran Complex changed
 
 Official releases: see the [latest release](../../releases/latest).
 
