@@ -1,3 +1,25 @@
+# v1.4.2 · 2026-12-07
+
+# Aleph 1.4.2
+
+## New
+
+- **Highlights:** selecting text now opens a menu like the one you get when you tap a highlight. On colour screens, your highlight colours are at the top: tap one to highlight in that colour, and the new highlight's menu opens so you can change its style. Below them: **Highlight**, **Style** (every style and colour), the buttons you chose in **Settings › Reader › Highlight menu**, and **More** for KOReader's full list. Thanks to [ali](https://www.reddit.com/user/arscyj33/) over on Reddit who asked how to pick colours.
+- **Library (since 1.4.1):** with **Author A–Z** (and **Last name**), the books of a series stay together under their author, in volume order. The idea came from @kuntirkuntiretto in [#7](https://github.com/lara-2-ko/aleph.koplugin/issues/7#issuecomment-7390660948). Thank you!
+
+## Downloads
+
+- **aleph.koplugin.zip**: the plugin. Unzip it into KOReader's `plugins` folder (it contains the `aleph.koplugin` folder).
+- **aleph-goodreads-cookie-1.0.4-chrome.zip**: a small browser extension for Chrome, Edge, Brave and Vivaldi. It sends your goodreads.com sign-in from your computer to Aleph on your e-reader, to sign in to Goodreads. See [Goodreads cookie extension](https://github.com/lara-2-ko/aleph.koplugin/wiki/Goodreads-Cookie-Extension).
+- **Firefox version of the extension** (zip or `.xpi`): the same, for Firefox 140 or newer.
+- **aleph-wallpapers.zip**: seven seasonal wallpapers made for Aleph at the Kindle Colorsoft's size. Copy them to an `images` folder on your e-reader. See [Wallpaper](https://github.com/lara-2-ko/aleph.koplugin/wiki/Wallpaper).
+
+## Notes
+
+- Install by replacing the `aleph.koplugin` folder (see [Updating](https://github.com/lara-2-ko/aleph.koplugin/wiki/Updating)); your settings and layouts are kept.
+- Tested on Kindle Paperwhite and Colorsoft with KOReader 2026.07.1. **Not compatible with zenOS or Simple UI**.
+- Aleph is free. If you want to say thanks: [buy me a coffee](https://buymeacoffee.com/lara.2.ko).
+
 # v1.4.0 · 2026-12-06
 
 # Aleph 1.4.0
@@ -402,27 +424,3 @@ The e-reader listens only while that screen is open, for at most 10 minutes. The
 | `aleph.koplugin.zip` | The plugin: extract and copy the `aleph.koplugin` folder into KOReader's `plugins` |
 | `aleph-goodreads-cookie-1.0.4-chrome.zip` | Browser extension for Chrome, Edge and Brave (Load unpacked) |
 | `aleph-goodreads-cookie-1.0.4-firefox.zip` / `.xpi` | Browser extension for Firefox (the .xpi is the signed one) |
-
-# v1.1.0 · 2026-11-10
-
-## Aleph 1.1.0
-
-### New
-- **Reader menu shortcuts:** a Bluetooth switch for **BT Manager - HID Passthrough**, plus **Sync now** and **Progress** for **Syncery**. Each one only appears when that plugin is installed.
-- **Book margins:** choose the text colour (Light gray, Gray, Black, or any colour on colour screens) and Regular or Bold text, and move the top and bottom lines closer to or further from the edge.
-- **Comics:** CBZ, CBR, CB7 and CBT files now show their real title, series and issue number, writers, genres and summary, read from the `ComicInfo.xml` inside them.
-- **Custom metadata** set in KOReader (Book information → Set custom) is now used throughout the library.
-- **Highlight menu:** smaller and tidier, with a new **Pin** button. **More** now has a **Back** button.
-- **Warning at startup** when ZenOS or Simple UI is also running. They replace the same screens as Aleph and can freeze KOReader.
-
-### Fixes
-- Comics marked Reading or Finished no longer disappear from the Series view or lose their titles.
-- The bottom margin text no longer sits too high when KOReader's status bar is on but empty.
-- **Highlight** in the dictionary pop-up now highlights the word and closes the pop-up. Before, it seemed to do nothing.
-- The top menu's brightness and warmth slider no longer touches the − and + buttons.
-- Wikipedia now has its own "W" icon.
-
-### Install
-Download **aleph.koplugin.zip** below, extract it and copy the `aleph.koplugin` folder into KOReader's `plugins` folder, replacing the old one. Then restart KOReader. Storefront users will get the update automatically.
-
-Not compatible with ZenOS or Simple UI. See the README for which other plugins work alongside Aleph.
