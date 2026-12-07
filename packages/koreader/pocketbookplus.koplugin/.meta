@@ -1,0 +1,23 @@
+# Pocketbookplus plugin for KOReader
+# https://github.com/sabrina553/pocketbookplus.koplugin
+# zenpm:auto-scraped
+id=pocketbookplus
+name=Pocketbookplus
+version=0.1.2
+description=KOReader plugin for PocketBook: lock-screen covers, library sync, metadata fixes and quick setup in one menu
+author=sabrina553
+category=theme
+platforms=koreader
+dependencies=
+source=https://github.com/sabrina553/pocketbookplus.koplugin
+stars=5
+updated_at=2026-12-07T12:01:10Z
+published_at=2026-11-24T00:53:55Z
+readme_url=packages/koreader/pocketbookplus.koplugin/README.md
+readme_hash=bb397d285d08954642096ad128ef0d31fd43ba05
+release_notes_url=packages/koreader/pocketbookplus.koplugin/RELEASE_NOTES.md
+release_notes_hash=8cde35be8148a8aea8f321a536ebb60a53d012e88b83478a2a44704978e49098
+releases=[{"tag_name":"v0.1.2","assets":[{"name":"pocketbookplus.koplugin-v0.1.2.zip","url":"https://github.com/sabrina553/pocketbookplus.koplugin/releases/download/v0.1.2/pocketbookplus.koplugin-v0.1.2.zip","size":85049,"digest":"sha256:924092dffbdd6e76288bb1e7f87c5db04e5312ff33460493af98c1c0fa76d220"}],"name":"v0.1.2"},{"tag_name":"v0.1.1","assets":[{"name":"pocketbookplus.koplugin-v0.1.1.zip","url":"https://github.com/sabrina553/pocketbookplus.koplugin/releases/download/v0.1.1/pocketbookplus.koplugin-v0.1.1.zip","size":84423,"digest":"sha256:8131a5f863914df2c0e1e2eede4eabb4ea60a9a0735047ebca39cd807acc02a8"}],"name":"v0.1.1"},{"tag_name":"v0.1.0","assets":[{"name":"pocketbookplus.koplugin-v0.1.0.zip","url":"https://github.com/sabrina553/pocketbookplus.koplugin/releases/download/v0.1.0/pocketbookplus.koplugin-v0.1.0.zip","size":82582,"digest":"sha256:187f800c496b5a7ce7c57d80aab172be8aa6c336e57ad363fce954d515a687f2"}],"name":"v0.1.0"}]
+source_type=release
+source_asset=pocketbookplus.koplugin-v0.1.2.zip
+size=85049
