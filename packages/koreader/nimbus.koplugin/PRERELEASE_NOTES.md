@@ -1,3 +1,31 @@
+# 26.12.7-beta · 2026-12-07
+
+This beta lets you bring in books that are already sitting in your cloud storage, like a Calibre library, without uploading them again.
+
+## New
+
+- **Import books from your cloud.** Pick a folder in OneDrive, Dropbox or WebDAV and Nimbus copies its books into your library, with titles, authors, series and covers. You'll find it under **⋯ → Import from Cloud Folder...** in the library, on an empty Cloud tab, and in **Settings → Cloud Storage**.
+- **You see the cost first.** Before anything is copied, Nimbus tells you how many books it found and how much extra cloud storage they'll take.
+- **Your original folder is never touched.** Nimbus only reads it. Added more books later? Import again and the ones you already have are skipped.
+- **Big library? Use the web app.** The import screen has a QR code that opens the same import in the web app, which is much faster for hundreds of books.
+
+## Changed
+
+- **No more automatic downloads.** New cloud books stay in the cloud until you tap them.
+- **"Remote Folder" is now "Nimbus Folder".** It's where Nimbus keeps its own books and data. If you point it at a Calibre library, Nimbus offers to import those books instead.
+
+## Good to know
+
+- Not available on Google Drive, which doesn't let Nimbus see books it didn't add itself.
+- On Dropbox, put the books inside Nimbus's own folder (under *Apps*) first.
+- Books from a Calibre library land at the top of your library rather than in a folder per author. Books in a series still group together.
+- The web app has the import too, under **Import from Cloud** in the Library.
+
+This is a beta, so please let me know how the import goes, especially with a big library.
+
+
+**Full Changelog**: https://github.com/ultimatejimmy/nimbus/compare/26.12.5-beta...26.12.7-beta
+
 # 26.12.5-beta · 2026-12-05
 
 This beta gives you a say before Nimbus moves any books, and carries your ratings, reviews and covers between devices.
@@ -73,25 +101,3 @@ This is a beta, so please let me know if a book opens somewhere you didn't expec
 
 
 **Full Changelog**: https://github.com/ultimatejimmy/nimbus/compare/calibre-26.12.5...26.12.4-beta7
-
-# 26.12.4-beta6 · 2026-12-04
-
-This beta fixes reading progress from the web app not showing up in KOReader.
-
-## Fixed
-
-- **Your latest web position is the one that gets saved.** Turning pages quickly, or a shaky connection, could leave an older spot in your cloud. *(web app)*
-- **Going back now syncs too.** If you flip back to an earlier page in the web reader, KOReader follows you there.
-- **Just peeking no longer counts.** Opening a book in the web app without reading it won't move your place on your e-reader. *(web app)*
-- **Books left open catch up.** KOReader now checks for newer progress when your device wakes up or reconnects.
-
-## Good to know
-
-- KOReader lands close to where you were in the web reader, usually within a page, rather than on the exact paragraph.
-- The web app updates on its own. Reload it (or close and reopen it) to get the new version.
-- If you use KOReader's built-in progress sync or Sink with automatic syncing, those still decide where your book opens.
-
-This is a beta, so please let me know if your place still doesn't carry over.
-
-
-**Full Changelog**: https://github.com/ultimatejimmy/nimbus/compare/26.12.4-beta5...26.12.4-beta6

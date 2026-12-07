@@ -1,5 +1,7 @@
 # v3.0 · 2026-12-07
 
+Changelog v3.0
+
 • Quick settings tab in the bottom menu: Gathered 4 core settings (Active, Lock Font Size, Enter Page Count, Reset Settings) in one place under an open book icon.
 • First-launch setup wizard: Prompts a step-by-step setup when opening a new book; optionally lets you choose the font size first before moving to the page count screen.
 • Automatic ratio recalculation (font size & orientation): Automatically recalculates the new ratio when the font size is changed or the device is rotated (landscape ↔ portrait); rotating the screen preserves the font size lock.

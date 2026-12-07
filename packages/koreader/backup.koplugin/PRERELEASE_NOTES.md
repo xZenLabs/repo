@@ -1,3 +1,28 @@
+# 26.12.7-beta2 · 2026-12-07
+
+## 26.12.7-beta2
+
+This beta is mostly about making restores safer, especially for reading history and stats.
+
+### Fixes
+
+- **Restoring reading history & stats no longer crashes KOReader.** Your statistics are now put in place the next time KOReader starts, so nothing gets swapped out while KOReader is still using it. *(#22)*
+- **Restores no longer get stuck on "Applying changes".** If something goes wrong partway through, you'll see an error message instead of a frozen progress bar.
+- **Fixed a hidden glitch in the book folder list** that could break restores of history backups. Affected settings repair themselves automatically, and older backups restore normally.
+- **Damaged statistics in a backup are caught before they're restored.** The backup also saves a cleaner copy of your stats in the first place.
+- **Undo after restore now covers reading history and stats**, not just settings and patches.
+- **Restored files now get the right permissions.** Some systems used to get odd, read-only files after a restore.
+
+### Improvements
+
+- **Works better alongside Storefront.** Backup now cooperates with Storefront's memory management, so large backups, restores and cloud transfers don't compete with other plugins for memory on low-RAM devices.
+- **Cleaner cloud sign-in for OneDrive and Google Drive.**
+- **Updated translations** for all 19 languages.
+
+*This is a beta. If you run into anything, please open an issue on GitHub.*
+
+**Full Changelog**: https://github.com/ultimatejimmy/backup.koplugin/compare/26.11.6...26.12.7-beta2
+
 # 26.11.2-beta · 2026-11-02
 
 - Show hidden folders in the file picker
@@ -29,18 +54,3 @@
 update eink refresh logic on loading toast
 
 **Full Changelog**: https://github.com/ultimatejimmy/backup.koplugin/compare/26.10.16-beta...26.10.21-beta
-
-# 26.10.16-beta · 2026-10-16
-
-### What's new
-
-* **Scheduled Backup Reminders**: You can now set reminders to back up your setup regularly. Choose between *Every 3 Days*, *Weekly*, *Every 2 Weeks*, or *Monthly*.
-* **Thoughtful Timing (No Freeze)**: Compressing backups on e-ink hardware takes real processing power. Instead of silently running in the background and freezing your page turns mid-sentence, the plugin checks if a backup is due and shows a polite reminder.
-* **Three Clear Choices**:
-  * **Backup Now**: Starts a one-tap backup right away with the standard progress bar.
-  * **Later**: Snoozes the reminder for 24 hours so you can keep reading undisturbed.
-  * **Open Settings**: Jumps straight into your backup schedule settings if you want to tweak things.
-* **Custom Component Selection**: You can choose exactly what goes into your scheduled backups. Keep them fast and light with just your reading stats and settings, or include your full collection of fonts, screensavers, and user plugins.
-* **Automatic Cloud Upload**: If you already have cloud storage configured (Google Drive, WebDAV, Dropbox, OneDrive, FTP, or SFTP), you can have your scheduled or regular backups automatically upload to the cloud whenever Wi-Fi is active.
-
-**Full Changelog**: https://github.com/ultimatejimmy/backup.koplugin/compare/26.10.8...26.10.16-beta
