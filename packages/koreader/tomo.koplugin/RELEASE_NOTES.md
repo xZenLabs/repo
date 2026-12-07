@@ -1,3 +1,29 @@
+# v2.9.3 · 2026-12-07
+
+Tomo v2.9.3
+
+**Linking now works.** In Settings, tap *Link a phone or Mac*. Your e-reader shows a code; type it into the Tomo app and both are the same reader, with the same rooms, letters and seeds.
+
+**Tomo is on the App Store for iPhone, iPad and Mac.** Search for *Tomo: Reading Companion*, or go to https://apps.apple.com/app/tomo-reading-companion/id6841104433. When the app asks, choose *I already use Tomo on my e-reader* and type the code from your e-reader.
+
+What was wrong: some e-readers had lost their place on the Tomo server and never got it back. Linking then failed every time with "Connect to Wi-Fi", even with Wi-Fi on. Messages could not be sent either, and your current book and profile changes were quietly not saved. Your e-reader now notices and mends this by itself. It does so as a new reader with a new name, which you can change in Profile.
+
+Linking is also sturdier. It turns Wi-Fi on first if it is off, signs in if Tomo opened without Wi-Fi, and tries again if the connection is slow to wake. If a code still cannot be made, it tells you what actually went wrong.
+
+Everything from v2.9.0 to v2.9.2 is included: seeds in the Conservatory, *Plant in Tomo* in KOReader's highlight menu, report and block on the e-reader, and one current book across all your devices.
+
+---
+
+**To install for the first time:** download `tomo.koplugin-v2.9.3.zip` below, unzip it, and copy the `tomo.koplugin` folder into KOReader's `plugins` folder. Full step-by-step instructions are in the README.
+
+**Already have Tomo?** It updates itself over Wi-Fi the next time you open it.
+
+Requires KOReader 2024.07 or later.
+
+---
+
+Tomo is free and made by one person. If it has given you something, you can buy me a coffee at https://buymeacoffee.com/Tokeloshe
+
 # v2.9.2 · 2026-12-01
 
 Tomo v2.9.2
@@ -97,32 +123,6 @@ Everything from v2.8.0 is included: *Link a phone* in Settings, ready for the To
 ---
 
 **To install for the first time:** download `tomo.koplugin-v2.8.1.zip` below, unzip it, and copy the `tomo.koplugin` folder into KOReader's `plugins` folder. Full step-by-step instructions are in the README.
-
-**Already have Tomo?** It updates itself over Wi-Fi the next time you open it.
-
-Requires KOReader 2024.07 or later.
-
----
-
-Tomo is free and made by one person. If it has given you something, you can buy me a coffee at https://buymeacoffee.com/Tokeloshe
-
-# v2.8.0 · 2026-11-30
-
-Tomo v2.8.0
-
-One quiet addition, and a safer Tomo underneath.
-
-**Link a phone.** A Tomo app for iPhone, iPad and Mac is on its way. Settings now has *Link a phone*, which shows a short code. When the app arrives, typing that code there makes you the same reader in both places: the same name, the same rooms, the same pen pal. The code works once and lasts ten minutes. Until the app is out there is nothing you need to do.
-
-**Looking after the rooms.** Behind the scenes, Tomo can now act on reports of unkind messages, and readers can be kept from being matched with someone they would rather not hear from. Reporting and blocking from the e-reader itself come in a later update.
-
-**Safer sign-in.** The way each e-reader proves who it is has been tightened on the server. Nothing changes for you.
-
-Also in this release: Settings shows the right version number.
-
----
-
-**To install for the first time:** download `tomo.koplugin-v2.8.0.zip` below, unzip it, and copy the `tomo.koplugin` folder into KOReader's `plugins` folder. Full step-by-step instructions are in the README.
 
 **Already have Tomo?** It updates itself over Wi-Fi the next time you open it.
 
