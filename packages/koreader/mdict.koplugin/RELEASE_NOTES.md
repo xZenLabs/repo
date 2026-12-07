@@ -1,3 +1,9 @@
+# v0.5.2 · 2026-12-07
+
+Long dictionary articles open faster on Android and in the Kindle browser renderer. The shared pager checks the last column for content in place, avoiding extra layout work when counting pages.
+
+Verified on Hanvon and iFlyTek, and in a single-slot Chromium 75 harness for Kindle. The tests preserved page counts, anchor positions, and sampled page output.
+
 # v0.5.1 · 2026-12-06
 
 ## Performance
@@ -43,18 +49,3 @@ Install `mdict.koplugin-0.5.0.zip` by extracting the `mdict.koplugin` folder to 
 
 - From 0.2.0: *Search → Settings → MDict dictionaries → Updates → Check for updates*, or wait for the automatic offer. Then restart KOReader (on Android, exit KOReader and open it again).
 - From 0.1.0: unzip `mdict.koplugin-0.4.3.zip` into `koreader/plugins/`, replacing the `mdict.koplugin` folder, and restart KOReader.
-
-# v0.4.2 · 2026-11-11
-
-## Changed
-
-- Kindle: entries are now laid out with the Kindle's own browser by default, so they look as their dictionary intends, with vertical text and the dictionary's scripts. The option, *Settings → MDict dictionaries → Display → Render entries with the Kindle's browser*, is no longer marked experimental; turn it off to go back to KOReader's renderer. It needs firmware 5.16 to 5.18. Kindles that cannot run the browser (other firmware, Amazon's software stopped, too little free memory) keep using KOReader's renderer without a notification; *Kindle browser check* says why. The first lookup after KOReader starts takes about 20 seconds while the browser starts. (#1)
-
-## Fixed
-
-- Kindle, and Android WebViews before Chromium 88: CSS rules that use `:is()`, `:where()` or `:not()` with a list now apply. These browsers dropped such rules, so some dictionaries lost much of their styling (in some Japanese dictionaries, marks were drawn far too large). The plugin writes these selectors out as the plain selectors they stand for, in a copy of the stylesheet saved with the extracted resources. Rules that need `:has()` still do not apply on the Kindle.
-
-## Install
-
-- From 0.2.0: *Search → Settings → MDict dictionaries → Updates → Check for updates*, or wait for the automatic offer. Then restart KOReader (on Android, exit KOReader and open it again).
-- From 0.1.0: unzip `mdict.koplugin-0.4.2.zip` into `koreader/plugins/`, replacing the `mdict.koplugin` folder, and restart KOReader.
