@@ -1,3 +1,20 @@
+# v3.3.0-beta.4 · 2026-12-07
+
+### What's new in `v3.3.0-beta.4` (since `beta.3`)
+
+- **WebDAV upload retry on HTTP 423 Locked**: treats HTTP `423` (temporary file lock, e.g. right after a timed-out PUT) as a transient error in `isTransient()`, so uploads retry with backoff instead of aborting on the next attempt.
+
+### All `v3.3.0` Beta Features
+
+- **Zotero-style `Capture area snapshot` tool**: draw, move, and resize a selection rectangle directly on the page (`Capture` or `Capture + Note`) for PDF, DjVu, CBZ (up to 4× DPI PNG) and EPUB/reflowable books.
+- **Per-highlight `Snapshot` toggle**: mark or unmark any highlight on paged documents directly from the selection menu or quick edit popup.
+- **3-mode `Area snapshots` selector**: `Manual only` (default), `Auto (areas & equations)`, and `All PDF highlights` (global & per-book).
+- **Book summary & jump accuracy**: PDF/EPUB area snapshots (`[Area snapshot]`) and native area highlights (`[Area highlight]`) appear in Current book → Book summary and jump accurately across page mode, scroll mode, and cropped PDFs.
+- **Gesture action**: `Tomedown: Capture area snapshot` under Gesture manager → Reader.
+
+SHA256 (`tomedown.koplugin-v3.3.0-beta.4.zip`):
+`88c934c67a1e76732ac4f61d580b7b76a49af751f6bb9ebdc126d29ce7d082d8`
+
 # v3.3.0-beta.3 · 2026-12-07
 
 ### What's new in `v3.3.0-beta.3` (since `beta.2`)
@@ -43,12 +60,3 @@ Please test with **Beta Releases** enabled in `Settings -> App & updates` and sh
 - **Local Wi-Fi QR Cloud Pairing** (*Settings → Cloud upload → Setup cloud via phone (QR)…*): starts a temporary local HTTP server with a one-time token and displays a QR code on the e-reader so you can configure **Koofr**, **Nextcloud**, **WebDAV**, **Dropbox**, or **FTP** directly from your phone without typing URLs or app passwords on an e-ink keyboard.
 - **List-item highlights for Obsidian Dataview** (Discussion #56, off by default): exports each highlight as a blockquote list item (`> - …`) with colour/tag outside italics on an indented continuation line (`>   #tag — *p. …* ^hl-…`) and nested `Context:` / `Note:` sub-items, available globally and per-book.
 - **3-way merge (Keep my notes)**: preserves personal comments under list-item highlights and across classic/list-item format switches.
-
-# v3.1.2-beta.1 · 2026-12-01
-
-Test build for **List-item highlights** (Discussion #56, PR #58).
-
-### What's new
-- Added optional **List-item highlights** setting (off by default), available both globally (*Settings -> Notes & highlights*) and per-book (*Current book -> Format & layout -> Notes & highlights*).
-- Exports each highlight as a blockquote list item (`> - ...`) with indented continuation lines, color/tag outside italics on a continuation line (`>   #tag — *p. ...* ^hl-...`), and nested `Context:` / `Note:` sub-items for plain Obsidian Dataview queries (`FLATTEN file.lists AS L`).
-- Updated 3-way merge (**Keep my notes**) to preserve personal comments under list-item highlights and across format switches.

@@ -1,3 +1,33 @@
+# v1.0.6 · 2026-12-07
+
+Works with the newest wg
+
+A wg built from the current wireguard-tools source made the plugin think
+a tunnel was always up. The menu kept showing "Disconnect WireGuard" with
+nothing connected, and Status listed "Unable to access interface lo:
+Protocol not supported" for every network interface on the device.
+
+Newer wg asks the kernel to list only WireGuard interfaces. Kobo kernels
+have no WireGuard module, since the tunnel runs in wireguard-go, so the
+kernel ignores that and returns all of them. The plugin now finds its
+tunnels from wireguard-go's own sockets in /var/run/wireguard, so it works
+with any version of wg, old or new. Status shows each tunnel with
+wg show <interface>, which also works on every version.
+
+If you built wg from an older checkout there is nothing to change. Running
+wg show by hand on the device will still print those errors with a newer
+build, but the plugin no longer depends on it.
+
+## Thanks
+
+- @Gauva1n for reporting this, tracking it down to the wireguard-tools
+  change and posting a workaround (#7)
+
+Tested on a Kobo Clara Colour with both the old and the newest wg and
+wireguard-go.
+
+**Full Changelog**: https://github.com/wtb04/wireguard.koplugin/compare/v1.0.5...v1.0.6
+
 # v1.0.5 · 2026-11-21
 
 Hostname endpoints work on Kobo
@@ -81,7 +111,3 @@ release. That work is still open.
 # v1.0.2 · 2026-06-07
 
 **Full Changelog**: https://github.com/wtb04/wireguard.koplugin/compare/v1.0.1...v1.0.2
-
-# v1.0.1 · 2026-06-07
-
-**Full Changelog**: https://github.com/wtb04/wireguard.koplugin/compare/v1.0.0...v1.0.1

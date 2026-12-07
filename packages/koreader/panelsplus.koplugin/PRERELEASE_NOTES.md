@@ -1,11 +1,11 @@
 # nightly · 2026-12-01
 
-Panels+ development commit: eb950710b6d734de5e060ff35bce7da3502bb514
+Panels+ development commit: 34c0ddd8c95c14c0f29ec4631dad4cbb8a258dcd
 Panels+ development branch: main-nightly
 
-Build: `v1.7.0-8-geb95071`
+Build: `v1.7.0-11-g34c0ddd`
 
-[View the source commit](https://github.com/KristanLaimon/PanelsPlus/commit/eb950710b6d734de5e060ff35bce7da3502bb514).
+[View the source commit](https://github.com/KristanLaimon/PanelsPlus/commit/34c0ddd8c95c14c0f29ec4631dad4cbb8a258dcd).
 
 # v1.7.0-nightly · 2026-11-01
 
