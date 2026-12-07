@@ -1,3 +1,7 @@
+# v4.1.78 · 2026-12-07
+
+Built from the published Calibre-Web NextGen v4.1.78 source tag.
+
 # v4.1.77 · 2026-12-05
 
 Built from the published Calibre-Web NextGen v4.1.77 source tag.
@@ -13,7 +17,3 @@ Built from the published Calibre-Web NextGen v4.1.71 source tag.
 # v4.1.70 · 2026-11-15
 
 Built from the published Calibre-Web NextGen v4.1.70 source tag.
-
-# v4.1.57 · 2026-10-28
-
-Built from the published Calibre-Web NextGen v4.1.57 source tag.
