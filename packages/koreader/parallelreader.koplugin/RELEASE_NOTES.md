@@ -1,3 +1,10 @@
+# v1.2 · 2026-12-08
+
+### New: Pinch to Zoom & PDF Margin Cropping
+
+- **Pinch to zoom:** pinch to zoom and double tap to zoom the selected area.
+- **Automatic PDF margin cropping:** Added automatic detection and cropping of white page margins, with an adjustable extra margin (0–15%).
+
 # v1.1 · 2026-11-25
 
 ### InkAway Integration
