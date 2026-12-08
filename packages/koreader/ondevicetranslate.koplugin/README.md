@@ -15,6 +15,10 @@ in the result window, and only when you tap it.
 - 111 language pairs, all to or from English (Ukrainian, Russian, Spanish, German, French,
   Polish, Czech, Turkish, Hindi, …). The plugin uses Mozilla's "tiny" model for a pair (about
   20 MB) and, where there is none, its larger "base" model (about 38 MB, slower).
+- **Larger models (better, slower)** in the plugin menu uses the base model for the 22 pairs that
+  have both sizes. Translations are better, but each sentence takes about twice as long and needs
+  about twice the memory. Models you already have are offered for download again in the new size,
+  after a check that there is enough free space.
 - The language picker shows, for every language, whether its models are installed (✓) or how much
   they download, sorted in the alphabet of KOReader's interface language.
 - Several target languages in order of priority: a Spanish book goes to English when there is no
@@ -120,7 +124,7 @@ Before it starts the engine, the plugin checks free memory and asks first if it 
 
 - **Quality:** tiny models are small. They're good for understanding a sentence, not for polished
   translation. Ambiguous words can come out wrong; "ball" (a dance) became "м'яч" (a football) in
-  our tests.
+  our tests. **Larger models** in the plugin menu helps where a pair has a base model.
 - **Coverage:** English → Japanese, Korean and Chinese, and Traditional Chinese, use models with
   two vocabularies, which the engine doesn't load yet. Japanese, Korean and Chinese → English work.
 - **Preview pairs:** pairs marked "preview" aren't marked as released in Mozilla's model list.
