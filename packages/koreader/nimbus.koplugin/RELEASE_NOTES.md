@@ -1,3 +1,41 @@
+# 26.12.7 · 2026-12-08
+
+This is a big one. It rolls up everything from the betas since 26.12.3.3: highlights and reading stats that follow you between devices, importing books already in your cloud, and a lot of fixes to reading progress.
+
+## New
+
+- **Highlights, notes and bookmarks sync.** Add, edit or delete one on any e-reader or in the web app and it shows up everywhere else.
+- **Reading stats sync both ways.** Time read on your other devices and in the web app now shows up in KOReader's own statistics. Turn it off with *Add Reading From Other Devices* under **Reading Sync**.
+- **Ratings, reviews and covers sync.** Your star ratings, reviews, custom covers and edited book details follow you to your other e-readers. Turn it off with *Sync Ratings & Covers* under **Reading Sync**.
+- **Import books already in your cloud.** Pick a folder in OneDrive, Dropbox or WebDAV, such as a Calibre library, and Nimbus copies its books into your library. Your original folder is only read, never changed. Find it under **⋯ → Import from Cloud Folder...** in the library.
+- **Bookshelf support.** If you use the Bookshelf plugin, Nimbus adds its own tab, a start menu entry, and Upload, Offload and Delete buttons on books.
+- **Books link up on their own.** A copy on your device that isn't identical to the one in your cloud library is matched by its Calibre ID, ISBN, or title and author.
+
+## Changed
+
+- **Your folders can match the cloud.** After a sync, Nimbus offers to move books into the same folders they have in your cloud library. It always asks first: choose **Move**, **Not now** or **Always move**.
+- **No more automatic downloads.** New cloud books stay in the cloud until you tap them.
+- **"Remote Folder" is now "Nimbus Folder".**
+- **Clearer uploads.** When you upload a folder, Nimbus tells you which books were already in the cloud instead of counting them as uploaded.
+
+## Fixed
+
+- **Web reader progress reaches KOReader**, including going back a page, and books left open catch up when your device wakes or reconnects.
+- **Works alongside Sink and KOReader's progress sync.** Your web reader position now comes through, and gets passed on to your other e-readers.
+- **Books no longer vanish after a Google Drive hiccup.** You'll see *Sync failed* instead of an empty library.
+- **Uploaded folders keep their subfolders** in the Cloud tab.
+- **KOSync works with kosync.eu** again.
+
+## Good to know
+
+- **Update all your e-readers.** Highlights, stats, ratings and covers only sync between devices on this version.
+- Your first sync after updating may take longer than usual while your past stats are sent.
+- Importing isn't available on Google Drive. On Dropbox, put the books inside Nimbus's own folder (under *Apps*) first. For big libraries, the web app's import is much faster.
+- The web app doesn't show ratings, reviews or custom covers yet.
+
+
+**Full Changelog**: https://github.com/ultimatejimmy/nimbus/compare/26.12.3.3...26.12.7
+
 # calibre-26.12.7 · 2026-12-05
 
 Nimbus can now tell you when there's a new version of the Calibre plugin.
@@ -50,9 +88,3 @@ This release also includes the *OneDrive 401* download fix from the previous one
 - **OneDrive downloads work again.** Calibre could hit a *401* error when reading from OneDrive, even though the connection test passed.
 
 **Full Changelog**: https://github.com/ultimatejimmy/nimbus/compare/26.12.4-beta5...calibre-26.12.4
-
-# 26.12.3.3 · 2026-12-03
-
-- Fixed books **keeping the wrong title**, or showing up as repeats of another book, after a cloud copy was removed. Your book list is rebuilt once after updating, so the first scan may take a bit longer.
-
-**Full Changelog**: https://github.com/ultimatejimmy/nimbus/compare/26.12.3.2...26.12.3.3
