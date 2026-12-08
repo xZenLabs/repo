@@ -1,3 +1,28 @@
+# v3.3.0-beta.6 · 2026-12-08
+
+### What's new in `v3.3.0-beta.6` (since `beta.5`)
+
+- **Faster incremental cloud exports (zero redundant re-uploads)**:
+  - Tracks uploaded binary assets (`covers/*.jpg`, `drawings/*`, `snapshots/*.png`) and created remote subfolders in `cloud_base` (scoped to the active server and folder).
+  - Auto-exports on book close/suspend and `Export changed books` no longer re-extract or re-upload unchanged covers, drawings, and snapshots across your library, and skip redundant `MKCOL` calls (with automatic self-healing if a remote subfolder is ever deleted).
+  - Manual `Export this book` and `Export all books again` still force full asset regeneration when needed.
+- **Hardened WebDAV / cloud reliability**:
+  - Recognizes real KOReader `UIManager._task_queue` callbacks in `isScheduledAlive` and guards `provider.run` when offline so `NetworkMgr` never spawns a duplicate parallel upload on reconnect.
+  - Fixes `fetchRemote` so LuaSocket/TLS string errors (`timeout`, `wantread`, `Network is unreachable`) are treated as transient failures (holding the file safely in `pending_uploads`) rather than `404` absent files.
+  - Extends HTTP `423 Locked` and `429 Too Many Requests` retry backoff to 5 attempts (`2s, 4s, 8s, 16s`, 30s total) to outlast WebDAV server lock windows after timed-out connections.
+  - Saves and restores singleton `provider.base` around synchronous cloud calls so concurrent KOReader `Cloud:sync` tasks never conflict.
+
+### All `v3.3.0` Beta Features
+
+- **Zotero-style `Capture area snapshot` tool**: draw, move, and resize a selection rectangle directly on the page (`Capture` or `Capture + Note`) for PDF, DjVu, CBZ (up to 4× DPI PNG) and EPUB/reflowable books.
+- **Per-highlight `Snapshot` toggle**: mark or unmark any highlight on paged documents directly from the selection menu or quick edit popup.
+- **3-mode `Area snapshots` selector**: `Manual only` (default), `Auto (areas & equations)` (with hardened compiled-PDF math detection), and `All PDF highlights` (global & per-book).
+- **Book summary & jump accuracy**: PDF/EPUB area snapshots (`[Area snapshot]`) and native area highlights (`[Area highlight]`) appear in Current book -> Book summary and jump accurately across page mode, scroll mode, and cropped PDFs.
+- **Gesture action**: `Tomedown: Capture area snapshot` under Gesture manager -> Reader.
+
+SHA256 (`tomedown.koplugin-v3.3.0-beta.6.zip`):
+`1e37df414188db62977dd66aa746646e35ed2ed6d012a93f5af36343be8c2e14`
+
 # v3.3.0-beta.5 · 2026-12-08
 
 ### What's new in `v3.3.0-beta.5` (since `beta.4`)
@@ -60,14 +85,3 @@ SHA256 (`tomedown.koplugin-v3.3.0-beta.4.zip`):
 
 **SHA256** (`tomedown.koplugin-v3.3.0-beta.2.zip`):
 `2a1091531cf01cebb9ca011beda6518d1b4a072b53e15fb4f5e86165d65720f0`
-
-# v3.3.0-beta.1 · 2026-12-06
-
-### Beta Preview: PDF, DjVu, and CBZ Area & Equation Snapshots
-
-- **PDF area snapshots**: Export high-DPI PNG crops of PDF/DjVu/CBZ area highlights and math equations into `snapshots/*.png` (`Off` by default, `Auto (areas & equations)`, or `All highlights`), available both globally (`Settings -> Notes & highlights`) and per book (`Current book -> Format & layout`).
-- **Customizable Snapshots folder**: Configure a custom folder (including nested paths) with automatic file migration.
-- **Non-destructive Obsidian merge**: User notes below highlights are preserved across mode switches (`off <-> auto <-> all`) and folder renames.
-- **Safe e-reader rendering**: Direct `Blitbuffer` allocation with `pcall` cleanup, atomic `.tmp` writes, locked-PDF protection, and automatic retry on failed renders.
-
-Please test with **Beta Releases** enabled in `Settings -> App & updates` and share feedback in PR #67.
