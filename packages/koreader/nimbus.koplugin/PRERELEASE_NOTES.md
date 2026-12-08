@@ -1,3 +1,23 @@
+# 26.12.7-beta2 · 2026-12-08
+
+This beta fixes a couple of things with uploading folders from your device.
+
+## Fixed
+
+- **Uploaded folders keep their subfolders.** If the same book was both inside the folder you uploaded and somewhere else on your device, it could end up in the wrong folder in the Cloud tab. Nimbus now uses the copy inside the folder you picked.
+- **Nimbus tells you when a book is already in the cloud.** After uploading a folder, you'll see which books were skipped because they were already there, instead of having them counted as uploaded.
+- **"Upload Current Book" is honest too.** If the book you're reading is already in the cloud, it now says so instead of saying it was uploaded.
+
+## Good to know
+
+- Books that were already in the cloud stay in their current cloud folder. If one is in the wrong place, move it in the web app.
+- A book stored twice on your device still shows up in just one folder in the cloud.
+
+This is a beta, so let me know if anything looks off.
+
+
+**Full Changelog**: https://github.com/ultimatejimmy/nimbus/compare/26.12.7-beta...26.12.7-beta2
+
 # 26.12.7-beta · 2026-12-07
 
 This beta lets you bring in books that are already sitting in your cloud storage, like a Calibre library, without uploading them again.
@@ -80,24 +100,3 @@ This is a beta, so please let me know if any books are still missing.
 
 
 **Full Changelog**: https://github.com/ultimatejimmy/nimbus/compare/26.12.4-beta7...26.12.4-beta8
-
-# 26.12.4-beta7 · 2026-12-04
-
-This beta is for anyone who uses **Sink** or KOReader's own **progress sync** alongside Nimbus.
-
-## Fixed
-
-- **Web reader progress now comes through with sync plugins on.** Before, KOReader never moved to where you were in the web app if Sink or progress sync was syncing automatically.
-- **Your sync plugin stays up to date.** After moving to your web position, Nimbus passes it on to Sink or progress sync, so your other e-readers get it too.
-- **Newer Sink setups are found.** Nimbus now picks up your account from where current versions of Sink save it.
-
-## Good to know
-
-- Nimbus only steps in when the web reader has the most recent position. Everything else is still handled by your sync plugin.
-- If your sync plugin is set to ask before jumping, you may still see it ask about an older position. The web position is the newer one.
-- If you use Sink with its automatic sync *off*, and Nimbus had no KOSync account saved, Nimbus may now pick up your Sink account and sync positions to it.
-
-This is a beta, so please let me know if a book opens somewhere you didn't expect.
-
-
-**Full Changelog**: https://github.com/ultimatejimmy/nimbus/compare/calibre-26.12.5...26.12.4-beta7
