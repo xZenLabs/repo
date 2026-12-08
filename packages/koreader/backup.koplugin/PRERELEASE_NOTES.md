@@ -1,3 +1,13 @@
+# 26.12.8-beta · 2026-12-08
+
+## 26.12.8-beta
+
+### Fixed
+- **Restoring settings could bring back old values.** Some backups held two copies of your KOReader settings file, and restoring could pick the older one. Things like menu favorites, row height and screenshot settings could revert. Backups now keep only your current settings, and restoring one of your existing backups picks the right copy. *Thanks to Dirk71 for the detailed report.*
+- **Restores no longer leave a stray settings file behind.** That leftover file is what caused the duplicate copy in later backups. Restoring now cleans it up automatically.
+
+**Full Changelog**: https://github.com/ultimatejimmy/backup.koplugin/compare/26.12.7-beta2...26.12.8-beta
+
 # 26.12.7-beta2 · 2026-12-07
 
 ## 26.12.7-beta2
@@ -48,9 +58,3 @@ This beta is mostly about making restores safer, especially for reading history 
 * **Smart Path Cleaning**: The remote folder setting now automatically cleans up leading, trailing, and duplicate slashes, and seamlessly handles both forward slashes (`/`) and Windows backslashes (`\`).
 
 **Full Changelog**: https://github.com/ultimatejimmy/backup.koplugin/compare/26.10.21-beta...26.10.22-beta
-
-# 26.10.21-beta · 2026-10-22
-
-update eink refresh logic on loading toast
-
-**Full Changelog**: https://github.com/ultimatejimmy/backup.koplugin/compare/26.10.16-beta...26.10.21-beta
