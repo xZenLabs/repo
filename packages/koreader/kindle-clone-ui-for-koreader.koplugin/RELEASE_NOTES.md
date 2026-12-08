@@ -1,3 +1,7 @@
+# v1.2.3 · 2026-12-08
+
+- Fixed a bug: the screen would freeze when unlocking rotation via the top quick panel menu
+
 # v1.2.2 · 2026-12-07
 
 - A new "Group series" toggle (on by default)

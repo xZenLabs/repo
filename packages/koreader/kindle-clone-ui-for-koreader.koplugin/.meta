@@ -3,7 +3,7 @@
 # zenpm:auto-scraped
 id=kindle-clone-ui-for-koreader
 name=Kindle Clone Ui
-version=1.2.2
+version=1.2.3
 description=Makes KOReader look and work like a Kindle. Different plugin than KindleUI, KindleCloneUI tries to be exactly like Kindle with minor changes.
 author=1231246
 category=theme
@@ -11,13 +11,13 @@ platforms=koreader
 dependencies=
 source=https://github.com/1231246/kindle-clone-ui
 stars=25
-updated_at=2026-12-08T14:01:06Z
-published_at=2026-12-07T07:23:15Z
+updated_at=2026-12-08T15:01:13Z
+published_at=2026-12-08T14:46:11Z
 readme_url=packages/koreader/kindle-clone-ui-for-koreader.koplugin/README.md
 readme_hash=af89d81ce8c5184068a2b84edcf7b502f1c6f854
 release_notes_url=packages/koreader/kindle-clone-ui-for-koreader.koplugin/RELEASE_NOTES.md
-release_notes_hash=ad3361c84df0fc107f98339c03512f264d597bad416ddeea4cf5a7ed88189f72
-releases=[{"tag_name":"v1.2.2","assets":[{"name":"kindle-clone-ui.koplugin.zip","url":"https://github.com/1231246/kindle-clone-ui/releases/download/v1.2.2/kindle-clone-ui.koplugin.zip","size":25904557,"digest":"sha256:dce4c8fc274ca0b8e03e74f12c14965ad451e91036595ecad860420d7b1ba851"}],"name":"v.1.2.2"}]
+release_notes_hash=201c2cb2a145b114e0ac4395d88ccf04d8ecae115e1b41034a1c59c487d768c8
+releases=[{"tag_name":"v1.2.3","assets":[{"name":"kindle-clone-ui.koplugin.zip","url":"https://github.com/1231246/kindle-clone-ui/releases/download/v1.2.3/kindle-clone-ui.koplugin.zip","size":25899295,"digest":"sha256:f309ef2b0c684ad9f62143b90f2ccef42f130bc6ed153752518c7aa4ee5baacf"}],"name":"v.1.2.3"},{"tag_name":"v1.2.2","assets":[{"name":"kindle-clone-ui.koplugin.zip","url":"https://github.com/1231246/kindle-clone-ui/releases/download/v1.2.2/kindle-clone-ui.koplugin.zip","size":25904557,"digest":"sha256:dce4c8fc274ca0b8e03e74f12c14965ad451e91036595ecad860420d7b1ba851"}],"name":"v.1.2.2"}]
 source_type=release
 source_asset=kindle-clone-ui.koplugin.zip
-size=25904557
+size=25899295

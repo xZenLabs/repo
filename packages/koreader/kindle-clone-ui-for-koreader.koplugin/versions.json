@@ -1,3 +1,3 @@
 {
-  "releases": [{"tag_name":"v1.2.2","assets":[{"name":"kindle-clone-ui.koplugin.zip","url":"https://github.com/1231246/kindle-clone-ui/releases/download/v1.2.2/kindle-clone-ui.koplugin.zip","size":25904557,"digest":"sha256:dce4c8fc274ca0b8e03e74f12c14965ad451e91036595ecad860420d7b1ba851"}],"name":"v.1.2.2"}]
+  "releases": [{"tag_name":"v1.2.3","assets":[{"name":"kindle-clone-ui.koplugin.zip","url":"https://github.com/1231246/kindle-clone-ui/releases/download/v1.2.3/kindle-clone-ui.koplugin.zip","size":25899295,"digest":"sha256:f309ef2b0c684ad9f62143b90f2ccef42f130bc6ed153752518c7aa4ee5baacf"}],"name":"v.1.2.3"},{"tag_name":"v1.2.2","assets":[{"name":"kindle-clone-ui.koplugin.zip","url":"https://github.com/1231246/kindle-clone-ui/releases/download/v1.2.2/kindle-clone-ui.koplugin.zip","size":25904557,"digest":"sha256:dce4c8fc274ca0b8e03e74f12c14965ad451e91036595ecad860420d7b1ba851"}],"name":"v.1.2.2"}]
 }
