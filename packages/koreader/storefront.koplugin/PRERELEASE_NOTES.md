@@ -1,3 +1,26 @@
+# 26.12.8-beta2 · 2026-12-08
+
+## What's new in 26.12.8-beta2
+This release is focused on keeping KOReader alive when memory gets really tight.
+
+### Fewer low-memory crashes
+- **Background jobs wait for room.** Storefront now learns roughly how much memory each background job needs (like a catalog update) and only starts it when there's enough free. If there isn't, it waits a little and tries again, or skips the job for now.
+- **What you're doing comes first.** If memory runs very low while something is working in the background, that background job is stopped so the book or screen you're using keeps running.
+- **If something has to go, it's the background job.** When the device truly runs out of memory, background tasks are now the first thing the system closes, not KOReader itself.
+- **Smarter cleanup.** Storefront frees memory more carefully while background work is running, which avoids a memory spike at exactly the wrong moment.
+- In testing on a memory-limited setup, KOReader stayed up in every run where the previous beta crashed. *The trade-off: on a struggling device, some background updates may be postponed or skipped.*
+
+### New setting
+- **Settings → Coordinate other plugins.** On by default. It lets Storefront hold back heavy background work from other plugins while memory is low. If another plugin ever acts strangely, turn this off; Storefront's own memory protection stays on either way.
+
+### Fixes
+- Storefront no longer loads its built-in catalog at the same time a catalog update is running, which could briefly double its memory use.
+- When browsing patch repositories, only real, runnable patch files are listed now. Developer and test files are skipped.
+
+*This is a beta. If you run into anything odd, please open an issue on GitHub.*
+
+**Full Changelog**: https://github.com/ultimatejimmy/storefront.koplugin/compare/26.12.1-beta...26.12.8-beta2
+
 # 26.12.1-beta · 2026-12-01
 
 
@@ -59,9 +82,3 @@ Storefront now includes a built-in **Memory Conductor** (`storefront_conductor`)
 De-duplicate repos with the same name for likes
 
 **Full Changelog**: https://github.com/ultimatejimmy/storefront.koplugin/compare/26.11.18-beta...26.11.19-beta
-
-# 26.11.18-beta · 2026-11-18
-
-Fix a bug with the likes not always updating
-
-**Full Changelog**: https://github.com/ultimatejimmy/storefront.koplugin/compare/26.11.17-beta...26.11.18-beta
