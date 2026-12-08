@@ -1,3 +1,8 @@
+# v3.8.0 · 2026-12-08
+
+The update includes a new level area on the home screen.
+( An upgrade from version 3.7.5 is required (for lower versions, please back up your data, delete the readquest.koplugin folder, and download a fresh copy).
+
 # v3.7.5 · 2026-12-07
 
 ## 🇬🇧 ENGLISH ### ReadQuest v3.7.5 Please download the replacement folder.
