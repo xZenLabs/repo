@@ -1,3 +1,23 @@
+# v3.3.0-beta.5 · 2026-12-08
+
+### What's new in `v3.3.0-beta.5` (since `beta.4`)
+
+- **Hardened `Auto (areas & equations)` math detection (`isSuspectMath`)**:
+  - **Fewer false positives**: stops triggering on `snake_case` identifiers (`max_width`, `G_reader_settings`), Windows paths (`E:\koreader\...`), Greek prose (`λόγος`), menu/step/year arrows (`Settings → Cloud upload`), `1920 × 1080` / `10×` / `±5%` in prose, footnotes and area units (`Smith²`, `500 km²`, `85 m²`), bracket citations (`[1], [2]`), slash dates, hyphenated words, ISBN/phone numbers, `C++`, HTML tags, and CLI flags (`--mode=auto`).
+  - **Better compiled-PDF detection**: fixes the missing `U+E000..U+EFFF` PUA range and detects unmapped TeX control bytes, multi-piece matrix/integral brackets, flattened algebra (`x2 + y2`, `2x + 3y`), stacked fractions/derivatives (`dy\ndx`), math functions (`sin(x)`, `log2(n)`, `O(n log n)`), and multi-step `=` derivations.
+
+### All `v3.3.0` Beta Features
+
+- **Zotero-style `Capture area snapshot` tool**: draw, move, and resize a selection rectangle directly on the page (`Capture` or `Capture + Note`) for PDF, DjVu, CBZ (up to 4× DPI PNG) and EPUB/reflowable books.
+- **Per-highlight `Snapshot` toggle**: mark or unmark any highlight on paged documents directly from the selection menu or quick edit popup.
+- **3-mode `Area snapshots` selector**: `Manual only` (default), `Auto (areas & equations)`, and `All PDF highlights` (global & per-book).
+- **Book summary & jump accuracy**: PDF/EPUB area snapshots (`[Area snapshot]`) and native area highlights (`[Area highlight]`) appear in Current book → Book summary and jump accurately across page mode, scroll mode, and cropped PDFs.
+- **Gesture action**: `Tomedown: Capture area snapshot` under Gesture manager → Reader.
+- **WebDAV upload retry on HTTP 423 Locked**: treats HTTP `423` as a transient error so uploads retry with backoff.
+
+SHA256 (`tomedown.koplugin-v3.3.0-beta.5.zip`):
+`ce8d4b40fa0d28354b38354f6473f4ba0e44b346249d9d44fbcf128dc3249102`
+
 # v3.3.0-beta.4 · 2026-12-07
 
 ### What's new in `v3.3.0-beta.4` (since `beta.3`)
@@ -51,12 +71,3 @@ SHA256 (`tomedown.koplugin-v3.3.0-beta.4.zip`):
 - **Safe e-reader rendering**: Direct `Blitbuffer` allocation with `pcall` cleanup, atomic `.tmp` writes, locked-PDF protection, and automatic retry on failed renders.
 
 Please test with **Beta Releases** enabled in `Settings -> App & updates` and share feedback in PR #67.
-
-# v3.2.0-beta.1 · 2026-12-01
-
-> **Note:** Supersedes `v3.1.2-beta.1` — bumped to **v3.2.0** with the addition of Local Wi-Fi QR Cloud Pairing (PR #58).
-
-### What's new
-- **Local Wi-Fi QR Cloud Pairing** (*Settings → Cloud upload → Setup cloud via phone (QR)…*): starts a temporary local HTTP server with a one-time token and displays a QR code on the e-reader so you can configure **Koofr**, **Nextcloud**, **WebDAV**, **Dropbox**, or **FTP** directly from your phone without typing URLs or app passwords on an e-ink keyboard.
-- **List-item highlights for Obsidian Dataview** (Discussion #56, off by default): exports each highlight as a blockquote list item (`> - …`) with colour/tag outside italics on an indented continuation line (`>   #tag — *p. …* ^hl-…`) and nested `Context:` / `Note:` sub-items, available globally and per-book.
-- **3-way merge (Keep my notes)**: preserves personal comments under list-item highlights and across classic/list-item format switches.

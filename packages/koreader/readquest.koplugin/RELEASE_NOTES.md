@@ -1,7 +1,30 @@
 # v3.8.0 · 2026-12-08
 
-The update includes a new level area on the home screen.
-( An upgrade from version 3.7.5 is required (for lower versions, please back up your data, delete the readquest.koplugin folder, and download a fresh copy).
+This update continues the 3.8.0 branch built from the user-supplied 3.7.5 package. The version remains 3.8.0.
+1. LV rank card
+Retains the round medal on the left.
+Places the star count inside the medal (for example, 1★) instead of beside the rank title.
+Removes the star count from the title line.
+Enlarges the title and uses a bold face, with width-aware font sizing to prioritize showing the complete localized rank name.
+Uses the shared card across Home layouts that display the LV badge.
+2. Home navigation
+Removes the dedicated Home shortcut to “Achievements & reading history”.
+Shows up to three plugin shortcuts directly (previously two); “More” appears only when additional shortcuts remain.
+The rank/achievement screen remains accessible from the LV card.
+3. User-created Reading Calendar reminders
+Users can add and delete named events.
+Supports Gregorian dates and the Vietnamese lunar calendar.
+Each event can notify once or repeat annually.
+Annual lunar dates are recalculated for each lunar year; append * to the entered date to select a leap month.
+User-created events are marked in the calendar and their names appear when the date is selected.
+ReadQuest displays a popup one day before the event. If that reminder was missed while KOReader was unavailable, it falls back to showing the popup on the event day when KOReader is running again.
+Events are stored separately in ReadQuest data, with a limit of 100. Lunar conversion is offline and reuses the existing Vietnamese calendar module.
+4. Compatibility and data safety
+readquest_updater.lua is byte-for-byte unchanged from the preceding 3.8.0 package.
+Reading-page/time accounting, EXP, levels, achievements, Reader Passport, reading history, book-opening paths and KOReader data handling are not intentionally changed.
+_meta.lua and Core.VERSION remain 3.8.0.
+Runtime limitation
+Reminder popups are checked while KOReader is running and when it resumes from suspend. The plugin cannot wake a fully terminated KOReader process to deliver a native operating-system notification.
 
 # v3.7.5 · 2026-12-07
 
