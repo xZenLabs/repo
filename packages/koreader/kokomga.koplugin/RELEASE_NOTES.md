@@ -1,3 +1,23 @@
+# 3.3.0 · 2026-12-08
+
+### Added
+- **AVIF & Unsupported Comic Image Support**:
+  - Automatically detects comic archives (`CBZ`/`CBR`) containing image formats KOReader cannot natively render (`AVIF`, `JXL`, `HEIF`/`HEIC`) via Komga's pages API, converts unsupported pages on the fly via Komga (`?convert=jpeg|png`), and packs them into an uncompressed `.cbz` archive locally while leaving already-compatible books on the fast direct `/file` download path.
+  - Shows a clear foreground notice when conversion is required so users know the download will take longer than usual (background pre-downloads convert silently with no popup).
+  - New option (**Downloads & Storage → Convert unsupported images (AVIF): JPEG / PNG / Off**, defaults to `JPEG`).
+- **Mark Series & Chapters as Read / Unread**:
+  - **Komga Browser**: Long-press any book/chapter to mark it as read or unread (alongside single/bulk download options), or select multiple chapters to bulk-mark them as read or unread. Long-press any series item—or open the title bar menu while inside a series—to mark the entire series as read or unread.
+  - **Bookshelf Integration**: Long-press any Komga book to mark it as read or unread from its details dialog, or long-press any Komga series folder tile (in Covers or List view) to open the series or mark the whole series as read or unread.
+  - Keeps Komga server progress, local KOReader `.sdr` sidecars (for downloaded books), and Bookshelf's cached book/series tallies in sync immediately.
+- **Localization (i18n)**:
+  - Added Simplified Chinese, Traditional Chinese, Japanese, and Spanish translations for all new read/unread actions, image conversion settings, and notices.
+
+### Fixed
+- **Download & Conversion Notices**:
+  - Kept foreground download, conversion, and background-wait notices persistent (`dismissable = false`, no auto-timeout) until download, conversion, and metadata/file finalization complete.
+- **Bookshelf Cache Updates**:
+  - Fixed `KomgaBookshelf.updateBookProgress` to read, save, and flush via `LuaSettings` properly so pushed reading progress updates cached Bookshelf items and series counts immediately.
+
 # 3.2.0 · 2026-11-09
 
 ### Added
@@ -62,31 +82,3 @@
 # 2.2.1 · 2026-09-24
 
 Just fixed the version string in metadata.
-
-# 2.2.0 · 2026-09-20
-
-## [2.2.0] - 2026-09-20
-### Added
-- **Collections Browsing** (#9, thanks @Gunflame13):
-  - Added a "Collections" entry to the home menu to browse Komga collections and drill into the series each one contains.
-- **One-Shot Browsing** (#9, thanks @Gunflame13):
-  - Added a "One-Shots" entry to the home menu listing every one-shot on the server, sorted alphabetically by displayed title.
-  - Sorting is accent- and case-insensitive, and orders punctuation before digits before letters.
-- **Disable Readest Sync for Komga Books**:
-  - Added a setting (default off) that suppresses the Readest plugin's per-book sync for any book managed by kokomga, even when Readest auto-sync is enabled globally. Side-loaded books and Readest's own library-wide sync are unaffected.
-- **Localization (i18n)**:
-  - Added Simplified Chinese, Traditional Chinese, Japanese, and Spanish translations for all new collection, one-shot, and Readest options.
-
-### Changed
-- **One-Shot Download Location** (#9, thanks @Gunflame13):
-  - One-shots now download to the root download folder instead of a per-series subfolder, since a one-shot's series contains only that book. One-shots downloaded before this change remain in their old series subfolder and are not migrated, so they may show as not downloaded.
-- **Recently Added Books** (#9, thanks @Gunflame13):
-  - Now sourced from Komga's `/api/v1/books/latest` endpoint instead of querying books sorted by creation date.
-- **Home Menu Row Sizing** (#9, thanks @Gunflame13):
-  - The home menu now sizes its rows to the number of entries it actually has, so the added entries stay on a single page, falling back to fewer rows on short screens.
-
-### Fixed
-- **Readest Cross-Document Progress Sync**:
-  - Fixed the next chapter opening on its last page during automatic chapter transitions. The Readest plugin could apply the previous chapter's reading position to the newly opened chapter; because its apply path only moves forward and clamps an out-of-range page, every auto-advanced chapter jumped to the end, was marked finished, and pushed that position back to the Readest cloud.
-  - Readest progress is now rejected when it arrives through a reader that is no longer the active one, or when both the file checksum and the page count disagree with the open document. Legitimate cross-device resumes are unaffected.
-  - Readest's pending background pull and delayed push are now cancelled before switching documents.
