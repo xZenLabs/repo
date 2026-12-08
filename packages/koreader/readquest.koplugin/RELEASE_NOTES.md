@@ -1,3 +1,22 @@
+# v3.8.1 · 2026-12-08
+
+ReadQuest 3.8.1 — Focus Reading layout refinement
+This update continues the existing 3.8.1 build, preserving its previous changes while refining Focus Reading sizing, proportions and book information.
+Layout and sizing
+Hide the legacy floating status strip at the very top of Focus Reading, preventing a duplicate time/battery/Palette row from overlapping the new header.
+Keep one dedicated status row below the clock, as in the design: FOCUS READING label, battery percentage and Palette control.
+Reduce the large clock and fit its font to the available width so both hours and minutes remain visible.
+Reduce the solar date, lunar date and Can Chi year labels so the full text fits.
+Reduce the FOCUS READING status label size.
+Split the body into a 70/30 layout: 70% of the width for the book cover and 30% for the progress/statistics column.
+Reduce the progress ring, statistics heading, labels and values to fit the narrower right column.
+Add the book title and author below the cover. The title is limited to two lines and long titles end with an ellipsis.
+Next-book selection
+When the current title is completed, Focus Reading advances to the unfinished title read most recently.
+If no unfinished title remains, it selects the newest-added unread title.
+Below the current book's progress ring, it previews the next title and its progress percentage.
+Selection uses the complete library within the configured Home folder, independent of transient tabs or filters.
+
 # v3.8.0 · 2026-12-08
 
 This update continues the 3.8.0 branch built from the user-supplied 3.7.5 package. The version remains 3.8.0.
