@@ -1,3 +1,18 @@
+# v1.0.3 · 2026-12-08
+
+A new Undo box and two fixes for Ligature 1.0.2.
+
+- after a slide left from ⌫ deletes words, the middle of the suggestion
+  row shows Undo, and a tap puts the words back
+- after a swipe, a flick or a hold on ⌫ followed by a tap on ⌫ no longer
+  deletes the wrong text
+- the suggestion row no longer shows old suggestions when the keyboard
+  opens again
+
+### Installing
+
+Unzip `ligature.koplugin.zip`, copy the `ligature.koplugin` folder into KOReader's `plugins` folder (`koreader/plugins` on a Kindle over USB) and restart KOReader.
+
 # v1.0.2 · 2026-10-29
 
 Fixes for Ligature 1.0.1.
