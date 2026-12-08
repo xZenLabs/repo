@@ -1,3 +1,11 @@
+# v1.2.8-beta.2 · 2026-12-08
+
+## What's Changed
+
+- Quick Actions：add Page Preview (Grid,Simple Grid) and book.koplugin actions
+- Update：rollback list sorted from newest to oldest
+- Icons：prevent crash on nil font face, add fallback chain for Nerd icons
+
 # v1.2.8-beta.1 · 2026-12-04
 
 ## 更新说明
