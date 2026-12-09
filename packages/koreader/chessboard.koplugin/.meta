@@ -1,5 +1,5 @@
 # Chessboard plugin for KOReader
-# https://github.com/FelipeMarelli/chessboard.koplugin
+# https://github.com/yayoikusama314/chessboard.koplugin
 # zenpm:auto-scraped
 id=chessboard
 name=Chessboard
@@ -9,14 +9,14 @@ author=FelipeMarelli
 category=games
 platforms=koreader
 dependencies=
-source=https://github.com/FelipeMarelli/chessboard.koplugin
+source=https://github.com/yayoikusama314/chessboard.koplugin
 stars=8
-updated_at=2026-12-09T19:01:12Z
+updated_at=2026-12-09T20:01:03Z
 published_at=2026-11-29T14:34:04Z
 readme_url=packages/koreader/chessboard.koplugin/README.md
 readme_hash=d04fe3a76f2d898a182c18b59952f4199c812ece
 release_notes_url=packages/koreader/chessboard.koplugin/RELEASE_NOTES.md
 release_notes_hash=16e3d187c61570dfde9cca9c0a4f9b8c6c8e37132c8deee0c055ac8ee5949928
-releases=[{"tag_name":"v0.18.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/FelipeMarelli/chessboard.koplugin/zipball/v0.18.0"}],"name":"v0.18.0"},{"tag_name":"v0.17.1","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/FelipeMarelli/chessboard.koplugin/zipball/v0.17.1"}],"name":"v0.17.1"},{"tag_name":"v0.17.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/FelipeMarelli/chessboard.koplugin/zipball/v0.17.0"}],"name":"v0.17.0"},{"tag_name":"v0.10.1","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/FelipeMarelli/chessboard.koplugin/zipball/v0.10.1"}],"name":"v0.10.1"},{"tag_name":"v0.10.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/FelipeMarelli/chessboard.koplugin/zipball/v0.10.0"}],"name":"v0.10.0"}]
+releases=[{"tag_name":"v0.18.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/yayoikusama314/chessboard.koplugin/zipball/v0.18.0"}],"name":"v0.18.0"},{"tag_name":"v0.17.1","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/yayoikusama314/chessboard.koplugin/zipball/v0.17.1"}],"name":"v0.17.1"},{"tag_name":"v0.17.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/yayoikusama314/chessboard.koplugin/zipball/v0.17.0"}],"name":"v0.17.0"},{"tag_name":"v0.10.1","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/yayoikusama314/chessboard.koplugin/zipball/v0.10.1"}],"name":"v0.10.1"},{"tag_name":"v0.10.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/yayoikusama314/chessboard.koplugin/zipball/v0.10.0"}],"name":"v0.10.0"}]
 source_type=source
-source_url=https://codeload.github.com/FelipeMarelli/chessboard.koplugin/zip/refs/heads/main
+source_url=https://codeload.github.com/yayoikusama314/chessboard.koplugin/zip/refs/heads/main
