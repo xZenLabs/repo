@@ -1,3 +1,14 @@
+# 26.12.9-beta · 2026-12-09
+
+## Fixes
+
+- ReaderBackdrop catalog now loads reliably on devices without IPv6. Some Kindles and Wi-Fi setups couldn't reach the primary download source and had to fall back to a mirror. The mirror is now tried first, so the catalog updates faster and without the detour.
+- Quieter logs. If the first download source fails but a backup works, that's no longer logged as a warning. You'll only see a warning in crash.log when every source fails. This applies to the ReaderBackdrop, screensaver, collections and fonts catalogs.
+
+Thanks to @Gh9518 for the report (#5095).
+
+**Full Changelog**: https://github.com/ultimatejimmy/storefront.koplugin/compare/26.12.8-beta2...26.12.9-beta
+
 # 26.12.8-beta2 · 2026-12-08
 
 ## What's new in 26.12.8-beta2
@@ -76,9 +87,3 @@ Storefront now includes a built-in **Memory Conductor** (`storefront_conductor`)
 * Full architecture details, standalone fallback templates, and API reference: **[Memory Conductor & Developer API (Wiki)](https://github.com/ultimatejimmy/storefront.koplugin/wiki/9.-Memory-Conductor)**
 
 **Full Changelog**: https://github.com/ultimatejimmy/storefront.koplugin/compare/26.11.20...26.11.21-beta
-
-# 26.11.19-beta · 2026-11-19
-
-De-duplicate repos with the same name for likes
-
-**Full Changelog**: https://github.com/ultimatejimmy/storefront.koplugin/compare/26.11.18-beta...26.11.19-beta
