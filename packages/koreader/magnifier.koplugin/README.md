@@ -6,7 +6,7 @@
 
 A magnifier for KOReader. Long-press a page and a bubble shows that spot enlarged.
 
-Works with PDF, CBZ and other fixed-layout documents, and with [Meguru](https://github.com/Craftwork2720/meguru). No configuration needed.
+Works with PDF, CBZ and other fixed-layout documents, and with [Meguru](https://github.com/Craftwork2720/meguru). Works out of the box; the zoom levels can be changed if you want.
 
 ## Install
 
@@ -21,7 +21,7 @@ Works with PDF, CBZ and other fixed-layout documents, and with [Meguru](https://
 Opening the bottom menu shows a magnifier button.
 
 - **Tap** the button to turn the magnifier on or off.
-- **Long-press** the button to open a radial menu and pick the zoom: 2×, 3×, or 4× by default. Long-press a zoom level to set your own value (1 to 8, for example 1.5).
+- **Long-press** the button to open a radial menu and pick the zoom: 2×, 3×, or 4× by default. Long-press a zoom chip to set its own level (1 to 8, for example 1.5).
 - **Long-press** the page to open the magnifier. Lift your finger to close it.
 
 While it is on, the magnifier replaces the long-press panel zoom. Turn it off to get that back.
@@ -32,6 +32,7 @@ Available for gestures, profiles and key bindings.
 
 - **Magnifier: show bubble**: shows the magnifier. Assign it to a gesture, such as a long-press.
 - **Magnifier: on/off**: switches the magnifier on or off.
+- **Magnifier: zoom**: picks one of the three zoom levels.
 
 ## Support
 
