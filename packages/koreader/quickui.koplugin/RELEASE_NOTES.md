@@ -1,3 +1,20 @@
+# v1.3.0 · 2026-12-09
+
+## 更新说明
+
+- 动作池：增加月读插件、inkaway 插件相关内置动作
+- 动作池：增加页面浏览（网格 / 简单网格）视图，阅读底部上滑显示缩略图（借鉴[page_scrubber.koplugin](https://github.com/lautaroelkin/page_scrubber.koplugin)插件）
+- 阅读滑块：重组板块为页签样式（左右滑动可循环切换页签），添加图片微调（可自适应块图及行内图）、添加表格微调（可单独设置表格不缩进），添加 PDF 类文档专属排版设置
+- 顶部面板：亮度及色温滑块与阅读滑块统一样式
+- 更新：确保版本列表排序新优先于旧，正式优先于预发布
+- 兜底保护：增加防止 Nerd Font 图标因找不到字体文件而崩溃，及其他防护
+- Quick Actions：add built-in actions for the Moon (月读) and Ink Away plugins
+- Quick Actions：add Page Preview (Grid / Simple Grid); swiping up from the bottom of a book now shows page thumbnails（inspired by [page_scrubber.koplugin](https://github.com/lautaroelkin/page_scrubber.koplugin)）
+- Reader Sliders：reorganized into tabs (left / right swipe cycles through them); added Image tweaks (auto-fit block and inline images), Table tweaks (optionally remove table indentation), and dedicated layout settings for PDF-class documents
+- Top Panel：brightness and warmth sliders now share the same look as the reader sliders
+- Update：the version list is now sorted newest first, with stable releases before pre-releases
+- Stability：prevent a crash when a Nerd Font icon cannot find its font file, plus other safeguards
+
 # v1.2.7 · 2026-11-15
 
 ## 更新说明
@@ -68,18 +85,4 @@
 > 修复“选择章节匹配”时因章节想法过多导致最后落盘时内存不足而崩溃的问题
 > 优化阅读时间上报功能及菜单（上报本地书籍阅读时间）
 - 原阅读时间上报的目标书籍为全局设置，导致每换一本书阅读都得重新手动绑定（否则就会串书），现更改为一书一设置，默认均不上报，用户点击开启才上报某本书，书籍的绑定也优先直接获取拉取想法时匹配的书籍，没有则弹出书架（含导入书籍）由用户选择绑定，书架也没有仍可以搜索书城以绑定，关闭书籍会自动停止上报
-> 整本下载伴随失败章节时会无法打包成EPUB，修改后即使有失败章节也可以打包成EPUB，失败章节正文内容提示"获取内容失败“
-
-# v1.2.3 · 2026-10-12
-
-### 更新说明
-- 元数据：微信读书源现在会自动更新skill版本信息，不再因skill版本升级而丢弃搜索结果
-- 元数据：封面编辑器在缺少 API Key 时会直接弹框填写，填完自动继续封面搜索，而不是只弹提示让用户去设置里手动配置
-- 快捷操作：微阅标注（拉取微阅想法的内置动作）改为依赖插件weread，配套修改weread.koplugin，不再依赖wereadannotationlite.koplugin
-
-### 配套修改weread.koplugin v1.6.0
-> 添加“拉取当前章节想法”菜单，可注册快捷手势。
-- 点击自动拉取当前章节想法（几秒内渲染），之后翻到任意章节均会自动拉取该章节想法（随着你的阅读位置自动拉取）。
-- 首次比如未匹配书籍时点击该按钮会先弹出书籍匹配界面，用户选定书籍之后会自动执行拉取当前章节想法。
-- 整个过程仅顶部小通知，不影响整体阅读体验，无需提前批量下载某些章节甚至所有章节想法
 > 整本下载伴随失败章节时会无法打包成EPUB，修改后即使有失败章节也可以打包成EPUB，失败章节正文内容提示"获取内容失败“

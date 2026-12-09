@@ -14,6 +14,7 @@
 
 <p>
   <a href="https://github.com/imanubdesigner/tomedown.koplugin/releases/latest"><img src="https://img.shields.io/github/v/release/imanubdesigner/tomedown.koplugin?style=for-the-badge&label=release&color=f0b00a&labelColor=2c2823&logo=github&logoColor=faf6ee" alt="Latest release"></a>
+  <a href="https://github.com/imanubdesigner/tomedown.koplugin/releases"><img src="https://img.shields.io/github/downloads/imanubdesigner/tomedown.koplugin/total?style=for-the-badge&label=downloads&color=faf6ee&labelColor=2c2823&logo=github&logoColor=faf6ee" alt="Total downloads"></a>
   <img src="https://img.shields.io/badge/KOReader-plugin-faf6ee?style=for-the-badge&labelColor=2c2823&logo=koreader&logoColor=faf6ee" alt="KOReader plugin">
   <img src="https://img.shields.io/badge/Output-Obsidian%20%C2%B7%20CommonMark%20%C2%B7%20HTML-faf6ee?style=for-the-badge&labelColor=2c2823&logo=markdown&logoColor=faf6ee" alt="Obsidian, CommonMark and HTML output">
   <a href="LICENSE"><img src="https://img.shields.io/github/license/imanubdesigner/tomedown.koplugin?style=for-the-badge&color=faf6ee&labelColor=2c2823" alt="License"></a>
@@ -61,7 +62,7 @@ For full layout details, frontmatter keys, and link IDs, see **[Formats & Output
 - **Non-Destructive Smart Merge** — Update books with new highlights without overwriting your personal notes or custom YAML frontmatter, thanks to dedicated markers that separate generated blocks from your edits.
   - Opt-in via **Keep my notes** (disabled by default), with rotating `.bak` / `.bak.1`–`.bak.3` safety copies.
   - [Keep My Notes](https://imanubdesigner.github.io/tomedown.koplugin/docs/keep-my-notes/)
-- **Visual & Handwritten Fidelity** — Export book covers, highlight colors (including custom renamed KOReader colors), area highlights (`*Area highlight*` on PDF, DjVu, and CBZ), and freehand stylus notes from `ink-away.koplugin` as self-contained vector `.svg` files in `drawings/`.
+- **Visual & Handwritten Fidelity** — Export book covers, highlight colors (including custom renamed KOReader colors), Zotero-style **Capture area snapshot** crops (`snapshots/*.png` for PDF/DjVu/CBZ & EPUB, plus per-highlight `Snapshot` toggle and *Area snapshots* modes: `Manual only` / `Auto` / `All`), and freehand stylus notes from `ink-away.koplugin` as self-contained vector `.svg` files in `drawings/`.
   - [Highlight Styles & Frontmatter](https://imanubdesigner.github.io/tomedown.koplugin/docs/universal-highlights/)
 - **Library & Sync Workflow** — Write locally first (`koreader/clipboard/tomedown/`) with optional cloud upload via WebDAV, Dropbox, or FTP, an automatic library index (`00 - Index.md`), and a chronological reading journal (`00 - Reading Digest.md`).
   - Works with Obsidian Sync (via a two-way bridge).
@@ -116,6 +117,7 @@ koreader/clipboard/tomedown/
 ├── 00 - Index.md
 ├── 00 - Reading Digest.md
 ├── drawings/
+├── snapshots/
 └── Author - Book Title.md
 ```
 
@@ -153,6 +155,16 @@ LUA=luajit ./tests/run.sh
 
 - **Community:** [GitHub Discussions](https://github.com/imanubdesigner/tomedown.koplugin/discussions) · [Report an Issue](https://github.com/imanubdesigner/tomedown.koplugin/issues)
 - **Support the project:** [Buy me a coffee on Ko-fi](https://ko-fi.com/imanubdesigner)
+
+## Star History
+
+<a href="https://www.star-history.com/#imanubdesigner/tomedown.koplugin&Date">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=imanubdesigner/tomedown.koplugin&type=Date&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=imanubdesigner/tomedown.koplugin&type=Date" />
+    <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=imanubdesigner/tomedown.koplugin&type=Date" />
+  </picture>
+</a>
 
 ## License
 

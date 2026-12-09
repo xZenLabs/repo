@@ -1,3 +1,38 @@
+# v3.3.0 · 2026-12-09
+
+## What's New in v3.3.0
+
+### Area & Equation Snapshots
+
+- Added Zotero-style **Capture area snapshot** (`tomedown_areaselect.lua`): draw, move, and resize a selection rectangle directly on **PDF, DjVu, CBZ** (rendered at up to 4x DPI) and **EPUB** (clean screen capture), with **Capture** and **Capture + Note** actions. Can also be bound to a gesture under *Gesture manager -> Reader -> Tomedown: Capture area snapshot* (works on both paged books and EPUBs).
+- Added 3 snapshot modes (`tomedown_snapshot.lua`) under *Settings -> Notes & highlights -> Area snapshots* (and per book under *Current book -> Format & layout -> Notes & highlights* on paged documents):
+  - **Manual only** (default and recommended): keeps normal highlights as clean text and exports PNGs only for manual area captures and *Snapshot*-marked highlights.
+  - **Auto (areas & equations)**: also crops empty PDF/DjVu/CBZ area selections and math formulas (Unicode math symbols, missing glyphs, TeX/subscript notation, or short equations).
+  - **All PDF highlights**: exports a PNG crop for every highlight in a paged book.
+- Kept EPUBs focused and clean by hiding the paged-only per-book mode selector on reflowable books, leaving **Capture area snapshot** (and its gesture) available whenever you want to save an illustration, formula, or table.
+- Added a per-highlight **Snapshot** toggle directly in the highlight menu on paged documents.
+- Added full Markdown profile support (`Obsidian`, `Standard`, and `CommonMark`) with a configurable *Snapshots folder* (`snapshots` by default).
+- Added vertical whitespace trimming and edge cleanup on text/math snapshots (while keeping manual area captures exact) and improved the *Auto* math heuristic to avoid false positives on regular prose and code blocks.
+
+### Book Summary & Navigation
+
+- Included area snapshots and native PDF area highlights in the in-reader *Book summary* annotation browser, with accurate jump-to-page and region support (including scroll mode).
+
+### WebDAV & Cloud Sync Reliability
+
+- Fixed recurring upload errors and slow syncs by supporting KOReader's `UIManager._task_queue`, guarding against offline or stale upload tasks, handling HTTP `423 Locked` and `429` responses with a 30s retry window, and fixing `fetchRemote` timeout detection.
+- Added `MKCOL` folder check caching and asset upload deduplication so unchanged snapshots, covers, and handwritten pages are not re-uploaded on every sync.
+
+### Docs, Website & README
+
+- Redesigned the website homepage and download page, added *Options reference* and *Style compatibility* guides, and updated *Universal highlights*, *Current book*, and FAQ documentation with area snapshot examples and device screenshots.
+- Added live total downloads badge and Star History chart to the README.
+- Updated translations across German, Spanish, French, Italian, and Brazilian Portuguese, plus unit tests (2,695 assertions green).
+
+---
+
+**Full Changelog**: https://github.com/imanubdesigner/tomedown.koplugin/compare/v3.2.1...v3.3.0
+
 # v3.2.3 · 2026-12-05
 
 ## What's Changed in v3.2.3
@@ -67,18 +102,3 @@ This release hardens file operations, plugin self-updates, and local QR cloud pa
 Special thanks to [@mountainhorizon](https://github.com/mountainhorizon) for proposing both highlight colour labels ([#53](https://github.com/imanubdesigner/tomedown.koplugin/issues/53)) and this **List-item highlights** feature in [Discussion #56](https://github.com/imanubdesigner/tomedown.koplugin/discussions/56)!
 
 **Full Changelog**: https://github.com/imanubdesigner/tomedown.koplugin/compare/v3.1.1...v3.2.0
-
-# v3.1.1 · 2026-11-30
-
-# v3.1.1 ([#57](https://github.com/imanubdesigner/tomedown.koplugin/pull/57))
-
-### Added
-
-- **KOReader renamed highlight colors fallback (`tomedown_shared.lua`, `tomedown_export.lua`)**:
-  - Automatically detects highlight color labels renamed in KOReader (for example via user patches overriding `ReaderHighlight.highlight_colors` or `ReaderHighlight:getHighlightColorString`) and uses them as a fallback during export across book notes, `00 - Reading Digest.md`, and `.txt` files.
-  - Compares against KOReader's own localized defaults so untouched stock colors keep their normal labels.
-  - Preserves strict precedence: explicit aliases set in **Settings -> Notes & highlights -> Color aliases** always take priority over KOReader custom names, and KOReader fallbacks are never written into Tomedown's saved alias map.
-
----
-
-**Full Changelog**: https://github.com/imanubdesigner/tomedown.koplugin/compare/v3.1.0...v3.1.1

@@ -1,3 +1,26 @@
+# 26.12.9-beta2 · 2026-12-09
+
+## What's new in 26.12.9-beta2
+
+More refinement to Storefront's memory protection, plus a few improvements for plugin developers.
+
+### Smarter background jobs
+- **Better memory estimates.** Storefront learns how much memory each background job needs. It now measures only what the job itself uses, so things you're doing at the same time, like opening a book, no longer make a job look more expensive than it is. Fewer updates get postponed for no good reason.
+- **No more getting stuck.** If a job is skipped because there isn't enough memory, Storefront now gradually lowers its estimate, so a job that was once expensive isn't skipped forever.
+- **Quicker for things you're waiting on.** Jobs you're actively waiting for, like loading covers, now give up waiting for memory after about 6 seconds instead of 30.
+- In testing on a memory-limited setup, KOReader stayed up in every run, with the system closing background work instead of KOReader. *As before, on a struggling device some background updates may be postponed.*
+
+### Fixes
+- A background job that starts its own helper process is no longer mistaken for a timer doing heavy work, which could briefly delay unrelated background timers.
+
+### For plugin developers
+- The Memory Conductor API is now version 3. `cancel` and `on_cancel_bg` are told why a job was stopped (low memory, lease expired, suspend and so on), so a plugin can carry on with its other work when only one job was stopped. Existing plugins keep working unchanged.
+- The wiki now has a complete API reference for the Memory Conductor.
+
+*This is a beta. If you run into anything odd, please open an issue on GitHub.*
+
+**Full Changelog**: https://github.com/ultimatejimmy/storefront.koplugin/compare/26.12.9-beta...26.12.9-beta2
+
 # 26.12.9-beta · 2026-12-09
 
 ## Fixes
@@ -67,23 +90,3 @@ This update makes the Memory Conductor, which protects Kindles from running out 
 
 
 **Full Changelog**: https://github.com/ultimatejimmy/storefront.koplugin/compare/26.11.21-beta...26.11.24-beta
-
-# 26.11.21-beta · 2026-11-21
-
-### What's New: Storefront Memory Conductor
-
-Storefront now includes a built-in **Memory Conductor** (`storefront_conductor`) that coordinates background tasks, `fork()` subprocesses, and cache eviction across **all installed KOReader plugins**—preventing Kindle's memory watchdog and Linux OOM killer from terminating KOReader when multiple plugins run simultaneously.
-
-#### Key Features
-* **Automatic Cross-Plugin Protection (Zero Configuration):**
-  * **Background Timer Serialization:** Transparently wraps `UIManager:scheduleIn` and `unschedule` to serialize background plugin timers into a single-lane priority queue, preventing startup, wake, and Wi-Fi reconnect stampedes. Foreground UI actions, core KOReader timers, micro-timers (`<= 0.25s`), and active subprocess pollers continue with zero delay.
-  * **Pre-`fork()` Copy-On-Write Stabilization:** Wraps `ffiutil.runInSubProcess`, `isSubProcessDone`, and `terminateSubProcess` to reclaim soft caches and flush LuaJIT GC debt before any plugin forks a child process, preventing parent-process CoW RAM duplication while background workers run.
-  * **Kindle-Aware `/proc/meminfo` Thresholds:** Accurately accounts for `Shmem` on legacy Kindle kernels (Linux 3.0) and enforces safe RAM floors (`45 MB` soft / `28 MB` critical on `<= 512 MB` devices) before dispatching background work.
-* **Developer API & Event Protocol (Zero Hard Dependency):**
-  * **Level 1 (`MemoryReclaim` Event):** Plugins can implement `function MyPlugin:onMemoryReclaim(level)` to shed private in-memory caches on demand without importing Storefront.
-  * **Level 2 (`storefront_conductor` API):** Plugins can request priority-managed execution slots (`foreground`, `interactive_bg`, `idle_bg`) via `pcall(require, "storefront_conductor")` with `Conductor.requestSlot()`, `Conductor.registerPlugin()`, `Conductor.reclaimMemory()`, and `Conductor.getMemoryStatus()`.
-
-#### Documentation
-* Full architecture details, standalone fallback templates, and API reference: **[Memory Conductor & Developer API (Wiki)](https://github.com/ultimatejimmy/storefront.koplugin/wiki/9.-Memory-Conductor)**
-
-**Full Changelog**: https://github.com/ultimatejimmy/storefront.koplugin/compare/26.11.20...26.11.21-beta
