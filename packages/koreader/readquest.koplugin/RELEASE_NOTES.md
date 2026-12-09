@@ -1,3 +1,12 @@
+# v3.8.2 · 2026-12-09
+
+- Home repaint fix after popup dismissal, while keeping toast and cover feedback regional.
+- Automatic offline update checks no longer trigger KOReader's Wi-Fi enable prompt; manual checks remain user-initiated.
+- Startup optimization using the saved library cache, deferred post-paint directory fingerprint and timing diagnostics.
+- Top 5 genres in weekly/monthly/yearly Reading Summary and Reading Calendar.
+- Annual Highlights Recap for January 1 through December 25 inclusive.
+- Refined Reading Summary/Calendar layout, with up to four completed-book cards per page.
+
 # v3.8.1 · 2026-12-08
 
 ReadQuest 3.8.1 — Focus Reading layout refinement
