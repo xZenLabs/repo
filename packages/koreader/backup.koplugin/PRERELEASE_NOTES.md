@@ -1,3 +1,13 @@
+# 26.12.10-beta · 2026-12-10
+
+## What's fixed
+
+- **Selected Subfolders now backs up your books.** Backups made with this option were leaving every book out. Your saved folder selection will work as is.
+- **New warning for empty selections.** If your selected folders don't contain any books, you'll be asked before the backup is created.
+- **Backup reminders stick around** if a backup gets interrupted by another background task.
+
+**Full Changelog**: https://github.com/ultimatejimmy/backup.koplugin/compare/26.12.8-beta...26.12.10-beta
+
 # 26.12.8-beta · 2026-12-08
 
 ## 26.12.8-beta
@@ -48,13 +58,3 @@ This beta is mostly about making restores safer, especially for reading history 
 - You can now select multiple books folders in the settings
 
 **Full Changelog**: https://github.com/ultimatejimmy/backup.koplugin/compare/26.10.23...26.10.29-beta
-
-# 26.10.22-beta · 2026-10-22
-
-### What's New
-
-* **Nested Remote Folder Support**: You can now organize your cloud backups into subfolders (such as `mine/koreader kindle/backup`). Instead of treating the slashes as part of a single folder name, the plugin will now automatically create and navigate the entire folder structure for you.
-* **Broad Cloud Compatibility**: Full nested directory support works across all cloud integrations, including Google Drive, Microsoft OneDrive, Dropbox, WebDAV, FTP, and SFTP.
-* **Smart Path Cleaning**: The remote folder setting now automatically cleans up leading, trailing, and duplicate slashes, and seamlessly handles both forward slashes (`/`) and Windows backslashes (`\`).
-
-**Full Changelog**: https://github.com/ultimatejimmy/backup.koplugin/compare/26.10.21-beta...26.10.22-beta

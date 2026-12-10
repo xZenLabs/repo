@@ -1,3 +1,26 @@
+# 26.12.10-beta · 2026-12-10
+
+This beta is mostly about making Storefront safer, plus some fixes for using it offline.
+
+## Safer installs
+- **Storefront can now check that its plugin and font lists really come from us** and haven't been tampered with along the way. You can see the result under *Settings > Catalog & Search*. Nothing gets blocked yet.
+- **Downloads are checked** to make sure they match what was published.
+- Storefront now **refuses plugin files that try to write outside their own folder**.
+
+## Offline fixes
+- Fixed freezes and stalls when your device has no connection, or Wi-Fi without internet (thanks @thaiphucc!)
+- Your cached catalog is no longer thrown away when a refresh fails.
+
+## Heads up
+- **Direct GitHub API mode is being retired.** The Storefront catalog updates every hour, so you shouldn't need it. If you do, please [let me know why](https://github.com/ultimatejimmy/storefront.koplugin/discussions).
+- Adding a GitHub token no longer switches you to Direct API mode.
+- Update checks for private repositories no longer work.
+
+## New Contributors
+* @thaiphucc made their first contribution in https://github.com/ultimatejimmy/storefront.koplugin/pull/5097
+
+**Full Changelog**: https://github.com/ultimatejimmy/storefront.koplugin/compare/26.12.9-beta2...26.12.10-beta
+
 # 26.12.9-beta2 · 2026-12-09
 
 ## What's new in 26.12.9-beta2
@@ -73,20 +96,3 @@ This update makes the Memory Conductor, which protects Kindles from running out 
 
 
 **Full Changelog**: https://github.com/ultimatejimmy/storefront.koplugin/compare/26.11.24-beta...26.12.1-beta
-
-# 26.11.24-beta · 2026-11-24
-
-### Memory Conductor v2 — Hardening & API Upgrades
-
-* **Earlier Startup Protection:** Installs Conductor hooks at module load time so plugins alphabetically before Storefront are protected during `:init()`.
-* **Long-Running Subprocess Support:** Auto-extends slot leases (up to `600s`) for active child processes, probes `waitpid` (`WNOHANG`) to reap leaked PIDs immediately, and skips locking `double_fork` spawns.
-* **NTP-Immune Monotonic Timing:** Uses KOReader's monotonic clock (`ui/time`) so Wi-Fi NTP time jumps cannot break subprocess TTLs or `1.5s` cooldowns.
-* **Faster Pre-`fork()` & Reclaim Handling:** Debounces `stabilizeBeforeFork` (`2.0s`) to avoid double GC sweeps, adds post-subprocess cooldowns, directly fans out `onMemoryReclaim(level)` so `return true` cannot block other plugins, and rate-limits repeat reclaims (`5s`/`10s`).
-* **Unschedule Fix:** Preserves `UIManager:unschedule`'s boolean return value and cancels multi-scheduled callbacks cleanly.
-* **Developer API:** Added `dedupe_key`, `lease_s`, tracked `foreground` slots (with idempotent `done()`), and `Conductor.getStats()`.
-
-**Docs:** [Memory Conductor & Developer API (Wiki)](https://github.com/ultimatejimmy/storefront.koplugin/wiki/9.-Memory-Conductor)
-
-
-
-**Full Changelog**: https://github.com/ultimatejimmy/storefront.koplugin/compare/26.11.21-beta...26.11.24-beta
