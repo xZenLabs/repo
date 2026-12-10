@@ -1,3 +1,11 @@
+# v1.6.0-beta.7 · 2026-12-10
+
+- **Finish a book in BookOrbit and see it marked as finished in KOReader.** Under **Integrations → BookOrbit → Import reading status from BookOrbit…**, turn on **Automatic reading-status import** and **Include books without local reading status**. This includes linked books you have never opened in KOReader. Choose **Update reading status now** to bring earlier reads into your library. The import uses BookOrbit’s finish date when available and skips books marked Unread or Want to Read. It requires the BookOrbit server extension for reading status.
+- **Give each Cover Deck its own shelf.** Add separate Cover Decks to Home or a custom screen, each with its own book source and settings.
+- **More control over your library.** Exclude whole folders from reading history, hide shell scripts in the file browser, and see tags and filenames in the detailed list. On supported devices, the status bar can show frontlight warmth, and Quick Actions show whether Wi-Fi or SSH is on.
+
+To update in KOReader, enable preview releases in OrbitUI’s update settings and check for updates. For a manual installation, download the attached `orbitui.koplugin.zip`.
+
 # v1.6.0-beta.6 · 2026-12-06
 
 - **Two new Reading dashboard cards.** Long-press a card and choose **Replace module** to add **Sync activity** or **A year ago**. Sync activity shows Hardcover background jobs and BookOrbit sync status. A year ago uses your local reading history to bring back a book you spent time with around this date last year.
@@ -49,15 +57,3 @@ Thanks to @gabor-ghoul for the crash log in [issue #5](https://github.com/komado
 - SimpleUI’s statistics views now use a shared reading ledger. Long-press the frontlight controls in Quick Settings to jump to minimum or maximum brightness.
 
 To install, enable **Include preview releases** in OrbitUI’s update settings or download the attached ZIP. The stable channel offers 1.5.0.
-
-# v1.6.0-beta.2 · 2026-12-03
-
-## Reading dashboard
-
-The cover fan brings the book title and italic author closer to the covers. A little more space separates them from reading progress and the **Read on** button. Longer titles can use two lines while keeping the button and Silverfish footer in view.
-
-## Library navigation
-
-**Go to Library** and **Toggle Homescreen / Library** now leave the built-in library in front when invoked by a gesture or custom quick action. Returning Home reuses the parked Home screen. Thanks to the [SimpleUI contributors](https://github.com/doctorhetfield-cmd/simpleui.koplugin/pull/693) for the navigation fixes.
-
-To install this preview, select the beta update channel in OrbitUI or download the attached ZIP. The stable channel offers 1.5.0.
