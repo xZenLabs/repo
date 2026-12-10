@@ -1,3 +1,26 @@
+# 26.12.10-beta · 2026-12-10
+
+## More ways to fix your X-Ray
+
+- **Change names and aliases.** Choose whether it's a *correction* for the whole book or something *revealed* from the page you're on.
+- **Your corrections carry forward.** After an edit, X-Ray rewrites the later history for that entry using your fix.
+- **Timeline events** can now be edited, deleted or regenerated.
+
+## Fixes
+
+- Updates no longer drop the edits you've made.
+- *Read More* now opens on top of the list.
+- Darker text in the editor, so it's easier to read on e-ink.
+- A cleaner alias editor and matching edit/delete icons.
+- *Rebuild X-Ray Data* now keeps your edits.
+
+## Good to know (beta)
+
+- Rewriting an entry's history uses your AI provider, so it may take a few requests.
+- The AI may reword your edit as the story develops.
+
+**Full Changelog**: https://github.com/ultimatejimmy/xray.koplugin/compare/26.12.5-beta...26.12.10-beta
+
 # 26.12.5-beta · 2026-12-05
 
 ## Edit and delete X-Ray entries
@@ -56,22 +79,3 @@ Thanks to **@tramch** for the detailed report and timings.
 Fix #172 for Kobo readers
 
 **Full Changelog**: https://github.com/ultimatejimmy/xray.koplugin/compare/26.11.24-beta...26.11.24-beta2
-
-# 26.11.24-beta · 2026-11-24
-
-## What's Changed
-
-### New Features
-- **Custom HTTP headers for Custom APIs**: Added `custom1_headers` and `custom2_headers` options to `xray_config.lua` so you can pass extra headers (one `Header-Name: value` per line) with your requests. Handy if your self-hosted endpoint or proxy sits behind something like Cloudflare Access.
-
-### Improvements
-- **Better memory management and background task coordination**: Added optional integration with Storefront's Memory Conductor. When Storefront is installed, X-Ray coordinates its background scans, catch-up fetches, and update checks to avoid memory spikes on low-RAM e-readers, clears caches when memory gets tight, and cleanly cancels background work when your device goes to sleep.
-- **Translation updates**: Updated UI translations and localized AI prompts across all supported languages.
-
-### Fixes
-* Translate Polish UI strings and fix README duplication by @Pepe-PL in https://github.com/ultimatejimmy/xray.koplugin/pull/171
-
-## New Contributors
-* @Pepe-PL made their first contribution in https://github.com/ultimatejimmy/xray.koplugin/pull/171
-
-**Full Changelog**: https://github.com/ultimatejimmy/xray.koplugin/compare/26.11.20...26.11.24-beta
