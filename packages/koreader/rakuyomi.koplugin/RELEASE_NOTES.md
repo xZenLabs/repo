@@ -1,3 +1,12 @@
+# v1.43.10 · 2026-12-10
+
+## [1.43.10](https://github.com/yuuki-kagura/rakuyomi/compare/v1.43.9...v1.43.10) (2026-12-10)
+
+
+### Bug Fixes
+
+* return to the previous folder after leaving the reader ([#17](https://github.com/yuuki-kagura/rakuyomi/issues/17)) ([a6bdfdc](https://github.com/yuuki-kagura/rakuyomi/commit/a6bdfdcc9fc1906228f34ea3079a2e50b210441e))
+
 # v1.43.9 · 2026-11-24
 
 ## [1.43.9](https://github.com/yuuki-kagura/rakuyomi/compare/v1.43.8...v1.43.9) (2026-11-24)
@@ -34,12 +43,3 @@
 ### Bug Fixes
 
 * make backend socket-error detection actually match ([6c78036](https://github.com/yuuki-kagura/rakuyomi/commit/6c780369280db27d05fb7c10ac565430e694f05d))
-
-# v1.43.5 · 2026-11-14
-
-## [1.43.5](https://github.com/yuuki-kagura/rakuyomi/compare/v1.43.4...v1.43.5) (2026-11-14)
-
-
-### Bug Fixes
-
-* recover from a silently dead backend and stop leaking temp files ([8be3a90](https://github.com/yuuki-kagura/rakuyomi/commit/8be3a90fd432ff300a2c608e4e5d41cdd490456a))

@@ -1,3 +1,75 @@
+# v0.38.0 · 2026-12-10
+
+## Important changes
+This release focused mostly on inner refactoring so most of the changes do not directly show up on UI. Below are few changes which might apply you:
+
+- External worker container was removed and async jobs are ran always embedded to the parent container. You may need to edit your docker compose and env variables 
+- Label system was simplified. Now Crossbill supports only highlight colours instead of the colour and styles. However, you can setup default global meanings for label colors in your user settings.
+
+## Docker Image
+```bash
+docker pull tumetsu/crossbill:v0.38.0
+```
+
+
+## What's Changed
+* Remove deprecated and constant properties from the KOReader plugin endpoints by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1127
+* Drop placeable from KOReader highlight pulls and require plugin 0.18.1 by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1128
+* Document flashcard review on the docs site and in the README by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1129
+* Store every entry of a table of contents as a chapter by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1131
+* Serve a highlight's stored Locator without checking the publication index by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1132
+* Run background jobs only in the app's embedded worker by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1133
+* Answer user-caused conditions with 4xx instead of HTTP 500 by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1134
+* Derive a Reading Session's reading time from its Page Views by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1135
+* Remove the Web Reader's heartbeat and drop a Page View longer than the idle gap by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1136
+* Remove the Railway deploy, discovery and pepper-rotation commands by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1144
+* Add ship-ticket and orchestrate-epic skills and refuse agent commits on main by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1145
+* Drop ck_chapters_offsets_paired from the chapter model by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1151
+* Drop bookmarks.book_id and read the book through the highlight by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1152
+* Drop highlights.page everywhere by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1154
+* Name the reader tests after the missing Locator by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1165
+* Align bookmark docstrings with the glossary by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1166
+* Share the duplicated bookmark and EPUB-refusal test helpers by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1167
+* Store a missing highlight Locator as SQL NULL only by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1168
+* Enforce one bookmark per highlight with a unique index by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1169
+* Answer 404 when deleting a bookmark through another book by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1170
+* Return inserted highlights from bulk_save with INSERT ... RETURNING by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1172
+* Make a null highlight Locator mean only that the range has no single Locator by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1153
+* Make the ORM models and the migrations build the same schema by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1193
+* Check in CI that the ORM schema matches the migrated schema by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1171
+* Run the schema drift check only when the schema can change by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1195
+* Name the real use cases and errors in the bookmark route docstrings by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1197
+* Say in the MCP delete_bookmark tool that a wrong-book pair fails by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1196
+* Add Locator and xpoint to the glossary and capitalise Locator in frontend test names by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1198
+* Rename the remaining 'unplaced highlight' wording in the reader by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1199
+* Drop 29 redundant indexes that repeat a primary key or unique constraint by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1200
+* Share one JSON column type that stores None as SQL NULL by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1201
+* Delete through BaseRepository in one statement by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1204
+* Build the frontend Docker stage on the build machine's architecture by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1205
+* Bump the npm_and_yarn group across 1 directory with 2 updates by @dependabot[bot] in https://github.com/Crossbill-App/crossbill-web/pull/1084
+* Bump @mui/icons-material from 9.4.0 to 9.5.0 by @dependabot[bot] in https://github.com/Crossbill-App/crossbill-web/pull/1006
+* Bump playwright from 1.65.0 to 1.65.1 by @dependabot[bot] in https://github.com/Crossbill-App/crossbill-web/pull/1004
+* Store ai_chat_sessions.message_history as jsonb by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1209
+* Delete a tag group only for the owner of its book by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1210
+* Publish only the consumer-facing part of route docstrings and correct them by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1213
+* Drop the user_id indexes that lead a wider index on notes and flashcards by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1211
+* Delete tags and bookmarks in one book-scoped statement by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1212
+* Key an embedding by its typed foreign key alone by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1214
+* Write a highlight's changes with one UPDATE ... RETURNING by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1215
+* Type the Book Reflection's answers by question and NoteId by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1217
+* Chain migration 112 after 111 by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1218
+* Chain migration 113 after 112 by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1219
+* Update a tag's name and tag group in one use case by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1216
+* Scope highlight tagging to the book in the path and highlight saves to the owner by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1220
+* Store colour and drawing style on the highlight by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1226
+* Replace highlight styles with per-colour labels (#1223) by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1232
+* Mark inherited labels in the book label dialog by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1233
+* Retire Highlight Style in the glossary and record the label model as ADR-0005 by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1235
+* Add a Settings section for global highlight labels by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1234
+
+
+**Full Changelog**: https://github.com/Crossbill-App/crossbill-web/compare/v0.37.0...v0.38.0
+
 # v0.37.0 · 2026-12-06
 
 ## Data model changes
@@ -153,18 +225,3 @@ docker pull tumetsu/crossbill:v0.33.3
 
 
 **Full Changelog**: https://github.com/Crossbill-App/crossbill-web/compare/v0.33.2...v0.33.3
-
-# v0.33.2 · 2026-11-08
-
-## Docker Image
-```bash
-docker pull tumetsu/crossbill:v0.33.2
-```
-
-
-## What's Changed
-* Bump the uv group across 2 directories with 9 updates by @dependabot[bot] in https://github.com/Crossbill-App/crossbill-web/pull/971
-* Combine Dependabot updates (Nov 2026) by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/983
-
-
-**Full Changelog**: https://github.com/Crossbill-App/crossbill-web/compare/v0.33.1...v0.33.2
