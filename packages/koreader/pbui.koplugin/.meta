@@ -1,0 +1,23 @@
+# Pbui plugin for KOReader
+# https://github.com/cooperaj/pbui.koplugin
+# zenpm:auto-scraped
+id=pbui
+name=Pbui
+version=0.10.0-beta
+description=Giving you the PocketBook UI experience in Koreader
+author=cooperaj
+category=theme
+platforms=koreader
+dependencies=
+source=https://github.com/cooperaj/pbui.koplugin
+stars=5
+updated_at=2026-12-10T19:01:06Z
+published_at=2026-12-04T14:59:27Z
+readme_url=packages/koreader/pbui.koplugin/README.md
+readme_hash=268e395817a444ac84ff2e1ff5e2ec3ef6541908
+release_notes_url=packages/koreader/pbui.koplugin/RELEASE_NOTES.md
+release_notes_hash=86684072ca3f98dcca61ebf3a350b96250fd01d36bb453f78ca96b4fc9e09e96
+releases=[{"tag_name":"0.10.0-beta","assets":[{"name":"pbui.koplugin.zip","url":"https://github.com/cooperaj/pbui.koplugin/releases/download/0.10.0-beta/pbui.koplugin.zip","size":257235,"digest":"sha256:a1979fef2d769296892e8faef05b76570cfec7d852fa889d10814381a54efe37"}],"name":"0.10.0-beta"},{"tag_name":"0.9.1-beta","assets":[{"name":"pbui.koplugin.zip","url":"https://github.com/cooperaj/pbui.koplugin/releases/download/0.9.1-beta/pbui.koplugin.zip","size":177610,"digest":"sha256:648fdcbf5f088b5f23e5efb00c1f77bb1fab7d3ddd839c9dc7e6fc7dfa39fcf4"}],"name":"0.9.1-beta"},{"tag_name":"0.9.0-beta","assets":[{"name":"pbui.koplugin.zip","url":"https://github.com/cooperaj/pbui.koplugin/releases/download/0.9.0-beta/pbui.koplugin.zip","size":175847,"digest":"sha256:494bbfd5794b41929302e4c5015daaf182ef369e7b84c8b31c3d2d0354425133"}],"name":"0.9.0-beta"}]
+source_type=release
+source_asset=pbui.koplugin.zip
+size=257235
