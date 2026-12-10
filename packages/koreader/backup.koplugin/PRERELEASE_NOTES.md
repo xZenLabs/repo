@@ -1,3 +1,9 @@
+# 26.12.10-beta2 · 2026-12-10
+
+New plugins, patches, fonts and dictionaries are now included in backups automatically. Items you've turned off stay off. If you installed something new and then opened the manual backup screen, it may have been saved as off by mistake, so check your selections once.
+
+**Full Changelog**: https://github.com/ultimatejimmy/backup.koplugin/compare/26.12.10-beta...26.12.10-beta2
+
 # 26.12.10-beta · 2026-12-10
 
 ## What's fixed
@@ -51,10 +57,3 @@ This beta is mostly about making restores safer, especially for reading history 
 
 
 **Full Changelog**: https://github.com/ultimatejimmy/backup.koplugin/compare/26.10.29-beta...26.11.2-beta
-
-# 26.10.29-beta · 2026-10-29
-
-- Settings from manual backups now persist
-- You can now select multiple books folders in the settings
-
-**Full Changelog**: https://github.com/ultimatejimmy/backup.koplugin/compare/26.10.23...26.10.29-beta

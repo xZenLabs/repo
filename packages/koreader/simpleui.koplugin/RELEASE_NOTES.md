@@ -1,3 +1,19 @@
+# 3.2.0 · 2026-12-10
+
+What's New in Simple UI v3.2.0
+- New Cover Stack Module;
+- New battery icon and styles;
+- Multiple Independent Cover Decks with Custom Settings;
+- Tag Pills in Library Detailed List;
+- Optional Tag Pills in Currently Reading;
+- Option to Hide Shell Scripts in File Browser;
+- Option to Hide Folders from Reading History;
+- Frontlight Warmth Indicator in Top Status Bar;
+- Page Count on Tabs-Style Title Bar and Customizable Library Search Button;
+- Long-Press Shortcut on Quick Settings Light Controls;
+- Word Clock Support for Units-Before-Tens Languages;
+- Speed improvements and several bug fixes;
+
 # 3.1.1 · 2026-11-27
 
 What's New in Simple UI v3.1.1
@@ -49,16 +65,3 @@ What's New in Simple UI v3.0.2
 - Auto-close action sheets when toast widgets appear on top, and make long messages scrollable instead of overflowing;
 - Fix pagination chevron visibility issues during UI resizes and restyling;
 - Fix Library hold-dialog column layout, preserve folder readability flags, and allow Dispatcher actions from Custom Screens to reach the File Manager;
-
-# 3.0.1 · 2026-10-27
-
-What's New in Simple UI v3.0.1
-
-- Add category grouping to the "Add Module" picker on the home screen;
-- Add stacking and free-width layout options to the screen grid;
-- Add automatic recovery from corrupt bookinfo cache databases in the Library;
-- Support case-insensitive searching and sorting in the Library for non-Latin scripts;
-- Fix automatic updates for Reading Stats cards past the first page;
-- Preserve original cover colors in Coverdeck's "Flow" layout while Night Mode is active;
-- Fix UI rendering bugs on the topbar, transparent wallpaper bars, and menu closures;
-- Reorganize detailed documentation into /docs and refresh the README.
