@@ -1,0 +1,23 @@
+# Koreader Webdav Inbox plugin for KOReader
+# https://github.com/rubyxs/koreader-webdav-inbox
+# zenpm:auto-scraped
+id=koreader-webdav-inbox
+name=Koreader Webdav Inbox
+version=1.0.0
+description=A KOReader plugin that automatically downloads new EPUBs from a WebDAV folder.
+author=rubyxs
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/rubyxs/koreader-webdav-inbox
+stars=5
+updated_at=2026-12-10T06:01:14Z
+published_at=2026-08-22T12:15:06Z
+readme_url=packages/koreader/koreader-webdav-inbox.koplugin/README.md
+readme_hash=10e053d3b63b4f63b2f21f18a6e0957fbdbb14bf
+release_notes_url=packages/koreader/koreader-webdav-inbox.koplugin/RELEASE_NOTES.md
+release_notes_hash=96ea6986c70079d7ed41603a86fc3f4fa9804c09614d410246f0b0031ed12915
+releases=[{"tag_name":"v1.0.0","assets":[{"name":"webdavsend.koplugin.zip","url":"https://github.com/rubyxs/koreader-webdav-inbox/releases/download/v1.0.0/webdavsend.koplugin.zip","size":35513,"digest":"sha256:44cba38bcd420c49ccc30146d5fae2098bb720efe7d4d65125ffb1d523ac4e65"}],"name":"WebDAV Inbox v1.0.0"}]
+source_type=release
+source_asset=webdavsend.koplugin.zip
+size=35513

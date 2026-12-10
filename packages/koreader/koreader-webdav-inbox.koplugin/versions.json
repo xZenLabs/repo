@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v1.0.0","assets":[{"name":"webdavsend.koplugin.zip","url":"https://github.com/rubyxs/koreader-webdav-inbox/releases/download/v1.0.0/webdavsend.koplugin.zip","size":35513,"digest":"sha256:44cba38bcd420c49ccc30146d5fae2098bb720efe7d4d65125ffb1d523ac4e65"}],"name":"WebDAV Inbox v1.0.0"}]
+}
