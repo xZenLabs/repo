@@ -1,3 +1,21 @@
+# v1.8.13 · 2026-12-10
+
+[Magnifier](https://github.com/Craftwork2720/magnifier.koplugin), my new plugin, uses the long-press, so Meguru's panel view can now open on a different gesture. You can pick a long-press or a two-finger tap, the same choice [Panels+](https://github.com/KristanLaimon/PanelsPlus) already offers.
+
+## Added
+
+- **Open panels with:** long-press or two-finger tap (Meguru → Settings → Open panels with). With the two-finger tap selected, the long-press is free for another plugin, such as Magnifier.
+
+## Changed
+
+- Panels+ now appears in the Panel view row whenever both plugins open on the same gesture, not only on long-press. If both are set to the two-finger tap, the row's current choice decides which one opens.
+
+**Full Changelog**: https://github.com/Craftwork2720/meguru/compare/v1.8.11...v1.8.13
+
+# v1.8.12 · 2026-12-10
+
+This release's notes are included in [v1.8.13](https://github.com/Craftwork2720/meguru/releases/tag/v1.8.13), together with a follow-up fix.
+
 # v1.8.11 · 2026-12-03
 
 ## Fixed
@@ -37,32 +55,3 @@
 - @Charliechin made their first contribution in #14
 
 **Full Changelog**: https://github.com/Craftwork2720/meguru/compare/v1.8.7...v1.8.9
-
-# v1.8.8 · 2026-11-18
-
-## Added
-
-- Edge swipe gestures in panel views (off by default): brightness on the left edge and warmth on the right, as set in Gestures. Enable in Meguru → Settings → Edge swipe gestures in panel views. by @Charliechin in #15
-
-## Fixed
-
-- Panel Cut and Pan & Zoom now follow the Reading direction. by @Charliechin in #14
-- Bluetooth remote page buttons now work in Panel Cut and Pan & Zoom. by @Charliechin in #16
-
-## New contributors
-
-- @Charliechin made their first contribution in #14
-
-**Full Changelog**: https://github.com/Craftwork2720/meguru/compare/v1.8.7...v1.8.8
-
-# v1.8.7 · 2026-11-15
-
-## Fixed
-
-Fixes some `.cbz` files not opening.
-
-- A damaged or unusual ZIP/image header no longer stops a local `.cbz` from opening. The page now falls back to the older density-based size.
-- Page buffers on colour screens are now also capped by available memory (in bytes), not just by pixel count. Large high-DPI pages should be less likely to run out of RAM on smaller devices.
-- If a page can't be rendered at its full source size, it's retried at the lower density size instead of being left blank.
-
-**Full Changelog**: https://github.com/Craftwork2720/meguru/compare/v1.8.6...v1.8.7
