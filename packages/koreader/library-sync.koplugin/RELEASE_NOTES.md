@@ -1,3 +1,41 @@
+# v0.7.7 · 2026-12-09
+
+# Library Sync 0.7.7
+
+You can now bring corrections from Grimmory or BookOrbit into KOReader without
+changing your EPUB or CBZ files. Their hashes stay the same, so progress sync
+can keep matching the same books.
+
+## How to use it
+
+1. Update Library Sync and restart KOReader.
+2. Enable **Library Sync → KOReader metadata → Write server metadata to KOReader**.
+3. Run **Refresh existing metadata** to update books already on your device.
+   The open book is skipped. Close it and run the refresh again to include it.
+
+The option is **off by default**. When enabled, manual and automatic metadata
+refreshes update KOReader's custom metadata without downloading book files.
+**Sync missing books** also checks existing matches and applies metadata to
+successful new downloads.
+
+## What gets synced
+
+- Title, all OPDS authors, series, series number and language. Co-authors now
+  appear on separate lines. Filenames and matching still use the first author.
+- **Include categories as keywords** optionally imports categories, genres and
+  tags. It has its own switch and starts off.
+- Manual edits in KOReader take priority. Full book descriptions are preserved.
+  Turning the feature off leaves previously saved metadata in place.
+
+Thanks to [@bdurrow](https://github.com/bdurrow) for the detailed proposal,
+the multi-author example and the offer to contribute in [#10](https://github.com/komadorirobin/library-sync.koplugin/issues/10).
+
+## Installation
+
+Use **Check for updates** in Library Sync. For a new installation, download
+`library-sync.koplugin.zip`. The `grimmory-sync.koplugin.zip` asset is for
+existing installations using the older folder name. Install only one package.
+
 # v0.7.6 · 2026-11-08
 
 # Library Sync 0.7.6
@@ -157,19 +195,5 @@ installation or live server sync was performed for this documentation release.
 - Document library selection and add provider contract coverage for both new and legacy Grimmory servers.
 
 Grimmory library selection requires a server version that exposes `/api/v1/opds/libraries`, available in Grimmory 3.5.0.
-
-Both ZIP assets are included for new and legacy OTA installations.
-
-# v0.7.2 · 2026-10-13
-
-## What's new
-
-- Add compatibility with BookOrbit 3.4.0's plain-text OPDS descriptions.
-- Compare description content semantically, treating equivalent HTML and plain text as unchanged.
-- Migrate existing HTML-based manifest signatures locally instead of downloading and replacing unchanged EPUB/CBZ files.
-- Continue detecting genuine description text changes.
-- Add regression coverage for HTML-to-text migration and real description changes.
-
-After updating, cancel any previously prepared mass refresh and run **Refresh existing metadata** again. The first scan may take its usual time while old signatures are migrated, but equivalent descriptions should be skipped rather than downloaded.
 
 Both ZIP assets are included for new and legacy OTA installations.
