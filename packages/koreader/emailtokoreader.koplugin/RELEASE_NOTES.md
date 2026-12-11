@@ -1,3 +1,22 @@
+# v1.3.0 · 2026-12-11
+
+## Email to KOReader 1.3.0
+
+### Added
+- **A popup after a download** (#19, #20, thanks @HamzaMoiyadi). Instead of a "Downloaded N book(s)" message that disappeared after 4 seconds, a popup stays on screen until you tap a button:
+  - **Open** opens the book. Shown when exactly one book was downloaded and KOReader can open it (so not for `.acsm` files).
+  - **Show folder** opens the file browser at the download folder with the new book highlighted.
+  - **Close** closes the popup.
+
+  If you are reading when you tap **Open** or **Show folder**, the current book is closed first and KOReader keeps your place. Check Inbox and the gesture / profile action both show the popup.
+
+### Changed
+- If a download fails after some books were already saved, the popup shows the error together with the buttons for the saved books. Before, only "Error: …" was shown, even though some books had arrived.
+- README: describes the popup, and notes that with a home-screen plugin such as Bookshelf, **Show folder** tapped while reading may land on that home screen instead of the folder.
+
+### Upgrading
+Download `Email.to.KOReader.v1.3.0.zip`, replace the plugin folder in `koreader/plugins/` and keep your `config.lua`. Restart KOReader.
+
 # v1.2.1 · 2026-12-01
 
 ## Email to KOReader 1.2.1
@@ -75,15 +94,3 @@ Replace the plugin folder and keep your `config.lua`. The folder must be named `
 ### Improvements
 - Multi-line email header support
 - Enhanced logging and user notifications
-
-# v1.0.0 · 2025-11-02
-
-### Initial release with:
-
-- IMAP email integration
-- Multi-file download support
-- Large file handling (up to 3.5MB)
-- In-app configuration
-- Debug mode
-- Auto-refresh file browser
-- Gmail app password support
