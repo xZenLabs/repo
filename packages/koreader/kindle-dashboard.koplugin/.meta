@@ -1,0 +1,23 @@
+# Kindle Dashboard plugin for KOReader
+# https://github.com/JohnBumstead/kindle-dashboard
+# zenpm:auto-scraped
+id=kindle-dashboard
+name=Kindle Dashboard
+version=1.2.0
+description=Full-screen e-ink dashboard for jailbroken Kindles: clock, weather and stocks (KOReader plugin)
+author=JohnBumstead
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/JohnBumstead/kindle-dashboard
+stars=5
+updated_at=2026-12-11T16:01:08Z
+published_at=2026-11-28T23:16:50Z
+readme_url=packages/koreader/kindle-dashboard.koplugin/README.md
+readme_hash=80783810842027eb825808f4fd9fa899e055f756
+release_notes_url=packages/koreader/kindle-dashboard.koplugin/RELEASE_NOTES.md
+release_notes_hash=f05bc848529b839b8e05720ffb2217b7a7b5402582540f9e711a15ce8d1a3983
+releases=[{"tag_name":"v1.2.0","assets":[{"name":"kindledashboard.koplugin.zip","url":"https://github.com/JohnBumstead/kindle-dashboard/releases/download/v1.2.0/kindledashboard.koplugin.zip","size":55362,"digest":"sha256:c2b869661869b10595ee166c11f532b5c3f6687761e5ddd4d980381179fe48eb"}],"name":"v1.2.0"},{"tag_name":"v1.1.0","assets":[{"name":"kindledashboard.koplugin.zip","url":"https://github.com/JohnBumstead/kindle-dashboard/releases/download/v1.1.0/kindledashboard.koplugin.zip","size":53920,"digest":"sha256:d3cb65e46e1afaba8d7a9f35a515e6a422f46ba2dc68e453a8de0da5c67af0c7"}],"name":"v1.1.0"},{"tag_name":"v1.0.1","assets":[{"name":"kindledashboard.koplugin.zip","url":"https://github.com/JohnBumstead/kindle-dashboard/releases/download/v1.0.1/kindledashboard.koplugin.zip","size":50777,"digest":"sha256:6d83e47a43f874de1df640ba95a779e8076394f25c16871e9581fefa1390509c"}],"name":"Kindle Dashboard v1.0.1"},{"tag_name":"v1.0.0","assets":[{"name":"kindledashboard.koplugin.zip","url":"https://github.com/JohnBumstead/kindle-dashboard/releases/download/v1.0.0/kindledashboard.koplugin.zip","size":50058,"digest":"sha256:84871b84012213a9abc5ca8c3596d523b02a613a94bf126077df2ba9f978ef44"}],"name":"Kindle Dashboard v1.0.0"}]
+source_type=release
+source_asset=kindledashboard.koplugin.zip
+size=55362
