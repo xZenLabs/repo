@@ -1,3 +1,22 @@
+# v0.3.0 · 2026-12-11
+
+The magnifier now also works in KOReader's image viewer and in panel views.
+
+## New
+
+- **Magnify pictures.** Long-press a picture (in an EPUB, for example) to open
+  the image viewer, then long-press the image to magnify it. Panel views, like
+  Meguru's, work the same way.
+- **Magnifier button in the image viewer.** Tap the image to show the viewer's
+  buttons, and the round magnifier button appears above them. It works as in the
+  reader: tap to turn the magnifier on or off, long-press to pick the zoom.
+
+## Fixed
+
+- The magnifier no longer takes the long-press from viewers that use it for
+  something else. In the Panels+ viewer, for example, a long-press selects text
+  with OCR again.
+
 # v0.2.0 · 2026-12-09
 
 Zoom levels are now editable, the button is smoother, and two-page Meguru spreads are fixed at the edges.

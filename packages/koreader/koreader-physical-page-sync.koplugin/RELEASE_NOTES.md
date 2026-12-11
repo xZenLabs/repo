@@ -1,3 +1,38 @@
+# v3.10 · 2026-12-11
+
+<h2>v3.10 — Universal Layout Sync, New Tools &amp; Stability Fixes</h2>
+
+<h3>What's New</h3>
+<ul>
+  <li><strong>Full Layout Auto-Sync &amp; Optional Full Layout Lock:</strong> Changing line spacing, page margins, font face, or columns now automatically updates the physical page ratio. An optional <strong>Full Layout Lock</strong> protects these settings alongside font size.</li>
+  <li><strong>Status Summary &amp; Go to Physical Page:</strong> Added one-tap <strong>Status Summary</strong> (ratio, real reading speed in pages/hour, remaining time) and <strong>Go to Physical Page</strong> jump to both the bottom menu tab and the Statistics menu.</li>
+  <li><strong>Chapter Lengths (Physical Pages):</strong> View each chapter's physical page count, page range, estimated reading time, and completion status, with tap-to-jump support.</li>
+  <li><strong>Publisher Page-List &amp; Metadata Detection:</strong> Automatically detects and suggests publisher-embedded real page maps (<code>page-list</code>) or Calibre/EPUB metadata page counts during setup.</li>
+  <li><strong>Shared Book Page Memory:</strong> Stores configured physical page counts in a portable catalog so re-imported books or books moved to another device are recognized automatically.</li>
+  <li><strong>Universal Display / Cross-Device Adaptation:</strong> Automatically refreshes the screen ratio whenever a book is opened on a different screen size, resolution, or orientation.</li>
+  <li><strong>Legacy Statistics Converter:</strong> Optional proportional conversion of previously recorded screen-based statistics to physical pages with zero reading time loss.</li>
+  <li><strong>Optional Advanced Settings</strong> (<em>Statistics &rarr; Physical Page Sync &rarr; Advanced Settings</em>):
+    <ul>
+      <li><strong>Calibration / Page Offset</strong> <em>(off by default &mdash; align with print book front matter)</em></li>
+      <li><strong>Daily Physical Page Goal</strong> <em>(off by default)</em></li>
+      <li><strong>Page Edge Marker Toggle</strong> <em>(respects user preference)</em></li>
+      <li><strong>Smart Setup Wizard</strong> <em>(global on/off + skip short books threshold)</em></li>
+    </ul>
+  </li>
+  <li><strong>Gesture / QuickMenu Actions:</strong> Registered 4 Dispatcher actions (<em>Enter Page Count</em>, <em>Toggle Font Lock</em>, <em>Go to Physical Page</em>, <em>Status Summary</em>).</li>
+  <li><strong>Complete 8-Language Pack:</strong> Updated <code>1-physical-page-sync-lang.lua</code> to 113/113 strings across <code>tr</code>, <code>es</code>, <code>fr</code>, <code>de</code>, <code>pt</code>, <code>it</code>, <code>pl</code>, and <code>nl</code>.</li>
+</ul>
+
+<h3>Bug Fixes</h3>
+<ul>
+  <li><strong>Page Browser Ribbon Alignment:</strong> Read-page bars on the bottom ribbon of the Page Browser now accurately map to screen pages and line up 1:1 with the Book Map.</li>
+  <li><strong>Fixed-Layout Protection:</strong> Properly excludes all fixed-layout formats (<code>PDF</code>, <code>CBZ</code>, <code>CBR</code>, <code>DJVU</code>, <code>XPS</code>, images), not just PDF.</li>
+  <li><strong>Scoped Language Pack:</strong> Isolated translations so the language pack no longer overrides KOReader's built-in UI strings.</li>
+  <li><strong>SQLite Safety &amp; Instant Persistence:</strong> Immediately saves physical page counts to <code>statistics.sqlite3</code>, adds transaction <code>ROLLBACK</code> &amp; safe connection cleanup, and prevents <code>total_read_pages</code> overflow.</li>
+  <li><strong>Multi-Screen Duration &amp; Sleep Accuracy:</strong> Consistent per-physical-page duration cap across multi-screen pages and fixed short-read sleep/close edge cases.</li>
+  <li><strong>Wizard &amp; Book Map Fixes:</strong> Fixed onboarding popup race condition when closing a book quickly, fixed Book Map navigation on EPUBs with Roman numeral front matter, and aligned locked font drift across devices.</li>
+</ul>
+
 # v3.0 · 2026-12-07
 
 Changelog v3.0
@@ -36,16 +71,3 @@ Completed Books & Sleep Timer Fixes: Fixed stats freezing on books previously ma
 
 Added / Improved
 Enhanced Ratio Accuracy (1.00+ and <1.00): Significantly improved the mathematical accuracy of statistical calculations and ratios. Data points and rates falling both below and above the 1.00 threshold are now calculated and displayed with precise accuracy.
-
-# koreader-plugin · 2026-07-02
-
-Changelog: Physical Page Sync v1.11
-🐛 Bug Fixes
-Removed Fractional Ratio Floor: Fixed an issue where the calculated ratio would get stuck at 1.00 in edge cases where the number of rendered screens is lower than the actual publisher page count (e.g., in very short books or when using very small fonts).
-📝 Example (Problem & Solution)
-NOTE
-
-Imagine reading a book that is rendered on 355 screens on your device, while the official publisher edition has 412 physical pages.
-
-Before: The system would calculate the ratio as 355 / 412 = 0.86, but due to a safety restriction, it would artificially force the UI to display "Ratio: 1.00".
-After: The restriction has been completely removed. The system now accurately calculates and displays the exact mathematical ratio as "Ratio: 0.86 taps per page".
