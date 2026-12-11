@@ -224,6 +224,8 @@ If this saves you time and you'd like to say thanks, tips are welcome. Always op
 
 **Venmo:** [@Antony-Vo](https://venmo.com/u/Antony-Vo) (US)
 
+**PayPal:** [paypal.me/voantony](https://paypal.me/voantony)
+
 **Crypto:**
 
 | Coin | Address |

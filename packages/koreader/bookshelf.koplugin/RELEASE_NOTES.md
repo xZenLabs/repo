@@ -1,3 +1,27 @@
+# v6.9.0 · 2026-12-11
+
+## New
+
+- **Untidy shelf**: add a little more character to your bookshelf. Instead of everything being perfectly aligned, it adds a bit of random lean or twist to your spines and stacks. It's off by default, and you can find it in your shelf's **View mode** settings
+- Stacks of flat books can now pile up further, to the full height of the row
+- **Search MangaDex** from any shelf's search, beside **Search my library**, while MangaDex is enabled
+- New **Full screen animation**: switching between full screen shelves and the top panel display (by swiping up or down on the shelf) wipes up and down as a transition
+- With Anti-ghosting set to **Ghostbusters**, page turns, full screen shelves and the start menu keep their animation instead of a plain flash
+- Page turn animations are smoother on Kobo colour screens and lighter on recent greyscale Kindles (Paperwhite 5 and similar). **Slow** is now labelled **Smooth**
+- **Shelf menu** > **Rounded corners** is on by default, and a selected currently reading or modules button keeps its bottom curve
+
+## Fixes
+
+- MangaDex downloads in the background no longer flash the screen on colour devices such as the Kobo Libra Colour
+- On colour screens, the strip above the shelf no longer flashes after an animated page turn
+- The status line's **Size** previews as you change it on the expanded shelf and in micro modules
+- If MangaDex can't create its download folder, the message says which folder and why
+- Spines shelf render glitches under a right-to-left UI fixed
+- With a book picked from a flat stack, the shadow down the stack's side no longer breaks off under an overhanging book
+- The close X in a module's settings stays its normal size when the title wraps
+- A page turn's animation stops at the footer
+- Performance improvement for page turns on Spines shelves
+
 # v6.8.0 · 2026-12-06
 
 ## New
@@ -83,25 +107,3 @@
 - Fix potential crash using KOReader menu search when accented or non-Latin characters are truncated (#629, thanks @tku137)
 - Search ignores capitals in accented and non-Latin text (#627, thanks @pgrekovich)
 - A book that never finishes rendering no longer holds up the page-count scan
-
-# v6.6.0 · 2026-11-22
-
-## New
-
-- **Vocab Word** module: a word from your Vocabulary builder list, with its dictionary definition and the sentence you looked it up in. Tap the word for KOReader's dictionary popup, or mark it "I know it" to drop it. If Vocabulary builder is off or has no words yet, the card says how to fill it (#263, thanks @xerraires)
-- Extract page counts now counts unopened books at your Characters per page default, so their count no longer changes the first time you open them
-- The see-through parts of a PNG wallpaper now show Color behind wallpaper instead of black (#612)
-- Faded books stay readable over a busy wallpaper, and pick up the blur when Blur wallpaper behind panels is on
-- New Settings > Advanced > Performance tweaks > **Compiled code cache** switch. Bookshelf turns it off by itself if it fails to start twice in a short time
-
-## Fixes
-
-- A start that froze right after the shelf appeared, until the cache folder was emptied by hand, now clears its own start-up caches (#621)
-- Series boxes on a grouped spine shelf stay inside their author or folder group (#620)
-- Countdown counts dates after 2038 correctly on Kobo and older Kindles (#616)
-- A Kindle home folder set to /mnt or / no longer shows every book twice (#619)
-- Opening the previous book from the file browser's menu or gesture while the shelf is open returns to the shelf on close
-- Android: Restart after an update no longer shows KOReader's crash screen
-- Hardcover: the edition list no longer crashes KOReader when the hardcoverapp plugin is installed (#624, thanks @will-darwin)
-- Faster first load of the shelf for anyone who has ever used KOReader's hash sidecar location
-- Translations: "Read now" and the single Series button now translate separately from the "Read" date and the Series group (#618, thanks @johannesbehr)
