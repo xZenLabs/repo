@@ -1,3 +1,17 @@
+# v1.19.0 · 2026-12-11
+
+### What's new
+
+- Post an update from your e-reader. Write what you thought, add how it felt, and mark spoilers. It shows in Seekquel with your chapter and place. A book you read quietly, or your own book, saves it as a private note instead.
+- Say how a book felt in one tap, from the menu or a gesture. Anything written without wifi is kept on the e-reader and sent later.
+- If you read with KOReader's stable page numbers, Seekquel now counts your book in the same pages. A length you type in Seekquel yourself still wins.
+
+### Install
+
+Already paired? The add-on updates itself: open Seekquel in KOReader's menu and accept the update when it is offered.
+
+New install: download seekquel.koplugin-v1.19.0.zip below, unzip it, and copy the seekquel.koplugin folder into KOReader's plugins folder. Restart KOReader, then open Seekquel from the menu to pair.
+
 # v1.18.3 · 2026-12-02
 
 ### What's new
@@ -49,15 +63,3 @@ New install: download seekquel.koplugin-v1.18.1.zip below, unzip it, and copy th
 Already paired? The add-on updates itself: open Seekquel in KOReader's menu and accept the update when it is offered.
 
 New install: download seekquel.koplugin-v1.18.0.zip below, unzip it, and copy the seekquel.koplugin folder into KOReader's plugins folder. Restart KOReader, then open Seekquel from the menu to pair.
-
-# v1.17.0 · 2026-11-03
-
-### What's new
-
-- The stars you give a book on KOReader's status page now reach Seekquel. Rate a book there and the rating is sent with the next sync. Before this, only a rating chosen from the Seekquel menu was sent. A rating already in Seekquel is never overwritten by a star you gave earlier, and taking a star away on the device clears nothing there.
-
-### Install
-
-Already paired? The add-on updates itself: open Seekquel in KOReader's menu and accept the update when it is offered.
-
-New install: download seekquel.koplugin-v1.17.0.zip below, unzip it, and copy the seekquel.koplugin folder into KOReader's plugins folder. Restart KOReader, then open Seekquel from the menu to pair.

@@ -1,3 +1,11 @@
+# v1.0.0-dev.21 · 2026-12-11
+
+<!-- Release notes generated using configuration in .github/release.yml at v1.0.0-dev.21 -->
+
+
+
+**Full Changelog**: https://github.com/Saterz/kanisync.koplugin/compare/v1.0.0-dev.20...v1.0.0-dev.21
+
 # v1.0.0-dev.20 · 2026-09-11
 
 <!-- Release notes generated using configuration in .github/release.yml at v1.0.0-dev.20 -->
@@ -34,11 +42,3 @@
 
 
 **Full Changelog**: https://github.com/Saterz/kanisync.koplugin/compare/v1.0.0-dev.16...v1.0.0-dev.17
-
-# v1.0.0-dev.16 · 2026-08-15
-
-<!-- Release notes generated using configuration in .github/release.yml at v1.0.0-dev.16 -->
-
-
-
-**Full Changelog**: https://github.com/Saterz/kanisync.koplugin/compare/v1.0.0-dev.15...v1.0.0-dev.16
