@@ -1,3 +1,19 @@
+# 26.12.10-beta2 · 2026-12-11
+
+## What's new
+
+- **Timeline summaries.** Tap the new book icon in the Timeline for a *Short* or *Detailed* recap of the story so far. It only uses what's already in your timeline, up to the page you're on, so no spoilers.
+- **Timeline Reminder.** Been away from a book for a while? X-Ray can offer to open the Timeline so you can catch up. It's off by default; turn it on in Settings.
+
+## Improvements
+
+- Asking for a summary or rewriting a timeline event no longer says X-Ray is busy just because something is running in the background.
+- Updated the AI model options. If you were using an older Gemini or DeepSeek model, you'll be moved to a current one.
+
+Thanks to @Pepe-PL for the idea behind the summaries.
+
+**Full Changelog**: https://github.com/ultimatejimmy/xray.koplugin/compare/26.12.10-beta...26.12.10-beta2
+
 # 26.12.10-beta · 2026-12-10
 
 ## More ways to fix your X-Ray
@@ -73,9 +89,3 @@ Thanks to **@tramch** for the detailed report and timings.
 - Fix series cache bug #176 
 
 **Full Changelog**: https://github.com/ultimatejimmy/xray.koplugin/compare/26.11.30...26.12.1-beta
-
-# 26.11.24-beta2 · 2026-11-25
-
-Fix #172 for Kobo readers
-
-**Full Changelog**: https://github.com/ultimatejimmy/xray.koplugin/compare/26.11.24-beta...26.11.24-beta2
