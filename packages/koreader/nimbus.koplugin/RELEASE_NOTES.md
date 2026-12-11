@@ -1,3 +1,22 @@
+# calibre-26.12.10 · 2026-12-11
+
+You can now see which books are in Nimbus right from your Calibre library.
+
+## New
+
+- **Nimbus icon on your covers.** In cover view, books that are in Nimbus get a small Nimbus icon.
+- **"In Nimbus" column.** It shows which of your accounts each book is in, so you can sort and filter by it, including from the Tag browser.
+- **Stays up to date.** Sending a book marks it right away. Running *Sync Progress & Highlights* also picks up books you've deleted from the cloud, and links books Nimbus already has that came from this library.
+- **You can turn it off.** Untick *Show a Nimbus icon on the covers of books that are in Nimbus* in the Nimbus settings.
+
+## After updating
+
+1. Restart Calibre **twice**. The first start creates the new column, and Calibre only shows it after another restart.
+2. Run *Sync Progress & Highlights* from the Nimbus menu to mark the books you've already sent.
+
+
+**Full Changelog**: https://github.com/ultimatejimmy/nimbus/compare/26.12.7...calibre-26.12.10
+
 # 26.12.7 · 2026-12-08
 
 This is a big one. It rolls up everything from the betas since 26.12.3.3: highlights and reading stats that follow you between devices, importing books already in your cloud, and a lot of fixes to reading progress.
@@ -80,11 +99,3 @@ If you saw that error, your copy **can't update itself**. Download `NimbusCalibr
 This release also includes the *OneDrive 401* download fix from the previous one.
 
 **Full Changelog**: https://github.com/ultimatejimmy/nimbus/compare/calibre-26.12.4...calibre-26.12.5
-
-# calibre-26.12.4 · 2026-12-04
-
-## Fixes
-
-- **OneDrive downloads work again.** Calibre could hit a *401* error when reading from OneDrive, even though the connection test passed.
-
-**Full Changelog**: https://github.com/ultimatejimmy/nimbus/compare/26.12.4-beta5...calibre-26.12.4
