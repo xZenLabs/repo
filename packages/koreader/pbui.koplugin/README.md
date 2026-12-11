@@ -32,7 +32,7 @@ All of these live under **Settings → Tools → PocketBook UI**, each with a li
 * Streamline interactions: skips the stock reader's "are you sure?" and "done!" moments where nothing's lost by skipping them. Anything that would throw away your notes still asks.
 * Improved KOReader performance on a number of PocketBook devices* (basically all the colour ones) - especially when using DARKmode/Night time mode, and without the extra flashes when a book opens.
 * Fully realised PocketBook A2 drawing mode\** for anything you might drag or scroll.
-* Read from the moment you switch on: with KOReader's Cover image set to save the page you're on as the power-off screen, that page stays up while KOReader starts and opens the book, instead of being cleared.
+* Read from the moment you switch on: the page you were reading stays up while KOReader starts and opens the book, instead of being cleared. It uses the device's **Settings → Personalize → Logos → Boot Logo** set to **Current Page**, and pbui saves the page each time the device sleeps, as the stock reader does. Turning the setting on offers to set the Boot Logo for you, and turning it off puts back the one you had. It works alongside the [PocketBook Sync](https://github.com/ckilb/pocketbooksync.koplugin) plugin, and you don't need that plugin's `2-skip-first-repaint.lua` patch.
 * Sync on wake: when the device wakes or a book opens with Wi-Fi idle, pbui connects to a known network in the background so plugins with automatic sync on (progress sync, BookOrbit) can send and fetch, then lets Wi-Fi go idle again as the book closes. It never changes the system panel's Wi-Fi switch, and does nothing while that's off.
 * Wi-Fi without the wait: KOReader's Wi-Fi toggle joins a known network in the background, without the system's network dialog and without freezing while it connects or disconnects. Turning it off leaves the system panel's Wi-Fi switch on, as the firmware's own apps do.
 
@@ -111,9 +111,16 @@ folder that holds this checkout to `extra_plugin_paths` in the emulator's
 points it at the KOReader checkout (default `~/Projects/koreader`).
 
 `scripts/test.sh` runs the emulator tests in `tests/drive/` (several at once, each with its
-own KOReader home under `build/home`) and the linter. While working on one part, name its
-tests to run just those: `scripts/test.sh search comment`. Run them all before committing
-a feature.
+own KOReader home under `build/home`) and then `scripts/lint.sh`. While working on one
+part, name its tests to run just those: `scripts/test.sh search comment`. Run them all
+before committing a feature.
+
+`scripts/lint.sh` runs StyLua 2.6, luacheck 1.2 and selene 0.32 over the plugin and fails
+if one of them is missing. On Arch, `pacman -S stylua selene luacheck` installs them.
+`stylua main.lua pbui tests/drive scripts/drive.lua` formats the code (a second run settles the
+few calls the first leaves). The commit that first formatted everything is listed in
+`.git-blame-ignore-revs`; `git config blame.ignoreRevsFile .git-blame-ignore-revs` makes
+`git blame` skip it.
 
 `scripts/release.sh 1.0.0 notes.md` tags `main`, builds `pbui.koplugin.zip` from the tag and
 publishes it as a GitHub release with those notes. Use `--build` in place of the notes file

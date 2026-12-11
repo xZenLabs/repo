@@ -1,3 +1,46 @@
+# 0.11.0-beta · 2026-12-11
+
+# pbui 0.11.0-beta
+
+A smaller release with an important fix for 0.10.0-beta, the page you were reading back as soon as you switch on, and some polish to the dialogs.
+
+## Important: a fix for 0.10.0-beta
+
+In 0.10.0-beta, turning **Keep the page on screen as KOReader starts** on or off could make KOReader lose all of its settings the next time it started. If you're on 0.10.0-beta, update before touching that setting.
+
+If it has already happened to you, you may be able to get your settings back, as long as KOReader hasn't saved its settings again since:
+
+1. Close KOReader.
+2. In `applications/koreader/`, open `settings.reader.lua.old` and delete the one line that starts with `[function:`.
+3. Copy that file over `settings.reader.lua`, then start KOReader.
+
+## New
+
+### On a PocketBook device
+
+- **Read from the moment you switch on, properly this time.** The page you were reading now shows as soon as the device powers on, and stays up while KOReader starts and opens the book. pbui saves the page each time the device sleeps, as the stock reader does, for the device's **Settings → Personalize → Logos → Boot Logo** set to **Current Page**.
+  - Turning the setting on offers to set the Boot Logo for you; turning it off puts back the one you had.
+  - It works alongside the [PocketBook Sync](https://github.com/ckilb/pocketbooksync.koplugin) plugin. You don't need that plugin's `2-skip-first-repaint.lua` patch.
+  - The last release said this relied on KOReader's *Cover image*. It doesn't, so that setting plays no part.
+
+## Improved
+
+- **Questions** are laid out to the stock reader's own dialog sizes.
+- **Pressed buttons in dialogs** no longer draw over the dialog's border.
+- **Editing a saved translation** shows CANCEL | SAVE, as the stock reader does, and CANCEL leaves the translation as it was.
+- **The menu's page numbers** match the page counter when the book's own page numbers are on.
+
+## Fixed
+
+- **Long-pressing just beside a highlighted word** (past the end of its line, say) opens that highlight's popup, as KOReader picks that word, instead of starting a new selection on it.
+- **The settings bug above.**
+
+Under the hood, the code has had a big tidy-up. Nothing should look or work differently because of it.
+
+As before, I use it every day with **KOReader v2026.07.2**. If something breaks, please [open an issue](https://github.com/cooperaj/pbui.koplugin/issues).
+
+To install or update, download **`pbui.koplugin.zip`** below and replace the `pbui.koplugin` folder in `applications/koreader/plugins/`.
+
 # 0.10.0-beta · 2026-12-04
 
 # pbui 0.10.0-beta
