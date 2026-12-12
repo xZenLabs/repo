@@ -4,6 +4,8 @@ A KOReader plugin for **Kindle** that controls the built-in Bluetooth and the of
 
 In KOReader's plugin list it appears as **Bluetooth and Kindle Click Controller** (in a Chinese UI: Kindle蓝牙和翻页器).
 
+> **Keep Wi-Fi on.** Two weeks of daily use with Wi-Fi left on produced no Bluetooth wedge after sleep. Measured standby drain: about 1–1.5%/h with Wi-Fi off and Bluetooth on, and about 1.5–2%/h with both on (user measurement on KPW6, not a spec).
+
 [English](#english) | [中文](#中文)
 
 ---
@@ -22,7 +24,7 @@ In KOReader's plugin list it appears as **Bluetooth and Kindle Click Controller*
 
 ### Install
 
-1. Pair the Click in Kindle's native Bluetooth settings first; the plugin has no pairing UI.
+1. Pair the Click in Kindle's native Bluetooth settings first; the plugin has no pairing UI. Keep Wi-Fi on while using the plugin (see the note at the top).
 2. Copy the `kindleclick.koplugin` folder to:
 
    ```text
@@ -60,6 +62,8 @@ The rebuild does not touch airplane mode or Wi-Fi preferences (Wi-Fi shares the 
 ### Compatibility and limits
 
 - Kindle only, tested on **KPW6 with firmware 5.20.1**; requires a jailbroken device with KOReader.
+- Intended for 2024 and later Kindles running firmware 5.20.1+ with the native Click integration. PW6 is verified, Scribe is being tested, and other models are handled by capability detection rather than a model allowlist.
+- On models that do not expose `/dev/stpbt` and the upstart Bluetooth jobs, the experimental transport rebuild is hidden; Bluetooth control, Click connection, and status display still use the same LIPC properties.
 - Uses Kindle's native Bluetooth stack via LIPC — no extra daemon, no KHP, no input grabbing.
 - The Click's brightness buttons are handled directly by Kindle's native system, so KOReader's own brightness UI does not follow them.
 - Detection uses the real HID node (`VID:PID 0171:0443`); the native `kindle-input-pt` device does not mean a Click is connected.
@@ -95,6 +99,8 @@ MIT
 
 插件在 KOReader 插件列表中的中文名是「Kindle蓝牙和翻页器」，英文界面显示为 Bluetooth and Kindle Click Controller。
 
+> **建议保持 Wi-Fi 开启。** 用户实测连续两周 Wi-Fi 常开时，睡眠唤醒后未再出现蓝牙假死；待机耗电约从 1–1.5%/h（Wi-Fi 关、蓝牙开）升到 1.5–2%/h（Wi-Fi 开、蓝牙开），可作参考，非官方规格。
+
 ### 功能
 
 - **系统蓝牙假死救回**：长时间休眠后，Kindle 原生蓝牙偶发假死——`BTstate` 读到 0，LIPC 请求都被接受，但没人持有 `/dev/stpbt`，命令到不了控制器。插件可一键重建蓝牙传输层，约 40 秒后 Click 自动连回；唤醒恢复失败时会自动弹窗询问，但绝不会擅自重启蓝牙服务。
@@ -107,7 +113,7 @@ MIT
 
 ### 安装
 
-1. 先在 Kindle 原生蓝牙设置里完成 Click 配对；插件不提供扫描/配对界面。
+1. 先在 Kindle 原生蓝牙设置里完成 Click 配对；插件不提供扫描/配对界面。使用期间请保持 Wi-Fi 开启（见文首建议）。
 2. 把 `kindleclick.koplugin` 文件夹复制到：
 
    ```text
@@ -143,6 +149,8 @@ MIT
 ### 兼容性与限制
 
 - 仅支持 Kindle，已在 **KPW6 / 固件 5.20.1** 上验证；需要越狱并安装 KOReader。
+- 面向 2024 年后、可安装 5.20.1 及以上固件、原生支持 Click 的 Kindle。PW6 已实机验证，Scribe 待验证，其他机型通过能力探测降级，而不是硬编码机型白名单。
+- 设备不具备 `/dev/stpbt` 和 upstart 蓝牙服务时，「重建蓝牙传输层」实验项会自动隐藏；蓝牙开关、Click 连接和状态显示仍走同一套 LIPC 属性。
 - 通过 LIPC 使用 Kindle 原生蓝牙栈，不需要额外守护进程、KHP，也不抢占输入设备。
 - Click 的亮度键由 Kindle 原生系统直接处理，KOReader 自己的亮度界面不会跟随。
 - 连接识别基于真实 HID 节点（`VID:PID 0171:0443`）；原生的 `kindle-input-pt` 存在并不代表 Click 已连接。

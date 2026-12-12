@@ -1,3 +1,15 @@
+# calibre-26.12.11 · 2026-12-12
+
+## Calibre plugin 26.12.11
+
+- **Fixed:** mapping a custom column and running Sync progress no longer fails with a `KeyError`. Mappings you already saved are fixed automatically, so there's nothing to edit by hand.
+- The column picker now shows your current choice instead of "(None)", and pressing OK no longer clears the mapping.
+- If a mapped column was deleted or renamed, sync now skips it and tells you, instead of failing the whole sync.
+
+Thanks to the reporter of #15.
+
+**Full Changelog**: https://github.com/ultimatejimmy/nimbus/compare/26.12.11-beta...calibre-26.12.11
+
 # calibre-26.12.10 · 2026-12-11
 
 You can now see which books are in Nimbus right from your Calibre library.
@@ -85,17 +97,3 @@ If you use Google Drive, please update.
 
 
 **Full Changelog**: https://github.com/ultimatejimmy/nimbus/compare/26.12.4-beta8...calibre-26.12.6
-
-# calibre-26.12.5 · 2026-12-04
-
-## Fixes
-
-- **Updating from inside Calibre works again.** The updater could stop with an error before asking you to install.
-
-## One-time manual update
-
-If you saw that error, your copy **can't update itself**. Download `NimbusCalibre.zip` below, then in Calibre go to *Preferences → Plugins → Load plugin from file*, choose the zip and restart Calibre.
-
-This release also includes the *OneDrive 401* download fix from the previous one.
-
-**Full Changelog**: https://github.com/ultimatejimmy/nimbus/compare/calibre-26.12.4...calibre-26.12.5
