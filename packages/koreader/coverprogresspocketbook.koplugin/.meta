@@ -3,7 +3,7 @@
 # zenpm:auto-scraped
 id=coverprogresspocketbook
 name=Coverprogresspocketbook
-version=1.21
+version=1.22
 description=KOReader plugin: book cover with reading progress and a sleep screen message on the PocketBook lock screen, including the sleep cover
 author=apastuszak
 category=theme
@@ -11,13 +11,13 @@ platforms=koreader
 dependencies=
 source=https://github.com/apastuszak/coverprogresspocketbook.koplugin
 stars=9
-updated_at=2026-12-12T03:01:12Z
-published_at=2026-10-02T01:08:41Z
+updated_at=2026-12-12T04:01:04Z
+published_at=2026-12-12T03:20:37Z
 readme_url=packages/koreader/coverprogresspocketbook.koplugin/README.md
 readme_hash=28f43a20e03cf4a4c7452aada893456e2aa55640
 release_notes_url=packages/koreader/coverprogresspocketbook.koplugin/RELEASE_NOTES.md
-release_notes_hash=2901c4d6da89a10af5954820cda068c7801ce4374793f046bcab5f883980d13d
-releases=[{"tag_name":"v1.21","assets":[{"name":"coverprogresspocketbook.koplugin.zip","url":"https://github.com/apastuszak/coverprogresspocketbook.koplugin/releases/download/v1.21/coverprogresspocketbook.koplugin.zip","size":24238,"digest":"sha256:691a6f09d9cc9f312d17a20196b0cd42e938aee7a7db21b1d159cccae86aa0d4"}],"name":"Cover Image PocketBook v1.21"}]
+release_notes_hash=7fe6456877fda565ea672601705531f6f2750824be35f48843e123aa657632bb
+releases=[{"tag_name":"v1.22","assets":[{"name":"coverprogresspocketbook.koplugin.zip","url":"https://github.com/apastuszak/coverprogresspocketbook.koplugin/releases/download/v1.22/coverprogresspocketbook.koplugin.zip","size":24623,"digest":"sha256:2cd60eeb50f17b71824293ec0d8c175ebc0de75ed41ff9719138e3f6ab5d0208"}],"name":"Cover Image PocketBook v1.22"},{"tag_name":"v1.21","assets":[{"name":"coverprogresspocketbook.koplugin.zip","url":"https://github.com/apastuszak/coverprogresspocketbook.koplugin/releases/download/v1.21/coverprogresspocketbook.koplugin.zip","size":24238,"digest":"sha256:691a6f09d9cc9f312d17a20196b0cd42e938aee7a7db21b1d159cccae86aa0d4"}],"name":"Cover Image PocketBook v1.21"}]
 source_type=release
 source_asset=coverprogresspocketbook.koplugin.zip
-size=24238
+size=24623
