@@ -1,3 +1,19 @@
+# v1.0.10 · 2026-12-12
+
+Lantern now supports optional Anna's Archive membership keys for fast downloads.
+
+1. Open Settings > Anna's Archive and enter your membership API key. Never enter your account password.
+2. Tap Download on a supported book edition. Choose Regular download or Fast download. Fast uses your membership allowance and may cost a credit even if the transfer fails.
+3. Use Settings > Forget Anna's Archive key to remove it.
+
+Regular downloads still work without a key. Kids mode, queued retries and automatic sequels never use donor credits. Fast download appears only for eligible manual book downloads with an MD5 identifier.
+
+The key is stored as plain text in KOReader's settings/lantern-aa.key on this device. Anyone with access to that file can read it. Lantern sends it only to annas-archive.gl when you select Fast download.
+
+Testing included a real API rejection with a dummy key and a local HTTPS file transfer. A paid download and physical Paperwhite are unverified. A partner with an unsupported certificate chain may fail after a credit is used. Choose Regular download if that happens.
+
+Update from Lantern or extract lantern.koplugin.zip into KOReader's plugins folder and restart KOReader.
+
 # v1.0.9 · 2026-12-12
 
 Give each reader their own Lantern bookshelf.
@@ -98,24 +114,3 @@ Unzip lantern.koplugin.zip into .adds/koreader/plugins/ and restart KOReader.
 
 Update
 Settings > tap "Lantern 1.0.4" > Install, then restart KOReader.
-
-# v1.0.4 · 2026-12-09
-
-Search works out of the box.
-
-Changed
-- Lantern now comes with a search server built in. No server.txt needed.
-- If you made a server.txt before, delete it, or it will be used instead of the built-in server.
-- Clearer hints when a search fails or finds nothing.
-
-Fair use
-The search server is shared by everyone, and it's free. Please don't scrape it or hammer it with scripts. Abuse gets access cut off.
-
-Install on Kindle
-Unzip lantern.koplugin.zip into extensions/koreader/plugins/ and restart KOReader.
-
-Install on Kobo
-Unzip lantern.koplugin.zip into .adds/koreader/plugins/ and restart KOReader.
-
-Update
-Settings > tap "Lantern 1.0.3" > Install, then restart KOReader.
