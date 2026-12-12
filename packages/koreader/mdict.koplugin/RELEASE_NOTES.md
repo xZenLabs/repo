@@ -1,3 +1,8 @@
+# v0.6.2 · 2026-12-12
+
+- Restore HKOUP search filtering on Android and Kindle for newer exports. Dictionaries with no matches across all tabs stay out of the lookup results.
+- Keep page prefetch aligned with the displayed page after a quick turn.
+
 # v0.6.1 · 2026-12-12
 
 - On Kindle, Monokakido tab and match-mode switches can reuse small match sets from the open lookup.
@@ -34,18 +39,3 @@ Verified on Hanvon and iFlyTek, and in a single-slot Chromium 75 harness for Kin
 ## Installation
 
 Unzip `mdict.koplugin-0.5.1.zip` into `koreader/plugins/` and restart KOReader. The `koidx` archive is for dictionary makers. The FFmpeg archive contains the source for the bundled Kindle audio decoder.
-
-# v0.5.0 · 2026-12-06
-
-## Dictionary lookup
-
-- Search supported HKOUP and Monokakido dictionaries from KOReader’s native lookup field, including phrases with no MDX key. Each dictionary contributes one results page. Monokakido checks Equals across all tabs, so an Example-only hit can keep a dictionary in the list.
-- Move between result tabs, jump by letter in HKOUP, and choose a match mode such as Pattern in Monokakido. A single unanchored match opens inline. Links to examples open the article at the matching section.
-- Preserve the selected tab and scroll position after opening an article or switching dictionaries. Inline articles respect HKOUP’s Simplified and Traditional Chinese settings and Monokakido’s horizontal and vertical writing settings.
-
-## Android and Kindle
-
-- Speed up phrase lookup by grouping search-index requests. Android also keeps recent search results ready when switching dictionaries.
-- Play dictionary pronunciations on supported Kindle firmware through its audio mixer. Android continues to use its system player.
-
-Install `mdict.koplugin-0.5.0.zip` by extracting the `mdict.koplugin` folder to `koreader/plugins/`, then restart KOReader. Existing installations can use the plugin’s updater. The release also includes the `koidx` tool for dictionary makers and the corresponding FFmpeg source for the Kindle audio decoder.
