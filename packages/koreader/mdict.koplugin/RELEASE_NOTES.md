@@ -1,3 +1,17 @@
+# v0.6.0 · 2026-12-12
+
+## Dictionary popup
+
+- HKOUP and Monokakido search tabs now appear in KOReader’s popup header. Empty tabs are hidden, long queries are shortened, and tabs that don’t fit are available under **More**.
+- Monokakido defaults to **Equals** and exposes its match modes in the header. Single results can open directly as articles, and result lists paginate in the popup.
+- HKOUP topic pages respond faster to swipes and letter jumps. Tapping outside a help bubble dismisses it, and the simplified/traditional switch stays with the article.
+- Pinching out on a linked article opens that article in the large popup.
+
+## Android performance
+
+- Tab and match-mode changes reuse matching results and rendered pages when possible. Single-result **Phrase** and **Example** previews are prepared in the background.
+- MDict can preload a recently used Monokakido dictionary while KOReader is idle. Its paused preview WebView can be kept warm for up to ten minutes.
+
 # v0.5.2 · 2026-12-07
 
 Long dictionary articles open faster on Android and in the Kindle browser renderer. The shared pager checks the last column for content in place, avoiding extra layout work when counting pages.
@@ -35,17 +49,3 @@ Install `mdict.koplugin-0.5.0.zip` by extracting the `mdict.koplugin` folder to 
 
 - Group Monokakido search results so each tabbed lookup occupies one spot in the dictionary popup.
 - Show search indexes such as Word, Phrase, and Example as native KOReader tabs. Switch panels in place, and return to the selected tab after opening a linked article.
-
-# v0.4.3 · 2026-11-15
-
-## Fixed
-
-- Dictionaries with lists of pictures in boxes of a set size that load as they come into view, such as the picture lists of some Japanese dictionaries: a lookup no longer waits 1.5 seconds for pictures pages away, and later pages show their pictures instead of empty boxes.
-- Newer Android WebViews: pictures without a size of their own that load as they come into view are now loaded before the entry is laid out, so their pages are no longer cut short when they arrive.
-- Newer Android WebViews: pictures the WebView fetched ahead while you were reading, which could stay empty when they took long to extract, are fetched again when their page is shown.
-- A tap that opens part of an entry now waits for the pictures it shows before the page is drawn.
-
-## Install
-
-- From 0.2.0: *Search → Settings → MDict dictionaries → Updates → Check for updates*, or wait for the automatic offer. Then restart KOReader (on Android, exit KOReader and open it again).
-- From 0.1.0: unzip `mdict.koplugin-0.4.3.zip` into `koreader/plugins/`, replacing the `mdict.koplugin` folder, and restart KOReader.

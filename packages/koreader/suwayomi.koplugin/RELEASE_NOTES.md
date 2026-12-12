@@ -1,3 +1,29 @@
+# v1.4.2 · 2026-12-12
+
+Suwayomi Client v1.4.2 fixes Simple Login compatibility with Suwayomi v2.4.2372+ and improves Library refresh reliability and failure diagnostics. Updating from v1.4.1 is recommended.
+
+## Fixed
+
+- Support session-bound CSRF tokens on `/login.html` for Simple Login against Suwayomi Server v2.4.2372 and later ([#79](https://github.com/LK4D4/suwayomi.koplugin/issues/79)), while preserving compatibility with older servers.
+- Tolerate duplicate category entries on individual manga in Library responses and explicit `"errors": null` fields in GraphQL responses.
+- Increase the Library refresh request timeout to 60 seconds.
+- Surface the specific safe failure reason in the Library refresh error notice instead of hiding it behind a generic message, and write redacted Library/API failure diagnostics to KOReader's debug log (`crash.log` when Debug Log is enabled).
+
+## Updating
+
+### KOReader App Store
+
+With the [KOReader App Store plugin](https://github.com/omer-faruq/appstore.koplugin), open **Tools > App Store**, select **Check plugin updates**, then **Check all updates**. Update `suwayomi.koplugin` and restart KOReader.
+
+### Manual update
+
+1. Download **`suwayomi.koplugin-v1.4.2.zip`** from the release assets, not GitHub's source archives.
+2. Quit KOReader normally. Replace the existing `koreader/plugins/suwayomi.koplugin` folder, then relaunch. Keep your KOReader settings and downloaded chapters.
+
+Existing settings, downloaded chapters, and reading progress are preserved.
+
+**Full changelog:** [v1.4.1...v1.4.2](https://github.com/LK4D4/suwayomi.koplugin/compare/v1.4.1...v1.4.2)
+
 # v1.4.1 · 2026-11-28
 
 Suwayomi Client v1.4.1 fixes out-of-memory crashes on memory-constrained e-readers (such as Kindle and Kobo devices) when downloading server-predownloaded chapter archives. Updating from v1.4.0 is recommended.
@@ -130,50 +156,3 @@ After updating, open **Search > Suwayomi** while connected and refresh affected 
 Older queued jobs with an unknown server origin still cannot **Retry**. Use **Downloads > Clear failed**, reopen the manga on the intended server, and queue the chapter again. **Clear failed** removes failed jobs in bulk and keeps records linked to local archives.
 
 **Full changelog:** [v1.2.0...v1.2.1](https://github.com/LK4D4/suwayomi.koplugin/compare/v1.2.0...v1.2.1)
-
-# v1.2.0 · 2026-09-24
-
-Suwayomi Client v1.2.0 adds saved Library and chapter lists for offline browsing, opens Library directly, and strengthens download and reading-state safety when connections change or saves fail.
-
-## Highlights
-
-### Browse and read offline
-
-- Library and chapter lists save automatically as you browse. Saved lists appear immediately while the server refreshes; downloaded chapters open without waiting for the server.
-- Keep browsing saved lists when the server is unavailable, without repeated background connection-error popups. Explicit **Refresh** and **Refresh chapters** still report failures, as do failed saves.
-- Resume downloaded chapters with KOReader's saved reading progress and use **Go to Suwayomi** to return to their chapter list offline.
-- Complete server results replace saved lists, including removed manga or chapters and empty results, without deleting downloaded files or reading progress.
-
-### Reach Library faster
-
-**Search > Suwayomi** now opens Library using your category-picker preference. The title-bar menu offers **Library** and **Suwayomi home**; Home keeps **Browse**, **Downloads**, **Sync**, and **Settings** available. Back from the Library root exits the plugin.
-
-### Clearer download controls
-
-Use **Download next** for a one-time batch or **Auto-download** to keep the first unread chapters available. **Delete after reading** and **Delete when marked read** name the separate cleanup settings. Download help explains their completion rules and limits. These controls affect device-local CBZ files.
-
-## Reliability fixes
-
-- Keep queued downloads, retries, and redownloads tied to their recorded server. Changing the connection cannot silently fetch a same-ID chapter from another server. Restore the original connection before retrying affected jobs.
-- Keep pending read/unread changes tied to their verified server and preserve saved choices when a refresh or read-state save fails.
-- Display successfully refreshed chapter lists even when later reconciliation cannot be saved. Report the storage error and preserve local archives and confirmed reading state.
-- Preserve reading progress for local files whose server association is not yet verified, and repair offline chapter actions and unread shortcuts.
-
-## Updating
-
-### KOReader App Store
-
-If you use the [KOReader App Store plugin](https://github.com/omer-faruq/appstore.koplugin), open **Tools > App Store**, select **Check plugin updates**, and run **Check all updates**. Select `suwayomi.koplugin`, update it, then restart KOReader.
-
-### Manual update
-
-1. Download **`suwayomi.koplugin-v1.2.0.zip`** from the assets below, not GitHub's source archives.
-2. Quit KOReader normally. Replace the existing plugin folder under `koreader/plugins/`, then relaunch. Keep your KOReader settings and downloaded chapters.
-
-After either update route, open **Search > Suwayomi** while connected and browse the manga you want available offline. Library and chapter lists build through normal browsing; this does not download chapter contents automatically.
-
-If a chapter list has never been loaded, it may have no saved information. Recorded downloads can supply fallback rows. Recovered files with no known server connection offer **Open** and **Verify download**; server sync, downloading, and deletion remain unavailable for those rows.
-
-If an older queued job reports an unknown server origin, **Retry** cannot resume it. Use **Downloads > Clear failed**, reopen the manga on the intended server, and queue the chapter again. **Clear failed** removes failed jobs in bulk and keeps records linked to local archives.
-
-**Full changelog:** https://github.com/LK4D4/suwayomi.koplugin/compare/v1.1.1...v1.2.0
