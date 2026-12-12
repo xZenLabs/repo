@@ -1,3 +1,14 @@
+# v1.6.0-beta.8 · 2026-12-12
+
+- **Open a large Manga shelf sooner.** OrbitUI prioritizes the page you can see, reuses saved layouts after a restart and updates affected series when metadata changes. While Home is idle, it can prepare your last shelf in small batches when battery and memory allow.
+- **Open BookOrbit from the dock.** When KOReader loads the BookOrbit plugin, OrbitUI offers to add its catalog as a shortcut. You can also add it later under **Dock & interface → Edit dock → Add shortcut**. Enable **Show dock in BookOrbit** if you want to keep the dock visible inside the catalog.
+- **Give each shelf its own look.** Turn on **Untidy shelf** for leaning books and angled stacks. Library and Manga remember your choices separately. If you use MangaDex, you can now search it from any shelf.
+- **Customize Home.** Add a Cover Stack, adjust the wallpaper overlay for better contrast and choose which highlight styles appear in the quote module.
+
+This beta includes Bookshelf 6.9.0 and SimpleUI 3.2.0 with subsequent fixes. It also improves navigation after rotation, reduces flashing during background downloads and fixes Back navigation when a layout change moves a book to another page.
+
+To update in KOReader, enable preview releases in OrbitUI’s update settings and check for updates. For a manual installation, download the attached `orbitui.koplugin.zip`.
+
 # v1.6.0-beta.7 · 2026-12-10
 
 - **Finish a book in BookOrbit and see it marked as finished in KOReader.** Under **Integrations → BookOrbit → Import reading status from BookOrbit…**, turn on **Automatic reading-status import** and **Include books without local reading status**. This includes linked books you have never opened in KOReader. Choose **Update reading status now** to bring earlier reads into your library. The import uses BookOrbit’s finish date when available and skips books marked Unread or Want to Read. It requires the BookOrbit server extension for reading status.
@@ -41,19 +52,3 @@ Both the full goal card and the compact row also use the selected language for b
 Thanks to @alxhslm for tracking this down in [issue #6](https://github.com/komadorirobin/orbitui.koplugin/issues/6). The settings and both layouts were tested in English and Swedish on a Tolino Vision Color emulator.
 
 To install, enable **Include preview releases** in OrbitUI’s update settings or download the attached ZIP.
-
-# v1.6.0-beta.3 · 2026-12-05
-
-## Bookshelf crash fix
-
-Bookshelf could crash while opening or paging through a shelf when a book in the **Kanzenban / large format** binding faced forward and its cover dimensions were missing. OrbitUI now uses the shelf’s default cover proportions until it knows the dimensions. Your existing binding choices are preserved.
-
-Thanks to @gabor-ghoul for the crash log in [issue #5](https://github.com/komadorirobin/orbitui.koplugin/issues/5). It helped reproduce the failure on the same Android KOReader nightly. The separately reported Android “isn’t responding” prompt is still under investigation.
-
-## Shelves and reading stats
-
-- **Bookshelf 6.7.0** adds optional MangaDex shelves and CBZ chapter downloads, right-to-left manga covers, and per-series box styles and colours. Explicit shelf and series binding choices take priority.
-- Books copied over USB now appear in Bookshelf without manual reindexing. A new e-ink refresh option helps clear lingering images.
-- SimpleUI’s statistics views now use a shared reading ledger. Long-press the frontlight controls in Quick Settings to jump to minimum or maximum brightness.
-
-To install, enable **Include preview releases** in OrbitUI’s update settings or download the attached ZIP. The stable channel offers 1.5.0.
