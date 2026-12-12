@@ -29,7 +29,7 @@ Kinda is a plain KOReader plugin: no patches, no other plugins needed.
 - **Aa**, in four tabs:
   - **Themes:** save the current look (font, size, spacing, margins, boldness) under a name and switch between looks.
   - **Font:** every font shown in its own typeface, size A− / A+, boldness.
-  - **Layout:** line spacing, margins, left or justified text.
+  - **Layout:** line spacing, margins (Narrow, Normal and Wide leave about 2.5%, 5% and 8% of the page width on each side, on any screen), left or justified text.
   - **More:** hyphenation, publisher fonts, publisher styles.
   - Changes are saved per book.
 - **Go To.** A contents list with your current chapter in bold and marked in the margin. **Page…** jumps to a page number.

@@ -1,3 +1,41 @@
+# v1.4.8 · 2026-12-12
+
+## KOReader Plugin
+
+### Bug Fixes
+
+- **Kindle reboot / framework restart error ("control directory must be private")**: Switched Linux backend coordination to abstract Unix sockets with `SO_PEERCRED` verification so Kindle's `/etc/upstart/framework.conf` `/tmp` permission sweep can no longer break scanning or receiving. Thanks @winzingggggg (https://github.com/kaikozlov/localsend.koplugin/issues/23)
+- **LocalSend 1.19.1 protocol & interop alignment**:
+  - Reject mismatched TLS client-certificate fingerprint claims on `/prepare-upload` (`403`) and ignore spoofed `/register` claims (GHSA-hxmj-fjxh-v795).
+  - Tighten register JSON body limits to 64 KiB (`413`) and validate required fields on `/register`.
+  - Normalize incoming macOS NFD filenames (e.g. Korean jamo, combining accents) to Unicode NFC.
+  - Prefer IPv4 over link-local IPv6 (`fe80::`) during discovery so phone hotspots and dual-stack LANs dial reliably.
+  - Preserve leading dots when numbering duplicate dotfiles (`.bashrc (1)`).
+  - Align inline text message preview limit to 16 KiB, add a 5s connect timeout for pinned sends, and cancel remote sessions cleanly if a local cancel races with `/prepare-upload`.
+
+### Translations
+
+- Added Simplified Chinese (`zh_CN`) translation. Thanks @N3kOk0 (https://github.com/kaikozlov/localsend.koplugin/pull/22)
+
+---
+
+## Installation
+
+1. Download the zip for your device's architecture:
+   - **armv7** — Kindle (all models), Kobo, reMarkable 2, PocketBook
+   - **arm64** — reMarkable Paper Pro
+   - **arm-legacy** — Kindle 3, Kindle DX, older 32-bit ARM devices
+
+   > **Not sure?** Try armv7 first. Use arm-legacy only if armv7 doesn't work on older hardware.
+
+2. Extract `localsend.koplugin` to your KOReader plugins directory:
+   - Kindle: `/mnt/us/koreader/plugins/`
+   - Kobo: `/.adds/koreader/plugins/`
+   - reMarkable: `/home/root/koreader/plugins/`
+3. Restart KOReader
+
+See README for usage instructions.
+
 # v1.4.7 · 2026-11-08
 
 ## KOReader Plugin
@@ -130,38 +168,6 @@ See README for usage instructions.
 ### Bug Fixes
 
 - **Older Kindle kernel support**: 32-bit ARM builds now run on Linux 2.6.22 kernels (such as the Kindle DX Graphite) that predate `epoll_create1`, `eventfd2`, `accept4`, `pipe2`, and `dup3`. The receiver can start, show up in LocalSend, and complete transfers on these older devices, extending the Linux 2.6.31 support added in v1.4.2 even further back.
-
----
-
-## Installation
-
-1. Download the zip for your device's architecture:
-   - **armv7** — Kindle (all models), Kobo, reMarkable 2, PocketBook
-   - **arm64** — reMarkable Paper Pro
-   - **arm-legacy** — Kindle 3, Kindle DX, older 32-bit ARM devices
-
-   > **Not sure?** Try armv7 first. Use arm-legacy only if armv7 doesn't work on older hardware.
-
-2. Extract `localsend.koplugin` to your KOReader plugins directory:
-   - Kindle: `/mnt/us/koreader/plugins/`
-   - Kobo: `/.adds/koreader/plugins/`
-   - reMarkable: `/home/root/koreader/plugins/`
-3. Restart KOReader
-
-See README for usage instructions.
-
-# v1.4.3 · 2026-07-20
-
-## KOReader Plugin
-
-### New Features
-
-- **Send with LocalSend from the file menu**: Long-press a file or folder in File Manager, History, Collections, or File Search and tap **Send with LocalSend** to send it straight to a nearby device — no need to open the plugin menu first. A new setting lets you show or hide this context-menu button.
-- **Translation support (foundation)**: LocalSend now has its own translation system that follows KOReader's **Language** setting automatically, independent of the core language packs. This release lays the groundwork; the first community translations are on the way, and contributors can add a language as a `.po` file — see the Translations guide in the repo.
-
-### Bug Fixes
-
-- **Settings menu stays open**: Opening **About** or **Recent transfers** from the settings menu no longer dismisses the menu behind it.
 
 ---
 

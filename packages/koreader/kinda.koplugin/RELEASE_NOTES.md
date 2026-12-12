@@ -1,3 +1,11 @@
+# v2.7.1 · 2026-12-12
+
+• **Margins you can tell apart:** **Aa → Layout**'s Narrow, Normal and Wide now leave about 2.5%, 5% and 8% of the page width on each side, on any screen. Before, they were only about 0.8%, 1.7% and 2.5%, too close to see a difference. If you already use Kinda, your books keep their current margin until you pick one. Then tap **Use for all books** to apply it everywhere.
+
+Tested on a jailbroken Kindle Paperwhite 2 (firmware 5.12.2.2) with KOReader 2026.07.1.
+
+Install: unzip into KOReader's plugins folder, or use Kinda → Check for updates.
+
 # v2.7.0 · 2026-12-12
 
 • **Only books in the Library:** Home and the Library leave out files that aren't books, such as a Kindle jailbreak's launcher scripts and `JAILBROKEN.txt`, crash reports from the Kindle's own reader software, and Kindle dictionaries. Building covers for big Kindle dictionaries crashed KOReader's cover builder on low-memory Kindles. Turn either filter off under Tools → Kinda.
@@ -38,15 +46,5 @@ Install: unzip into KOReader's plugins folder, or use Kinda → Check for update
   • Updated LibGen User-Agent so active mirrors return results instead of nginx placeholder pages.
   • Prioritized faster live LibGen mirrors and switched Browse LibGen away from empty queries that timed out.
   • Runs Anna's Archive scraping/downloads in a cancellable background subprocess via Trapper.
-
-Install: unzip into KOReader's plugins folder, or use Kinda → Check for updates.
-
-# v2.4.0 · 2026-12-03
-
-• Bundled Z-Library (ZlibraryKO/zlibrary.koplugin v1.0.65) and Anna's Archive (fischer-hub/annas.koplugin v0.2.5) directly into Kinda Store — no separate plugins required:
-  • Built-in Z-Library account setup UI (Email & Password sign-in, Session Tokens userId/userKey, Mirror URL, Auto-discover Mirror, Sign out), accessible from the Store switcher (Z-Library account…), automatic sign-in prompts, and Settings → Appearance.
-  • Automatically imports existing standalone Z-Library credentials once if present, then stores them in KOReader's kinda_zlibrary.lua settings so they survive Kinda updates.
-  • Isolated module namespaces and caches (.kinda_zlibrary and cache/annas_domains_cache.txt) to avoid clashing with standalone plugins, with no duplicate top-level KOReader menus.
-  • Per-source Settings → Appearance toggles (Store: Z-Library, Store: Anna's Archive).
 
 Install: unzip into KOReader's plugins folder, or use Kinda → Check for updates.
