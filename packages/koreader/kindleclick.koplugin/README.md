@@ -83,7 +83,7 @@ The rebuild does not touch airplane mode or Wi-Fi preferences (Wi-Fi shares the 
 
 ### License
 
-MIT
+AGPLv3. Versions up to 1.8.0 were released under the MIT license.
 
 ---
 
@@ -158,4 +158,4 @@ MIT
 
 ### 许可证
 
-MIT
+AGPLv3。1.8.0 及更早版本按 MIT 许可证发布。
