@@ -1,3 +1,33 @@
+# v1.5.3 · 2026-12-12
+
+## New
+
+- **Year in review:** a 12-page recap of your reading year, with its own Dashboard page (Recap) and a card. Each style gives it its own look.
+- **TBR year:** a new module to plan the books you want to read, month by month, this year or next.
+- **Book club, the whole year:** a Book club card can now show every month's picks at once, including next year's.
+- **Bookshelf progress bars in your style:** Reading Log can now draw Bookshelf's progress bars in the style you choose for the modules
+- **Duplicate modules:** have up to 4 Book club, Decades and Quote of the day cards, each with its own settings (#10).
+- **"Your books" section:** edit a book's dates and status, hide it stats from the modules, delete its stats overall, or add a book you read elsewhere.
+- **Streak grace:** skip 1 to 3 days without losing your streak. It only changes the streak Reading Log shows; your reading statistics stay as they are.
+- **Status button** on a book's card: Reading, On hold or Finished (#7).
+- **Night mode:** White cards now go dark with the screen, and you can pick other colours for the night (#13).
+- **Control centre:** SVG icons, and KOReader's icons (like Solar) for its buttons (#12).
+
+## Improved
+
+- Styles and colours is simpler: Style, Colours and In night mode are one row each, like Font.
+- Looks you picked card by card are kept as **Your mix** when you change style.
+- The Font list shows each font in its own font.
+- Card settings are listed A to Z.
+
+## Fixed
+
+- Finished books you deleted still count in your stats (#11).
+
+## Updating
+
+Tools > Reading Log > About and updates > **Check for updates**, then restart KOReader. Or download `readinglog-1.5.3.zip` below and replace the `readinglog.koplugin` folder in `koreader/plugins`.
+
 # v1.5.2 · 2026-11-15
 
 ### Faster
@@ -191,35 +221,3 @@ Your settings live in `koreader/settings/readinglog.lua`, so updates keep them.
 ## What you need
 
 KOReader with Simple UI 2.7.5 or newer, or Bookshelf 6.0 or newer
-
-# v1.3.0 · 2026-10-24
-
-## Reading Log 1.3.0
-
-A Cute style, a cover calendar, more quote cards, and a faster Dashboard.
-
-### New cards
-- **Cover calendar**: every day of the month with the cover of the book you read most that day, the time read under it, and the month's pages, books and time along the top. Tap a day for its books; **Today** jumps back to this month. It has its own Dashboard tab, **Calendar**.
-- **Week in covers**: this week's covers in one row, as a card or a small card in the Mini dashboard.
-- **Quote of the day 2, 3 and 4**: each shows a random highlight of its own, never the same one as your other quote cards.
-
-### Style: Default or Cute
-Dashboard settings (or Look and colours on any card) > **Style** > **Cute** turns on every cute look at once:
-- **Hearts instead of rings**: the outer heart fills with pages, the inner one with time, and a missed day gets a broken heart.
-- **Monthly challenge**: a peony that colours in as you near your goal.
-- **Book club**: a garden, with vine progress bars and a dragonfly on finished covers.
-- **Year goal**: a jar of hearts that spills over once you pass your goal.
-- **Quote cards**: on notebook paper.
-- **Cover calendars**: as tilted polaroids.
-- **Continue reading**: a scrapbook.
-- **Reading trends**: on sticky notes.
-- **Charts**: book spines and hearts.
-- **Today's timeline**: a sky from sunrise to night.
-- **Finish forecast**: a desk calendar.
-
-### Also
-- Control centre buttons can show a PNG or JPEG of your own
-- **Faster**: cards that haven't changed are copied instead of redrawn
-- Room for 8 Dashboard tabs.
-
-**Install:** unzip, then copy everything inside `micromodules` into `.adds/koreader/settings/bookshelf/micromodules/` and restart KOReader. Your settings are kept.

@@ -70,17 +70,11 @@ The rebuild does not touch airplane mode or Wi-Fi preferences (Wi-Fi shares the 
 
 ### Screenshots
 
-**Menu and Bluetooth controls**
+![](screenshots/settings-network.png)
 
-![Kindle Click menu and Bluetooth controls](screenshots/menu.png)
+![](screenshots/settings-kindleclick.png)
 
-**Three connection states sharing one icon position**
-
-![Three connection states sharing one icon position](screenshots/status-icons.png)
-
-**Status displayed by Bookends**
-
-![Kindle Click status displayed by Bookends](screenshots/bookends.png)
+![](screenshots/menu.png)
 
 ### Documentation
 
@@ -160,7 +154,7 @@ MIT
 - [实现与行为说明](docs/architecture.md)
 - [故障排查与诊断](docs/troubleshooting.md)
 
-截图见上方英文部分的菜单、三态图标与 Bookends 示例。
+截图见上方英文部分的设置入口与菜单示例。
 
 ### 许可证
 
