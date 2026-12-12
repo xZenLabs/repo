@@ -1,3 +1,15 @@
+# v1.6.0-beta.9 · 2026-12-12
+
+Three new tools for readers who follow a series. All three are optional and work offline.
+
+- **Series check** helps you spot gaps, duplicate volume numbers and inconsistent series names. Open **Libraries & shelves → your library → Series check**, or assign it to a quick action. If you use BookOrbit, you can also see which files have no local match.
+- **New since last visit** shows new unread volumes in series you’ve started. Long-press a Reading dashboard card and choose **Replace module… → Home modules (SimpleUI) → New since last visit**. The first visit records your existing volumes. Later, tap a cover to open the series or tap the heading to see the full list.
+- **Smart manga shelf** groups series by reading status. Go to **Libraries & shelves → your library → Add shelf → Smart manga shelf**. Long-press the shelf tab to switch between **Still to read**, **In progress**, **Next volume available**, **Paused series**, **Caught up** and **Not started**.
+
+Reading one edition counts for that volume in both new views. You can still open every edition in the series box. Existing layouts and reading records stay as they are.
+
+To update in KOReader, enable preview releases in OrbitUI’s update settings and check for updates. For a manual installation, download the attached `orbitui.koplugin.zip`.
+
 # v1.6.0-beta.8 · 2026-12-12
 
 - **Open a large Manga shelf sooner.** OrbitUI prioritizes the page you can see, reuses saved layouts after a restart and updates affected series when metadata changes. While Home is idle, it can prepare your last shelf in small batches when battery and memory allow.
@@ -40,15 +52,3 @@ Open the BookOrbit dashboard to sync. OrbitUI can then show today's saved accoun
 **Add shelf** now lists sources registered by installed Bookshelf plugins. With OrbitShelf installed and BookOrbit signed in, choose **Add shelf → BookOrbit** to open OrbitShelf’s list picker. You can keep separate shelves for Series and Queue, give each its own name, and change either list later in its shelf settings. [Issue #8](https://github.com/komadorirobin/orbitui.koplugin/issues/8)
 
 To install the beta, enable **Include preview releases** in OrbitUI’s update settings or download the attached ZIP.
-
-# v1.6.0-beta.4 · 2026-12-05
-
-## Hardcover follows your KOReader language
-
-The Hardcover settings menu and its API key and refresh dialogs now use English when KOReader is set to English. Swedish readers get the Swedish labels from the translation catalogue.
-
-Both the full goal card and the compact row also use the selected language for book and page counts, dates, and progress messages. The Reading dashboard translates the default annual goal title and preserves any name you chose in Hardcover.
-
-Thanks to @alxhslm for tracking this down in [issue #6](https://github.com/komadorirobin/orbitui.koplugin/issues/6). The settings and both layouts were tested in English and Swedish on a Tolino Vision Color emulator.
-
-To install, enable **Include preview releases** in OrbitUI’s update settings or download the attached ZIP.
