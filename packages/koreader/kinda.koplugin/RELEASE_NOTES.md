@@ -1,3 +1,16 @@
+# v2.7.0 · 2026-12-12
+
+• **Only books in the Library:** Home and the Library leave out files that aren't books, such as a Kindle jailbreak's launcher scripts and `JAILBROKEN.txt`, crash reports from the Kindle's own reader software, and Kindle dictionaries. Building covers for big Kindle dictionaries crashed KOReader's cover builder on low-memory Kindles. Turn either filter off under Tools → Kinda.
+• **YOUR LIBRARY shows your books:** the row on Home only shows books from your home folder, not KOReader's Quickstart Guide or other files you opened elsewhere.
+• **Library crash fix, take two:** the home-folder guard from 2.6.0 now actually runs on KOReader 2026.07.1.
+• **Landscape:** Home and the bottom bar now work in landscape. Rotating no longer leaves a garbled screen.
+• **Rotation sticks:** a rotation you pick from the Control Centre in the Library stays put, and books you open from the Library open in the same rotation.
+• **Kindle book formats:** KOReader can't open `.azw3` or `.kfx`. Convert your own books to EPUB with Calibre. Kindle Store purchases are DRM-protected.
+
+Tested on a jailbroken Kindle Paperwhite 2 (firmware 5.12.2.2) with KOReader 2026.07.1.
+
+Install: unzip into KOReader's plugins folder, or use Kinda → Check for updates.
+
 # v2.6.0 · 2026-12-12
 
 • **Kindle-like reading font:** Kinda now comes with **Literata**, a free font Google designed for reading on screens (SIL Open Font License). If you have Amazon's **Bookerly**, copy its files into KOReader's `fonts` folder and Kinda uses it instead. Both are listed first under **Aa → Font**. Your reading font only changes if you were still on KOReader's default (switch: Tools → Kinda).
@@ -35,18 +48,5 @@ Install: unzip into KOReader's plugins folder, or use Kinda → Check for update
   • Automatically imports existing standalone Z-Library credentials once if present, then stores them in KOReader's kinda_zlibrary.lua settings so they survive Kinda updates.
   • Isolated module namespaces and caches (.kinda_zlibrary and cache/annas_domains_cache.txt) to avoid clashing with standalone plugins, with no duplicate top-level KOReader menus.
   • Per-source Settings → Appearance toggles (Store: Z-Library, Store: Anna's Archive).
-
-Install: unzip into KOReader's plugins folder, or use Kinda → Check for updates.
-
-# v2.3.0 · 2026-12-03
-
-- **Goodreads** (Settings → Goodreads). No sign-in, no password:
-  - **Import** your Goodreads library export: read books are marked finished, currently reading as reading, Want to Read goes on Up next, ratings and reviews are copied, and your shelves become collections. If the tablet already has a rating or status, the tablet wins.
-  - Your rating and the Goodreads average show in the book menu and in About this book.
-  - **Export to Goodreads** writes a CSV of only the books you rated, reviewed or finished since the last import/export, ready for Goodreads' Import books.
-  - Optional **Want to Read sync** from your public shelf (type your profile number once): on demand, or once a day when Wi-Fi is already on. Sees the 100 most recently added books.
-  - **Goodreads: Want to Read** in the Store: books on that shelf you don't have yet; Download lets you pick a catalogue to search.
-- **Before you go**: a Kindle-style page at the end of a book to rate it, write a short review, mark it finished and start the next book from Up next. Turn it off under Tools → Kinda.
-- Kindle-style **Collections**, **Reading history** and **Folder shortcuts** screens (Library ⋮), a collection picker with ticks, and one menu for **selected books** (Up next, finished/reading, collections, move, copy, delete).
 
 Install: unzip into KOReader's plugins folder, or use Kinda → Check for updates.

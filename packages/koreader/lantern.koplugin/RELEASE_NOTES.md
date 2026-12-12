@@ -1,3 +1,15 @@
+# v1.0.9 · 2026-12-12
+
+Give each reader their own Lantern bookshelf.
+
+- Open Settings > Family profiles > Add a reader. Choose children's books, young adult, both shelves or Approved only. Start kids mode with a parent PIN.
+- Approve individual books or a series, review requests and optionally turn on Always one ahead. After reading starts, reopen Lantern online to queue the next approved volume when a matching edition is available.
+- Kids can pick up where they left off, search their shelves or tap Surprise me. Save books for later and retry queued downloads after going offline.
+
+**For parents** Shelf labels can be inaccurate. Choose Approved only to pick each title. The PIN covers Lantern's storefront. Files and other KOReader and device features remain accessible.
+
+Update from Lantern or extract lantern.koplugin.zip into KOReader's plugins folder and restart KOReader. Back up your settings first. Physical Paperwhite testing is still pending.
+
 # v1.0.8 · 2026-12-11
 
 X-Ray for the book you're reading, plus optional extras.
@@ -107,20 +119,3 @@ Unzip lantern.koplugin.zip into .adds/koreader/plugins/ and restart KOReader.
 
 Update
 Settings > tap "Lantern 1.0.3" > Install, then restart KOReader.
-
-# v1.0.3 · 2026-12-09
-
-Cleaner search without TorBox.
-
-Changed
-- If TorBox isn't paired, comics and manga search no longer show torrent results you can't download.
-- Pair TorBox in Settings and the torrent sources come back.
-
-Install on Kindle
-Unzip lantern.koplugin.zip into extensions/koreader/plugins/ and restart KOReader.
-
-Install on Kobo
-Unzip lantern.koplugin.zip into .adds/koreader/plugins/ and restart KOReader.
-
-Update
-Settings > tap "Lantern 1.0.2" > Install, then restart KOReader.

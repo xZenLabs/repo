@@ -53,6 +53,7 @@ Kinda is a plain KOReader plugin: no patches, no other plugins needed.
 - **Goodreads.** Settings → Goodreads. See [Goodreads](#goodreads) below.
 - **Same-size covers.** In the Library every cover fills the same book-shaped tile (the overflow is cropped), like a Kindle, instead of wide and narrow covers showing at different sizes.
 - **All your books in one list.** The Library's ALL, READING and FINISHED show every book, including books inside folders such as the Store folder, without folder tiles. Turn it off under Settings → Appearance (Library shows all books) to get folders back.
+- **Only books in the Library.** Home and the Library leave out files that sit among your books but aren't books: the launcher scripts (`.sh`) and `JAILBROKEN.txt` a Kindle jailbreak puts in `documents`, the `cvm_…_crash_….txt` reports the Kindle's own reader software leaves there, and Kindle dictionaries. The YOUR LIBRARY row on Home also only shows books from your home folder, so KOReader's Quickstart Guide and other files you opened elsewhere stay out of it. Building a cover for a big Kindle dictionary (the Oxford Dictionary of English is 49 MB) crashes KOReader's cover builder on low-memory Kindles and stops covers appearing for every book after it, so they're kept out. Nothing is moved or deleted, the Kindle's own home screen still shows them, and both can be turned off under Tools → Kinda.
 - **Up next list.** UP NEXT and "+N MORE" on Home open a list of every book up next, with covers.
 - **Plugin store.** If the [App Store plugin](https://github.com/omer-faruq/appstore.koplugin) is installed, **Plugin store** appears in Settings and the Library ⋮ menu, for finding and updating plugins. Kinda only opens it; it's a separate plugin.
 - **Page browser.** Swipe up from the bottom of a page (or tap Pages in the toolbar) for a 3×3 grid of page thumbnails.
@@ -73,7 +74,7 @@ Every part can be switched off under **Settings → Appearance** (KOReader resta
    - PocketBook: `applications/koreader/plugins/`
 3. Restart KOReader.
 
-Tested on KOReader 2026.07 (Android, F-Droid build) on a 6" black-and-white e-ink tablet, 758×1024.
+Tested on KOReader 2026.07 (Android, F-Droid build) on a 6" black-and-white e-ink tablet, 758×1024, and on a jailbroken Kindle Paperwhite 2 (firmware 5.12.2.2, 256 MB of RAM, KOReader 2026.07.1 `kindlepw2` build).
 
 ### Updating
 
@@ -139,8 +140,9 @@ The full description is at the top of `kinda/store/sources.lua`.
 
 ## Notes
 
-- **Portrait only:** Home and the bottom bar are designed for portrait. In landscape you get the normal Library and reader, with the filter row and toolbar still available.
+- **Landscape:** Home and the bottom bar work in both orientations; in landscape the "New in your library" row fits more covers. A rotation you pick from the Control Centre while in the Library stays when KOReader rebuilds the Library (for example after you close a book).
 - **Covers:** come from KOReader's CoverBrowser plugin (on by default). Books without a cover show their title instead.
+- **Kindle book formats:** KOReader opens `.azw` and `.mobi`, but not `.azw3` or `.kfx`, so those don't appear in the Library. Books from Send to Kindle often arrive as `.azw3`: convert them to EPUB in Calibre and copy them to your home folder. Kindle Store purchases are protected with DRM and only open in the Kindle's own reader.
 - **KOReader's main menu:** Settings → All settings.
 - **Corners:** taps in the very corners of a page go to KOReader's corner gestures, if you've set any.
 - **Inspiration:** the Settings page, control centre, Aa tabs and page browser follow ideas from [kindleui.koplugin](https://github.com/hhoangg/kindleui.koplugin). Kinda contains none of its code.

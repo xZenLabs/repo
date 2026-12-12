@@ -1,3 +1,10 @@
+# v0.8.1 · 2026-12-12
+
+## Fixes
+
+- EPUB loans with obfuscated embedded fonts can now download and open. KOReader can use a fallback font when needed.
+- HTML sign-in and error pages returned for font URLs are rejected before they can be cached as fonts.
+
 # v0.8.0 · 2026-11-14
 
 Download up to **three loans at once** with **Download all**, and restart KOReader directly after a KOLibby update.
@@ -70,24 +77,5 @@ Validated with 214 portable tests, Android emulator integration checks and Clear
 ### Install
 
 Use **Tools → KOLibby → Settings → Check for updates**, or extract **KOLibby-0.7.0.zip** below into KOReader's `plugins` folder, replacing the existing `KOLibby.koplugin` folder. Restart KOReader afterward. Your Libby connection, settings and downloaded books are preserved.
-
-Use the attached plugin ZIP; GitHub's automatic source archives are for development.
-
-# v0.6.4 · 2026-11-08
-
-Improves Kindle/Kobo portability and network diagnostics, with smoother background synchronization and download progress.
-
-- Explain connection failures by cause, including DNS, timeouts, certificate problems and storage errors.
-- Resolve relative KOReader data and download folders to absolute paths.
-- Use FAT-compatible filenames for cached EPUB resources.
-- Keep automatic synchronization and setup-code polling from being cancelled by page turns or other input.
-- Reduce progress writes and refreshes on e-ink devices.
-- Use KOReader-compatible TLS settings for Libby connections; GitHub update verification remains enabled. See the README's privacy section for details.
-
-Validated with 184 portable tests and tested on Clear7 with KOReader for Android.
-
-### Install
-
-Use **Tools → KOLibby → Settings → Check for updates**, or extract **KOLibby-0.6.4.zip** below into KOReader's `plugins` folder, replacing the existing `KOLibby.koplugin` folder. Restart KOReader afterward. Connection settings and downloaded books are stored separately.
 
 Use the attached plugin ZIP; GitHub's automatic source archives are for development.
