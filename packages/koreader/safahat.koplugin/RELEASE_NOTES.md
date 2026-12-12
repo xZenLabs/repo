@@ -1,3 +1,7 @@
+# v2.1.0 · 2026-12-12
+
+now we translated all the plugin to Arabic, because its obviously for Arab readers.
+
 # v2.0.0 · 2026-09-05
 
 Now you can see the data of each book just like the website.
