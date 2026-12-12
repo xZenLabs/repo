@@ -1,3 +1,13 @@
+# v2.6.0 · 2026-12-12
+
+• **Kindle-like reading font:** Kinda now comes with **Literata**, a free font Google designed for reading on screens (SIL Open Font License). If you have Amazon's **Bookerly**, copy its files into KOReader's `fonts` folder and Kinda uses it instead. Both are listed first under **Aa → Font**. Your reading font only changes if you were still on KOReader's default (switch: Tools → Kinda).
+• **Kindle-like reading defaults (set once):** normal margins and line spacing, justified text, and hyphenation, publisher fonts and publisher styles off. Change any of it under **Aa**; your later changes are kept.
+• **Home folder on first run:** if none is set, Kinda asks where your books are. Change it any time under Tools → Kinda → Home folder.
+• **Library crash fix (low-memory devices like Kindle):** "All books in one list" now only looks inside your home folder (up to 6 folders deep, 5,000 books, skipping KOReader's own folder). Elsewhere the Library shows folders, so it can't crawl the whole device anymore.
+• **Library as a cover grid:** on first run the Library switches to covers (KOReader's fresh-install default is a detailed list) and the home folder is locked, so there's no "../" row.
+
+Install: unzip into KOReader's plugins folder, or use Kinda → Check for updates.
+
 # v2.5.0 · 2026-12-04
 
 • **Reading stats:** Added a Kindle-style Reading stats page in the Library `⋮` menu and Settings showing Today, Last 7 Days, daily streak, 7-day reading bars, and recent books.
@@ -38,12 +48,5 @@ Install: unzip into KOReader's plugins folder, or use Kinda → Check for update
   - **Goodreads: Want to Read** in the Store: books on that shelf you don't have yet; Download lets you pick a catalogue to search.
 - **Before you go**: a Kindle-style page at the end of a book to rate it, write a short review, mark it finished and start the next book from Up next. Turn it off under Tools → Kinda.
 - Kindle-style **Collections**, **Reading history** and **Folder shortcuts** screens (Library ⋮), a collection picker with ticks, and one menu for **selected books** (Up next, finished/reading, collections, move, copy, delete).
-
-Install: unzip into KOReader's plugins folder, or use Kinda → Check for updates.
-
-# v2.2.3 · 2026-11-30
-
-- **Same-size covers now work**: in 2.2.2 the Library covers kept their different sizes because the cover grid wasn't hooked in time. Every cover now fills the same book-shaped tile.
-- KOReader's small "has a description" box beside some covers is hidden (turn same-size covers off under Settings → Appearance to bring it back).
 
 Install: unzip into KOReader's plugins folder, or use Kinda → Check for updates.

@@ -1,3 +1,12 @@
+# v1.6.0-beta.10 · 2026-12-12
+
+The dock now stays visible in the **BookOrbit catalog** by default. You can switch straight to Home or a shelf, even if you opened the catalog without a BookOrbit shortcut.
+
+- **Close BookOrbit** takes you back to the screen you opened it from. Opening the BookOrbit menu from Home could previously leave you in KOReader’s file browser.
+- Prefer a full-screen catalog? Turn off **OrbitUI → Dock & interface → Edit dock → Show dock in BookOrbit**. You can also search for the setting in English or Swedish. OrbitUI respects your existing choice if you already turned it off, as well as the global dock switch.
+
+To update in KOReader, enable preview releases in OrbitUI’s update settings and check for updates. For a manual installation, download the attached `orbitui.koplugin.zip`.
+
 # v1.6.0-beta.9 · 2026-12-12
 
 Three new tools for readers who follow a series. All three are optional and work offline.
@@ -38,17 +47,3 @@ To update in KOReader, enable preview releases in OrbitUI’s update settings an
 - **Bookshelf 6.8 and SimpleUI quick actions.** Series boxes now work at the top level of paged sources. The update also brings faded completed boxes, individual shelf poses, and the shared SimpleUI quick-action handling. Android's gallery now skips artwork in legacy Bookshelf cache folders.
 
 To update in KOReader, enable preview releases in OrbitUI's update settings and check for updates. For a manual installation, download the attached `orbitui.koplugin.zip`.
-
-# v1.6.0-beta.5 · 2026-12-05
-
-## Reading statistics across devices
-
-Choose **Statistics source → BookOrbit** in the Reading dashboard settings for **Reading streak**, **This week**, or **Reading today**. Each card defaults to KOReader and can be switched independently.
-
-Open the BookOrbit dashboard to sync. OrbitUI can then show today's saved account statistics offline, including after a restart. If today's data is unavailable or you sign out, the card shows the device's figures and adds “KOReader” to its heading. **Pages today** uses the device’s page count because BookOrbit supplies daily reading time only. [Issue #7](https://github.com/komadorirobin/orbitui.koplugin/issues/7)
-
-## Add shelves from other plugins
-
-**Add shelf** now lists sources registered by installed Bookshelf plugins. With OrbitShelf installed and BookOrbit signed in, choose **Add shelf → BookOrbit** to open OrbitShelf’s list picker. You can keep separate shelves for Series and Queue, give each its own name, and change either list later in its shelf settings. [Issue #8](https://github.com/komadorirobin/orbitui.koplugin/issues/8)
-
-To install the beta, enable **Include preview releases** in OrbitUI’s update settings or download the attached ZIP.
