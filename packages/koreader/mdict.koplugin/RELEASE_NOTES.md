@@ -1,3 +1,8 @@
+# v0.6.1 · 2026-12-12
+
+- On Kindle, Monokakido tab and match-mode switches can reuse small match sets from the open lookup.
+- When a switch leaves the same article and page intact, MDict reuses the rendered page. Both improvements use the existing browser slot.
+
 # v0.6.0 · 2026-12-12
 
 ## Dictionary popup
@@ -44,8 +49,3 @@ Unzip `mdict.koplugin-0.5.1.zip` into `koreader/plugins/` and restart KOReader. 
 - Play dictionary pronunciations on supported Kindle firmware through its audio mixer. Android continues to use its system player.
 
 Install `mdict.koplugin-0.5.0.zip` by extracting the `mdict.koplugin` folder to `koreader/plugins/`, then restart KOReader. Existing installations can use the plugin’s updater. The release also includes the `koidx` tool for dictionary makers and the corresponding FFmpeg source for the Kindle audio decoder.
-
-# v0.4.4 · 2026-11-29
-
-- Group Monokakido search results so each tabbed lookup occupies one spot in the dictionary popup.
-- Show search indexes such as Word, Phrase, and Example as native KOReader tabs. Switch panels in place, and return to the selected tab after opening a linked article.
