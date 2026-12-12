@@ -1,3 +1,9 @@
+# v1.7.5 · 2026-12-12
+
+## What's Changed
+
+- Update wallpapers/screensavers api
+
 # v1.7.4 · 2026-12-04
 
 ## What's Changed
@@ -28,12 +34,3 @@
 ## What's Changed
 
 - Fix categories centering
-
-# v1.7.0 · 2026-10-15
-
-## What's Changed
-
-- Add support for Zen Icon Packs
-- Update screensaver tags and categories sections
-- Add sort by date to screensavers
-- Add ZenOS button feedback + accent colors
