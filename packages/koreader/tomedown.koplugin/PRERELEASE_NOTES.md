@@ -1,3 +1,19 @@
+# v3.4.0-beta.2 · 2026-12-13
+
+## v3.4.0-beta.2 (Pre-release)
+
+Second beta of **Ink Away Board & Obsidian Canvas** export (changes since `v3.4.0-beta.1`).
+
+### Changed
+- **Block ID links for handwritten note connections:** in `# 📌 Board` (Obsidian Markdown with block IDs enabled), connections pointing to handwritten or textless sticky notes now link directly to each rendered note's block ID (`[[#^hl-...|Handwritten note]]`), making it easy to hover or jump to the right note when a board has multiple handwritten notes. Falls back to plain labels when block IDs are off, in Standard Markdown, or when `Handwritten notes` is off and the target note is not rendered.
+- **`Sketch` label for loose board ink:** loose ink drawings on the board are now labeled `Sketch` instead of `Handwritten note` in `# 📌 Board` alt text and inline/digest/plain-text modes, with translations updated across all 5 languages (`de`, `es`, `fr`, `it`, `pt_BR`).
+- **Board export fingerprint:** includes connection target IDs so rewiring an unlabeled connection between handwritten notes triggers an incremental re-export.
+
+Includes everything from [`v3.4.0-beta.1`](https://github.com/imanubdesigner/tomedown.koplugin/releases/tag/v3.4.0-beta.1).
+
+SHA256 (`tomedown.koplugin-v3.4.0-beta.2.zip`):
+`a36bb3c04e3b70479db2d5158b689d27ebfe58d27e2300b5b7d9da576bafcaf7`
+
 # v3.4.0-beta.1 · 2026-12-13
 
 ## v3.4.0-beta.1 (Pre-release)
@@ -86,19 +102,3 @@ SHA256 (`tomedown.koplugin-v3.3.0-beta.5.zip`):
 
 SHA256 (`tomedown.koplugin-v3.3.0-beta.4.zip`):
 `88c934c67a1e76732ac4f61d580b7b76a49af751f6bb9ebdc126d29ce7d082d8`
-
-# v3.3.0-beta.3 · 2026-12-07
-
-### What's new in `v3.3.0-beta.3` (since `beta.2`)
-- **Book summary & jump accuracy**: PDF/EPUB area snapshots (`[Area snapshot]`) and native area highlights (`[Area highlight]`) now appear in *Current book → Book summary → Highlights / Notes / Special*, and tapping any entry jumps accurately to the exact region across single-page mode, continuous scroll mode, and cropped PDFs.
-- **Crisper text & math snapshots**: automatically trims excess vertical whitespace and MuPDF edge-bleed slivers on text/math highlights while keeping manual Zotero-style area captures pixel-exact.
-- **Documentation & site**: updated area snapshot guides and device illustrations, added *Options reference* and *Style compatibility* docs, and refreshed website visuals.
-
-### All `v3.3.0` Beta Features
-- **Zotero-style `Capture area snapshot` tool**: draw, move, and resize a selection rectangle directly on the page (`Capture` or `Capture + Note`) for **PDF, DjVu, CBZ** (up to 4× DPI PNG) and **EPUB/reflowable** books.
-- **Per-highlight `Snapshot` toggle**: mark or unmark any highlight on paged documents directly from the selection menu or quick edit popup.
-- **3-mode `Area snapshots` selector**: `Manual only` (default), `Auto (areas & equations)`, and `All PDF highlights` (global & per-book).
-- **Gesture action**: `Tomedown: Capture area snapshot` under *Gesture manager → Reader*.
-
-**SHA256** (`tomedown.koplugin-v3.3.0-beta.3.zip`):
-`3099928e563b4b3b018e39148f81c4a8e3cc9a2d0a70fc2cadca9613943e3069`
