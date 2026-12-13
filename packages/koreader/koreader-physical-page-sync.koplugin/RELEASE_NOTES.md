@@ -1,3 +1,21 @@
+# v4.0 · 2026-12-13
+
+hysical Page Sync Pro v4.0 is here — the full KOReader plugin evolution of the 2-physical-page-sync.lua user patch.
+
+Highlights
+Full KOReader Plugin (physicalpagesyncpro.koplugin): Dedicated bottom menu tab, modern card-based UI, and hardware-aware Soft Color Accents (with 6 pastel themes on color e-ink screens).
+Online Page Count Lookup & Library Setup: Fetch printed page counts from Open Library / Google Books or enter them manually — either on book open or directly from the Library via long-press.
+Live Page Preview & Chapter Lengths: Centered live preview (Page View, Chapters, Bookmarks, Notes) and a clean Chapter Lengths window with physical page counts and estimated reading times.
+Live-Preview Reading Profiles: Save font face, size, line/word spacing, and margins on the Aa tab and preview them live before applying (works even with Layout Lock on).
+Pause Statistics & Session Summary: Pause stat recording with a 1-minute resume prompt, plus an End-of-Session Summary card with a manual Close button.
+Automatic Legacy Patch Migration: If you're upgrading from an older 2-physical-page-sync.lua patch, Pro automatically deactivates it (.lua.disabled) on first launch and offers a one-tap restart.
+9 Languages (.po): EN, TR, DE, ES, FR, IT, NL, PL, PT.
+Install
+
+Copy the physicalpagesyncpro.koplugin folder into koreader/plugins/ and restart KOReader.
+
+Prefer the lightweight stock-UI version? The Lite user patch (v3.10) is still included in this repository.
+
 # v3.10 · 2026-12-11
 
 <h2>v3.10 — Universal Layout Sync, New Tools &amp; Stability Fixes</h2>
@@ -66,8 +84,3 @@ Completed Books & Sleep Timer Fixes: Fixed stats freezing on books previously ma
 **Database Stability: The core infrastructure that accurately saves reading time and pages to the KOReader statistics database was preserved and fully secured while making these improvements.
 
 **Fixed the page count glitch on the book status screen upon finishing a book
-
-# v1.20 · 2026-07-07
-
-Added / Improved
-Enhanced Ratio Accuracy (1.00+ and <1.00): Significantly improved the mathematical accuracy of statistical calculations and ratios. Data points and rates falling both below and above the 1.00 threshold are now calculated and displayed with precise accuracy.
