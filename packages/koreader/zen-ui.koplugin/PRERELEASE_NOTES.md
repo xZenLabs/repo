@@ -25,6 +25,175 @@
 - Update Spanish translations
 - Polish Traditional Chinese (Taiwan) UI terminology
 
+<details><summary>Benchmark</summary>
+
+# ZenOS benchmark report
+
+| | |
+|---|---|
+| generated | 2026-12-13T19:21:56Z |
+| zenos_commit | ed7a050 |
+| koreader | v2026.07 |
+| host | linux x86_64 |
+| corpus_version | 2 |
+
+## Startup (hierarchical_2000, 3 restarts)
+
+| Metric | First run (cold) | Restart median | Restart min–max |
+|---|---:|---:|---:|
+| Spawn → first screen (UI ready) | 452.1 ms | 364.1 ms | 352.5–368.5 ms |
+| Spawn → library ready (restart + navigation) | 513.9 ms | 419.1 ms | 410.5–424.1 ms |
+| Live Lua heap after library render | 14.6 MiB | 13.3 MiB | 13.2–13.3 MiB |
+
+## ZenOS vs stock KOReader (median; ZenOS / stock, Δ = ZenOS − stock, + is slower/larger)
+
+| Startup | ZenOS | Stock | Δ |
+|---|---:|---:|---:|
+| Restart → first screen | 364.1 ms | 248.0 ms | +116.2 ms |
+| Restart → library | 419.1 ms | 289.7 ms | +129.4 ms |
+| Heap after library render | 13.3 MiB | 8.1 MiB | +5.2 MiB |
+
+| Scenario | flat_50 | flat_2000 | hierarchical_50 | hierarchical_2000 |
+|---|---:|---:|---:|---:|
+| start_to_home | 16.0 ms / — (—) | 16.0 ms / — (—) | 16.0 ms / — (—) | 16.0 ms / — (—) |
+| home_to_library | 16.0 ms / 36.8 ms (-20.9 ms) | 16.0 ms / 84.4 ms (-68.4 ms) | 16.0 ms / 12.0 ms (+4.1 ms) | 16.1 ms / 12.0 ms (+4.0 ms) |
+| library_first_render | 17.0 ms / 65.9 ms (-48.9 ms) | 20.9 ms / 45.4 ms (-24.5 ms) | 16.3 ms / 14.4 ms (+1.9 ms) | 15.4 ms / 14.4 ms (+1.0 ms) |
+| library_sequential_paging | 15.3 ms / 27.9 ms (-12.6 ms) | 15.4 ms / 33.7 ms (-18.4 ms) | 12.1 ms / — (—) | 13.2 ms / 30.4 ms (-17.2 ms) |
+| library_cached_paging | 11.8 ms / 23.7 ms (-12.0 ms) | 13.9 ms / 25.7 ms (-11.8 ms) | 11.3 ms / — (—) | 14.4 ms / 32.1 ms (-17.7 ms) |
+| library_folder_enter | 13.0 ms / 27.5 ms (-14.5 ms) | 12.5 ms / 26.5 ms (-14.0 ms) | 15.0 ms / 21.6 ms (-6.7 ms) | 14.8 ms / 24.6 ms (-9.8 ms) |
+| library_folder_back | 12.0 ms / 20.3 ms (-8.3 ms) | 20.2 ms / 44.0 ms (-23.9 ms) | 15.0 ms / 19.0 ms (-4.0 ms) | 13.5 ms / 21.5 ms (-8.0 ms) |
+| change_sort_mode | 16.7 ms / 44.5 ms (-27.8 ms) | 78.9 ms / 94.2 ms (-15.4 ms) | 13.8 ms / 15.9 ms (-2.1 ms) | 12.8 ms / 12.4 ms (+0.4 ms) |
+| open_book_minimal | 64.8 ms / 59.0 ms (+5.7 ms) | 109.4 ms / 106.3 ms (+3.1 ms) | 72.2 ms / 71.2 ms (+1.0 ms) | 100.8 ms / 62.1 ms (+38.8 ms) |
+| open_book | 67.1 ms / 59.3 ms (+7.8 ms) | 113.3 ms / 104.0 ms (+9.3 ms) | 71.1 ms / 65.3 ms (+5.7 ms) | 100.3 ms / 61.3 ms (+39.1 ms) |
+| reader_page_turn | 14.0 ms / 12.4 ms (+1.6 ms) | 13.5 ms / 14.1 ms (-0.6 ms) | 13.3 ms / 13.0 ms (+0.3 ms) | 15.0 ms / 12.7 ms (+2.3 ms) |
+| close_book | 56.9 ms / 47.2 ms (+9.7 ms) | 33.6 ms / 59.7 ms (-26.1 ms) | 37.8 ms / 29.2 ms (+8.6 ms) | 35.6 ms / 56.7 ms (-21.1 ms) |
+| open_quick_settings | 16.0 ms / 16.0 ms (+0.0 ms) | 16.0 ms / 15.5 ms (+0.5 ms) | 15.5 ms / 16.0 ms (-0.5 ms) | 16.0 ms / 16.0 ms (+0.0 ms) |
+| close_quick_settings | 16.0 ms / 16.0 ms (+0.0 ms) | 16.0 ms / 16.0 ms (+0.0 ms) | 16.0 ms / 16.0 ms (-0.0 ms) | 16.0 ms / 16.0 ms (+0.0 ms) |
+| repeated_nav | 188.5 ms / 206.2 ms (-17.7 ms) | 225.4 ms / 266.2 ms (-40.7 ms) | 174.1 ms / — (—) | 216.8 ms / 214.1 ms (+2.7 ms) |
+
+| Heap post_stress_idle | flat_50 | flat_2000 | hierarchical_50 | hierarchical_2000 |
+|---|---:|---:|---:|---:|
+| ZenOS / stock | 16.3 MiB / 12.9 MiB (+3.4 MiB) | 20.3 MiB / 16.1 MiB (+4.2 MiB) | 15.9 MiB / 12.1 MiB (+3.8 MiB) | 20.6 MiB / 12.9 MiB (+7.7 MiB) |
+
+## Scenario wall time (median, p10–p90)
+
+| Scenario | flat_50 | flat_2000 | hierarchical_50 | hierarchical_2000 |
+|---|---:|---:|---:|---:|
+| start_to_home | 16.0 ms (13.0–16.1 ms) | 16.0 ms (13.0–18.7 ms) | 16.0 ms (15.0–16.0 ms) | 16.0 ms (11.8–16.0 ms) |
+| home_to_library | 16.0 ms (15.0–16.1 ms) | 16.0 ms (15.0–16.1 ms) | 16.0 ms (15.0–16.1 ms) | 16.1 ms (15.0–16.1 ms) |
+| library_first_render | 17.0 ms (15.4–22.4 ms) | 20.9 ms (18.9–26.2 ms) | 16.3 ms (14.5–19.4 ms) | 15.4 ms (13.4–16.4 ms) |
+| library_sequential_paging | 15.3 ms (10.3–31.5 ms) | 15.4 ms (10.4–39.0 ms) | 12.1 ms (12.1–12.1 ms) | 13.2 ms (10.4–37.5 ms) |
+| library_cached_paging | 11.8 ms (10.1–31.6 ms) | 13.9 ms (10.1–38.1 ms) | 11.3 ms (10.3–36.7 ms) | 14.4 ms (10.1–36.7 ms) |
+| library_folder_enter | 13.0 ms (11.0–16.1 ms) | 12.5 ms (11.9–16.1 ms) | 15.0 ms (12.0–37.2 ms) | 14.8 ms (14.0–39.0 ms) |
+| library_folder_back | 12.0 ms (11.1–15.1 ms) | 20.2 ms (15.0–41.6 ms) | 15.0 ms (11.1–16.0 ms) | 13.5 ms (11.0–16.0 ms) |
+| change_sort_mode | 16.7 ms (14.4–31.3 ms) | 78.9 ms (70.8–111.2 ms) | 13.8 ms (11.9–37.2 ms) | 12.8 ms (11.3–36.4 ms) |
+| open_book_minimal | 64.8 ms (63.1–67.9 ms) | 109.4 ms (77.5–114.7 ms) | 72.2 ms (67.4–76.5 ms) | 100.8 ms (70.7–107.3 ms) |
+| open_book | 67.1 ms (64.4–68.4 ms) | 113.3 ms (109.0–116.8 ms) | 71.1 ms (66.7–98.6 ms) | 100.3 ms (67.6–115.6 ms) |
+| reader_page_turn | 14.0 ms (11.3–38.2 ms) | 13.5 ms (12.0–16.0 ms) | 13.3 ms (12.6–16.0 ms) | 15.0 ms (12.7–16.0 ms) |
+| close_book | 56.9 ms (54.5–60.4 ms) | 33.6 ms (33.0–39.4 ms) | 37.8 ms (30.3–68.9 ms) | 35.6 ms (32.9–40.5 ms) |
+| open_quick_settings | 16.0 ms (12.0–20.0 ms) | 16.0 ms (12.0–16.0 ms) | 15.5 ms (12.0–16.0 ms) | 16.0 ms (14.0–16.0 ms) |
+| close_quick_settings | 16.0 ms (15.0–16.0 ms) | 16.0 ms (14.9–16.0 ms) | 16.0 ms (15.0–16.0 ms) | 16.0 ms (15.0–16.0 ms) |
+| repeated_nav | 188.5 ms (178.1–198.8 ms) | 225.4 ms (203.8–247.1 ms) | 174.1 ms (164.0–184.1 ms) | 216.8 ms (200.3–233.3 ms) |
+
+## Memory checkpoints (forced-GC live Lua heap / RSS peak)
+
+| Corpus | post_init_idle | post_library_render_idle | post_stress_idle |
+|---|---:|---:|---:|
+| flat_50 | 13.1 MiB / 196 MiB | 13.6 MiB / 213 MiB | 16.3 MiB / 255 MiB |
+| flat_2000 | 15.1 MiB / 189 MiB | 18.0 MiB / 232 MiB | 20.3 MiB / 255 MiB |
+| hierarchical_50 | 13.1 MiB / 184 MiB | 12.9 MiB / 202 MiB | 15.9 MiB / 242 MiB |
+| hierarchical_2000 | 15.2 MiB / 189 MiB | 16.2 MiB / 211 MiB | 20.6 MiB / 252 MiB |
+
+## flat_50
+
+Run PASS; screen 1236×1648; 2 warm-ups + 10 measured; spawn → UI ready 790 ms
+
+| Scenario | Status | n | Wall median | min | p90 | First paint | Action CPU | Refreshes | Unique dirty | Screen eq. | Actual unique | Heap Δ |
+|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| start_to_home | PASS | 10/10 | 16.0 ms | 13.0 ms | 16.1 ms | — | 0.2 ms | 2 | 100.0% | 2.00× | 100.0% | 348 KiB |
+| home_to_library | PASS | 10/10 | 16.0 ms | 15.0 ms | 16.1 ms | 15.1 ms | 0.5 ms | 2 | 100.0% | 2.00× | 100.0% | 846 KiB |
+| library_first_render | PASS | 10/10 | 17.0 ms | 15.4 ms | 22.4 ms | 16.4 ms | 5.7 ms | 1 | 100.0% | 1.00× | 90.4% | 655 KiB |
+| library_sequential_paging | PASS | 7/7 | 15.3 ms | 10.3 ms | 31.5 ms | 14.8 ms | 1.7 ms | 1 | 100.0% | 1.00× | 85.9% | 873 KiB |
+| library_cached_paging | PASS | 30/30 | 11.8 ms | 9.4 ms | 31.6 ms | 11.3 ms | 1.3 ms | 1 | 100.0% | 1.00× | 85.9% | 379 KiB |
+| library_folder_enter | PASS | 10/10 | 13.0 ms | 11.0 ms | 16.1 ms | 12.4 ms | 2.6 ms | 2 | 100.0% | 1.04× | 90.4% | 878 KiB |
+| library_folder_back | PASS | 10/10 | 12.0 ms | 11.1 ms | 15.1 ms | 11.2 ms | 2.0 ms | 2 | 100.0% | 1.04× | 90.4% | 436 KiB |
+| change_sort_mode | PASS | 10/10 | 16.7 ms | 14.4 ms | 31.3 ms | 15.9 ms | 5.6 ms | 2 | 100.0% | 2.00× | 90.4% | 1293 KiB |
+| open_book_minimal | PASS | 10/10 | 64.8 ms | 63.1 ms | 67.9 ms | — | 24.0 ms | 0 | 0.0% | 0.00× | 0.0% | 727 KiB |
+| open_book | PASS | 10/10 | 67.1 ms | 64.4 ms | 68.4 ms | — | 21.8 ms | 7 | 100.0% | 6.04× | 100.0% | 602 KiB |
+| reader_page_turn | PASS | 10/10 | 14.0 ms | 11.3 ms | 38.2 ms | — | 0.4 ms | 1 | 100.0% | 1.00× | 100.0% | 793 KiB |
+| close_book | PASS | 10/10 | 56.9 ms | 54.5 ms | 60.4 ms | — | 17.5 ms | 7 | 100.0% | 7.00× | 100.0% | -881 KiB |
+| open_quick_settings | PASS | 10/10 | 16.0 ms | 12.0 ms | 20.0 ms | — | 1.9 ms | 3 | 100.0% | 3.00× | 100.0% | 504 KiB |
+| close_quick_settings | PASS | 10/10 | 16.0 ms | 15.0 ms | 16.0 ms | 15.2 ms | 0.2 ms | 2 | 100.0% | 2.00× | 100.0% | 137 KiB |
+| repeated_nav | PASS | 2/2 | 188.5 ms | 178.1 ms | 198.8 ms | 45.1 ms | 312.7 ms | 10 | 100.0% | 10.00× | 85.9% | -8632 KiB |
+
+## flat_2000
+
+Run PASS; screen 1236×1648; 2 warm-ups + 10 measured; spawn → UI ready 448 ms
+
+| Scenario | Status | n | Wall median | min | p90 | First paint | Action CPU | Refreshes | Unique dirty | Screen eq. | Actual unique | Heap Δ |
+|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| start_to_home | PASS | 10/10 | 16.0 ms | 13.0 ms | 18.7 ms | — | 0.3 ms | 2 | 100.0% | 2.00× | 100.0% | 461 KiB |
+| home_to_library | PASS | 10/10 | 16.0 ms | 15.0 ms | 16.1 ms | 15.1 ms | 0.6 ms | 2 | 100.0% | 2.00× | 100.0% | 372 KiB |
+| library_first_render | PASS | 10/10 | 20.9 ms | 18.9 ms | 26.2 ms | 20.1 ms | 8.0 ms | 1 | 100.0% | 1.00× | 90.4% | 888 KiB |
+| library_sequential_paging | PASS | 30/30 | 15.4 ms | 10.4 ms | 39.0 ms | 15.1 ms | 1.3 ms | 1 | 100.0% | 1.00× | 85.9% | 599 KiB |
+| library_cached_paging | PASS | 30/30 | 13.9 ms | 9.7 ms | 38.1 ms | 12.2 ms | 1.2 ms | 1 | 100.0% | 1.00× | 85.9% | 384 KiB |
+| library_folder_enter | PASS | 10/10 | 12.5 ms | 11.9 ms | 16.1 ms | 12.1 ms | 2.5 ms | 2 | 100.0% | 1.04× | 90.4% | 1117 KiB |
+| library_folder_back | PASS | 10/10 | 20.2 ms | 15.0 ms | 41.6 ms | 15.3 ms | 5.1 ms | 2 | 100.0% | 1.04× | 90.4% | 673 KiB |
+| change_sort_mode | PASS | 10/10 | 78.9 ms | 70.8 ms | 111.2 ms | 76.6 ms | 66.3 ms | 2 | 100.0% | 2.00× | 90.4% | -582 KiB |
+| open_book_minimal | PASS | 10/10 | 109.4 ms | 77.5 ms | 114.7 ms | — | 24.0 ms | 0 | 0.0% | 0.00× | 0.0% | -3110 KiB |
+| open_book | PASS | 10/10 | 113.3 ms | 109.0 ms | 116.8 ms | — | 24.4 ms | 7 | 100.0% | 6.04× | 100.0% | -2732 KiB |
+| reader_page_turn | PASS | 10/10 | 13.5 ms | 12.0 ms | 16.0 ms | — | 0.5 ms | 1 | 100.0% | 1.00× | 100.0% | 678 KiB |
+| close_book | PASS | 10/10 | 33.6 ms | 33.0 ms | 39.4 ms | — | 16.5 ms | 7 | 100.0% | 7.00× | 100.0% | 2262 KiB |
+| open_quick_settings | PASS | 10/10 | 16.0 ms | 12.0 ms | 16.0 ms | — | 1.6 ms | 3 | 100.0% | 3.00× | 100.0% | 605 KiB |
+| close_quick_settings | PASS | 10/10 | 16.0 ms | 14.9 ms | 16.0 ms | 15.2 ms | 0.1 ms | 2 | 100.0% | 2.00× | 100.0% | 230 KiB |
+| repeated_nav | PASS | 2/2 | 225.4 ms | 203.8 ms | 247.1 ms | 57.0 ms | 358.6 ms | 10 | 100.0% | 10.00× | 85.9% | -5370 KiB |
+
+## hierarchical_50
+
+Run PASS; screen 1236×1648; 2 warm-ups + 10 measured; spawn → UI ready 423 ms; paging root `Fantasy`
+
+| Scenario | Status | n | Wall median | min | p90 | First paint | Action CPU | Refreshes | Unique dirty | Screen eq. | Actual unique | Heap Δ |
+|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| start_to_home | PASS | 10/10 | 16.0 ms | 15.0 ms | 16.0 ms | — | 0.2 ms | 2 | 100.0% | 2.00× | 100.0% | 506 KiB |
+| home_to_library | PASS | 10/10 | 16.0 ms | 15.0 ms | 16.1 ms | 15.1 ms | 0.6 ms | 2 | 100.0% | 2.00× | 100.0% | 453 KiB |
+| library_first_render | PASS | 10/10 | 16.3 ms | 14.5 ms | 19.4 ms | 15.7 ms | 4.3 ms | 1 | 100.0% | 1.00× | 90.4% | 630 KiB |
+| library_sequential_paging | PASS | 1/1 | 12.1 ms | 12.1 ms | 12.1 ms | 11.7 ms | 1.7 ms | 1 | 100.0% | 1.00× | 85.9% | 514 KiB |
+| library_cached_paging | PASS | 30/30 | 11.3 ms | 10.3 ms | 36.7 ms | 10.5 ms | 1.2 ms | 1 | 100.0% | 1.00× | 85.9% | 728 KiB |
+| library_folder_enter | PASS | 10/10 | 15.0 ms | 12.0 ms | 37.2 ms | 14.6 ms | 2.6 ms | 2 | 100.0% | 1.04× | 90.4% | 844 KiB |
+| library_folder_back | PASS | 10/10 | 15.0 ms | 11.1 ms | 16.0 ms | 14.5 ms | 1.9 ms | 2 | 100.0% | 1.04× | 90.4% | 586 KiB |
+| change_sort_mode | PASS | 10/10 | 13.8 ms | 11.9 ms | 37.2 ms | 13.4 ms | 2.4 ms | 2 | 100.0% | 2.00× | 90.4% | 700 KiB |
+| open_book_minimal | PASS | 10/10 | 72.2 ms | 67.4 ms | 76.5 ms | — | 25.3 ms | 0 | 0.0% | 0.00× | 0.0% | -185 KiB |
+| open_book | PASS | 10/10 | 71.1 ms | 66.7 ms | 98.6 ms | — | 25.4 ms | 7 | 100.0% | 6.04× | 100.0% | -78 KiB |
+| reader_page_turn | PASS | 10/10 | 13.3 ms | 12.6 ms | 16.0 ms | — | 0.3 ms | 1 | 100.0% | 1.00× | 100.0% | 1040 KiB |
+| close_book | PASS | 10/10 | 37.8 ms | 30.3 ms | 68.9 ms | — | 17.6 ms | 7 | 100.0% | 7.00× | 100.0% | 2278 KiB |
+| open_quick_settings | PASS | 10/10 | 15.5 ms | 12.0 ms | 16.0 ms | — | 1.6 ms | 3 | 100.0% | 3.00× | 100.0% | 597 KiB |
+| close_quick_settings | PASS | 10/10 | 16.0 ms | 15.0 ms | 16.0 ms | 15.2 ms | 0.1 ms | 2 | 100.0% | 2.00× | 100.0% | 94 KiB |
+| repeated_nav | PASS | 2/2 | 174.1 ms | 164.0 ms | 184.1 ms | 28.1 ms | 301.1 ms | 10 | 100.0% | 10.00× | 85.9% | 1464 KiB |
+
+## hierarchical_2000
+
+Run PASS; screen 1236×1648; 2 warm-ups + 10 measured; spawn → UI ready 444 ms; paging root `Fantasy`
+
+| Scenario | Status | n | Wall median | min | p90 | First paint | Action CPU | Refreshes | Unique dirty | Screen eq. | Actual unique | Heap Δ |
+|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| start_to_home | PASS | 10/10 | 16.0 ms | 11.8 ms | 16.0 ms | — | 0.2 ms | 2 | 100.0% | 2.00× | 100.0% | 644 KiB |
+| home_to_library | PASS | 10/10 | 16.1 ms | 15.0 ms | 16.1 ms | 15.2 ms | 0.5 ms | 2 | 100.0% | 2.00× | 100.0% | 526 KiB |
+| library_first_render | PASS | 10/10 | 15.4 ms | 13.4 ms | 16.4 ms | 14.9 ms | 3.1 ms | 1 | 100.0% | 1.00× | 90.4% | 992 KiB |
+| library_sequential_paging | PASS | 30/30 | 13.2 ms | 9.4 ms | 37.5 ms | 12.6 ms | 1.2 ms | 1 | 100.0% | 1.00× | 85.9% | 700 KiB |
+| library_cached_paging | PASS | 30/30 | 14.4 ms | 10.0 ms | 36.7 ms | 13.9 ms | 1.0 ms | 1 | 100.0% | 1.00× | 85.9% | 716 KiB |
+| library_folder_enter | PASS | 10/10 | 14.8 ms | 14.0 ms | 39.0 ms | 14.5 ms | 4.5 ms | 2 | 100.0% | 1.04× | 90.4% | 1375 KiB |
+| library_folder_back | PASS | 10/10 | 13.5 ms | 11.0 ms | 16.0 ms | 12.7 ms | 1.6 ms | 2 | 100.0% | 1.04× | 90.4% | 846 KiB |
+| change_sort_mode | PASS | 10/10 | 12.8 ms | 11.3 ms | 36.4 ms | 12.4 ms | 2.0 ms | 2 | 100.0% | 2.00× | 90.4% | 952 KiB |
+| open_book_minimal | PASS | 10/10 | 100.8 ms | 70.7 ms | 107.3 ms | — | 25.6 ms | 0 | 0.0% | 0.00× | 0.0% | -2476 KiB |
+| open_book | PASS | 10/10 | 100.3 ms | 67.6 ms | 115.6 ms | — | 25.3 ms | 7 | 100.0% | 6.04× | 100.0% | -1691 KiB |
+| reader_page_turn | PASS | 10/10 | 15.0 ms | 12.7 ms | 16.0 ms | — | 0.6 ms | 1 | 100.0% | 1.00× | 100.0% | 753 KiB |
+| close_book | PASS | 10/10 | 35.6 ms | 32.9 ms | 40.5 ms | — | 17.5 ms | 7 | 100.0% | 7.00× | 100.0% | 2437 KiB |
+| open_quick_settings | PASS | 10/10 | 16.0 ms | 14.0 ms | 16.0 ms | — | 1.6 ms | 3 | 100.0% | 3.00× | 100.0% | 597 KiB |
+| close_quick_settings | PASS | 10/10 | 16.0 ms | 15.0 ms | 16.0 ms | 15.3 ms | 0.2 ms | 2 | 100.0% | 2.00× | 100.0% | 179 KiB |
+| repeated_nav | PASS | 2/2 | 216.8 ms | 200.3 ms | 233.3 ms | 49.9 ms | 347.2 ms | 10 | 100.0% | 10.00× | 85.9% | -5569 KiB |
+
+</details>
+
 # v4.4.1-beta1 · 2026-12-05
 
 ## What's Changed
