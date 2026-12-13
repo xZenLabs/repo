@@ -1,3 +1,67 @@
+# v3.0.0 · 2026-12-13
+
+# KiKome 3.0: What's New.
+
+Added a full **statistics panel** and a rebuilt **Action center**. Statistics show how you read: weekly, monthly, yearly and all-time views, plus your reading goals. The Action center now has a page for quick settings, your current book and your recent books, and the Action manager lets you chain several actions or pick one from a menu. This release also brings new  Daily goal view, and more options for books in Library.
+
+## Statistics
+
+KiKome now has a full statistics panel. Open it by tapping the **time in the status bar** or from the **More** button.
+
+The panel is split into tabs:
+
+- **Weekly**: your reading for the current week.
+- **Month**: a summary of the month.
+- **Year**: an overview of the year.
+- **All time**: the total of everything you have read.
+- **Goals**: your reading goals and your progress toward them.
+
+## Action center overhaul
+
+The Action center is built around pages. Swipe left or right, or tap the lines at the bottom, to switch between them.
+
+- **Quick Settings**: the default buttons (Wi-Fi, dark mode and the brightness bar) are at the top. Below them are your own quick actions, which you choose in the Action manager.
+- **Current book**: the book you are reading right now.
+- **Recent books**: the books you opened most recently.
+
+The Action center now has its own entry in **Settings**. There you can enable or disable each page separately and reorder them however you like.
+
+## Action manager
+
+- You can now choose **more than two actions** in a single entry.
+- You decide whether the actions run **one after another** or whether a **menu** opens with all the actions so you can pick which one to run.
+- **Your actions** has a new setting: **Run the action** or **Show a menu**.
+
+## Gestures
+
+KiKome now adds its own actions to KOReader's **Taps and gestures** (and to profiles), so you can assign them to any gesture you like:
+
+- **KiKome: Home**
+- **KiKome: Library**
+- **KiKome: Book Details** (inside a book, opens the details of the open book)
+- **KiKome: Settings**
+- **KiKome: Statistics**
+
+## Home
+
+- Redesigned top of home: several layouts were simplified and improved.
+- New top of home: **Daily goal**.
+
+## Library and books
+
+- New buttons when you **long-press a book**:
+  - **Annotations**
+  - **Collection**: add or remove the book from one or more collections.
+- Library has a new line below the tabs showing the **number of books** and the **active filter**.
+- Book statistics now include a new data point: **time left to finish the book**.
+
+## Installation
+1. Download `KiKomeScrubber.koplugin.zip` from the **Assets** section below (not "Source code").
+2. Unzip it and copy the `KiKomeScrubber.koplugin` folder into `koreader/plugins/`.
+3. Restart KOReader.
+
+To update, use **Check for updates** in KiKome's Settings, or replace the folder. To uninstall, delete it.
+
 # v2.7.0 · 2026-12-04
 
 # What's New:
@@ -168,58 +232,6 @@ Fixes KiKome getting slower and slower on devices with little RAM (reported on a
 
 feedbacks are welcomed 
 
-
-## Installation
-1. Download `KiKomeScrubber.koplugin.zip` from the **Assets** section below (not "Source code").
-2. Unzip it and copy the `KiKomeScrubber.koplugin` folder into `koreader/plugins/`.
-3. Restart KOReader.
-
-To update, use **Check for updates** in KiKome's Settings, or replace the folder. To uninstall, delete it.
-
-# v2.3.0 · 2026-11-15
-
-## What's new
-
-### Actions (new Home chip)
-The biggest addition in this release. **Actions** is a new chip in Home that lets you build your own shortcuts. Each shortcut is a tile with a name and an icon of your choice, and one tap runs it. It is off by default: turn it on under Settings > Shelves.
-
-A tile can run either of two things:
-- **A KOReader action.** These are the same actions gestures and profiles can run, including the ones other plugins register (toggle night mode, open the file search, and so on).
-- **A plugin.** Any entry a plugin puts in KOReader's main menu, so you can open a plugin's screen straight from Home.
-**Creating an action:** tap the "+" tile at the end of the chip, then:
-1. Choose whether it runs a KOReader action or a plugin, and pick which one from the list.
-2. Give it a name (it starts with the name of what it runs).
-3. Choose an icon, or skip it to use the default one. You can use KiKome's own icons or any SVG/PNG file from your device.
-**Managing actions:** hold a tile to rename it, change its icon, change what it runs, move it earlier or later, or delete it. Deleting a tile only removes the shortcut; what it ran is not touched.
-**Hiding the "+" tile:** once your actions are set, you can hide the "+" tile from the More menu of Home. While it is hidden, an "Add an action" row in the same menu replaces it.
-Your actions are stored in KOReader's settings, so they survive plugin updates.
-
-### Home
-- **Current book view:** Home can now show a single "Current book" card instead of the recent books row. It shows the cover, title, author, reading progress and quick action buttons, which take a pale tint from the book's cover color.
-- **Literary clock (only English):** A third option under Settings > Home > Top of Home. It shows a quote from a book mentioning the current time—with the time phrase highlighted—along with the book's title and author on a soft grey card that updates every minute. Below the card sit quick action buttons to open your current book, its annotations, or its edit screen, tinted from the book's cover color. 
-
-- **Hold menu on folders and collections:** Long-pressing a folder or a collection in Home now opens the same options menu you get in Library (open, rename, add, remove and more). Before, this only worked in Library.
-- **Selection mode on Home:** Everything about selection mode now works in Home too: Select from the hold menu or from More, the Selection menu (Copy, Move, Select all, Delete), Add to collection, and Move to folder.
-
-### Collections
-- **New "Uncollected" collection:** An automatic list of every book that isn't in any collection. A book leaves it by itself as soon as you add it to one, so it works as an inbox of books still to organize. It has options of its own:
-  - **Add to collections:** hold a book and add it to one or several collections right away, without going through Select.
-  - **Select:** pick several books and add them all to collections in one step, with "Select all" available.
-  - **Disable collection:** hold the collection itself to turn it off. A short guide tells you how to bring it back.
-- **Optional:** It can be switched on or off at any time under Settings > Shelves > Collections (Home) or Settings > Library options > Tabs > Collections (Library), in "Show in Collections".
-
-### Annotations
-- **Colored highlights:** Quotes in the Annotations list now sit on a soft pill in the same hue as the highlight, in a lighter shade.
-- **Color names:** The line with the chapter and page now also names the color (e.g. `Chapter 3 · Page 45 · Yellow`). This helps on e-ink screens that can't show color. It applies to highlights, underlines and strikethroughs.
-
-### Settings
-- **Font choice:** You can now choose between the primary and the secondary font.
-
-### Fixes
-- **More room for shelves on smaller screens:** Tightened the vertical spacing at the top of Home so the shelves below get more room on smaller e-readers.
-- **Back gesture:** Back now steps back one level (closing menus, leaving selection mode) instead of dropping you out of the plugin.
-- **Exit confirmation:** KiKome now asks for confirmation before you leave it.
-- Technical improvements on the stable pages options.
 
 ## Installation
 1. Download `KiKomeScrubber.koplugin.zip` from the **Assets** section below (not "Source code").
