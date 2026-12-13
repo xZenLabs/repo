@@ -1,3 +1,30 @@
+# v4.4.2-beta1 · 2026-12-13
+
+## What's Changed
+
+- Kobo bluetooth fixes with HID/BTLE device
+- Kindle 5.19+ bluetooth fixes
+- Add Vivid color mode for color e-ink (General > Color)
+- Enable OPDS plugin when ZenOPDS is enabled
+- New device default settings adjustments
+- Add option to ignore ComicInfo.xml in CBZ files, e.g. when Komga manages the metadata (Library > Books > Metadata)
+- Show all previous release notes up to current version when updating
+- Sort books by author first or last name in the library, folder, and collection sort menus
+- Series groups sort among their author's books when sorting by author
+- Navbar can be hidden by turning off every tab (Navbar > Tabs)
+- Library font and size apply to sort, display mode, Stats, and OPDS menus
+- Add book count and progress sort to library
+- RTL in page browser when book/comic is RTL
+- Fix: crash in font pickers with symbol fonts
+- Fix: Tailscale plugin control button
+- Fix: Tailscale control showed as on when it was not connected
+- Fix: Reader top status bar not reappearing when hidden with bottom on startup
+- Fix: Incognito mode timing out inside a book; it now ends when you return to the library
+- Fix: Reader controls button labels stayed in the setup language after changing language
+- Update pt_BR translations
+- Update Spanish translations
+- Polish Traditional Chinese (Taiwan) UI terminology
+
 # v4.4.1-beta1 · 2026-12-05
 
 ## What's Changed
@@ -582,24 +609,4 @@ Run PASS; screen 1236×1648; 2 warm-ups + 10 measured; spawn → UI ready 618 ms
 - Library and OPDS context menu icons follow custom icon packs
 - Fix startup crash loop on books whose cover extraction keeps crashing
 - End of book page forward key opens the next book in the series, or the library if none
-- Bug fixes & performance improvements
-
-# v4.3.0-beta4 · 2026-11-07
-
-## What's Changed
-
-- Add pinned pages (Hold text or image to pin)
-- Add footnote quick view
-- Pan and zoom pinned images, including illustrations embedded in EPUBs
-- Keep the reader status bar visible behind reference popups
-- Better Rakuyomi settings (Extras > Rakuyomi)
-- Add customizable reader controls (bottom tab menu in a book) (Reader > Reader controls)
-- Update page browser (Reader > Page browser > Tabs)
-- Show pinned pages in the annotation viewer, with an optional page browser tab
-- Table of contents marks read and unread chapters and outlines the current one with page progress and time left
-- Update highlight function
-- Update highlight submenu (Reader > Lookup / Highlight)
-- Background OPDS downloads with queueing and Read now
-- Library and OPDS context menu icons follow custom icon packs
-- Fix startup crash loop on books whose cover extraction keeps crashing
 - Bug fixes & performance improvements
