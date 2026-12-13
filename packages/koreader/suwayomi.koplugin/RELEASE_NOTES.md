@@ -1,3 +1,29 @@
+# v1.4.3 · 2026-12-13
+
+Suwayomi Client v1.4.3 fixes Library loading for large Suwayomi libraries and ensures Library refresh errors are displayed in full instead of being truncated in a single-line toast. Updating from v1.4.2 is recommended.
+
+## Fixed
+
+- Raise the Library and subprocess JSON result cap from 4 MB to 32 MB with 64 KB chunked reads so large libraries (such as 1,700+ entries with full metadata and descriptions) load without hitting `too_large` ([#79](https://github.com/LK4D4/suwayomi.koplugin/issues/79)).
+- Increase the Library refresh request timeout from 60 seconds to 120 seconds for large multi-page libraries.
+- Show Library refresh failure notices in a full multi-line message dialog instead of KOReader's single-line `Notification` toast, so the specific failure reason is no longer truncated with `...`.
+- Include redacted `response_bytes`, `manga_count`, and cache-save failure stage (`stage=save_cache`) diagnostics in KOReader's debug log (`crash.log` when Debug Log is enabled).
+
+## Updating
+
+### KOReader App Store
+
+With the [KOReader App Store plugin](https://github.com/omer-faruq/appstore.koplugin), open **Tools > App Store**, select **Check plugin updates**, then **Check all updates**. Update `suwayomi.koplugin` and restart KOReader.
+
+### Manual update
+
+1. Download **`suwayomi.koplugin-v1.4.3.zip`** from the release assets, not GitHub's source archives.
+2. Quit KOReader normally. Replace the existing `koreader/plugins/suwayomi.koplugin` folder, then relaunch. Keep your KOReader settings and downloaded chapters.
+
+Existing settings, downloaded chapters, and reading progress are preserved.
+
+**Full changelog:** [v1.4.2...v1.4.3](https://github.com/LK4D4/suwayomi.koplugin/compare/v1.4.2...v1.4.3)
+
 # v1.4.2 · 2026-12-12
 
 Suwayomi Client v1.4.2 fixes Simple Login compatibility with Suwayomi v2.4.2372+ and improves Library refresh reliability and failure diagnostics. Updating from v1.4.1 is recommended.
@@ -122,37 +148,3 @@ With the [KOReader App Store plugin](https://github.com/omer-faruq/appstore.kopl
 After updating, open **Search > Suwayomi**. Refresh Library while connected to load discovery dates/counts, and refresh chapter lists when needed for sequential navigation. Existing archives and reading progress are preserved.
 
 **Full changelog:** [v1.2.1...v1.3.0](https://github.com/LK4D4/suwayomi.koplugin/compare/v1.2.1...v1.3.0)
-
-# v1.2.1 · 2026-09-27
-
-Suwayomi Client v1.2.1 fixes chapter browsing and read-state regressions affecting older downloads, makes failed verification saves recoverable, and adds selectable Browse layouts. Updating from v1.2.0 is recommended.
-
-## Reliability fixes
-
-- Restore download and Auto-download controls for current-server chapters when older, unassociated archives appear in the same list. Uncertain archives keep their safe local actions without gaining permission for server sync or deletion.
-- Restore the full chapter list and **Refresh chapters** after **Go to Suwayomi** from older downloads, while retaining offline fallback and reading progress.
-- Preserve explicit pending **Unread** choices over stale completed-file metadata, including when an archive's old path is missing or the download directory changes.
-- Explain when archive verification finishes but its result cannot be saved. Release the occupied verification state and allow a safe explicit retry; uncertain storage remains protected instead of reporting false success.
-- Explain expired chapter controls after a background refresh, including an ineffective **Auto-download Off**, and let you reopen current controls without replaying an old command.
-- Return to **All manga** when Refresh confirms that the selected Library category was deleted.
-
-## Browse layouts
-
-Choose **List**, **Cover with text**, or **Cover only** from the Browse footer's view menu. The choice is saved, the visible manga stays in view when switching, and pagination continues across layouts. **List** remains the default.
-
-## Updating
-
-### KOReader App Store
-
-With the [KOReader App Store plugin](https://github.com/omer-faruq/appstore.koplugin), open **Tools > App Store**, select **Check plugin updates**, then **Check all updates**. Update `suwayomi.koplugin` and restart KOReader.
-
-### Manual update
-
-1. Download **`suwayomi.koplugin-v1.2.1.zip`** from the release assets, not GitHub's source archives.
-2. Quit KOReader normally. Replace the existing `koreader/plugins/suwayomi.koplugin` folder, then relaunch. Keep your KOReader settings and downloaded chapters.
-
-After updating, open **Search > Suwayomi** while connected and refresh affected chapter lists. Existing local archives and reading progress are preserved. Unknown-origin archives do not acquire a server association merely by opening them.
-
-Older queued jobs with an unknown server origin still cannot **Retry**. Use **Downloads > Clear failed**, reopen the manga on the intended server, and queue the chapter again. **Clear failed** removes failed jobs in bulk and keeps records linked to local archives.
-
-**Full changelog:** [v1.2.0...v1.2.1](https://github.com/LK4D4/suwayomi.koplugin/compare/v1.2.0...v1.2.1)
