@@ -1,3 +1,12 @@
+# v4.7.2 · 2026-12-13
+
+Fixes on top of 4.7.1:
+
+- The eraser on a Kindle Scribe (and other readers with a pen and a grey screen, like the reMarkable) fell far behind the pen in notebooks and flashcards and often took several passes to erase. It now keeps up, and the lines show again as the pen lifts.
+- The annotations browser could freeze KOReader for a minute or more the first time it opened on a book with a lot of older ink, so taps (Close too) waited. It now stays responsive while it finds the annotations.
+
+Full list of changes in the next stable release.
+
 # v4.7.1 · 2026-12-13
 
 Test build. Adds an annotations browser for everything written on a book (with a Highlights tab), a document or your notes beside the book in split screen with writing on the book still possible, WebDAV and git sync, notebook pages up to 3x the screen, dashed outlines, and a reworked highlighter. Fixes a freeze on some Kobos when opening Ink Away from the top menu, and slow highlighter strokes breaking apart. Full list in CHANGELOG.md.
@@ -49,18 +58,3 @@ Tested in the desktop emulator; on-device testing is still going on. If somethin
 Everything in 4.4.1, plus two Make room fixes:
 - A sticker given the book's first room stays in one piece (its parts came apart when the book loaded again).
 - "Rooms in this book" lists a room across the page as a band, not as space on the right.
-
-# v4.4.1 · 2026-11-07
-
-**This is a prerelease.** To get it from inside Ink Away, turn on Settings, Updates, "Tell me about prereleases", then install it from there. Or download `ink-away.koplugin-v4.4.1.zip` below and put the `ink-away.koplugin` folder in KOReader's plugins folder. You can go back to the latest release from Settings, Updates at any time.
-
-## New
-- Cloud sync with Dropbox or Google Drive (Library, ⋯, Cloud sync): notebooks, book notes, ink on books, pens and more, kept the same on all your readers.
-- Boox: the firmware draws the pen's ink while you write (#37). Pen and input, "Draw with Boox's pen layer" turns it off.
-- Android: lighter screen updates while drawing. Pen and input, "Lighter screen updates" turns it off.
-- Handwritten notes on highlights (#77).
-- Make room in a book's text for stickers, pictures and notes.
-- Stickers, pin a selection to its page, copy part of a page, and tap a highlight to change its colour.
-- An Ink Away icon in KOReader's top menu bar, and Settings in four tabs.
-
-Cloud sync and the Boox pen layer could only be tested in the emulator, so reports with your device's name are very welcome.
