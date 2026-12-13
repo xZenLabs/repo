@@ -9,10 +9,8 @@ It implements many of the features the PocketBook reader offers on top of KORead
 
 * Most everything you'd expect to do in the stock PocketBook app, but in KOReader
 * Tap in the centre to bring up the controls with text and view settings, rotation controls, Note and Dictionary modes as well as the book menu and global search.
-* Note mode works like the stock one: a marker for highlighting a word with a tap, a comment tool, and an eraser you can tap on a highlight or drag across a few. Tap a highlight to change its ends with the PocketBook drag handles, add a comment or clean it away.
-* Screenshot notes: pick the camera in Note mode, drag out an area of the page (or tap for a quick one) and save it as a note. Add a comment, edit it later, and find it again by its little camera icon at the edge of the page or in the Notes tab.
-* Comments, dictionary notes and screenshots get their icons in the page margin too, stacked when they'd overlap, each with a tap for its menu.
-* Dictionary mode lets you quickly tap on a word whilst reading to bring up the dictionary panel. You can highlight the word and attach notes as well as the dictionary definition to the annotation. They even appear differently in the Notes tab, just like on PocketBook's reader. The GNU Collaborative International Dictionary of English even gives you the option to pick the particular meaning to attach. Already highlighted something? Look it up straight from the highlight's popup.
+* Note mode, just like stock: mark, comment, erase, or drag out a screenshot note, with icons in the margin to find them again.
+* Dictionary mode: tap a word to look it up, then save it as a note with its definition.
 * Fully working table of contents, bookmarks, notes and information tabs under the book menu, and every row's long-press menu does what it says: open, rename and delete bookmarks; edit, comment on or delete notes.
 * Colour highlights that look the way the stock reader draws them, in day and night mode.
 
@@ -32,9 +30,9 @@ All of these live under **Settings → Tools → PocketBook UI**, each with a li
 * Streamline interactions: skips the stock reader's "are you sure?" and "done!" moments where nothing's lost by skipping them. Anything that would throw away your notes still asks.
 * Improved KOReader performance on a number of PocketBook devices* (basically all the colour ones) - especially when using DARKmode/Night time mode, and without the extra flashes when a book opens.
 * Fully realised PocketBook A2 drawing mode\** for anything you might drag or scroll.
-* Read from the moment you switch on: the page you were reading stays up while KOReader starts and opens the book, instead of being cleared. It uses the device's **Settings → Personalize → Logos → Boot Logo** set to **Current Page**, and pbui saves the page each time the device sleeps, as the stock reader does. Turning the setting on offers to set the Boot Logo for you, and turning it off puts back the one you had. It works alongside the [PocketBook Sync](https://github.com/ckilb/pocketbooksync.koplugin) plugin, and you don't need that plugin's `2-skip-first-repaint.lua` patch.
-* Sync on wake: when the device wakes or a book opens with Wi-Fi idle, pbui connects to a known network in the background so plugins with automatic sync on (progress sync, BookOrbit) can send and fetch, then lets Wi-Fi go idle again as the book closes. It never changes the system panel's Wi-Fi switch, and does nothing while that's off.
-* Wi-Fi without the wait: KOReader's Wi-Fi toggle joins a known network in the background, without the system's network dialog and without freezing while it connects or disconnects. Turning it off leaves the system panel's Wi-Fi switch on, as the firmware's own apps do.
+* Read from the moment you switch on: your page stays up while KOReader starts, using the device's **Current Page** boot logo (pbui can set it for you). Works alongside [PocketBook Sync](https://github.com/ckilb/pocketbooksync.koplugin), without its `2-skip-first-repaint.lua` patch.
+* Sync on wake: Wi-Fi connects in the background when you wake the device or open a book, so sync plugins (progress sync, BookOrbit) can do their thing, then goes idle again.
+* Wi-Fi without the wait: KOReader's Wi-Fi toggle connects in the background, without the system dialog or a frozen screen.
 
 \* Most cases are fixed in current KOReader nightlies - but not all. Besides, that's not out yet.  
 \*\* It's the fastest mode and the one stock apps use.
@@ -96,35 +94,16 @@ plain KOReader, go to **Settings → Tools → More tools → Plugin management*
 books, highlights and reading progress all stay where they are, since they belong to
 KOReader, not the plugin.
 
+## Translating
+
+pbui uses the language set in KOReader. It speaks English, German, French, Spanish,
+Russian and Arabic, and other languages are welcome: see
+[l10n/TRANSLATING.md](l10n/TRANSLATING.md).
+
 ## Development
 
-To run it in KOReader's emulator, build the emulator in a KOReader checkout, then add the
-folder that holds this checkout to `extra_plugin_paths` in the emulator's
-`settings.reader.lua`:
-
-```lua
-["extra_plugin_paths"] = { [1] = "/home/you/Projects" },
-```
-
-`scripts/emulator.sh` runs it at half the captures' size (632×840), or with `--full` at
-1264×1680, 300 dpi. `KOREADER_DIR`
-points it at the KOReader checkout (default `~/Projects/koreader`).
-
-`scripts/test.sh` runs the emulator tests in `tests/drive/` (several at once, each with its
-own KOReader home under `build/home`) and then `scripts/lint.sh`. While working on one
-part, name its tests to run just those: `scripts/test.sh search comment`. Run them all
-before committing a feature.
-
-`scripts/lint.sh` runs StyLua 2.6, luacheck 1.2 and selene 0.32 over the plugin and fails
-if one of them is missing. On Arch, `pacman -S stylua selene luacheck` installs them.
-`stylua main.lua pbui tests/drive scripts/drive.lua` formats the code (a second run settles the
-few calls the first leaves). The commit that first formatted everything is listed in
-`.git-blame-ignore-revs`; `git config blame.ignoreRevsFile .git-blame-ignore-revs` makes
-`git blame` skip it.
-
-`scripts/release.sh 1.0.0 notes.md` tags `main`, builds `pbui.koplugin.zip` from the tag and
-publishes it as a GitHub release with those notes. Use `--build` in place of the notes file
-to tag locally and build the zip without publishing.
+Want to work on pbui? [DEVELOPMENT.md](DEVELOPMENT.md) covers what you need, running it in
+KOReader's emulator, the tests, and trying your changes on your e-reader.
 
 ## Licence
 
