@@ -1,3 +1,13 @@
+# v0.19.0 · 2026-12-13
+
+- **Play a line from the book**: select the moves of a line in the text and tap "Play on the board" in the selection's menu; they are played from the position on the board, and the board shows the position after them. It works in EPUB books, and in PDF or DjVu books with a text layer. If one move cannot be played, none is, and a message names it. The first time the board is opened, a tip shows how.
+- **Undo**: the curved arrow, right of the move button, takes back the last move of the line. Flip moved under the three dots.
+- **Editor**: the check mark starts the game from the position set up (lighter while the position cannot be played); back leaves the game as it was, after asking if the position was changed. A tap on a piece like the one chosen takes it away. The eraser is drawn as big as the pieces.
+
+Install: copy the `chessboard.koplugin` folder to `koreader/plugins/` and restart KOReader, or update it from Storefront or AppStore.
+
+If you enjoy the project, a star on GitHub is much appreciated. Please report bugs at https://github.com/FelipeMarelli/chessboard.koplugin/issues
+
 # v0.18.0 · 2026-11-29
 
 - **Variations**: go back and play another move and it becomes a variation; the line played before is kept, and every variation is saved with the book.
@@ -42,19 +52,3 @@ If you enjoy the project, a star on GitHub is much appreciated. Please report bu
 - The board now opens from Tools › "Chess board" in the reader menu, instead of Tools › More tools.
 
 Install: copy the `chessboard.koplugin` folder to `koreader/plugins/` and restart KOReader, or update it from Storefront or AppStore.
-
-# v0.10.0 · 2026-11-18
-
-First release of Chess Board, a KOReader plugin for reading chess books: an interactive board that floats over the page of the book.
-
-- Floating board over the book; taps outside it still turn pages and follow links.
-- Legal moves only, with castling, en passant, promotion, check, mate and stalemate.
-- A strip with the line of moves in book notation; step back and forward, or jump to the start and end.
-- Try variations: go back and play another move.
-- Position editor, with the side to move and castling deduced from the pieces.
-- Move and resize the window; hold the eye to peek at the text under it.
-- Made for e-ink; portrait and landscape; English and Spanish.
-
-Install: copy the `chessboard.koplugin` folder to `koreader/plugins/` and restart KOReader, or install it from Storefront or AppStore. Developed and tested on KOReader v2026.07.1 on a Kindle Paperwhite.
-
-Still in development: please report bugs at https://github.com/FelipeMarelli/chessboard.koplugin/issues
