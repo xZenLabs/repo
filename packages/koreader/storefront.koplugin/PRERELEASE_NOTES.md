@@ -1,3 +1,23 @@
+# 26.12.14-beta2 · 2026-12-14
+
+A quick beta that fixes the Featured tab in Screensavers.
+
+## Featured screensavers
+- **Newly featured screensavers now show first.** They were sometimes buried far down the list even though they showed first on the website.
+- **Featured now alternates between catalogs**, like *Most Downloaded* does after the featured screensavers.
+
+## Featured collections
+- **Collections can now be featured.** A featured collection appears as a card at the front of the *Featured* tab, with its cover and number of wallpapers. Tap it to open the collection.
+- Collection cards only show in the plain *Featured* view, not while you're searching, filtering or inside a collection.
+- The *Collections* button still lists every collection.
+
+## Heads up
+- **ReaderBackdrop images are paused for now.** They've changed how apps can access their catalog, and I've asked them about restoring it. Until then, only Storefront's own screensavers are in the list.
+
+**Full Changelog**: https://github.com/ultimatejimmy/storefront.koplugin/compare/26.12.14-beta...26.12.14-beta2
+
+**Full Changelog**: https://github.com/ultimatejimmy/storefront.koplugin/compare/26.12.14-beta...26.12.14-beta2
+
 # 26.12.14-beta · 2026-12-14
 
 A small beta ahead of the next stable release.
@@ -69,26 +89,3 @@ More refinement to Storefront's memory protection, plus a few improvements for p
 Thanks to @Gh9518 for the report (#5095).
 
 **Full Changelog**: https://github.com/ultimatejimmy/storefront.koplugin/compare/26.12.8-beta2...26.12.9-beta
-
-# 26.12.8-beta2 · 2026-12-08
-
-## What's new in 26.12.8-beta2
-This release is focused on keeping KOReader alive when memory gets really tight.
-
-### Fewer low-memory crashes
-- **Background jobs wait for room.** Storefront now learns roughly how much memory each background job needs (like a catalog update) and only starts it when there's enough free. If there isn't, it waits a little and tries again, or skips the job for now.
-- **What you're doing comes first.** If memory runs very low while something is working in the background, that background job is stopped so the book or screen you're using keeps running.
-- **If something has to go, it's the background job.** When the device truly runs out of memory, background tasks are now the first thing the system closes, not KOReader itself.
-- **Smarter cleanup.** Storefront frees memory more carefully while background work is running, which avoids a memory spike at exactly the wrong moment.
-- In testing on a memory-limited setup, KOReader stayed up in every run where the previous beta crashed. *The trade-off: on a struggling device, some background updates may be postponed or skipped.*
-
-### New setting
-- **Settings → Coordinate other plugins.** On by default. It lets Storefront hold back heavy background work from other plugins while memory is low. If another plugin ever acts strangely, turn this off; Storefront's own memory protection stays on either way.
-
-### Fixes
-- Storefront no longer loads its built-in catalog at the same time a catalog update is running, which could briefly double its memory use.
-- When browsing patch repositories, only real, runnable patch files are listed now. Developer and test files are skipped.
-
-*This is a beta. If you run into anything odd, please open an issue on GitHub.*
-
-**Full Changelog**: https://github.com/ultimatejimmy/storefront.koplugin/compare/26.12.1-beta...26.12.8-beta2

@@ -3,7 +3,7 @@
 # zenpm:auto-scraped
 id=koreader-physical-page-sync
 name=Koreader Physical Page Sync
-version=4.0
+version=4.0.1
 description=A non-destructive KOReader User Patch that synchronizes e-reader page turns with the actual physical pages of a printed book. If you care about reading statistics and tracking the real number of pa...
 author=yanllsama
 category=media
@@ -11,13 +11,13 @@ platforms=koreader
 dependencies=
 source=https://github.com/yanllsama/koreader-physical-page-sync
 stars=39
-updated_at=2026-12-14T20:01:13Z
-published_at=2026-12-13T14:55:02Z
+updated_at=2026-12-14T21:01:13Z
+published_at=2026-12-14T20:35:56Z
 readme_url=packages/koreader/koreader-physical-page-sync.koplugin/README.md
 readme_hash=54242c2544882a35139347b71f9df8e2b8dc72ac
 release_notes_url=packages/koreader/koreader-physical-page-sync.koplugin/RELEASE_NOTES.md
-release_notes_hash=01f0dda0ec924696bcfe6c65359583b2207b9f51a37df8641f42a454a04f9955
-releases=[{"tag_name":"v4.0","assets":[{"name":"physicalpagesyncpro.koplugin.zip","url":"https://github.com/yanllsama/koreader-physical-page-sync/releases/download/v4.0/physicalpagesyncpro.koplugin.zip","size":373283,"digest":"sha256:c507f0e2d52f1f49a51df34ff1d019a7320a2446b645bf44c1d8c89917070fbe"}],"name":"v4.0 — Physical Page Sync Pro (Full Plugin Release)"},{"tag_name":"v3.10","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/yanllsama/koreader-physical-page-sync/zipball/v3.10"}],"name":"v3.10 - KOReader Physical Page Sync"},{"tag_name":"v3.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/yanllsama/koreader-physical-page-sync/zipball/v3.0"}],"name":"v3.0 - KOReader Physical Page Sync"},{"tag_name":"v2.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/yanllsama/koreader-physical-page-sync/zipball/v2.0"}],"name":"v2.0 - KOReader Physical Page Sync"},{"tag_name":"v1.30","assets":[{"name":"statistics.koplugin.zip","url":"https://github.com/yanllsama/koreader-physical-page-sync/releases/download/v1.30/statistics.koplugin.zip","size":49682,"digest":"sha256:dc8cbb68e7dc79ad5e9d791e4dd669dcd6c148aa07311879838857060905c2e1"}],"name":"v1.30 - KOReader Fiziksel Sayfa Senkronizasyonu"},{"tag_name":"v1.20","assets":[{"name":"statistics.koplugin.zip","url":"https://github.com/yanllsama/koreader-physical-page-sync/releases/download/v1.20/statistics.koplugin.zip","size":48174,"digest":"sha256:fbe0c25b454bc4e060b647b5a6e95dcebdd24e3081304416721ef7636e00cdd5"}],"name":"v1.20 - KOReader Physical Page Sync"},{"tag_name":"koreader-plugin","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/yanllsama/koreader-physical-page-sync/zipball/koreader-plugin"}],"name":"v1.11 - KOReader Physical Page Sync"},{"tag_name":"koreader","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/yanllsama/koreader-physical-page-sync/zipball/koreader"}],"name":"v1.1 -  KOReader Physical Page Sync"}]
+release_notes_hash=3082299aeef5b36a00490611d4a91ec8f9bb9285574b54ac065afe42f010ed2f
+releases=[{"tag_name":"v4.0.1","assets":[{"name":"physicalpagesyncpro.koplugin.zip","url":"https://github.com/yanllsama/koreader-physical-page-sync/releases/download/v4.0.1/physicalpagesyncpro.koplugin.zip","size":374512,"digest":"sha256:7dde0e3a105d1e47a348c25729f012bce89736996e8599ba7c7056e7c31b3080"}],"name":"v4.0.1 — Physical Page Sync Pro"},{"tag_name":"v4.0","assets":[{"name":"physicalpagesyncpro.koplugin.zip","url":"https://github.com/yanllsama/koreader-physical-page-sync/releases/download/v4.0/physicalpagesyncpro.koplugin.zip","size":373283,"digest":"sha256:c507f0e2d52f1f49a51df34ff1d019a7320a2446b645bf44c1d8c89917070fbe"}],"name":"v4.0 — Physical Page Sync Pro (Full Plugin Release)"},{"tag_name":"v3.10","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/yanllsama/koreader-physical-page-sync/zipball/v3.10"}],"name":"v3.10 - KOReader Physical Page Sync"},{"tag_name":"v3.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/yanllsama/koreader-physical-page-sync/zipball/v3.0"}],"name":"v3.0 - KOReader Physical Page Sync"},{"tag_name":"v2.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/yanllsama/koreader-physical-page-sync/zipball/v2.0"}],"name":"v2.0 - KOReader Physical Page Sync"},{"tag_name":"v1.30","assets":[{"name":"statistics.koplugin.zip","url":"https://github.com/yanllsama/koreader-physical-page-sync/releases/download/v1.30/statistics.koplugin.zip","size":49682,"digest":"sha256:dc8cbb68e7dc79ad5e9d791e4dd669dcd6c148aa07311879838857060905c2e1"}],"name":"v1.30 - KOReader Fiziksel Sayfa Senkronizasyonu"},{"tag_name":"v1.20","assets":[{"name":"statistics.koplugin.zip","url":"https://github.com/yanllsama/koreader-physical-page-sync/releases/download/v1.20/statistics.koplugin.zip","size":48174,"digest":"sha256:fbe0c25b454bc4e060b647b5a6e95dcebdd24e3081304416721ef7636e00cdd5"}],"name":"v1.20 - KOReader Physical Page Sync"},{"tag_name":"koreader-plugin","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/yanllsama/koreader-physical-page-sync/zipball/koreader-plugin"}],"name":"v1.11 - KOReader Physical Page Sync"},{"tag_name":"koreader","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/yanllsama/koreader-physical-page-sync/zipball/koreader"}],"name":"v1.1 -  KOReader Physical Page Sync"}]
 source_type=release
 source_asset=physicalpagesyncpro.koplugin.zip
-size=373283
+size=374512

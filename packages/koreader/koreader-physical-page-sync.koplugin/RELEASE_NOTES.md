@@ -1,3 +1,13 @@
+# v4.0.1 · 2026-12-14
+
+# Physical Page Sync Pro v4.0.1
+
+- **Much faster font & screen rotation updates:** Reuses the cached character-per-page map instead of rescanning the book, cutting recalculation time from ~25s down to a couple of seconds on slower devices and large EPUBs.
+- **Fixed color theme swatches on color e-readers:** Color picker dots, iOS toggles, progress bars, and vector badges now render in true RGB pastel colors instead of grayscale.
+- **Zero data loss on sleep, battery drain, or exiting KOReader:** In-progress partial physical page time is now saved per book (only on sleep or mid-page book exit, never on every turn) and seamlessly restored when reopening.
+- **Continuous timer pause in all sub-modals:** Reading timer now stays paused while browsing Advanced Settings, Status Summary, Chapter Lengths, Live Preview, Reading Profiles, Book Map, and Bookmarks.
+- **Font lock & performance polish:** Applying a Reading Profile with Lock enabled now updates the locked font size properly; cached theme palette and removed ~180 lines of unused code for snappier menus.
+
 # v4.0 · 2026-12-13
 
 hysical Page Sync Pro v4.0 is here — the full KOReader plugin evolution of the 2-physical-page-sync.lua user patch.
@@ -72,15 +82,3 @@ Instant 0-Second Startup (Smart CPP Cache): Replaced repetitive binary search ca
 Font Size Lock & Protection Engine: Prevents accidental font size alterations while physical page sync is active by hooking ReaderFont and configuration dialogs.
 Book Map Widget Synchronization: Fully maps Book Map tick marks 1:1 to physical pages; chapters (TOC), bookmarks, and reading pointers scale accurately, with seamless tap-to-screen navigation.
 Completed Books & Sleep Timer Fixes: Fixed stats freezing on books previously marked complete and resolved ghost time increments after device sleep/resume cycles.
-
-# v1.30 · 2026-07-09
-
-**API and Limits: Switched to Open Library due to Google Books API restrictions, and HTTP errors when fetching page counts have been fixed.
-
-**Book Map Layout: Fixed the issue where the Book Map would get cropped at the end when the physical page count (e.g., 384) differed from the native document page count (e.g., 564). The map now opens smoothly in its original dimensions without breaking the layout. Please note that due to current restrictions, page ticks may occasionally appear blank. This issue will be addressed in future updates.
-
-**Progress Arrow: The progress arrow (▲) now points to your current page with pinpoint accuracy.
-
-**Database Stability: The core infrastructure that accurately saves reading time and pages to the KOReader statistics database was preserved and fully secured while making these improvements.
-
-**Fixed the page count glitch on the book status screen upon finishing a book
