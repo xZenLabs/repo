@@ -1,3 +1,12 @@
+# v0.20.0 · 2026-12-14
+
+- **Settings**: a gear, under the three dots (in the split screen, in the drawer behind them), opens the settings.
+- **Margins in the split screen**: a top and a bottom margin, in pixels, leave room between the board and the edge of the screen it touches, for a status bar another plugin draws there, such as Bookends (#1). Set each with − and + (hold for bigger steps), or tap the number to type it; Save applies and keeps them for every book, Default values sets them back to 0. The room left is cleared to the page's white.
+
+Install: copy the `chessboard.koplugin` folder to `koreader/plugins/` and restart KOReader, or update it from Storefront or AppStore.
+
+If you enjoy the project, a star on GitHub is much appreciated. Please report bugs at https://github.com/yayoikusama314/chessboard.koplugin/issues
+
 # v0.19.0 · 2026-12-13
 
 - **Play a line from the book**: select the moves of a line in the text and tap "Play on the board" in the selection's menu; they are played from the position on the board, and the board shows the position after them. It works in EPUB books, and in PDF or DjVu books with a text layer. If one move cannot be played, none is, and a message names it. The first time the board is opened, a tip shows how.
@@ -46,9 +55,3 @@ If you enjoy the project, a star on GitHub is much appreciated. Please report bu
 Install: copy the `chessboard.koplugin` folder to `koreader/plugins/` and restart KOReader, or update it from Storefront or AppStore.
 
 If you enjoy the project, a star on GitHub is much appreciated. Please report bugs at https://github.com/FelipeMarelli/chessboard.koplugin/issues
-
-# v0.10.1 · 2026-11-18
-
-- The board now opens from Tools › "Chess board" in the reader menu, instead of Tools › More tools.
-
-Install: copy the `chessboard.koplugin` folder to `koreader/plugins/` and restart KOReader, or update it from Storefront or AppStore.
