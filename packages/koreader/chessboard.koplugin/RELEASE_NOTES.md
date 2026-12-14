@@ -1,3 +1,13 @@
+# v0.21.0 · 2026-12-14
+
+- **Minimize** (#2): a new button in the main row of the floating window, next to move, takes the board down to a small tile with a knight in the bottom right corner, so the whole page is free to read. Tap the tile and the board comes back where it was and as big. The tile keeps above KOReader's status bar (and the bottom edge set in the settings), and you can drag it anywhere on the screen.
+- **The pencil moved**: the position editor now opens from the three dots, first in the top row; minimize took its place in the main row.
+- **Undo on the right**: the take-back button now sits on the right of the main row, next to the fork button.
+
+Install: copy the `chessboard.koplugin` folder to `koreader/plugins/` and restart KOReader, or update it from Storefront or AppStore.
+
+If you enjoy the project, a star on GitHub is much appreciated. Please report bugs at https://github.com/yayoikusama314/chessboard.koplugin/issues
+
 # v0.20.1 · 2026-12-14
 
 - **More buttons in two rows**: the three dots now show their buttons in two rows, so they are no longer cramped: start over, delete variation, QR code, dark mode and settings above; back, flip, size and split screen below, with close on the right.
@@ -37,15 +47,6 @@ If you enjoy the project, a star on GitHub is much appreciated. Please report bu
 - The editor's palette always shows White's pieces; the color button sets the color placed and the side to move.
 - In the split screen the moves go on a box, white in the light look and dark in the dark one.
 - The close button moved under the three dots.
-
-Install: copy the `chessboard.koplugin` folder to `koreader/plugins/` and restart KOReader, or update it from Storefront or AppStore.
-
-If you enjoy the project, a star on GitHub is much appreciated. Please report bugs at https://github.com/FelipeMarelli/chessboard.koplugin/issues
-
-# v0.17.1 · 2026-11-22
-
-- Fixed: with the split screen, a PDF or DjVu in KOReader's reflow mode is now reflowed for the book's half, with the text as big as on the whole screen. Before, it was reflowed for the whole screen, so dragging the divider changed nothing and, with the book on the left or right, the page was cut.
-- Fixed: with the split screen, dragging the divider keeps the place down a long page (a reflowed one) instead of going back to its top.
 
 Install: copy the `chessboard.koplugin` folder to `koreader/plugins/` and restart KOReader, or update it from Storefront or AppStore.
 
