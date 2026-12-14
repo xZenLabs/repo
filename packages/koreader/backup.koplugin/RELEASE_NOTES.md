@@ -1,3 +1,29 @@
+# 26.12.14 · 2026-12-14
+
+## What's new in 26.12.14
+
+This rolls up everything since 26.11.6, so if you're coming from the last stable release, this is the one to grab.
+
+### Fixes
+
+- **Reading history and stats restore no longer crashes.** Restoring your reading statistics and vocabulary databases now waits until the next KOReader startup instead of swapping files while they're in use. Backups of these databases are also cleaner and get checked before they're restored.
+- **Restore no longer hangs** when the saved book folder list was corrupted. Older backups affected by this will now restore properly.
+- **Selected Subfolders backups now include your books.** Previously, picking specific folders could silently leave out every book. The plugin now also warns you before a manual backup if the folders you picked have no books in them.
+- **Newly installed plugins, patches, fonts and dictionaries are now included in backups.** They used to be skipped unless you re-saved your selection, which meant scheduled backups never picked them up.
+- **No more duplicate `settings.reader.lua` entries.** Some backups held two copies, and on restore the old one could win and revert your settings. Fixed, and existing backups restore the correct copy.
+- **The backup reminder now survives** when Storefront stops a single background job.
+
+### Under the hood
+
+- Better integration with Storefront's Memory Conductor, so backups, restores, and cloud transfers play nicer with memory on low-RAM devices.
+- Backed-up databases are now saved as a single consistent snapshot.
+- Extracted backup manifests now get proper file permissions.
+- Translations updated for the new messages.
+
+*Thanks to everyone who reported issues (#22, #23, #24, #25).*
+
+**Full Changelog**: https://github.com/ultimatejimmy/backup.koplugin/compare/26.11.6...26.12.14
+
 # 26.11.6 · 2026-11-06
 
 ## What's New
@@ -58,9 +84,3 @@ You can now organize your cloud backups into subfolders (such as `mine/koreader 
 - make beam logic from low memory devices reliable/efficient
 
 **Full Changelog**: https://github.com/ultimatejimmy/backup.koplugin/compare/26.9.28.2...26.9.28.3
-
-# 26.9.28.2 · 2026-09-28
-
-Various bugfixes
-
-**Full Changelog**: https://github.com/ultimatejimmy/backup.koplugin/compare/26.9.28.1...26.9.28.2

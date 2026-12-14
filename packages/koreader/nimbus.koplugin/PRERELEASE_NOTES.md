@@ -1,3 +1,20 @@
+# 26.12.14-beta · 2026-12-14
+
+A small follow-up to the multiple accounts beta.
+
+## Changed
+
+- **A proper back button inside folders.** The arrow and folder name were small and squeezed in after the account name. They're now a larger button at the start of the row, with a bigger area to tap. The account name waits at the top level, where you switch accounts.
+
+## Also new
+
+- **Web app:** you can set a book's reading status yourself, and a book marked unread now saves at 0%.
+
+Thanks for the feedback on the last beta. If anything about accounts feels off, let me know.
+
+
+**Full Changelog**: https://github.com/ultimatejimmy/nimbus/compare/calibre-26.12.11...26.12.14-beta
+
 # 26.12.11-beta · 2026-12-11
 
 This beta lets you use more than one cloud account, for people whose library is spread across providers.
@@ -99,18 +116,3 @@ This beta gives you a say before Nimbus moves any books, and carries your rating
 This is a beta, so please let me know if anything moves, or doesn't, in a way you didn't expect.
 
 **Full Changelog**: https://github.com/ultimatejimmy/nimbus/compare/calibre-26.12.7...26.12.5-beta
-
-# calibre-26.12.6-beta · 2026-12-04
-
-This beta makes the Calibre plugin safer when Google Drive has trouble answering.
-
-## Fixed
-
-- **Your cloud library is protected from connection errors.** A failed Google Drive request could be mistaken for an empty library, which risked saving over your real one.
-- **No extra folders from failed requests.** A bad connection can no longer lead Nimbus to create a second copy of its folders.
-- **Clearer failures.** If Google Drive has a problem, the sync now stops and tells you, so you can try again.
-
-This is a beta, so it won't show up through the plugin's update check. Download **NimbusCalibre.zip** from this page, load it in Calibre and restart.
-
-
-**Full Changelog**: https://github.com/ultimatejimmy/nimbus/compare/26.12.4-beta7...calibre-26.12.6-beta
