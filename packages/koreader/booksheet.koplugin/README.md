@@ -4,7 +4,8 @@
 
 <img src="images/booksheet.png" width="536" alt="The Booksheet: four book sections above a list of book news">
 
-- Pick **four sections**: any mix of bestseller lists by genre, or see what's **Just out**, or **Reviewed this week**.
+- Pick **two or four sections**: any mix of bestseller lists by genre, or see what's **Just out**, or **Reviewed this week**.
+- Show **one, two or three books** in each section. With fewer books or sections, more headlines fit on the page.
 - Page through the **top 10** in each section with **More** and **Back**.
 - Read **Book news** headlines from the sources you turn on.
 - Tap any book or headline for details, add a book to a **Want to read** list, or get a **QR code** to open it on your phone at your favorite online store.
@@ -40,20 +41,28 @@ It should be pretty self-explanatory. But just in case:
 
 | Tapping a book | Tapping a headline |
 |:---:|:---:|
-| ![A pop-up for The Calamity Club with its cover, author, list rank, description, and buttons for Want to read and QR Code to Book](images/book.png) | ![A pop-up for a Lit Hub article with its source, date, opening text, and buttons for Read article and QR Code to Article](images/article.png) |
+| ![A pop-up for Theo of Golden with its cover, author, list rank, description, and buttons for Want to read and QR Code to Book](images/book.png) | ![A pop-up for a Lit Hub article with its source, date, opening text, and buttons for Read article and QR Code to Article](images/article.png) |
+
+### Layouts
+
+Choose how much room goes to books and how much to news. Here are three of the possible layouts:
+
+| 4 sections, 3 books | 4 sections, 2 books | 2 sections, 3 books |
+|:---:|:---:|:---:|
+| ![Four sections with three books each, above three headlines](images/booksheet.png) | ![Four sections with two books each, above a longer list of headlines](images/layout-4x2.png) | ![Two sections with three books each, with headlines filling the rest of the page](images/layout-2x3.png) |
 
 ### Book news
 
-Book news shows the 20 newest stories from the past 7 days across the sources you turn on in Settings, newest first.
+Book news shows the 30 newest stories from the past 7 days across the sources you turn on in Settings, newest first.
 
 ### Settings
 
 Tap **Settings** in the bottom-right corner:
 
-- **Your sections**: choose what goes in each of the four spots.
+- **Your sections**: choose two or four sections, how many books each shows, and what goes in each spot.
 - **Book covers**: show or hide the cover on the #1 book of each bestseller list.
 - **Text size**: small, medium or large.
-- **News sources**: The New York Times, NPR Books, Lit Hub, Book Riot, Locus, Reactor and The eBook Reader. (If you have a favorite book-news source with an RSS feed and you think it should be here, let me know!)
+- **News sources**: The New York Times, NPR Books, Lit Hub, Book Marks, Book Riot, Locus, Reactor and The eBook Reader. (If you have a favorite book-news source with an RSS feed and you think it should be here, let me know!)
 - **Want to read**: your saved books.
 - **Book QR codes open at**: Bookshop.org, Kobo, Amazon, Apple Books, Libby or WorldCat. For Libby, you can enter your library so the code opens a search there.
 - **Update automatically**: on open, once a day, or manually. "On open" doesn't actually update if the most recent update was less than an hour ago.

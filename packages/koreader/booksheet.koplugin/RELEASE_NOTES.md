@@ -1,3 +1,17 @@
+# v1.1.0 · 2026-12-14
+
+### WHAT'S NEW
+
+**Make more room for headlines!** In Settings, you can now choose two or four sections for the book lists, and/or show fewer books in each one, to make room for more headlines on the bottom.
+
+Also, **I've added a new news source: Book Marks** (bookmarks.reviews), the book review aggregator. It's on by default for new installs. If you already use The Booksheet, turn it on under Settings → News sources.
+
+And if you have a favorite book news or reviews site, and it has an RSS feed, please send it to me! I can't promise to add everything, but I'll see what I can do.
+
+### TO INSTALL OR UPDATE
+
+Download `booksheet.koplugin.zip` below and unzip it. Copy the `booksheet.koplugin` folder into KOReader's `plugins` folder (on a Kobo, `.adds/koreader/plugins/`), replacing the old one. Eject the device and restart KOReader.
+
 # v1.0.0 · 2026-11-24
 
 The Booksheet is a full-screen, one-page newspaper of book news for KOReader, made up of the sections you choose and pulled from free sources.
