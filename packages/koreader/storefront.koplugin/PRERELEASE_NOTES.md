@@ -1,3 +1,18 @@
+# 26.12.14-beta · 2026-12-14
+
+A small beta ahead of the next stable release.
+
+## Memory Conductor is now optional
+- *Memory Conductor* helps stop KOReader from running out of memory by making plugins take turns with heavy background work. It's still **experimental**, so it's now **off unless you turn it on** in *Settings*.
+- **If you've been using an earlier beta, you'll need to turn it back on.**
+- If KOReader closes unexpectedly, Storefront may offer to turn it on for you.
+
+## Fixes
+- The catalog signature no longer shows *Invalid* now and then when nothing is wrong.
+- The Back button now closes Storefront's confirmation messages on devices with physical buttons.
+
+**Full Changelog**: https://github.com/ultimatejimmy/storefront.koplugin/compare/26.12.10-beta...26.12.14-beta
+
 # 26.12.10-beta · 2026-12-10
 
 This beta is mostly about making Storefront safer, plus some fixes for using it offline.
@@ -77,22 +92,3 @@ This release is focused on keeping KOReader alive when memory gets really tight.
 *This is a beta. If you run into anything odd, please open an issue on GitHub.*
 
 **Full Changelog**: https://github.com/ultimatejimmy/storefront.koplugin/compare/26.12.1-beta...26.12.8-beta2
-
-# 26.12.1-beta · 2026-12-01
-
-
-## Memory Conductor improvements
-
-This update makes the Memory Conductor, which protects Kindles from running out of memory, safer for the other plugins on your device.
-
-- **KOReader's own plugins are left alone.** Auto-suspend, auto-turn, auto-warmth, KOSync and the rest of the built-in plugins now run on their normal schedule and never wait in line.
-- **Other plugins' timers are no longer dropped.** If memory was very low or the device went to sleep, a plugin's background timer could be lost for good. Now it just waits and runs once things settle down.
-- **Fewer false alarms.** The Conductor no longer mistakes some of KOReader's own timers, like notification timeouts, for a plugin's background work.
-- **Stuck background tasks get stopped** instead of overlapping with the next one.
-- **Slightly lighter on the device.** Less time spent checking memory and fewer extra timers.
-- **Small fix:** a plugin named something like "sink" is no longer confused with an unrelated window that happens to contain that word.
-
-*If you saw odd delays in auto-sleep or page turning on a recent beta, this should fix it.*
-
-
-**Full Changelog**: https://github.com/ultimatejimmy/storefront.koplugin/compare/26.11.24-beta...26.12.1-beta
