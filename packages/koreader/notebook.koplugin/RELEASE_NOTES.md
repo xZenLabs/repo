@@ -1,3 +1,21 @@
+# v1.11.3 · 2026-12-14
+
+## [1.11.3](https://github.com/pierspad/notebook.koplugin/compare/v1.11.2...v1.11.3) (2026-12-14)
+
+### 🐛 Bug Fixes
+
+* **gallery:** keep Updates above the Simple UI navigation bar ([efc4116](https://github.com/pierspad/notebook.koplugin/commit/efc4116419d490daad14d3d57e13d1cf4c1880a9))
+* **scribe:** isolate notebook views from stock Home redraws across sleep ([9bc509a](https://github.com/pierspad/notebook.koplugin/commit/9bc509abb952cb07769caf222207141ff45af7d4))
+
+### 🔧 Improvements
+
+* **canvas:** reuse dense page snapshots across append-only edits ([d5ddd58](https://github.com/pierspad/notebook.koplugin/commit/d5ddd58562d09cbe5d6515b7a36d6dd2be31a0eb))
+* **eraser:** flush pending repairs at the remaining frame deadline ([499e44b](https://github.com/pierspad/notebook.koplugin/commit/499e44b67e706ff7a3a0e1564b829a29fa14575f))
+* **ink:** preview pen and marker tones during fast monochrome input ([69d1e7e](https://github.com/pierspad/notebook.koplugin/commit/69d1e7e884ff629cca6cb9a2791bd0c10c83abcb))
+* **menus:** draw color swatches with exact horizontal spans ([6e01570](https://github.com/pierspad/notebook.koplugin/commit/6e01570f4b8974e1ad65cf7884d97e8edad21d7c))
+* **menus:** repaint changed tool options and fit compact displays ([36d7b8d](https://github.com/pierspad/notebook.koplugin/commit/36d7b8dd46bd45feba403a3332891a97661c2e13))
+* **shapes:** adapt preview cadence and coalesce snap timers ([38988aa](https://github.com/pierspad/notebook.koplugin/commit/38988aa057c2293fe176c11b4930168377821b22))
+
 # v1.11.2 · 2026-11-14
 
 ## [1.11.2](https://github.com/pierspad/notebook.koplugin/compare/v1.11.1...v1.11.2) (2026-11-14)
@@ -66,11 +84,3 @@
 ### ✨ New Features
 
 * add gallery grid density toggle (3x2 vs 4x3) and center cards vertically ([e59ef95](https://github.com/pierspad/notebook.koplugin/commit/e59ef959c0d07685302581139b7e541b1e7ac803))
-
-# v1.9.1 · 2026-10-23
-
-## [1.9.1](https://github.com/pierspad/notebook.koplugin/compare/v1.9.0...v1.9.1) (2026-10-23)
-
-### 🐛 Bug Fixes
-
-* keep KOReader input chain safe after closing a notebook ([856f2ec](https://github.com/pierspad/notebook.koplugin/commit/856f2ec243f13dd923a09caa04e3ca7f60114cfa))

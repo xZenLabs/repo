@@ -1,3 +1,23 @@
+# 0.6.1-beta.1 · 2026-12-14
+
+**This is a pre-release for testing.** Please try it and tell me how it goes! If something's wrong, [open an issue](https://github.com/mysticknits/pencil.koplugin/issues) and mention `0.6.1-beta.1`.
+
+It has everything from [0.6.0](https://github.com/mysticknits/pencil.koplugin/releases/tag/0.6.0), plus two fixes. It needs KOReader 2026.07 or newer, and as always with a pre-release, please back up your books' `.sdr` folders first.
+
+## What's new since 0.6.0
+
+- **Highlighter strokes no longer hide the text.** They're now blended onto the page the way KOReader's own highlights are, so the words underneath stay readable. In night mode they show as a soft tint. (#118, fixes #117)
+- **Ink is saved where KOReader keeps your book's metadata.** If you've set **Book metadata location** to the docsettings or hash folder, Pencil now saves there too, instead of always leaving a `.sdr` folder next to the book. Ink that's already saved somewhere else is moved over the first time you open the book, along with its annotation previews. (#119, fixes #12)
+
+## What to test
+
+- Highlighting with the side button (with **Text highlight** turned off): can you read the text through it? Does it feel as quick as before, especially on a page with lots of highlights?
+- Night mode with highlights on the page.
+- If you use the docsettings or hash folder: open a book you've written in, check all your ink is still there, and that the `.sdr` next to the book is gone.
+- Books on an SD card, if your device has one.
+
+**Full changelog**: https://github.com/mysticknits/pencil.koplugin/compare/0.6.0...0.6.1-beta.1
+
 # 0.6.0-beta.2 · 2026-11-01
 
 **This is a pre-release for testing.** Please try it and tell me how it goes! If something's wrong, [open an issue](https://github.com/mysticknits/pencil.koplugin/issues) and mention `0.6.0-beta.2`.

@@ -1,3 +1,14 @@
+# 26.12.14-beta3 · 2026-12-14
+
+## 26.12.14-beta3
+
+**Fixes**
+- **Wrong words underlined.** If a character was known as "His Majesty" or "Little one", every "His" or "one" in the book got underlined too. The plugin now only underlines the full alias, and ignores titles, pronouns, numbers and lowercase words when it breaks a name into parts. The same goes for the highlighting in *Find Mentions*.
+- **Underlines inside longer words.** "one" is no longer underlined in "anyone", and a short name is no longer underlined inside a longer one.
+- Your underlines will be rebuilt once the next time you open each book, so the old stray ones clear up on their own. (#184)
+
+**Full Changelog**: https://github.com/ultimatejimmy/xray.koplugin/compare/26.12.14-beta2...26.12.14-beta3
+
 # 26.12.14-beta2 · 2026-12-14
 
 ## 26.12.14-beta2
@@ -72,28 +83,3 @@ Thanks to @Pepe-PL for the idea behind the summaries.
 - The AI may reword your edit as the story develops.
 
 **Full Changelog**: https://github.com/ultimatejimmy/xray.koplugin/compare/26.12.5-beta...26.12.10-beta
-
-# 26.12.5-beta · 2026-12-05
-
-## Edit and delete X-Ray entries
-
-You can now fix the AI when it gets something wrong.
-
-- **Edit** descriptions, roles, status, occupation and gender. Your change applies from the page you're on, so earlier pages stay as they were.
-- **Delete** entries you don't want. Updates won't add them back, and you can restore them from *Maintenance > Deleted Entries*.
-- **Undo** your edits any time with the restore button on the edit screen.
-- A new full-page editor, with *Page up* and *Page down* for long descriptions.
-
-## Fixes
-
-- Long popups no longer run off the screen.
-- Enter and the D-pad centre button now work in popups and cards.
-- Touch devices no longer show a highlight until you use the arrow keys.
-
-## Good to know (beta)
-
-- If X-Ray had already read ahead, later pages show your edited text until it learns something new.
-- Names, aliases and timeline events can't be edited yet.
-- *Rebuild X-Ray Data* removes your edits. Deletions are kept.
-
-**Full Changelog**: https://github.com/ultimatejimmy/xray.koplugin/compare/26.12.4-beta...26.12.5-beta
