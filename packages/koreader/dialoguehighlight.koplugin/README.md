@@ -1,6 +1,6 @@
 # Dialogue Highlight (`dialoguehighlight.koplugin`)
 
-**Version 0.3.0** — A KOReader plugin that visually distinguishes spoken dialogue in reflowable ebooks without altering the book file or breaking reflow.
+**Version 0.3.1** — A KOReader plugin that visually distinguishes spoken dialogue in reflowable ebooks without altering the book file or breaking reflow.
 
 ## Previews (Simulated Renders)
 

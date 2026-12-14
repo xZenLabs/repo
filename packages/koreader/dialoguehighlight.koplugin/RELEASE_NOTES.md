@@ -1,3 +1,8 @@
+# v0.3.1 · 2026-12-14
+
+### Fixed
+- **Old-KOReader search warning**: when KOReader is both missing an internal and too old to search across inline tags, the message now mentions both instead of only the missing internal. A `findText` that cannot be identified as KOReader's search wrapper no longer risks a false "too old" warning.
+
 # v0.3.0 · 2026-12-14
 
 ### Added
@@ -42,8 +47,3 @@
 
 ### Added
 - **Dim dialogue (`dim_dialogue`)**: Inverse of `Dim narration` — softens spoken dialogue toward the background while keeping narration, margins, footer, and saved highlights at full contrast. Works across light, sepia, and dark modes on both grayscale e-ink (fast `TYPE_BB8` path, all 4 rotations) and color RGB screens, and is included in the Style menu and `Cycle dialogue highlight style` Dispatcher action.
-
-# v0.2.1 · 2026-11-30
-
-### Fixed
-- Fixed multi-paragraph English dialogue detection when an unclosed curly quote starts mid-paragraph (for example, after a dialogue tag or narration like `“First clause,” she says. “Long speech continuing across paragraphs.`).
