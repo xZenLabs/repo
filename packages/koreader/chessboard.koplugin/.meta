@@ -3,7 +3,7 @@
 # zenpm:auto-scraped
 id=chessboard
 name=Chessboard
-version=0.20.0
+version=0.20.1
 description=Read chess books without a real board. A floating, interactive chessboard for your e-reader that lets you play out every move right on the page. KOReader plugin.
 author=FelipeMarelli
 category=games
@@ -11,12 +11,12 @@ platforms=koreader
 dependencies=
 source=https://github.com/yayoikusama314/chessboard.koplugin
 stars=8
-updated_at=2026-12-14T14:01:10Z
-published_at=2026-12-14T03:11:58Z
+updated_at=2026-12-14T15:01:13Z
+published_at=2026-12-14T14:50:30Z
 readme_url=packages/koreader/chessboard.koplugin/README.md
-readme_hash=74f673affdd544a3b9b6d925b8d2bdf4d196e215
+readme_hash=a3d1b8d0567c0114cba54ff88f6aeaa19f93d4bf
 release_notes_url=packages/koreader/chessboard.koplugin/RELEASE_NOTES.md
-release_notes_hash=da5c024024d1da20702ae70b95e33d34452458b8ba151a427a570aecc8c752a1
-releases=[{"tag_name":"v0.20.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/yayoikusama314/chessboard.koplugin/zipball/v0.20.0"}],"name":"v0.20.0"},{"tag_name":"v0.19.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/yayoikusama314/chessboard.koplugin/zipball/v0.19.0"}],"name":"v0.19.0"},{"tag_name":"v0.18.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/yayoikusama314/chessboard.koplugin/zipball/v0.18.0"}],"name":"v0.18.0"},{"tag_name":"v0.17.1","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/yayoikusama314/chessboard.koplugin/zipball/v0.17.1"}],"name":"v0.17.1"},{"tag_name":"v0.17.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/yayoikusama314/chessboard.koplugin/zipball/v0.17.0"}],"name":"v0.17.0"},{"tag_name":"v0.10.1","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/yayoikusama314/chessboard.koplugin/zipball/v0.10.1"}],"name":"v0.10.1"},{"tag_name":"v0.10.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/yayoikusama314/chessboard.koplugin/zipball/v0.10.0"}],"name":"v0.10.0"}]
+release_notes_hash=1fa6a1b7c8cbec9cc2fd6d89d8f89dc7e1c67b597d86a0c8c7cb67ed883e8ecd
+releases=[{"tag_name":"v0.20.1","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/yayoikusama314/chessboard.koplugin/zipball/v0.20.1"}],"name":"v0.20.1"},{"tag_name":"v0.20.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/yayoikusama314/chessboard.koplugin/zipball/v0.20.0"}],"name":"v0.20.0"},{"tag_name":"v0.19.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/yayoikusama314/chessboard.koplugin/zipball/v0.19.0"}],"name":"v0.19.0"},{"tag_name":"v0.18.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/yayoikusama314/chessboard.koplugin/zipball/v0.18.0"}],"name":"v0.18.0"},{"tag_name":"v0.17.1","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/yayoikusama314/chessboard.koplugin/zipball/v0.17.1"}],"name":"v0.17.1"},{"tag_name":"v0.17.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/yayoikusama314/chessboard.koplugin/zipball/v0.17.0"}],"name":"v0.17.0"},{"tag_name":"v0.10.1","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/yayoikusama314/chessboard.koplugin/zipball/v0.10.1"}],"name":"v0.10.1"},{"tag_name":"v0.10.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/yayoikusama314/chessboard.koplugin/zipball/v0.10.0"}],"name":"v0.10.0"}]
 source_type=source
 source_url=https://codeload.github.com/yayoikusama314/chessboard.koplugin/zip/refs/heads/main

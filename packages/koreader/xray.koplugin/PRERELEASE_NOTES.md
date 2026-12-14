@@ -1,3 +1,17 @@
+# 26.12.14-beta2 · 2026-12-14
+
+## 26.12.14-beta2
+
+A quick follow-up to 26.12.14-beta, again thanks to **Lactorn**, whose pull requests helped me spot these.
+
+### Find Mentions
+
+- **Jumps are accurate in books with no table of contents.** In these books, many mentions opened a page or so away from the name. They now land on the right page.
+- **Much faster in books with a single chapter entry.** Some books list the whole text as one chapter, and finding mentions in them could take minutes on an e-reader. It now takes a few seconds.
+- *One thing to expect:* mention lists you've already opened will refresh themselves once, the next time you open them. After that they open right away again.
+
+**Full Changelog**: https://github.com/ultimatejimmy/xray.koplugin/compare/26.12.14-beta...26.12.14-beta2
+
 # 26.12.14-beta · 2026-12-14
 
 ## 26.12.14-beta
@@ -83,24 +97,3 @@ You can now fix the AI when it gets something wrong.
 - *Rebuild X-Ray Data* removes your edits. Deletions are kept.
 
 **Full Changelog**: https://github.com/ultimatejimmy/xray.koplugin/compare/26.12.4-beta...26.12.5-beta
-
-# 26.12.4-beta · 2026-12-04
-
-## 26.12.4-beta
-
-### Fixed
-- **No more long freezes after an X-Ray update.** On older e-ink devices, KOReader could stop responding for 10 to 30 seconds while new results were being added, especially in long books. Button presses made during that time would then all fire at once. ([#180](https://github.com/ultimatejimmy/xray.koplugin/issues/180))
-
-### What's changed behind the scenes
-- Figuring out where each *new* character, place or term first appears now happens **in the background**, so you can keep reading while it works.
-- Entries you already have keep their existing spoiler position, with no need to search the book again.
-
-### Good to know
-- For a short while after an update, a brand new name might show up a little before its first actual mention. This corrects itself once the background step finishes.
-- If your device is low on memory or you close the book early, the correction waits until your next X-Ray update.
-
-**This is a beta.** If you still see freezes, or names showing up too early, please [open an issue](https://github.com/ultimatejimmy/xray.koplugin/issues) and include your device and a log.
-
-Thanks to **@tramch** for the detailed report and timings.
-
-**Full Changelog**: https://github.com/ultimatejimmy/xray.koplugin/compare/26.12.1-beta...26.12.4-beta

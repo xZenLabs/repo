@@ -41,7 +41,7 @@ With a book open, the board opens and closes from the reader menu, under Tools â
 - **Play**: tap a piece, then the target square.
 - **Walk the line**: the arrows go back and forward one move; held down, they go to the start and the end.
 - **Variations**: go back and play a different move to start a variation; the moves played before stay. Reaching a fork, its moves show as chips: tap one to follow it. The fork button, left of the arrows, goes back to the last fork. The scissors, under the three dots, delete the variation you are in, after asking.
-- **More buttons**: the three dots show the buttons used less often: flip, size, start over, delete variation, split screen, QR code, dark mode, settings and close. Back shows the main row again.
+- **More buttons**: the three dots show the buttons used less often, in two rows: start over, delete variation, QR code, dark mode and settings above; flip, size and split screen below, next to back, with close on the right. Back shows the main row again.
 - **Move and resize**: drag the move button, the cross of arrows, to take the window somewhere else; while the finger is on it, the window frame thickens. The size button, under the three dots, makes it smaller or bigger.
 - **Undo**: the curved arrow, right of the move button, takes back the last move of the line, one at a time.
 - **Flip**: the arrows button, under the three dots, turns the board around.
