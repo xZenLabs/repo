@@ -1,3 +1,19 @@
+# v0.3.0 · 2026-12-14
+
+### Added
+- **More quotation conventions**: `Low-high` („…“ / „…”) for German, Czech, Polish, Hungarian and Romanian; `Reversed guillemets` (»…«) for German and Danish; and `Same-sided` (”…”) for Swedish and Finnish. All are off by default and work alongside the existing styles without highlighting the narration between quotes.
+- **Quote-style detection**: **This book → Detect quote styles for this book** samples about 20 pages spread across the book, works out which quote marks its dialogue uses (including »…« vs «…» orientation, British single quotes, quotation dashes and unclosed multi-paragraph quotes), and saves them as the book's quote-style override. An opt-in **Auto-detect quote styles for new books** setting runs this once, in the background, the first time a book is opened.
+- **Ignore short quotes without punctuation** (optional, off by default): skips scare quotes and titles such as “so-called” or “The Raven” (up to a configurable 1–8 words, default 3), while short replies that carry their own punctuation, like “No.” or “Wait—”, are still highlighted.
+- **KOReader compatibility check**: on opening a book the plugin checks the KOReader internals it relies on. If a required one is missing, highlighting is turned off for that book instead of misbehaving; if an optional one is missing, the affected feature is named. Either way the details are logged and a message is shown once per KOReader version.
+
+### Changed
+- **Color-only styles on e-ink**: `Text tint` and `Text tint + embolden` are greyed out and labelled "color screens only" when color rendering is off, the Style summary notes when a color style is being shown as Embolden, and **Cycle dialogue highlight style** skips them on grayscale screens.
+- **Renderer cleanup**: `dialogue_renderer.lua` is about 450 lines shorter. Light and dark page handling share one loop, the RGB24 and RGB32 fast paths share per-pixel functions, and Dim narration and Dim dialogue share their row and span code. The refactor alone produces byte-for-byte identical output to 0.2.4 across every buffer type, rotation, night mode, style and strength; the only rendering change in this release is the tint fix below.
+
+### Fixed
+- **Tint palette in night mode**: `Text tint` and `Text tint + embolden` picked the dark-page palette (pale ink) when a dark-background book was shown inverted (Android night mode, hardware-inverted e-ink night mode, or software-inverted RGB night mode), so dialogue appeared as pale color on a light page. They now use the palette for the background actually on screen.
+- README version header and the style list in "How It Works".
+
 # v0.2.4 · 2026-12-04
 
 ### Fixed
@@ -31,18 +47,3 @@
 
 ### Fixed
 - Fixed multi-paragraph English dialogue detection when an unclosed curly quote starts mid-paragraph (for example, after a dialogue tag or narration like `“First clause,” she says. “Long speech continuing across paragraphs.`).
-
-# v0.2.0 · 2026-11-30
-
-### Added
-- **RGB text tinting & colored shading**: Added `Text tint` and `Text tint + embolden` styles plus colored `Background shade` and `Underline` on color screens, with six light/dark presets (`Navy`, `Warm brown`, `Forest green`, `Burgundy`, `Slate`, `Amber`) and automatic grayscale fallback on e-ink.
-- **Dim narration**: Added `Dim narration` style to soften non-dialogue text while keeping spoken dialogue, saved highlights, margins, header, and footer at full contrast.
-- **Per-book overrides**: Override enabled/disabled state (`Use global`, `Force on`, `Force off`) and quote styles per book in KOReader `doc_settings`, with a one-tap reset option.
-- **More dialogue formats**: Added toggleable quotation-dash (`—` / `―`) and multi-paragraph English (`“…`) dialogue detection.
-- **Custom strength**: Added `Custom…` strength setting for configurable contrast gain (`1.00–2.00`) and horizontal stroke shift (`0.00–1.00`).
-- **Gesture action**: Added `Cycle dialogue highlight style` Dispatcher action alongside `Toggle dialogue highlight`.
-
-### Fixed
-- Fixed night-mode RGB color inversion on Android and software-invert color devices.
-- Fixed `Dim narration` content area in scroll view mode so top and bottom bands are not left undimmed.
-- Fixed menu update behavior on custom strength and per-book override items, and ignored hidden saved highlights.
