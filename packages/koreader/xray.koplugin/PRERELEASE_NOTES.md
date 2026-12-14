@@ -1,3 +1,25 @@
+# 26.12.14-beta · 2026-12-14
+
+## 26.12.14-beta
+
+Two fixes this time, both from detailed reports by **Lactorn**. Thank you!
+
+### Find Mentions
+
+- **Jumps now land on the right page.** Mention pages used to be worked out by guesswork, and in the books I tested, up to half were a page off. Pages now come from the book itself, so a jump takes you to the page where the name actually is. Last chapters are handled properly too.
+- **Pages stay right when you change the font or margins.** Saved mentions are re-scanned after a layout change instead of pointing at the wrong pages.
+- **The on-page highlight is much faster, and shows up later in the book.** Before, highlighting could stall for a few seconds on an e-reader. It also never highlighted names past the first few hundred appearances in a book.
+- **KOReader's own Back button works after a jump.** Closing the return bar with the X no longer loses your place. This covers jumps from Images & Maps too.
+- **No more freezing while it scans.** Mentions are now scanned in the background, the same way entity underlines are, so you can keep reading.
+- *Anthologies:* mentions on a story's first page are no longer skipped.
+
+### Entity underlines
+
+- **Underlines no longer rescan the whole book every time you open it.** The saved underlines were being thrown away on every open, which meant roughly 30 seconds of work on an e-reader each time. They're now kept, and existing saved underlines carry over.
+- **The progress bar for underline and unit scans now actually moves** while a manual scan runs. It used to sit still until the scan finished.
+
+**Full Changelog**: https://github.com/ultimatejimmy/xray.koplugin/compare/26.12.10-beta2...26.12.14-beta
+
 # 26.12.10-beta2 · 2026-12-11
 
 ## What's new
@@ -82,10 +104,3 @@ You can now fix the AI when it gets something wrong.
 Thanks to **@tramch** for the detailed report and timings.
 
 **Full Changelog**: https://github.com/ultimatejimmy/xray.koplugin/compare/26.12.1-beta...26.12.4-beta
-
-# 26.12.1-beta · 2026-12-02
-
-- Fix bug with updater #177 
-- Fix series cache bug #176 
-
-**Full Changelog**: https://github.com/ultimatejimmy/xray.koplugin/compare/26.11.30...26.12.1-beta
