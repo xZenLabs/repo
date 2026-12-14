@@ -1,3 +1,13 @@
+# v1.6.0-beta.11 · 2026-12-14
+
+**Silverfish companions stay visible as they grow.** An adult Ash Cat could disappear from the Books in progress footer when the drawing was taller than the row. OrbitUI now scales the whole drawing to fit and keeps the existing tap area.
+
+- **Reading Stats** has four new optional cards. See how many books you’ve finished this year, your projected year-end total based on the last 30 days, your longest streak and how consistently you’ve read over the last two weeks.
+- **Landscape mode** makes better use of spare room in two-column layouts. Home keeps space for the footer and dock.
+- **Wi-Fi** can now show when the radio is on but disconnected, on devices where KOReader reports both states.
+
+To update in KOReader, enable preview releases in OrbitUI’s update settings and check for updates. For a manual installation, download the attached `orbitui.koplugin.zip`.
+
 # v1.6.0-beta.10 · 2026-12-12
 
 The dock now stays visible in the **BookOrbit catalog** by default. You can switch straight to Home or a shelf, even if you opened the catalog without a BookOrbit shortcut.
@@ -37,13 +47,3 @@ To update in KOReader, enable preview releases in OrbitUI’s update settings an
 - **More control over your library.** Exclude whole folders from reading history, hide shell scripts in the file browser, and see tags and filenames in the detailed list. On supported devices, the status bar can show frontlight warmth, and Quick Actions show whether Wi-Fi or SSH is on.
 
 To update in KOReader, enable preview releases in OrbitUI’s update settings and check for updates. For a manual installation, download the attached `orbitui.koplugin.zip`.
-
-# v1.6.0-beta.6 · 2026-12-06
-
-- **Two new Reading dashboard cards.** Long-press a card and choose **Replace module** to add **Sync activity** or **A year ago**. Sync activity shows Hardcover background jobs and BookOrbit sync status. A year ago uses your local reading history to bring back a book you spent time with around this date last year.
-- **Your BookOrbit annual goal.** Select BookOrbit as the source for the existing reading goal card. It remembers your last synced target and completed count offline, including after a restart. It uses local figures if there is no valid goal for the current account, server and year.
-- **Pick up a series where you left off.** Open **Previously in this series** in the reader panel to revisit pins and highlights from the preceding volume. If you finished that volume and saved a KOAssistant summary, you can open it there too. You can also give highlight colors your own names in the text selection menu settings.
-- **Find your BookOrbit files.** Open **Files on this device** in a book's BookOrbit details to open a local copy or download the selected file. Tap a BookOrbit shelf heading to browse that shelf in the catalog.
-- **Bookshelf 6.8 and SimpleUI quick actions.** Series boxes now work at the top level of paged sources. The update also brings faded completed boxes, individual shelf poses, and the shared SimpleUI quick-action handling. Android's gallery now skips artwork in legacy Bookshelf cache folders.
-
-To update in KOReader, enable preview releases in OrbitUI's update settings and check for updates. For a manual installation, download the attached `orbitui.koplugin.zip`.
