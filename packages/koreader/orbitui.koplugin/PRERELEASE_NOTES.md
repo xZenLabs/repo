@@ -1,3 +1,13 @@
+# v1.6.0-beta.12 · 2026-12-15
+
+**Set up separate reading goals on Home.** Add Reading Goals more than once to keep your annual goal in a compact row and show pages per day and reading days per week as rings. Both new goals start hidden. Turn them on in the module settings and use **Show pace** to see how you’re doing.
+
+- **Reading Stats** can show your goal progress, library counts and the book you spent the most time reading around this date a year ago. Tap a goal to edit its target. Your Reading dashboard keeps its existing goal source.
+- **Silverfish 2.0.2** is now supported alongside 2.0.0 and 2.0.1. The module catalog offers 2.0.2 for new installations. If you already use Silverfish, [update it separately](https://github.com/theusmaoliveiras/silverfish.koplugin/releases/tag/v2.0.2) and restart KOReader. The upstream update moves saves out of the page turn to reduce delays.
+- **Swedish** labels are available for the new goals and statistics.
+
+To update in KOReader, enable preview releases in OrbitUI’s update settings and check for updates. For a manual installation, download the attached `orbitui.koplugin.zip`.
+
 # v1.6.0-beta.11 · 2026-12-14
 
 **Silverfish companions stay visible as they grow.** An adult Ash Cat could disappear from the Books in progress footer when the drawing was taller than the row. OrbitUI now scales the whole drawing to fit and keeps the existing tap area.
@@ -37,13 +47,5 @@ To update in KOReader, enable preview releases in OrbitUI’s update settings an
 - **Customize Home.** Add a Cover Stack, adjust the wallpaper overlay for better contrast and choose which highlight styles appear in the quote module.
 
 This beta includes Bookshelf 6.9.0 and SimpleUI 3.2.0 with subsequent fixes. It also improves navigation after rotation, reduces flashing during background downloads and fixes Back navigation when a layout change moves a book to another page.
-
-To update in KOReader, enable preview releases in OrbitUI’s update settings and check for updates. For a manual installation, download the attached `orbitui.koplugin.zip`.
-
-# v1.6.0-beta.7 · 2026-12-10
-
-- **Finish a book in BookOrbit and see it marked as finished in KOReader.** Under **Integrations → BookOrbit → Import reading status from BookOrbit…**, turn on **Automatic reading-status import** and **Include books without local reading status**. This includes linked books you have never opened in KOReader. Choose **Update reading status now** to bring earlier reads into your library. The import uses BookOrbit’s finish date when available and skips books marked Unread or Want to Read. It requires the BookOrbit server extension for reading status.
-- **Give each Cover Deck its own shelf.** Add separate Cover Decks to Home or a custom screen, each with its own book source and settings.
-- **More control over your library.** Exclude whole folders from reading history, hide shell scripts in the file browser, and see tags and filenames in the detailed list. On supported devices, the status bar can show frontlight warmth, and Quick Actions show whether Wi-Fi or SSH is on.
 
 To update in KOReader, enable preview releases in OrbitUI’s update settings and check for updates. For a manual installation, download the attached `orbitui.koplugin.zip`.

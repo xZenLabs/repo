@@ -1,3 +1,22 @@
+# v3.4.0-beta.3 · 2026-12-15
+
+## v3.4.0-beta.3 (Pre-release)
+
+Third beta of **Ink Away Board & Obsidian Canvas** export (changes since `v3.4.0-beta.2`).
+
+### Fixed
+- **Vault folder prefix on card handwriting wikilinks:** `card_svg` embeds (`![[...]]`) inside Canvas title, sticky note, and inline quote fallback nodes now include the configured vault folder prefix (matching `type="file"` nodes), avoiding ambiguous shortest-path resolution when a vault has multiple export folders.
+- **Markdown escaping on inline quote fallback cards:** quote fallback nodes now escape leading `#` characters in both quoted lines and card text ops (preventing accidental headings while keeping `#tag` tags intact).
+- **Missing image card fallback labels:** when a board image file is missing on disk, its fallback text node now displays the file name from `it.path` (with any distinct caption escaped below) instead of a generic `"🖼 image"` label.
+
+### Added
+- **Per-book `Folder inside the vault` override:** `Folder inside the vault` under **Current book > Format & layout > Notes & highlights > Board in note** now overrides the folder only for that book (leaving the global setting untouched). Saving an empty field or tapping **Follow global setting** reverts the book to the global folder. Includes updated translations across all 5 languages (`de`, `es`, `fr`, `it`, `pt_BR`) and documentation in `docs/options-reference.md`.
+
+Includes everything from [`v3.4.0-beta.2`](https://github.com/imanubdesigner/tomedown.koplugin/releases/tag/v3.4.0-beta.2).
+
+SHA256 (`tomedown.koplugin-v3.4.0-beta.3.zip`):
+`95bb5e12c5c2523755ac17e15dedd14d5dcde7c4ba687d3da9a40ce45886de4c`
+
 # v3.4.0-beta.2 · 2026-12-13
 
 ## v3.4.0-beta.2 (Pre-release)
@@ -85,20 +104,3 @@ SHA256 (`tomedown.koplugin-v3.3.0-beta.6.zip`):
 
 SHA256 (`tomedown.koplugin-v3.3.0-beta.5.zip`):
 `ce8d4b40fa0d28354b38354f6473f4ba0e44b346249d9d44fbcf128dc3249102`
-
-# v3.3.0-beta.4 · 2026-12-07
-
-### What's new in `v3.3.0-beta.4` (since `beta.3`)
-
-- **WebDAV upload retry on HTTP 423 Locked**: treats HTTP `423` (temporary file lock, e.g. right after a timed-out PUT) as a transient error in `isTransient()`, so uploads retry with backoff instead of aborting on the next attempt.
-
-### All `v3.3.0` Beta Features
-
-- **Zotero-style `Capture area snapshot` tool**: draw, move, and resize a selection rectangle directly on the page (`Capture` or `Capture + Note`) for PDF, DjVu, CBZ (up to 4× DPI PNG) and EPUB/reflowable books.
-- **Per-highlight `Snapshot` toggle**: mark or unmark any highlight on paged documents directly from the selection menu or quick edit popup.
-- **3-mode `Area snapshots` selector**: `Manual only` (default), `Auto (areas & equations)`, and `All PDF highlights` (global & per-book).
-- **Book summary & jump accuracy**: PDF/EPUB area snapshots (`[Area snapshot]`) and native area highlights (`[Area highlight]`) appear in Current book → Book summary and jump accurately across page mode, scroll mode, and cropped PDFs.
-- **Gesture action**: `Tomedown: Capture area snapshot` under Gesture manager → Reader.
-
-SHA256 (`tomedown.koplugin-v3.3.0-beta.4.zip`):
-`88c934c67a1e76732ac4f61d580b7b76a49af751f6bb9ebdc126d29ce7d082d8`
