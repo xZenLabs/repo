@@ -1,3 +1,75 @@
+# v0.39.0 · 2026-12-15
+
+Internal refactoring and renaming.
+
+## Docker Image
+```bash
+docker pull tumetsu/crossbill:v0.39.0
+```
+
+
+## What's Changed
+* Document global highlight labels in Settings on the docs site by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1236
+* Record Reading Sessions from both readers through one recorder by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1239
+* Refuse the Web Reader's device id on the KOReader syncs by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1240
+* Derive Readium Locators on read inside web_reader and make it a leaf module by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1241
+* Compose the Readium adapter over the library adapter's public functions by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1249
+* Store new highlights from both readers through one Highlight intake by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1250
+* Answer 503 for a missing or unreadable stored EPUB on every reader by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1253
+* Glossary caret by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1255
+* Name both readers' write services Recorders and give them one vocabulary by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1264
+* Name every reason a reader's report is not stored a Refusal by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1267
+* Use one Placement type and store a Reading Session's Stop as a Caret by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1269
+* Parse KOReader Page Views at the router and stop calling them screens by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1272
+* Name every non-committing port a Store by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1275
+* Name a highlight deleted on an e-reader Withheld in code by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1278
+* Condense ADR-0004 to the decisions that still hold by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1281
+* Review the glossary and rename code that uses its avoided terms by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1283
+* Answer revive_stored_highlight_of with the matched highlight, not a batch result by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1285
+* Let the domain name why a Reading Session or Page View is refused by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1287
+* Judge a Reading Session too short when it is created by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1288
+* Let every module hold a Placement or a Caret instead of a loose pair by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1291
+* Call a Page View a Page View in the Web Reader frontend by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1292
+* Keep every tag write in the use case's transaction by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1293
+* Choose the dialect's insert in one place by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1296
+* Fold HighlightRepository's reads into the HighlightStore by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1297
+* Name the Push and how a Web Reader Reading Session grows by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1298
+* Record where a request is parsed and where the domain decides by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1299
+* Say Tag Group and User where code says folder and owner by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1318
+* Finish the Withheld and Revive names in highlight sync by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1319
+* Say Reading Session wherever the backend says bare session or sitting by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1320
+* Name every chat an AI Chat Session and its open flow a discussion by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1321
+* Name the Web Reader's publication session a ReadiumSession by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1322
+* Let Push cover the e-reader's Flashcard Review request by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1323
+* Say place and Caret where code says resolve and point by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1324
+* Qualify the reading statistics fields and label Reading Time by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1326
+* Use Stop, Refusal and Duplicate in descriptions, docstrings and test names by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1328
+* Say Reading Position and pagesLeftInChapter in the Web Reader frontend by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1329
+* Name e-reader-only types Ereader, not Device by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1325
+* Name the note a Highlight carries a Highlight Note by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1327
+* Name the e-reader's own book id the E-reader Book ID by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1330
+* Record what a table-of-contents entry is and drop section and heading for a Chapter by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1331
+* Say Flashcard in code, prompts and API text by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1332
+* Name the highlight picker for the Colour and Label it picks by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1334
+* Say digest where summary means a whole Chapter Digest by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1335
+* Drop the word anchor from code and ADRs by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1333
+* Say discussion and AI Chat Session where code says chat by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1347
+* Unify the terminology of reading statistics by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1349
+* Unify the terminology of reading sessions and the Web Reader by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1351
+* Resume the Web Reader from the latest Reading Session and drop the stored position by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1353
+* Say Reading Position and Push in the Web Reader's position code by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1354
+* Unify the terminology of highlights and highlight sync by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1356
+* Unify the terminology of flashcards by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1358
+* Unify the terminology of EPUB upload and parsing by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1360
+* Unify the terminology of Placement by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1362
+* Unify the terminology of notes and tags by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1364
+* Unify the terminology of digests, AI chat sessions and jobs by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1366
+* Unify the terminology of semantic search and embeddings by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1368
+* Rename the KOReader plugin wire names to the glossary's terms by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/1370
+
+
+**Full Changelog**: https://github.com/Crossbill-App/crossbill-web/compare/v0.38.0...v0.39.0
+
 # v0.38.0 · 2026-12-10
 
 ## Important changes
@@ -211,17 +283,3 @@ docker pull tumetsu/crossbill:v0.34.0
 
 
 **Full Changelog**: https://github.com/Crossbill-App/crossbill-web/compare/v0.33.3...v0.34.0
-
-# v0.33.3 · 2026-11-22
-
-## Docker Image
-```bash
-docker pull tumetsu/crossbill:v0.33.3
-```
-
-
-## What's Changed
-* Combine Dependabot updates (Nov 2026, #2) by @Tumetsu in https://github.com/Crossbill-App/crossbill-web/pull/996
-
-
-**Full Changelog**: https://github.com/Crossbill-App/crossbill-web/compare/v0.33.2...v0.33.3
