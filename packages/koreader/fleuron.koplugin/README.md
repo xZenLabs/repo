@@ -65,3 +65,4 @@ The ornaments come from public-domain and CC0 sources; see [CREDITS.md](CREDITS.
 ## License
 
 GPL-3.0, see [LICENSE](LICENSE).
+
