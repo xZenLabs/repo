@@ -1,3 +1,12 @@
+# 26.12.16-beta · 2026-12-15
+
+A small beta with one fix for phones.
+
+## Fixes
+- **Screensaver tiles are no longer stretched on phones.** On tall, narrow screens, tiles were taller than their pictures and showed blank space above and below. They now match the picture's shape. Kindles and tablets are unchanged.
+
+**Full Changelog**: https://github.com/ultimatejimmy/storefront.koplugin/compare/26.12.15...26.12.16-beta
+
 # 26.12.14-beta2 · 2026-12-14
 
 A quick beta that fixes the Featured tab in Screensavers.
@@ -78,14 +87,3 @@ More refinement to Storefront's memory protection, plus a few improvements for p
 *This is a beta. If you run into anything odd, please open an issue on GitHub.*
 
 **Full Changelog**: https://github.com/ultimatejimmy/storefront.koplugin/compare/26.12.9-beta...26.12.9-beta2
-
-# 26.12.9-beta · 2026-12-09
-
-## Fixes
-
-- ReaderBackdrop catalog now loads reliably on devices without IPv6. Some Kindles and Wi-Fi setups couldn't reach the primary download source and had to fall back to a mirror. The mirror is now tried first, so the catalog updates faster and without the detour.
-- Quieter logs. If the first download source fails but a backup works, that's no longer logged as a warning. You'll only see a warning in crash.log when every source fails. This applies to the ReaderBackdrop, screensaver, collections and fonts catalogs.
-
-Thanks to @Gh9518 for the report (#5095).
-
-**Full Changelog**: https://github.com/ultimatejimmy/storefront.koplugin/compare/26.12.8-beta2...26.12.9-beta
