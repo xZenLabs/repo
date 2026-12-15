@@ -1,3 +1,19 @@
+# v1.1.0 · 2026-12-15
+
+Arched covers for series and folders, Rakuyomi's covers, and fixes from your reports.
+
+### Fixed
+
+- **Folders and series in the library have arched covers** like the books; the front cover's square corners showed over the sheets behind it.
+- **The top menu in a book could stop opening** after changing some plugins' settings (Reading style, for one), and KOReader could crash when going home from there.
+- **The page turn keys did nothing in styled lists**, such as history or the table of contents, and a swipe down closes a styled list again, as it does in KOReader.
+- **KOReader opened to the plain file browser instead of SolarUI** after a KOReader update or on a fresh install.
+- **KOReader crashed on a tap in the top left corner** while another window was over home: the touch reached the file browser hidden underneath.
+- **KOReader crashed when going home** just as a picture opened over the book.
+- **Rakuyomi's library and search show their covers**, as rows or as a grid, following the view chosen in Rakuyomi.
+- **Rakuyomi's download bar moves** with the chapters downloaded.
+- **A long press in a text field** opens KOReader's clipboard window again, to paste, copy or select.
+
 # v1.0.3 · 2026-11-23
 
 

@@ -1,3 +1,36 @@
+# 26.12.15 · 2026-12-15
+
+This release is mostly about making Storefront safer and steadier, especially on older devices and flaky connections.
+
+## Safer installs
+- **Storefront now checks that its plugin and font lists really come from us** and haven't been tampered with along the way. You can see the result under *Settings > Catalog & Search*.
+- **Downloads are checked** to make sure they match what was published.
+- Storefront **refuses plugin files that try to write outside their own folder**.
+
+## Steadier on low-memory devices
+- **New: Memory Conductor** *(experimental)*. It helps stop KOReader from running out of memory by making plugins take turns with heavy background work. It's off by default; turn it on in *Settings*. If KOReader closes unexpectedly, Storefront may offer to turn it on for you.
+- Storefront no longer loads two copies of the catalog at once while refreshing.
+- A full disk no longer damages the catalog cache.
+
+## Offline fixes
+- Fixed freezes and stalls when your device has no connection, or Wi-Fi without internet (thanks @thaiphucc!)
+- Your cached catalog is kept when a refresh fails.
+
+## Other improvements
+- **Featured screensavers** are now sorted properly
+- Patches only list files KOReader can actually run, so test and build files no longer appear.
+- The Back button now closes Storefront's confirmation messages on devices with physical buttons.
+
+## Heads up
+- **Direct GitHub API mode is being retired.** The Storefront catalog updates every hour, so you shouldn't need it. If you do, please [let me know why](https://github.com/ultimatejimmy/storefront.koplugin/discussions).
+- Adding a GitHub token no longer switches you to Direct API mode.
+- Update checks for private repositories no longer work.
+
+## New Contributors
+* @thaiphucc made their first contribution in https://github.com/ultimatejimmy/storefront.koplugin/pull/5097
+
+**Full Changelog**: https://github.com/ultimatejimmy/storefront.koplugin/compare/26.11.20...26.12.15
+
 # 26.11.20 · 2026-11-20
 
 ## What's New
@@ -56,17 +89,3 @@ New feature:
 - Add screensaver collections feature
 
 **Full Changelog**: https://github.com/ultimatejimmy/storefront.koplugin/compare/26.10.20...26.10.28
-
-# 26.10.20 · 2026-10-20
-
-## What's Changed
-* Fix archive root detection for plugins with embedded components by @komadorirobin in https://github.com/ultimatejimmy/storefront.koplugin/pull/5078
-* Fix patch update logic https://github.com/ultimatejimmy/storefront.koplugin/issues/5076
-* Fix updates with native libraries https://github.com/ultimatejimmy/storefront.koplugin/issues/5077
-* Catalog logic tweak
-* memory fix
-
-## New Contributors
-* @komadorirobin made their first contribution in https://github.com/ultimatejimmy/storefront.koplugin/pull/5078
-
-**Full Changelog**: https://github.com/ultimatejimmy/storefront.koplugin/compare/26.10.16...26.10.20
