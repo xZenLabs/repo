@@ -1,3 +1,42 @@
+# v3.4.0 · 2026-12-15
+
+# Tomedown v3.4.0
+
+### Added
+
+- **Ink Away Board export in Markdown (`tomedown_handwritten.lua`, `tomedown_render.lua`, `tomedown_export.lua`)**:
+  - Exports a book's Ink Away board into a dedicated `# 📌 Board` section at the end of the book note by default (**Board section**), or inline alongside your highlights (**Inline with highlights**).
+  - Supports passage cards (linking back to highlights and handwritten notes via `[[#^hl-...]]` block IDs when block IDs are enabled in Obsidian Markdown), bold titles, sticky notes, red-string connections with deterministic tie ownership, image cards (labeled by file name), card handwriting SVGs, and loose board ink labeled as `Sketch`.
+  - Works independently of the **Handwritten notes** toggle (turning stylus ink off keeps the board text and image cards) and supports **Plain text (.txt)** export as well as **Keep my notes** preservation across re-exports.
+- **Optional native Obsidian JSON Canvas (`.canvas`) export (`tomedown_handwritten.lua`, `tomedown_export.lua`, `tomedown_upload.lua`)**:
+  - Enable **Export Obsidian .canvas** to generate a deterministic JSON Canvas 1.0 file (`Author - Book Title.canvas`) alongside each book's Markdown note, or choose **Off (Canvas only)** (shown only while canvas export is on) to keep the board exclusively on the canvas.
+  - Preserves Ink Away board layout (normalized by `board.u` with configurable **Canvas scale** from `0.5×` to `2×`, default `1×`), RGB colors (`#ffec80` notes, `#c82630` default strings), **Canvas connections** (**Facing sides** or **Top pins**), card handwriting SVGs (embedded in text nodes or tracked as companion `td-cardink` nodes that follow passage card drags), and vault-relative subfolder links via **Folder inside the vault** (auto-detected from `.obsidian` when empty, or set globally and per book).
+  - **3-way canvas merge & safety backups**: with **Keep my notes** enabled, manual card drags, resizes, color changes, text edits, custom nodes/edges, and deletions made in Obsidian survive future re-exports. Parked `.canvas.bak` and `.canvas.bak.1` safety copies protect against overwrites and invalid JSON, removed quote embeds with dead `^hl-` IDs convert safely into fallback text cards, drawings referenced by preserved cards are protected from pruning, and `.canvas` files sync over WebDAV/cloud upload (including offline queue reconciliation).
+- **Unified Board & Canvas menu (`tomedown_menu.lua`, `tomedown_shared.lua`)**:
+  - Consolidates all board and canvas controls into a single **Board in note** submenu under **Notes & highlights** in both global settings and **Current book → Format & layout** (with **Follow global setting** and `Global` / `Custom` status indicators).
+  - Automatically shows **Board in note** only while `ink-away.koplugin` is loaded in KOReader, keeping menus clean for EPUB and PDF readers who do not use Ink Away.
+- **Portable multi-device Ink Away paths (`tomedown_handwritten.lua`)**:
+  - Resolves Ink Away notebooks, boards, and `.attachments` across different devices and sync paths, with deterministic multi-book ownership for free items.
+
+### Changed
+
+- **Localization (`languages/*.po`)**:
+  - Added and updated translations for all board, canvas, and `Sketch` strings across German (`de`), Spanish (`es`), French (`fr`), Italian (`it`), and Brazilian Portuguese (`pt_BR`).
+- **Documentation & static analysis (`.luacheckrc`, `docs/`, `README.md`, `OBSIDIAN.md`, `site/`)**:
+  - Added `.luacheckrc` and cleaned up static-analysis warnings across all Lua modules and tests (`luacheck .`: 0 warnings, 0 errors across 79 files).
+  - Documented Ink Away board and Obsidian `.canvas` export across the README, Obsidian guide, Options reference, Menu & Settings, Current book, File format, Style compatibility, FAQ, and online docs.
+
+### Fixed
+
+- **Corrupt `custom_props` recovery in metadata writes (`tomedown_metadata.lua`)**:
+  - Saved the recovered `custom_props` table back to settings in `writeKeywords` when an existing stored entry is not a table, preventing keyword writes from being lost on corrupted metadata entries (covered by regression tests in `tests/test_metadata.lua`).
+- **KOReader LuaJSON compatibility (`tomedown_handwritten.lua`, `tomedown_export.lua`)**:
+  - Handled KOReader's LuaJSON 1.3.5 callable-table `json.decode`, UTF-8 BOM, and `json.util.null` sentinel safely during canvas decoding and pending upload reconciliation.
+
+---
+
+**Full Changelog**: https://github.com/imanubdesigner/tomedown.koplugin/compare/v3.3.0...v3.4.0
+
 # v3.3.0 · 2026-12-09
 
 ## What's New in v3.3.0
@@ -79,26 +118,3 @@ This release hardens file operations, plugin self-updates, and local QR cloud pa
 - **About & translations:** Updated `_meta.lua` description and synchronized all 5 language catalogs (`it`, `de`, `es`, `fr`, `pt_BR`).
 
 **Full Changelog**: https://github.com/imanubdesigner/tomedown.koplugin/compare/v3.2.0...v3.2.1
-
-# v3.2.0 · 2026-12-02
-
-## What's New in v3.2.0
-
-### List-item Highlights for Obsidian Dataview
-- Added an optional **List-item highlights** setting (off by default, configurable globally and per-book) to export highlights as Markdown list items (`> - text [color/tag]`) with indented continuation metadata and nested `Context:` / `Note:` sub-items for Dataview queries.
-- Updated 3-way merge (`tomedown_merge.lua`), translations, tests, documentation, and Obsidian visual assets.
-
-### Local Wi-Fi QR Cloud Pairing
-- Added **Cloud QR Pairing** (`tomedown_qr_pairing.lua`): a temporary local HTTP micro-server over Wi-Fi with one-time token, `QRWidget`, and a light/dark mobile page with presets for **Koofr, Nextcloud, WebDAV, Dropbox, and FTP**, saving directly to `cloudstorage.lua` (`cs_servers`).
-- Added documentation and 20 unit tests (`tests/test_qr_pairing.lua`).
-
-### CI & Docs
-- Documented Cloud QR Pairing and added Dataview query examples (`docs/settings.md`, `docs/file-format.md`).
-- Retried Codeberg mirror push on concurrent tag lock race (`ci(mirror)`).
-
----
-
-### Acknowledgements
-Special thanks to [@mountainhorizon](https://github.com/mountainhorizon) for proposing both highlight colour labels ([#53](https://github.com/imanubdesigner/tomedown.koplugin/issues/53)) and this **List-item highlights** feature in [Discussion #56](https://github.com/imanubdesigner/tomedown.koplugin/discussions/56)!
-
-**Full Changelog**: https://github.com/imanubdesigner/tomedown.koplugin/compare/v3.1.1...v3.2.0

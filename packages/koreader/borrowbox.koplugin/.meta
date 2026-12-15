@@ -1,0 +1,23 @@
+# Borrowbox plugin for KOReader
+# https://github.com/8bither0/borrowbox.koplugin
+# zenpm:auto-scraped
+id=borrowbox
+name=Borrowbox
+version=1.0.1
+description=KOReader plugin for BorrowBox library loans: browse your loans, download eBooks straight to your e-reader, and renew or return them.
+author=8bither0
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/8bither0/borrowbox.koplugin
+stars=5
+updated_at=2026-12-15T17:01:14Z
+published_at=2026-12-14T10:01:18Z
+readme_url=packages/koreader/borrowbox.koplugin/README.md
+readme_hash=ffacf991e67488b0c0576fd05e486f7951955c71
+release_notes_url=packages/koreader/borrowbox.koplugin/RELEASE_NOTES.md
+release_notes_hash=8ffc0c366d339181aec9e36f5f24022568f3097d77734aebc5ca08cbd44c544b
+releases=[{"tag_name":"1.0.1","assets":[{"name":"borrowbox.koplugin.zip","url":"https://github.com/8bither0/borrowbox.koplugin/releases/download/1.0.1/borrowbox.koplugin.zip","size":764728,"digest":"sha256:3075754e8e57000461f8ae278bec699c37daf86c7bd8e682be603542149402b2"}],"name":"BorrowBox for KOReader 1.0.1"},{"tag_name":"1.0.0","assets":[{"name":"borrowbox.koplugin.zip","url":"https://github.com/8bither0/borrowbox.koplugin/releases/download/1.0.0/borrowbox.koplugin.zip","size":764707,"digest":"sha256:74f297a349a6cefcf79e5d45faf027e10b43716b8641f463f6e3d67868fe82ad"}],"name":"BorrowBox for KOReader 1.0.0"}]
+source_type=release
+source_asset=borrowbox.koplugin.zip
+size=764728

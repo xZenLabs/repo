@@ -62,7 +62,7 @@ For full layout details, frontmatter keys, and link IDs, see **[Formats & Output
 - **Non-Destructive Smart Merge** — Update books with new highlights without overwriting your personal notes or custom YAML frontmatter, thanks to dedicated markers that separate generated blocks from your edits.
   - Opt-in via **Keep my notes** (disabled by default), with rotating `.bak` / `.bak.1`–`.bak.3` safety copies.
   - [Keep My Notes](https://imanubdesigner.github.io/tomedown.koplugin/docs/keep-my-notes/)
-- **Visual & Handwritten Fidelity** — Export book covers, highlight colors (including custom renamed KOReader colors), Zotero-style **Capture area snapshot** crops (`snapshots/*.png` for PDF/DjVu/CBZ & EPUB, plus per-highlight `Snapshot` toggle and *Area snapshots* modes: `Manual only` / `Auto` / `All`), and freehand stylus notes from `ink-away.koplugin` as self-contained vector `.svg` files in `drawings/`.
+- **Visual & Handwritten Fidelity** — Export book covers, highlight colors (including custom renamed KOReader colors), Zotero-style **Capture area snapshot** crops (`snapshots/*.png` for PDF/DjVu/CBZ & EPUB, plus per-highlight `Snapshot` toggle and *Area snapshots* modes: `Manual only` / `Auto` / `All`), freehand stylus notes from `ink-away.koplugin` as self-contained vector `.svg` files in `drawings/`, and full **Ink Away boards** exported as a Markdown `# 📌 Board` section (or inline) plus optional native **Obsidian JSON Canvas (`.canvas`)** with 3-way layout preservation.
   - [Highlight Styles & Frontmatter](https://imanubdesigner.github.io/tomedown.koplugin/docs/universal-highlights/)
 - **Library & Sync Workflow** — Write locally first (`koreader/clipboard/tomedown/`) with optional cloud upload via WebDAV, Dropbox, or FTP, an automatic library index (`00 - Index.md`), and a chronological reading journal (`00 - Reading Digest.md`).
   - Works with Obsidian Sync (via a two-way bridge).
@@ -118,7 +118,8 @@ koreader/clipboard/tomedown/
 ├── 00 - Reading Digest.md
 ├── drawings/
 ├── snapshots/
-└── Author - Book Title.md
+├── Author - Book Title.md
+└── Author - Book Title.canvas   # optional, when Export Obsidian .canvas is enabled
 ```
 
 </details>
