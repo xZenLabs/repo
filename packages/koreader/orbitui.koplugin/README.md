@@ -179,7 +179,7 @@ text. Removing a card removes its placement, not the plugin or its data.
 Third-party cards still depend on their own plugin and supported APIs.
 
 **Get more modules…** opens a small curated **Module library**, with
-the pinned official **Silverfish 2.0.1** release. Installation requires explicit
+the pinned official **Silverfish 2.0.2** release. Installation requires explicit
 confirmation and restart. Existing plugin folders are never overwritten;
 updates/removal stay manual. A compatibility badge describes the reviewed
 version and adapter tests, not a guarantee that arbitrary later versions or
