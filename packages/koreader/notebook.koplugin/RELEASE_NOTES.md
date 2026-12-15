@@ -1,3 +1,11 @@
+# v1.11.4 · 2026-12-15
+
+## [1.11.4](https://github.com/pierspad/notebook.koplugin/compare/v1.11.3...v1.11.4) (2026-12-15)
+
+### 🐛 Bug Fixes
+
+* keep Notebook updates working across the move to Inkbound Tools ([a05a05d](https://github.com/pierspad/notebook.koplugin/commit/a05a05dfd9924d169029aaec512619b76e318851))
+
 # v1.11.3 · 2026-12-14
 
 ## [1.11.3](https://github.com/pierspad/notebook.koplugin/compare/v1.11.2...v1.11.3) (2026-12-14)
@@ -76,11 +84,3 @@
 * load only the thumbnail page strokes ([5ae99d2](https://github.com/pierspad/notebook.koplugin/commit/5ae99d2b149d5f83a2becf7b356783857eee2df6))
 * prepare shared PDFs with incremental export jobs ([619b4b7](https://github.com/pierspad/notebook.koplugin/commit/619b4b70a46d48ae65397eed2f56f61b73105dc3))
 * snapshot only active ink tiles ([1e67165](https://github.com/pierspad/notebook.koplugin/commit/1e671651f4e362de0595dc416abc821735cddd56))
-
-# v1.10.0 · 2026-10-23
-
-## [1.10.0](https://github.com/pierspad/notebook.koplugin/compare/v1.9.1...v1.10.0) (2026-10-23)
-
-### ✨ New Features
-
-* add gallery grid density toggle (3x2 vs 4x3) and center cards vertically ([e59ef95](https://github.com/pierspad/notebook.koplugin/commit/e59ef959c0d07685302581139b7e541b1e7ac803))
