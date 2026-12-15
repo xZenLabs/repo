@@ -1,0 +1,105 @@
+# Whereabouts for KOReader
+
+See where the places in your book are, on an offline world map, or on the maps printed in the book itself. Scan a book once, then glance at the map while you read.
+
+**Version:** 2.0.0  
+**Works with:** EPUB books. Looking up a single name also works in PDFs.  
+**Needs:** a one-time 62 MB map download, and your own Google Gemini API key to scan books.
+
+| A book set in the real world | A place and its line |
+|---|---|
+| <img src="images/world-map.png" width="300" alt="World map with the places in Around the World in Eighty Days"> | <img src="images/place-card.png" width="300" alt="Card for Allahabad with the line it comes from"> |
+| **Fictional places in the real world: the book's own map** | **Every place, on whichever map shows it** |
+| <img src="images/treasure-island-map.png" width="300" alt="The map in Treasure Island with its places pinned on it"> | <img src="images/places-list.png" width="300" alt="List of places in Treasure Island, with Bristol under On Other Maps"> |
+| **A fictional world** | **A place on the book's map** |
+| <img src="images/pooh-map.png" width="300" alt="The map of the Hundred Acre Wood in Winnie-the-Pooh with its places pinned"> | <img src="images/pooh-card.png" width="300" alt="Card for the Hundred Acre Wood with the line it comes from"> |
+
+*Pictures: Around the World in Eighty Days, by Jules Verne; Treasure Island, by Robert Louis Stevenson; Winnie-the-Pooh, by A. A. Milne, with E. H. Shepard's map.*
+
+## What it does
+
+- **Open Map** shows the places on your page, in the chapter or in the whole book. Tap a pin to see where it is and the line it comes from.
+- **List of Mentions**, on a place's card, lists every time the place comes up in the book, with chapter, page and the words around it. Tap one to go to that page.
+- **List of Places** shows every place from A to Z or by kind, with how often it is mentioned. Filter it to this page, this chapter or this book.
+- **Scan Book for Places** finds the places for you, once per book. You can keep reading, stop, and carry on later.
+- **This Book → Scan This Chapter** does the same for one chapter.
+- **Show on Map** looks up a name you select in the text and opens the map on it, with the book's other places around it. It needs no scan and no internet.
+- **Edit** a pin to correct it, or hold your finger on the map to add a place. Your changes are kept if you scan again.
+- **Spoiler Guard** hides places that come up after your page. It is off until you turn it on, and each book has its own setting.
+
+After a scan, the map and the list work without internet.
+
+## Reading the map
+
+- The **Places** switch at the left end of the line under the map hides the places, so the map's own names show. Switch it on again to bring them back.
+- A book's own map always opens showing the whole map, edge to edge across the screen. **+** and **−** zoom in small steps.
+- **Settings → Bold Place Names** makes the place names bold, which can be easier to read on some screens.
+- **List of Places** can be A–Z, By Kind, or **In Story Order**: the order places first come up in the book, so reading down the list follows the story.
+
+## Books with their own map
+
+For a story with a fictional world, or fictional places in the real one, Whereabouts can use the map printed in the book instead of the world map.
+
+1. Choose **Scan Book for Places**. It also works out whether the book is set in the real world, the real world with fictional places, or a fictional world. You can change this under **This Book → Where It's Set**.
+2. For a fictional world it offers to choose the map after the scan, and for a real-world book with fictional places when one of its pictures is clearly a map. Any time, use **This Book → Book's Maps → Choose Maps from the Book…**. The book's pictures are shown one at a time, likely maps first; close a picture to choose **Add This Map**, **Next Picture** or **Done**. A book can have up to 6 maps, such as an overview and its close-ups.
+3. **This Book → Pin Places on the Maps** asks Gemini where each place's name is written on each map, and pins it there. It asks first and says how many requests it sends: 1 per map. A place a map leaves out is pinned beside the place the book puts it by, shown as approximate.
+
+The map opens on whichever map holds most of the places on the page or in the chapter: a close-up when the story is in one area, the world map for places in the real world. The **Maps** button on the map screen switches between the world map and the book's maps. A place on more than one map has **Show on …** on its card, which opens the other map with the place in the middle. In **List of Places**, places shown on another map are listed under **On Other Maps**, and places no map shows under **Not on the Map**.
+
+Each map is named by the title printed on it, such as "The South", which Gemini reads with the names; otherwise by its caption in the book, or by the places it shows. On the **Book's Maps** screen, **Rename a Map…** gives it your own name and **Remove a Map…** takes one map away; **Use World Map Only** removes them all.
+
+## Install
+
+1. Install **Whereabouts** from the Storefront plugin, or do it by hand: download `Whereabouts_v2.0.0_Manual_Install.zip` from [Releases](https://github.com/kar1walsh/whereabouts.koplugin/releases), unzip it, and copy the `whereabouts.koplugin` folder into `koreader/plugins/`.
+2. Restart KOReader and open a book.
+3. Open **Tools → Whereabouts → Open Map**. The first time, it offers to download the world map. You can keep reading while it downloads, and carry on later if the Wi-Fi drops.
+
+If the download does not work on your device, get the zip from [whereabouts-map](https://github.com/kar1walsh/whereabouts-map/releases) and unzip it into the `koreader` folder, so that `koreader/whereabouts_pack/pack.lua` exists.
+
+To update, replace the whole `whereabouts.koplugin` folder. Your map, API key and scanned books are kept elsewhere.
+
+## Scan a book
+
+1. Create an API key in [Google AI Studio](https://aistudio.google.com/app/apikey).
+2. Enter it in **Tools → Whereabouts → Settings → Gemini API Key**.
+3. Open an EPUB and choose **Scan Book for Places**. It tells you roughly how many requests it needs before anything is sent.
+
+*Around the World in Eighty Days* took 8 requests. A very long history book may need 25 to 45. **Pin Places on the Maps** adds 1 request per map. Google's free tier allows only a limited number of requests a day, and its limits and prices change, so check the [pricing page](https://ai.google.dev/gemini-api/docs/pricing) first. If you reach the limit, Whereabouts says so; finished chapters and maps are kept.
+
+## What is sent to Google
+
+- **Book text is sent only when you start a scan.** Opening a book, turning a page or opening the map sends nothing.
+- A scan sends the text of the chapters being scanned, with the book's title and author, to Google's Gemini API, using your own key.
+- **A book's own maps are sent only when you choose Pin Places on the Maps**, after a box asks you first. It sends each map picture with the names of the book's places, 1 request per map, so Gemini can say where each name is written.
+- There is no other server, and no tracking. The map comes from GitHub.
+- Your key is kept in KOReader's settings on your device. It is not encrypted, so take care when sharing settings or backups.
+- Google may use text sent on its free tier to improve its products. Check its [terms](https://ai.google.dev/gemini-api/terms) before you scan.
+
+## Good to know
+
+- **Some places will be wrong.** Gemini can mistake a ship or a person for a place, or pick the wrong town of the same name. History books with many small places are the hardest. You can edit or remove any pin.
+- **A hollow symbol is approximate**: Gemini's estimate, or a fictional place.
+- **Google is sometimes busy.** The scan tries again three times, a minute apart, then stops. Finished chapters are kept: choose Scan Book for Places to carry on.
+- **The map shows today's borders.**
+- **Other languages:** tested only with short sample texts so far. In scripts such as Russian, Greek and Japanese, places are shown as approximate.
+- **Show on Map missing from the dictionary popup?** Turn it on in Search → Settings → Dictionary settings → Customize buttons.
+
+## Tested on
+
+Kindle Paperwhite 4 with KOReader 2026.07.1, including books with their own maps. It has not been tested on Kobo, Android or other devices yet. From 1.1.0, devices without `curl`, such as Kobo and Android, use KOReader's own connection for scans and the map download. Reports from those devices are very welcome.
+
+## Report a problem
+
+[Open an issue](https://github.com/kar1walsh/whereabouts.koplugin/issues) with your device, your KOReader version, what you tapped and the message you saw. Please don't post your API key or long passages from a book.
+
+## How it was made
+
+The idea, the design decisions and the testing on a Kindle are the maintainer's. The code was written with a lot of help from Anthropic's Claude. Corrections and improvements are welcome.
+
+## Credits and licence
+
+- Places: [GeoNames](https://www.geonames.org), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), filtered and modified.
+- Map data: [Natural Earth](https://www.naturalearthdata.com), public domain.
+- Built for [KOReader](https://github.com/koreader/koreader).
+
+Whereabouts is licensed under the GNU Affero General Public License v3.0. See [LICENSE](LICENSE).
