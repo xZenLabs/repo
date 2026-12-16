@@ -1,3 +1,18 @@
+# v2.1.0 · 2026-12-16
+
+**World map**
+- Every country now has a name on the world map, in bold capitals, so countries and cities are easy to tell apart. When the map is zoomed far out, a small country with no room for its name appears once you zoom in.
+- **Fade Map**, a new switch beside Places, makes the map paler so the book's places stand out. Countries with one of the places shown keep their names in black. It is off until you turn it on, and you can remove the switch under Settings → Fade Map Switch. Books' own maps are never faded.
+
+**Map screen**
+- The line with the switches and symbols is bigger and easier to tap.
+- Capitals, cities and towns have the same lettering; the symbols tell them apart. Bold Place Names in Settings makes all the book's places bold.
+
+**Please know**
+- The new map features were used on a Kindle Paperwhite 4. The final 2.1.0 build was tested in KOReader on a computer.
+- There is no new map to download, and no need to scan your books again.
+- To update, replace the whole `whereabouts.koplugin` folder. Your map, API key and scanned books are kept.
+
 # v2.0.0 · 2026-12-15
 
 **Books with their own maps**

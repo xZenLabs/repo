@@ -2,13 +2,15 @@
 
 See where the places in your book are, on an offline world map, or on the maps printed in the book itself. Scan a book once, then glance at the map while you read.
 
-**Version:** 2.0.0  
+**Version:** 2.1.0  
 **Works with:** EPUB books. Looking up a single name also works in PDFs.  
 **Needs:** a one-time 62 MB map download, and your own Google Gemini API key to scan books.
 
 | A book set in the real world | A place and its line |
 |---|---|
 | <img src="images/world-map.png" width="300" alt="World map with the places in Around the World in Eighty Days"> | <img src="images/place-card.png" width="300" alt="Card for Allahabad with the line it comes from"> |
+| **Places switched off: the map and its countries** | **Fade Map: the book's places stand out** |
+| <img src="images/places-off.png" width="300" alt="The world map with its country names in bold capitals and the book's places hidden"> | <img src="images/fade-map.png" width="300" alt="The same map, paler, with the book's places in black"> |
 | **Fictional places in the real world: the book's own map** | **Every place, on whichever map shows it** |
 | <img src="images/treasure-island-map.png" width="300" alt="The map in Treasure Island with its places pinned on it"> | <img src="images/places-list.png" width="300" alt="List of places in Treasure Island, with Bristol under On Other Maps"> |
 | **A fictional world** | **A place on the book's map** |
@@ -31,9 +33,11 @@ After a scan, the map and the list work without internet.
 
 ## Reading the map
 
+- Countries are in **bold capitals**. Capitals, cities and towns share one lettering, and their symbols tell them apart. A small country may only be named once you zoom in.
 - The **Places** switch at the left end of the line under the map hides the places, so the map's own names show. Switch it on again to bring them back.
+- The **Fade Map** switch beside it makes the world map paler, so the book's places stand out. Countries with one of the places shown keep their names in black. If you don't use it, turn off **Settings → Fade Map Switch**.
 - A book's own map always opens showing the whole map, edge to edge across the screen. **+** and **−** zoom in small steps.
-- **Settings → Bold Place Names** makes the place names bold, which can be easier to read on some screens.
+- **Settings → Bold Place Names** makes all the book's places bold, which can be easier to read on some screens.
 - **List of Places** can be A–Z, By Kind, or **In Story Order**: the order places first come up in the book, so reading down the list follows the story.
 
 ## Books with their own map
@@ -50,7 +54,7 @@ Each map is named by the title printed on it, such as "The South", which Gemini 
 
 ## Install
 
-1. Install **Whereabouts** from the Storefront plugin, or do it by hand: download `Whereabouts_v2.0.0_Manual_Install.zip` from [Releases](https://github.com/kar1walsh/whereabouts.koplugin/releases), unzip it, and copy the `whereabouts.koplugin` folder into `koreader/plugins/`.
+1. Install **Whereabouts** from the Storefront plugin, or do it by hand: download `Whereabouts_v2.1.0_Manual_Install.zip` from [Releases](https://github.com/kar1walsh/whereabouts.koplugin/releases), unzip it, and copy the `whereabouts.koplugin` folder into `koreader/plugins/`.
 2. Restart KOReader and open a book.
 3. Open **Tools → Whereabouts → Open Map**. The first time, it offers to download the world map. You can keep reading while it downloads, and carry on later if the Wi-Fi drops.
 
