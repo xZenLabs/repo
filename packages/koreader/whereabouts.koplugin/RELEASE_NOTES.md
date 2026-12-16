@@ -1,3 +1,17 @@
+# v2.2.1 · 2026-12-16
+
+**Missing places**
+- Places that Gemini had found could be left off the map without a word. That no longer happens when:
+  - the book prints the name in capitals, as in a chapter heading;
+  - Gemini gives a longer name than the book does, such as "East Glacier Park" or "Browning, Montana" where the book says "East Glacier" or "Browning".
+- With Spoiler Guard on, a place now shows from the page that first names it. Before, it could stay hidden until a later mention.
+
+**Please know**
+- Books you have already scanned keep their old results. To bring back a missing place, open its chapter and choose This Book → Scan This Chapter, or scan the whole book again.
+- These fixes were tested in KOReader on a computer, not yet on an e-reader.
+- There is no new map to download.
+- To update, replace the whole `whereabouts.koplugin` folder. Your map, API key and scanned books are kept.
+
 # v2.2.0 · 2026-12-16
 
 **Map screen**
@@ -66,25 +80,3 @@
 **Please know**
 - Tested in KOReader on a computer, with and without `curl`. Version 1.0.0 was used on a Kindle Paperwhite 4; 1.1.0 has not yet been tried on a real Kindle, Kobo or Android device. Reports are very welcome.
 - If your map was refused before, update to this version and open Whereabouts again: the message now says what is wrong. Please include it, and the lines with "Whereabouts" in `koreader/crash.log`, when you report a problem.
-
-# v1.0.0 · 2026-12-14
-
-The first public version. Whereabouts shows where the places in your book are, on an offline world map.
-
-**What you can do**
-- Scan a book once and see its places by page, chapter or whole book.
-- Browse every place from A to Z or by kind, with how often it is mentioned.
-- Select any name in the text and choose Show on Map.
-- Correct, add or remove places by hand.
-
-**To start**
-1. Copy `whereabouts.koplugin` into `koreader/plugins/` and restart KOReader.
-2. Open a book, then Tools → Whereabouts → Open Map, and download the map (62 MB, once).
-3. To scan books, add your own Gemini API key under Settings.
-
-**Please know**
-- Scanning sends the book's text to Google, only when you start a scan.
-- Some places will be wrong, most often in history books. You can edit or remove any pin.
-- Tested on a Kindle Paperwhite 4 with KOReader 2026.07.1. Not tested on Kobo.
-
-Reports are very welcome: please say which device and KOReader version you use.
