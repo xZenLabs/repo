@@ -1,3 +1,15 @@
+# v1.20.0 · 2026-12-16
+
+### What's new
+
+- Send my book list. A new menu item sends the title, author, file type and ISBN of every book in your home folder, so Seekquel can offer to add them all to your library in one step. Nothing is added until you say so, and covers are never sent. It is not open on every account yet.
+
+### Install
+
+Already paired? The add-on updates itself: open Seekquel in KOReader's menu and accept the update when it is offered.
+
+New install: download seekquel.koplugin-v1.20.0.zip below, unzip it, and copy the seekquel.koplugin folder into KOReader's plugins folder. Restart KOReader, then open Seekquel from the menu to pair.
+
 # v1.19.0 · 2026-12-11
 
 ### What's new
@@ -49,17 +61,3 @@ New install: download seekquel.koplugin-v1.18.2.zip below, unzip it, and copy th
 Already paired? The add-on updates itself: open Seekquel in KOReader's menu and accept the update when it is offered.
 
 New install: download seekquel.koplugin-v1.18.1.zip below, unzip it, and copy the seekquel.koplugin folder into KOReader's plugins folder. Restart KOReader, then open Seekquel from the menu to pair.
-
-# v1.18.0 · 2026-11-08
-
-### What's new
-
-- Stop or start syncing a book from the Seekquel menu. "Stop syncing this book" and "Start syncing this book" do what the switch on the book's page in Seekquel does, without leaving the reader.
-- A book you switched off in Seekquel says so when you open it, the Seekquel menu reads "Seekquel (off for this book)", and Sync now and Sync status tell you nothing is kept for it.
-- A book you finish or rate while syncing is off is sent once syncing is back on, and its file details wait instead of being sent over and over.
-
-### Install
-
-Already paired? The add-on updates itself: open Seekquel in KOReader's menu and accept the update when it is offered.
-
-New install: download seekquel.koplugin-v1.18.0.zip below, unzip it, and copy the seekquel.koplugin folder into KOReader's plugins folder. Restart KOReader, then open Seekquel from the menu to pair.
