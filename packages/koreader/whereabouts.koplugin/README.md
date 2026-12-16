@@ -2,13 +2,15 @@
 
 See where the places in your book are, on an offline world map, or on the maps printed in the book itself. Scan a book once, then glance at the map while you read.
 
-**Version:** 2.1.0  
+**Version:** 2.2.0  
 **Works with:** EPUB books. Looking up a single name also works in PDFs.  
 **Needs:** a one-time 62 MB map download, and your own Google Gemini API key to scan books.
 
 | A book set in the real world | A place and its line |
 |---|---|
 | <img src="images/world-map.png" width="300" alt="World map with the places in Around the World in Eighty Days"> | <img src="images/place-card.png" width="300" alt="Card for Allahabad with the line it comes from"> |
+| **The places in one chapter, with a scale** | **A page without places: the last one mentioned** |
+| <img src="images/chapter-map.png" width="300" alt="Map of India with the places in one chapter and a scale in kilometres and miles"> | <img src="images/last-place.png" width="300" alt="Map of India with Bombay pinned and a card saying it is the last place mentioned"> |
 | **Places switched off: the map and its countries** | **Fade Map: the book's places stand out** |
 | <img src="images/places-off.png" width="300" alt="The world map with its country names in bold capitals and the book's places hidden"> | <img src="images/fade-map.png" width="300" alt="The same map, paler, with the book's places in black"> |
 | **Fictional places in the real world: the book's own map** | **Every place, on whichever map shows it** |
@@ -36,6 +38,8 @@ After a scan, the map and the list work without internet.
 - Countries are in **bold capitals**. Capitals, cities and towns share one lettering, and their symbols tell them apart. A small country may only be named once you zoom in.
 - The **Places** switch at the left end of the line under the map hides the places, so the map's own names show. Switch it on again to bring them back.
 - The **Fade Map** switch beside it makes the world map paler, so the book's places stand out. Countries with one of the places shown keep their names in black. If you don't use it, turn off **Settings → Fade Map Switch**.
+- On a page that names no places, the map shows the last place mentioned before it and says so for a moment. If you turn off **Settings → Last Place Mentioned**, it opens on the chapter instead, and **Page** shows the map without places.
+- **Page**, **Chapter** and **Book** switch what is shown, and the map stays where it is. **List of Places**, opened from the map, starts on the same view.
 - A book's own map always opens showing the whole map, edge to edge across the screen. **+** and **−** zoom in small steps.
 - **Settings → Bold Place Names** makes all the book's places bold, which can be easier to read on some screens.
 - **List of Places** can be A–Z, By Kind, or **In Story Order**: the order places first come up in the book, so reading down the list follows the story.
@@ -54,7 +58,7 @@ Each map is named by the title printed on it, such as "The South", which Gemini 
 
 ## Install
 
-1. Install **Whereabouts** from the Storefront plugin, or do it by hand: download `Whereabouts_v2.1.0_Manual_Install.zip` from [Releases](https://github.com/kar1walsh/whereabouts.koplugin/releases), unzip it, and copy the `whereabouts.koplugin` folder into `koreader/plugins/`.
+1. Install **Whereabouts** from the Storefront plugin, or do it by hand: download `Whereabouts_v2.2.0_Manual_Install.zip` from [Releases](https://github.com/kar1walsh/whereabouts.koplugin/releases), unzip it, and copy the `whereabouts.koplugin` folder into `koreader/plugins/`.
 2. Restart KOReader and open a book.
 3. Open **Tools → Whereabouts → Open Map**. The first time, it offers to download the world map. You can keep reading while it downloads, and carry on later if the Wi-Fi drops.
 
@@ -82,7 +86,8 @@ To update, replace the whole `whereabouts.koplugin` folder. Your map, API key an
 ## Good to know
 
 - **Some places will be wrong.** Gemini can mistake a ship or a person for a place, or pick the wrong town of the same name. History books with many small places are the hardest. You can edit or remove any pin.
-- **A hollow symbol is approximate**: Gemini's estimate, or a fictional place.
+- **Scale**: the bottom left corner of the world map shows kilometres and miles, for the middle of the screen. It changes as you zoom. Turn it off under **Settings → Scale**. A book's own map has none.
+- **A dashed ring around a symbol means its spot is approximate**: Gemini's estimate, or a fictional place.
 - **Google is sometimes busy.** The scan tries again three times, a minute apart, then stops. Finished chapters are kept: choose Scan Book for Places to carry on.
 - **The map shows today's borders.**
 - **Other languages:** tested only with short sample texts so far. In scripts such as Russian, Greek and Japanese, places are shown as approximate.

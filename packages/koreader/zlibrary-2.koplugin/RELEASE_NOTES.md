@@ -1,3 +1,20 @@
+# v1.0.67-7dd09b1ec7ecd99bcc5b9283eb24c6eae35d390a · 2026-12-16
+
+**Update from inside KOReader:** Z-library → Settings → Check for updates.
+
+**Or install by hand:** download the zip below and unpack it into your KOReader
+directory, so the plugin lands in `koreader/plugins/zlibrary.koplugin/`.
+
+What changed in this version is listed in
+[CHANGELOG.md](https://github.com/ZlibraryKO/zlibrary.koplugin/blob/main/CHANGELOG.md).
+
+---
+
+This plugin is maintained in my spare time, and Z-library changes often enough to
+keep it that way. If you like it and want it to keep working:
+buy me a coffee on [Ko-fi](https://ko-fi.com/zlibraryko) or
+[Buy Me a Coffee](https://buymeacoffee.com/zlibraryko) ☕
+
 # v1.0.66-6c5f3d1503151b7038d13690f61038cbeaf469b6 · 2026-12-09
 
 **Update from inside KOReader:** Z-library → Settings → Check for updates.
@@ -50,23 +67,6 @@ buy me a coffee on [Ko-fi](https://ko-fi.com/zlibraryko) or
 [Buy Me a Coffee](https://buymeacoffee.com/zlibraryko) ☕
 
 # v1.0.63-1f15e7c8c810ea1225ad4db934f75be77a7877fe · 2026-11-26
-
-**Update from inside KOReader:** Z-library → Settings → Check for updates.
-
-**Or install by hand:** download the zip below and unpack it into your KOReader
-directory, so the plugin lands in `koreader/plugins/zlibrary.koplugin/`.
-
-What changed in this version is listed in
-[CHANGELOG.md](https://github.com/ZlibraryKO/zlibrary.koplugin/blob/main/CHANGELOG.md).
-
----
-
-This plugin is maintained in my spare time, and Z-library changes often enough to
-keep it that way. If you like it and want it to keep working:
-buy me a coffee on [Ko-fi](https://ko-fi.com/zlibraryko) or
-[Buy Me a Coffee](https://buymeacoffee.com/zlibraryko) ☕
-
-# v1.0.62-3845e3c285346e5dc051ab1b8577d2af0001cad9 · 2026-11-23
 
 **Update from inside KOReader:** Z-library → Settings → Check for updates.
 

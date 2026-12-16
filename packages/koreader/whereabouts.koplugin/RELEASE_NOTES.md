@@ -1,3 +1,20 @@
+# v2.2.0 · 2026-12-16
+
+**Map screen**
+- The symbols under the map, and their words, are bigger and easier to read. The line under the map takes extra height only when the symbols need two rows.
+- **A scale**, in kilometres and miles, on the world map. Turn it off under Settings → Scale.
+- Places whose spot is approximate have a dashed ring and a smaller symbol, so guesses look like guesses.
+- On a page that names no places, a small card says which place was mentioned last, and goes by itself. Turn it off under Settings → Last Place Mentioned.
+- **Page**, **Chapter** and **Book** can always be tapped, also when there are no places to show.
+
+**List of Places**
+- Opened from the map, it starts on the same view as the map: page, chapter or book.
+
+**Please know**
+- Tried on a Kindle Paperwhite 4 and tested in KOReader on a computer. Not tested on Kobo or Android.
+- There is no new map to download, and no need to scan your books again.
+- To update, replace the whole `whereabouts.koplugin` folder. Your map, API key and scanned books are kept.
+
 # v2.1.0 · 2026-12-16
 
 **World map**
