@@ -1,3 +1,14 @@
+# 26.12.16-beta2 · 2026-12-16
+
+ReaderBackdrop wallpapers are back.
+
+## ReaderBackdrop is back
+- **Over 3,000 ReaderBackdrop wallpapers are back in Screensavers**, mixed in with Storefront's own as before. Thanks to ReaderBackdrop for approving it.
+- Each one is credited to its creator and ReaderBackdrop. On its page, tap the ReaderBackdrop link to open it in your browser on Android, or show a QR code to scan with your phone on other ereaders
+- Thumbnails now come straight from ReaderBackdrop. The few without one show a placeholder.
+
+**Full Changelog**: https://github.com/ultimatejimmy/storefront.koplugin/compare/26.12.16-beta...26.12.16-beta2
+
 # 26.12.16-beta · 2026-12-15
 
 A small beta with one fix for phones.
@@ -64,26 +75,3 @@ This beta is mostly about making Storefront safer, plus some fixes for using it 
 * @thaiphucc made their first contribution in https://github.com/ultimatejimmy/storefront.koplugin/pull/5097
 
 **Full Changelog**: https://github.com/ultimatejimmy/storefront.koplugin/compare/26.12.9-beta2...26.12.10-beta
-
-# 26.12.9-beta2 · 2026-12-09
-
-## What's new in 26.12.9-beta2
-
-More refinement to Storefront's memory protection, plus a few improvements for plugin developers.
-
-### Smarter background jobs
-- **Better memory estimates.** Storefront learns how much memory each background job needs. It now measures only what the job itself uses, so things you're doing at the same time, like opening a book, no longer make a job look more expensive than it is. Fewer updates get postponed for no good reason.
-- **No more getting stuck.** If a job is skipped because there isn't enough memory, Storefront now gradually lowers its estimate, so a job that was once expensive isn't skipped forever.
-- **Quicker for things you're waiting on.** Jobs you're actively waiting for, like loading covers, now give up waiting for memory after about 6 seconds instead of 30.
-- In testing on a memory-limited setup, KOReader stayed up in every run, with the system closing background work instead of KOReader. *As before, on a struggling device some background updates may be postponed.*
-
-### Fixes
-- A background job that starts its own helper process is no longer mistaken for a timer doing heavy work, which could briefly delay unrelated background timers.
-
-### For plugin developers
-- The Memory Conductor API is now version 3. `cancel` and `on_cancel_bg` are told why a job was stopped (low memory, lease expired, suspend and so on), so a plugin can carry on with its other work when only one job was stopped. Existing plugins keep working unchanged.
-- The wiki now has a complete API reference for the Memory Conductor.
-
-*This is a beta. If you run into anything odd, please open an issue on GitHub.*
-
-**Full Changelog**: https://github.com/ultimatejimmy/storefront.koplugin/compare/26.12.9-beta...26.12.9-beta2
