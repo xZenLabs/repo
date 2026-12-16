@@ -1,3 +1,59 @@
+# v1.5.18 · 2026-12-16
+
+# Aleph 1.5.18
+
+Everything that changed since 1.5.0. Install by replacing the `aleph.koplugin` folder (see [Updating](https://github.com/lara-2-ko/aleph.koplugin/wiki/Updating)); your settings and layouts are kept.
+
+## New
+
+### Comics and manga
+- **Comics have a list of their own.** CBZ, CBR, CB7 and CBT files, and any book in a folder named **Comics**, **Comic** or **Manga** (so manga kept as EPUB or PDF can go there too), leave the Library list, so a hundred chapters of one series no longer crowd your books. Open them from **Menu → Comics**, or in **Sort and filter → Library → Books / Comics**; Aleph remembers which one you used last. Home, its widgets, Authors, Series, the reading goal and the statistics still count comics as before. To turn it off: **Settings → Library → Comics → Keep comics apart**.
+- **One entry per series.** In Comics, a series shows once, with the cover of its first issue, how many there are and how far you've read; a tap opens the series page. Comics without a series of their own get one from their title or file name ("Naruto - Vol. 1, Ch. 2" is Naruto, number 2). This is only kept in Aleph's library; your files are never changed.
+- Comics are sorted with their numbers in order (Ch. 2 before Ch. 10). A gesture can open Comics too (**Comics** in Aleph's gesture actions).
+
+### Library
+- **Series pages can be sorted**: tap **Reading order** above the books to sort them by title, date added or date published, either way. Aleph remembers your choice for every series page.
+
+### Home
+- **Highlight of the day** has two new buttons: **Open in book** jumps to the quote in its book, and **Next quote** shows another highlight right away (it stays on Home for the rest of the day).
+
+### Updates
+- **Check for updates can install the new version.** In **Settings → About → Check for updates**, when a newer release is out Aleph asks **Install it now?**. It downloads it, checks it is complete and genuine, and swaps it in; then **Restart now**. Your settings, library and sync data are not touched, and if anything goes wrong nothing is changed. (This works from 1.5.1 on, so this update still has to be installed by hand.)
+
+### BookOrbit sync
+- **Only sync when Wi-Fi is on** (Settings → Library → BookOrbit sync), on by default: with Wi-Fi off, waking the e-reader or opening a book no longer opens the Wi-Fi prompt. **Sync now** still asks for Wi-Fi.
+
+## Changes
+- **The Booksheet widget** shows The Booksheet's headlines as before, but Book Marks reviews are now part of The Booksheet plugin itself (set them up there). Aleph's own copy of them is removed, and the files it kept are cleaned up.
+- **Monthly challenge "Clear the Backlog"** now counts only a book you had set aside for 6 months or more and finished this month, as its name says.
+
+## Fixes
+- **Series missing for books never opened** ([#21](https://github.com/lara-2-ko/aleph.koplugin/issues/21)): books added with Calibre whose series is stored the newer EPUB 3 way now show in Series with their number, opened or not. They come back by themselves on the next library scan, and the scan no longer reads every changed book again each time.
+- **"Read 3 h ago" right after closing a book** ([#19](https://github.com/lara-2-ko/aleph.koplugin/issues/19)): times were hours off on e-readers set to a time zone other than UTC.
+- **Colour swatches in night mode** on colour screens ([#20](https://github.com/lara-2-ko/aleph.koplugin/issues/20)): highlight colours, the colour wheel and Bookmarks now show their real colours instead of the opposite ones (yellow no longer looks blue).
+- **Transparent PNGs** in the Picture widget let Home show through, instead of a black background.
+- **No more freeze after changing a book's style or font**: while KOReader re-renders the book (the loading icon), Aleph waits, says "Wait a moment: the book is still updating", and holds its background work until the book is back.
+- **Goodreads**: changes go through even when one Goodreads page asks for a robot check, instead of a sign-in error right after updating the cookie.
+- Panels that get smaller (for example "Receive Goodreads cookie" once the cookie arrives) no longer leave bits of their old edges on screen.
+
+## Goodreads cookie extension
+Unchanged (1.1.0). If you don't have it yet, download it from the files below this release:
+- **Chrome, Edge, Brave, Vivaldi:** download `aleph-goodreads-cookie-1.1.0-chrome.zip` and unzip it somewhere it can stay. Open `chrome://extensions`, turn on **Developer mode**, click **Load unpacked** and choose the unzipped folder.
+- **Firefox (140 or newer):** download `aleph-goodreads-cookie-1.1.0.xpi` (signed by Mozilla) and drag it onto a Firefox window, then click **Add**.
+
+More in [Goodreads cookie extension](https://github.com/lara-2-ko/aleph.koplugin/wiki/Goodreads-Cookie-Extension).
+
+## Notes
+- Install by replacing the `aleph.koplugin` folder (see [Updating](https://github.com/lara-2-ko/aleph.koplugin/wiki/Updating)); your settings and layouts are kept. From now on, **Check for updates** can do it for you.
+- Tested on Kindle Paperwhite and Colorsoft with KOReader 2026.07.1. **Not compatible with zenOS or Simple UI**.
+- Aleph is free. If you want to say thanks: [buy me a coffee](https://buymeacoffee.com/lara.2.ko).
+
+## Thanks
+- @N9TailedFOX for the missing series ([#21](https://github.com/lara-2-ko/aleph.koplugin/issues/21)).
+- @Milor123 for the night-mode colours, and the patch that showed the way ([#20](https://github.com/lara-2-ko/aleph.koplugin/issues/20)).
+- @mdmvnts for the "3 h ago" times ([#19](https://github.com/lara-2-ko/aleph.koplugin/issues/19)).
+- The readers on Reddit who asked for a separate Comics list and for Highlight of the day to open the book, and the readers who asked for Wi-Fi-only BookOrbit sync and transparent pictures.
+
 # v1.5.0 · 2026-12-13
 
 # Aleph 1.5.0
@@ -187,72 +243,3 @@ Full list of changes: [MODIFICATIONS.md](https://github.com/lara-2-ko/aleph.kopl
 **Also attached:** `aleph-wallpapers.zip` (seven seasonal wallpapers, now at the Kindle Colorsoft's size, with Three Kings and St Patrick's Day new) and the optional Goodreads cookie browser extension, unchanged (1.0.4): `aleph-goodreads-cookie-1.0.4-chrome.zip` for Chrome, Edge and Brave, and for Firefox the signed `.xpi` (drag it onto a Firefox window to install) or `aleph-goodreads-cookie-1.0.4-firefox.zip`. See [Goodreads Cookie Extension](https://github.com/lara-2-ko/aleph.koplugin/wiki/Goodreads-Cookie-Extension).
 
 Tested with KOReader 2026.07.1 on Kindle Paperwhite and Kindle Colorsoft. Not compatible with Zen UI (ZenOS) or Simple UI.
-
-# v1.2.7 · 2026-11-15
-
-# Aleph 1.2.7
-
-Kindle-style search, Aleph in Brazilian Portuguese and Spanish, Settings that fit at any interface size, ready-made wallpapers, and fixes for the issues you reported. Thank you, everyone who opened an issue!
-
-📖 **How to use everything: [the Aleph wiki](https://github.com/lara-2-ko/aleph.koplugin/wiki)**
-
-## Install or update
-
-1. Download **aleph.koplugin.zip** below and extract it.
-2. Copy the **aleph.koplugin** folder into KOReader's `plugins` folder, replacing the old one.
-3. Restart KOReader.
-
-Your settings, Home layouts, pins and library are kept. → [Installation guide](https://github.com/lara-2-ko/aleph.koplugin/wiki/Installation-Guide) · [Updating](https://github.com/lara-2-ko/aleph.koplugin/wiki/Updating)
-
-> ⚠️ **Not compatible with ZenOS (Zen UI) or Simple UI.** Turn them off in Plugin management before using Aleph.
-
----
-
-## 🐛 Fixed issues
-
-- **Book margins could not be turned back on after turning them off** — [#3](https://github.com/lara-2-ko/aleph.koplugin/issues/3). Thanks to @tomdolhs, who also found the exact line. The same mistake was fixed in two other places:
-  - **Ratings:** tapping a book's current star rating now clears it.
-  - **Customize Home:** tapping the selected widget again now unselects it.
-- **Settings could not be left at an interface size of 1.2× or more** — [#4](https://github.com/lara-2-ko/aleph.koplugin/issues/4). Thanks to @N9TailedFOX. The page was taller than the screen and its top, with the back arrow, went off screen. Now:
-  - **Settings comes in pages:** every Settings page, the main list included, splits into pages when it doesn't fit, with arrows at the bottom.
-  - **The back arrow stays visible:** on all of Aleph's full-screen pages, the header stays at the top whatever the size.
-  - **Book margins** comes in pages too.
-
----
-
-## ✨ New
-
-### 🔍 Search like a Kindle
-Every match in the book on one page, then a bar to go through them, and a way back to your page. → [Search](https://github.com/lara-2-ko/aleph.koplugin/wiki/Search)
-
-- **The results page:** "46 results", with an **Annotations** tab (your highlights and notes with the words) and a **Text** tab (every match with the lines around it, the word in bold, its chapter and page).
-- **The bar:** tap a result to open the book there with the word highlighted. A bar at the foot of the page shows **Page 34 · ‹ Result 1 of 46 › · ×**. Pages still turn as usual, and "Result 1 of 46" brings the list back.
-- **Getting back:** when you finish away from where you were reading, **Go to most recent page** takes you back, and **Return to page 53** goes to the result again.
-- **KOReader's own search box:** hold the search button on the results page for its options (capitals, whole words, patterns).
-- **Turning it off:** Settings → Reader → **Search like a Kindle**.
-
-### 🌎 Português (Brasil) and Español
-Aleph follows KOReader's language (Settings → Language). Every screen is now translated into **Brazilian Portuguese** and **Spanish**, and dates use the right month and day names. Portuguese from Portugal and every kind of Spanish use these too. Anyone can add another language. → [Languages](https://github.com/lara-2-ko/aleph.koplugin/wiki/Languages)
-
-### 🖼️ Wallpapers
-Five seasonal wallpapers made for Aleph's Home: **Romantic Valentine, Summer Beach, Autumn Enchanted, Christmas Wonderland and Easter Garden**. Download **aleph-wallpapers.zip** below, or pick one from the [wallpapers folder](https://github.com/lara-2-ko/aleph.koplugin/tree/main/wallpapers). Then use Customize Home → **+ Add wallpaper**. → [Wallpaper](https://github.com/lara-2-ko/aleph.koplugin/wiki/Wallpaper#ready-made-wallpapers)
-
-### 📖 Reader menu
-- **Search** replaces the Contents button.
-- **Table of contents:** tap the **Chapter** line (the chapter and its pages left) to open it.
-
-### ✨ X-Ray Story
-A chapter's summary now has one row of buttons, **‹ · The story · Go to chapter · ›**, to move to the summaries before and after it. A sideways swipe does the same. → [X-Ray](https://github.com/lara-2-ko/aleph.koplugin/wiki/X-Ray)
-
----
-
-## Assets
-
-| File | What it is |
-|---|---|
-| `aleph.koplugin.zip` | The plugin: extract it and copy the `aleph.koplugin` folder into KOReader's `plugins` |
-| `aleph-wallpapers.zip` | The five wallpapers |
-| `aleph-goodreads-cookie-1.0.4-chrome.zip` | Optional browser extension for the Goodreads plugin (Chrome, Edge, Brave) |
-| `aleph-goodreads-cookie-1.0.4-firefox.zip` / `.xpi` | The same for Firefox (the .xpi is the signed one) |
-
-Full change list: `MODIFICATIONS.md`.
