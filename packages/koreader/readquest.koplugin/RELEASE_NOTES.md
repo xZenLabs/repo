@@ -1,3 +1,12 @@
+# v3.9.2 · 2026-12-16
+
+- Instant Update Check on Wi-Fi: Automatically checks for new releases as soon as you connect to Wi-Fi on the Home screen, without waiting for the 24-hour cycle.
+- Clean Update Prompt: Displays a popup with two clear options—Install and Skip this version. Skipped versions won't prompt again, while newer releases will still notify you normally.
+- Non-Intrusive While Reading: If Wi-Fi connects while you are reading a book, the update notification waits until you return to Home.
+- 8-Step Left-Edge Brightness: Swipe up or down along the left edge to step through 8 fixed brightness levels (5%, 10%, 20%, 35%, 50%, 70%, 85%, 100%) for smoother, lower-latency adjustments on E-Ink screens.
+- Respects Your Setup: Preserves any custom left-edge gestures you have already configured, and automatically syncs with the actual brightness level if adjusted via Quick Controls or other buttons.
+- Better Battery Efficiency: Pauses background sync tasks when leaving Home/Book Collection and resumes them when you return.
+
 # v3.9.0 · 2026-12-15
 
 ReadQuest 3.9.0 – Release Notes
@@ -70,31 +79,3 @@ When the current title is completed, Focus Reading advances to the unfinished ti
 If no unfinished title remains, it selects the newest-added unread title.
 Below the current book's progress ring, it previews the next title and its progress percentage.
 Selection uses the complete library within the configured Home folder, independent of transient tabs or filters.
-
-# v3.8.0 · 2026-12-08
-
-This update continues the 3.8.0 branch built from the user-supplied 3.7.5 package. The version remains 3.8.0.
-1. LV rank card
-Retains the round medal on the left.
-Places the star count inside the medal (for example, 1★) instead of beside the rank title.
-Removes the star count from the title line.
-Enlarges the title and uses a bold face, with width-aware font sizing to prioritize showing the complete localized rank name.
-Uses the shared card across Home layouts that display the LV badge.
-2. Home navigation
-Removes the dedicated Home shortcut to “Achievements & reading history”.
-Shows up to three plugin shortcuts directly (previously two); “More” appears only when additional shortcuts remain.
-The rank/achievement screen remains accessible from the LV card.
-3. User-created Reading Calendar reminders
-Users can add and delete named events.
-Supports Gregorian dates and the Vietnamese lunar calendar.
-Each event can notify once or repeat annually.
-Annual lunar dates are recalculated for each lunar year; append * to the entered date to select a leap month.
-User-created events are marked in the calendar and their names appear when the date is selected.
-ReadQuest displays a popup one day before the event. If that reminder was missed while KOReader was unavailable, it falls back to showing the popup on the event day when KOReader is running again.
-Events are stored separately in ReadQuest data, with a limit of 100. Lunar conversion is offline and reuses the existing Vietnamese calendar module.
-4. Compatibility and data safety
-readquest_updater.lua is byte-for-byte unchanged from the preceding 3.8.0 package.
-Reading-page/time accounting, EXP, levels, achievements, Reader Passport, reading history, book-opening paths and KOReader data handling are not intentionally changed.
-_meta.lua and Core.VERSION remain 3.8.0.
-Runtime limitation
-Reminder popups are checked while KOReader is running and when it resumes from suspend. The plugin cannot wake a fully terminated KOReader process to deliver a native operating-system notification.
