@@ -1,3 +1,19 @@
+# v2.1.2 · 2026-12-17
+
+## v2.1.2
+
+### 🤖 Android
+- **Background progress sync no longer crashes.** With **Sync in background** turned on, the background process could crash on every push, and the plugin then quietly retried on the UI thread, freezing the reader while it synced. The push now completes in the background. (#112)
+- **Sync in background is now on by default on Android**, so page turns don't stall while your progress syncs and a slow network is less likely to make KOReader stop responding. It needs a WebDAV or Dropbox destination. If you've already changed this setting yourself, your choice is kept.
+- **A crashed background push is no longer retried on the UI thread on Android**, since that could freeze the reader.
+
+You can turn this off under **Sync in background** in the progress sync settings. Other platforms are unchanged.
+
+### 🙏 Thanks
+Thanks to @qiuliw for tracking down the crash and contributing the fix!
+
+**Full changelog:** https://github.com/dani84bs/AnnotationSync.koplugin/compare/v2.1.1...v2.1.2
+
 # v2.1.1 · 2026-12-13
 
 ## v2.1.1
@@ -127,7 +143,3 @@ refactor, a hardened end-to-end test suite, and a new translation.
 
   ### Other
   - Test suite hardening (real XPointers in bookmark deletion tests, flushed nested sync schedules in integration tests) — no user-facing changes.
-
-# v1.9.99 · 2026-06-30
-
-**Full Changelog**: https://github.com/dani84bs/AnnotationSync.koplugin/compare/v1.9.9...v1.9.99
