@@ -2,7 +2,7 @@
 
 See where the places in your book are, on an offline world map, or on the maps printed in the book itself. Scan a book once, then glance at the map while you read.
 
-**Version:** 2.2.2  
+**Version:** 2.3.0  
 **Works with:** EPUB books. Looking up a single name also works in PDFs.  
 **Needs:** a one-time 62 MB map download, and your own Google Gemini API key to scan books.
 
@@ -25,8 +25,8 @@ See where the places in your book are, on an offline world map, or on the maps p
 - **Open Map** shows the places on your page, in the chapter or in the whole book. Tap a pin to see where it is and the line it comes from.
 - **List of Mentions**, on a place's card, lists every time the place comes up in the book, with chapter, page and the words around it. Tap one to go to that page.
 - **List of Places** shows every place from A to Z or by kind, with how often it is mentioned. Filter it to this page, this chapter or this book.
-- **Scan Book for Places** finds the places for you, once per book. You can keep reading, stop, and carry on later.
-- **This Book → Scan This Chapter** does the same for one chapter.
+- **Scan Book for Places** finds the places for you, once per book. You can keep reading, stop, and carry on later. Tap it while it runs to see how far it is. The menu shows how much is done, and says **Not Complete** until everything is.
+- **More Scans** has **Scan Chapter**, for the chapter you are in, and **Scan Book Offline** and **Scan Chapter Offline**, which need no internet and no API key. The offline scans look for names from the map's own place list. They are quick, but they miss places and make more mistakes.
 - **Show on Map** looks up a name you select in the text and opens the map on it, with the book's other places around it. It needs no scan and no internet.
 - **Edit** a pin to correct it, or hold your finger on the map to add a place. Your changes are kept if you scan again.
 - **Spoiler Guard** hides places that come up after your page. It is off until you turn it on, and each book has its own setting.
@@ -50,7 +50,7 @@ For a story with a fictional world, or fictional places in the real one, Whereab
 
 1. Choose **Scan Book for Places**. It also works out whether the book is set in the real world, the real world with fictional places, or a fictional world. You can change this under **This Book → Where It's Set**.
 2. For a fictional world it offers to choose the map after the scan, and for a real-world book with fictional places when one of its pictures is clearly a map. Any time, use **This Book → Book's Maps → Choose Maps from the Book…**. The book's pictures are shown one at a time, likely maps first; close a picture to choose **Add This Map**, **Next Picture** or **Done**. A book can have up to 6 maps, such as an overview and its close-ups.
-3. **This Book → Pin Places on the Maps** asks Gemini where each place's name is written on each map, and pins it there. It asks first and says how many requests it sends: 1 per map. A place a map leaves out is pinned beside the place the book puts it by, shown as approximate.
+3. The scan ends by pinning the places on the book's maps: Gemini finds where each place's name is written on each map. This takes 1 request per map. If you add a map after the scan, the places are pinned on it straight away. A place a map leaves out is pinned beside the place the book puts it by, shown as approximate.
 
 The map opens on whichever map holds most of the places on the page or in the chapter: a close-up when the story is in one area, the world map for places in the real world. The **Maps** button on the map screen switches between the world map and the book's maps. A place on more than one map has **Show on …** on its card, which opens the other map with the place in the middle. In **List of Places**, places shown on another map are listed under **On Other Maps**, and places no map shows under **Not on the Map**.
 
@@ -58,7 +58,7 @@ Each map is named by the title printed on it, such as "The South", which Gemini 
 
 ## Install
 
-1. Install **Whereabouts** from the Storefront plugin, or do it by hand: download `Whereabouts_v2.2.2_Manual_Install.zip` from [Releases](https://github.com/kar1walsh/whereabouts.koplugin/releases), unzip it, and copy the `whereabouts.koplugin` folder into `koreader/plugins/`.
+1. Install **Whereabouts** from the Storefront plugin, or do it by hand: download `Whereabouts_v2.3.0_Manual_Install.zip` from [Releases](https://github.com/kar1walsh/whereabouts.koplugin/releases), unzip it, and copy the `whereabouts.koplugin` folder into `koreader/plugins/`.
 2. Restart KOReader and open a book.
 3. Open **Tools → Whereabouts → Open Map**. The first time, it offers to download the world map. You can keep reading while it downloads, and carry on later if the Wi-Fi drops.
 
@@ -72,13 +72,13 @@ To update, replace the whole `whereabouts.koplugin` folder. Your map, API key an
 2. Enter it in **Tools → Whereabouts → Settings → Gemini API Key**.
 3. Open an EPUB and choose **Scan Book for Places**. It tells you roughly how many requests it needs before anything is sent.
 
-*Around the World in Eighty Days* took 8 requests. A very long history book may need 25 to 45. **Pin Places on the Maps** adds 1 request per map. Google's free tier allows only a limited number of requests a day, and its limits and prices change, so check the [pricing page](https://ai.google.dev/gemini-api/docs/pricing) first. If you reach the limit, Whereabouts says so; finished chapters and maps are kept.
+*Around the World in Eighty Days* took 8 requests. A very long history book may need 25 to 45. Each of the book's own maps adds 1 request. Google's free tier allows only a limited number of requests a day, and its limits and prices change, so check the [pricing page](https://ai.google.dev/gemini-api/docs/pricing) first. If you reach the limit, Whereabouts shows Google's message; finished chapters and maps are kept, and **Scan Again** carries on.
 
 ## What is sent to Google
 
-- **Book text is sent only when you start a scan.** Opening a book, turning a page or opening the map sends nothing.
+- **Book text is sent only when you start a scan.** Opening a book, turning a page or opening the map sends nothing. The first time you open the map for a book, it offers to scan it; nothing is sent unless you say yes. The offline scans never send anything.
 - A scan sends the text of the chapters being scanned, with the book's title and author, to Google's Gemini API, using your own key.
-- **A book's own maps are sent only when you choose Pin Places on the Maps**, after a box asks you first. It sends each map picture with the names of the book's places, 1 request per map, so Gemini can say where each name is written.
+- **A book's own maps are sent only if you have added them** under Book's Maps. Each map picture goes to Gemini with the names of the book's places, 1 request per map, at the end of a scan or when you add a map to a scanned book.
 - There is no other server, and no tracking. The map comes from GitHub.
 - Your key is kept in KOReader's settings on your device. It is not encrypted, so take care when sharing settings or backups.
 - Google may use text sent on its free tier to improve its products. Check its [terms](https://ai.google.dev/gemini-api/terms) before you scan.
@@ -88,7 +88,7 @@ To update, replace the whole `whereabouts.koplugin` folder. Your map, API key an
 - **Some places will be wrong.** Gemini can mistake a ship or a person for a place, or pick the wrong town of the same name. History books with many small places are the hardest. You can edit or remove any pin.
 - **Scale**: the bottom left corner of the world map shows kilometres and miles, for the middle of the screen. It changes as you zoom. Turn it off under **Settings → Scale**. A book's own map has none.
 - **A dashed ring around a symbol means its spot is approximate**: Gemini's estimate, or a fictional place.
-- **Google is sometimes busy.** The scan tries again three times, a minute apart, then stops. Finished chapters are kept: choose Scan Book for Places to carry on.
+- **Google is sometimes busy.** The scan shows Google's own message and tries again after 15, 30 and 60 seconds, then stops. Finished chapters are kept: choose **Scan Again**, or Scan Book for Places later, to carry on.
 - **The map shows today's borders.**
 - **Other languages:** tested only with short sample texts so far. In scripts such as Russian, Greek and Japanese, places are shown as approximate.
 - **Show on Map missing from the dictionary popup?** Turn it on in Search → Settings → Dictionary settings → Customize buttons.

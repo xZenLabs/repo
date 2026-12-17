@@ -1,3 +1,10 @@
+# v1.1.0 · 2026-12-17
+
+## What's Changed:
+- Custom ornaments: put your own PNG or JPG images in koreader/settings/fleuron/ornaments/ and pick them in the Gallery.
+- Night mode: ornaments now look like the text, light on the dark page.
+- 4 new sci-fi ornaments.
+
 # v1.0.0 · 2026-12-14
 
 First release of Fleuron: printer's ornaments for KOReader. A headpiece at the start of each chapter, a tailpiece at its end. The book file is never changed. Works with EPUB and FB2.

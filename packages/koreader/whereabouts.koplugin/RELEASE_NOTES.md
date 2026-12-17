@@ -1,3 +1,32 @@
+# v2.3.0 · 2026-12-17
+
+**Scanning**
+- The menu shows how much of a book is done, such as "Scan Book for Places (45%, Not Complete)". It reaches 100% only when every chapter is scanned, the places are checked, and they are pinned on the book's own maps.
+- Tap the scan in the menu while it runs to see its progress, the chapters it is working on and what it is waiting for, with Stop Scan, Refresh and Close.
+- Places are now pinned on a book's own maps by themselves at the end of a scan, or when you add a map to a scanned book. The estimate before a scan includes these requests, 1 per map.
+- If something is missed or Google stops the scan, the message starts with how much is done and has a Scan Again button.
+- The first time you open the map for a book, it offers to scan it. A finished scan asks whether to open the map or keep reading.
+- When Google is busy, the scan tries again after 15, 30 and 60 seconds, instead of a minute each time.
+- Google's own messages are shown as they are.
+
+**Scans without internet**
+- Scan Book Offline and Scan Chapter Offline, under More Scans, find names from the map's own place list. They need no internet and no Gemini API key. They miss places and make more mistakes, so their places are marked "Offline match, not checked by Gemini". Where Gemini has scanned a chapter, its places are shown instead.
+
+**Missing and wrong places**
+- A place named only in a heading, or in a passage Gemini quoted without the name, is no longer lost.
+- A small lake, pass, fort, mission or historic site is no longer matched to one of the same name far away.
+
+**Menu**
+- Scan Chapter is now under More Scans. This Book holds Book's Maps and Where It's Set.
+- Gemini Models is no longer in Settings: every scan uses the models Whereabouts is made for.
+- The world map is in Settings only when there is one to download or update. Its version is in About.
+
+**Please know**
+- This version was tested in KOReader on a computer, with made-up answers in place of Gemini's. It has not been tried on an e-reader or with a real scan yet.
+- Books you have already scanned keep their places. To look for a missing place again, open its chapter and choose More Scans → Scan Chapter.
+- There is no new map to download.
+- To update, replace the whole `whereabouts.koplugin` folder. Your map, API key and scanned books are kept.
+
 # v2.2.2 · 2026-12-16
 
 **Missing places**
@@ -54,25 +83,4 @@
 **Please know**
 - The new map features were used on a Kindle Paperwhite 4. The final 2.1.0 build was tested in KOReader on a computer.
 - There is no new map to download, and no need to scan your books again.
-- To update, replace the whole `whereabouts.koplugin` folder. Your map, API key and scanned books are kept.
-
-# v2.0.0 · 2026-12-15
-
-**Books with their own maps**
-- A book set in a fictional world, or with fictional places in the real world, can now use the maps printed in it instead of the world map, up to 6 maps, such as an overview and its close-ups.
-- Scan Book for Places also works out where the book is set: Real World, Real World With Fictional Places, or Fictional World. You can change it under This Book → Where It's Set.
-- After the scan, Whereabouts offers to choose the book's maps from its pictures. **Pin Places on the Maps** then sends each map picture to Google, 1 request per map, only after asking, and pins each place where its name is printed. A place the map leaves out sits beside the place the book puts it by, marked approximate.
-- The map opens on whichever map most of the page's or chapter's places are on, filling the screen. The Maps button switches maps, and a place card can show the same place on another map.
-- Maps printed sideways are turned the right way up, and maps are named by the title printed on them.
-
-**Simpler menu**
-- Open Map, List of Places, Scan Book for Places, Spoiler Guard, This Book, Settings, About. Everything about the book you're reading is under This Book.
-
-**Map screen**
-- New layout, a Places switch to see the map's own names, Bold Place Names in Settings, and a third order in List of Places: In Story Order.
-- Shorter questions and messages throughout.
-
-**Please know**
-- Books with their own maps were used on a Kindle Paperwhite 4 during development. The final 2.0.0 build was tested in KOReader on a computer.
-- Pinning places sends the map pictures to Google. Google's free tier allows only a limited number of requests a day; long books with several maps can reach it. Finished chapters and maps are kept.
 - To update, replace the whole `whereabouts.koplugin` folder. Your map, API key and scanned books are kept.
