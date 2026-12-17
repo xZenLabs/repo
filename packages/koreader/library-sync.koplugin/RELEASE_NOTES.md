@@ -1,3 +1,28 @@
+# v0.7.8 · 2026-12-17
+
+Library Sync can now show the cover you picked in Grimmory or BookOrbit in KOReader. This works even when the book has no embedded cover. Your EPUB and CBZ files keep their original hashes for progress sync.
+
+## How to use it
+
+1. Update Library Sync and restart KOReader.
+2. Enable **Library Sync → KOReader metadata → Use server covers**.
+3. Run **Refresh existing metadata** for books already on your device. Close the book you're currently reading if you want to include it.
+
+Cover sync is **off by default** and works independently of text metadata. With either option enabled, a metadata refresh leaves book files intact. **Sync missing books** also checks matched books and saves covers for new downloads.
+
+## What to expect
+
+- **Grimmory** provides a thumbnail with OPDS alone. Add your regular Grimmory account in Library Sync for full-size covers. The next refresh upgrades existing thumbnails when a full-size image is available.
+- **BookOrbit** provides full-size covers through OPDS. Library Sync uses cover versions or conditional requests to avoid downloading unchanged images again.
+- **Manual covers take priority.** You can replace a synced cover in KOReader at any time. To resume syncing that book, reset its custom cover and refresh again.
+- The sync summary shows how many covers changed. Turning the option off leaves saved covers in place.
+
+Thanks to [@bdurrow](https://github.com/bdurrow) for the Kindle examples, the detailed Grimmory research and the offer to contribute in [#11](https://github.com/komadorirobin/library-sync.koplugin/issues/11).
+
+## Installation
+
+Use **Library Sync → Check for updates**. For a new installation, download `library-sync.koplugin.zip`. The `grimmory-sync.koplugin.zip` asset is for existing installations that use the older directory name. Install only one package.
+
 # v0.7.7 · 2026-12-09
 
 # Library Sync 0.7.7
@@ -184,16 +209,3 @@ All settings and reading data are retained.
 Provider contract tests pass under Lua 5.1 and LuaJIT. Runtime ZIP contents,
 canonical/legacy equivalence and checksums are validated. No physical e-reader
 installation or live server sync was performed for this documentation release.
-
-# v0.7.3 · 2026-10-19
-
-## What's new
-
-- Add complete Grimmory libraries as selectable sync sources alongside shelves and Magic Shelves.
-- Library sources apply consistently to missing-book sync, metadata refresh, and Mirror selected sync source.
-- Keep compatibility with older Grimmory versions that do not expose the libraries endpoint.
-- Document library selection and add provider contract coverage for both new and legacy Grimmory servers.
-
-Grimmory library selection requires a server version that exposes `/api/v1/opds/libraries`, available in Grimmory 3.5.0.
-
-Both ZIP assets are included for new and legacy OTA installations.

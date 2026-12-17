@@ -4,7 +4,7 @@
 id=lamp-and-leaf
 name=Lamp And Leaf
 version=1.0.0
-description=Monochrome ZenOS icons for KOReader. 131 original drawings, 261 SVGs, plus separate offline Bookplate sleep screens.
+description=ZenOS and KOReader icons for e-ink screens. Browse 131 original designs and 261 SVGs. Separate offline Bookplate sleep screens.
 author=sabre-coder
 category=iconpacks
 platforms=koreader
@@ -13,7 +13,7 @@ source=https://github.com/sabre-coder/lamp-and-leaf
 tags=zen-icon-pack,zenos
 icon_pack_colors={"https://github.com/sabre-coder/lamp-and-leaf/releases/download/v1.0.0/zen-lamp-and-leaf.zip":{"revision":"sha256:813fefed9232724e7207503254db45d1464297f94ee3c03578f8ec5003114c90","color":false}}
 stars=0
-updated_at=2026-12-17T08:01:02Z
+updated_at=2026-12-17T09:01:10Z
 published_at=2026-12-17T04:57:13Z
 readme_url=packages/koreader/lamp-and-leaf.iconpack/README.md
 readme_hash=58863ff81984fecb9e58fad54e7a959ef840edcd
