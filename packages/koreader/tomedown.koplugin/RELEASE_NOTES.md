@@ -1,3 +1,30 @@
+# v3.4.1 · 2026-12-17
+
+## What's New in v3.4.1 | Ink Away Memory Optimization & Stability Fixes
+
+### Fixed
+
+- **Ink Away RAM and I/O efficiency on e-readers** (`tomedown_handwritten.lua`, `tomedown_export.lua`):
+  - Added an 8 MB pre-read file-size guard (`MAX_INKAWAY_BYTES`) checked via `lfs.attributes` before loading or compiling serialized Ink Away Lua files (`.sdr/inkaway.lua`, `Book notes/*.inkaway`, `Boards/*.inkaway`), preventing oversized or corrupt files from freezing low-memory Kindle and Kobo devices (with fallback to `inkaway.lua.old` for sidecars).
+  - Preserved existing exported board drawings (`keep_stale`) whenever a linked board file is unreadable or exceeds the size guard.
+  - Deferred `.inkaway` notebook reading and parsing until after `inkaway_cache` misses (including `nb_size` in the cache key), eliminating redundant disk reads on unchanged books during repeat exports.
+  - Bounded `inkaway_cache` to 32 per-book slots (replacing older revisions of the same book in place) to prevent unbounded stroke-array memory growth across long reading sessions and large libraries.
+  - Added transient per-export session memoization during `runExport` so each book's `.sdr/inkaway.lua` is read once instead of up to 6 times and `Boards/*.inkaway` is read once instead of twice.
+- **Lua 5.1 / Kindle LuaJIT compile headroom** (`tomedown_export.lua`, `tomedown_shared.lua`):
+  - Lowered `runExport` upvalues from 59/60 to 32/60 by calling low-frequency `shared.*` helpers directly.
+  - Lowered top-level active locals in `tomedown_shared.lua` from ~196/200 to 63/200 by assigning 139 leaf exports directly onto `M` (all 178 exported symbols remain unchanged).
+
+### Changed
+
+- **CI & test coverage** (`.github/workflows/test.yml`, `tests/run.sh`, `tests/test_menu.lua`, `tests/test_handwritten.lua`):
+  - Added `luacheck .` to `tests/run.sh` and GitHub Actions CI.
+  - Added `tests/test_menu.lua` (53 assertions) walking dynamic menu trees across FileManager, EPUB, and paged PDF + Ink Away contexts and covering 38 previously untested menu methods and dialogs.
+  - Added regression tests (`4h.97a` to `4h.97f`) for Ink Away byte-size guards, `.old` fallback, export-session memoization, deferred notebook reads, and bounded cache eviction.
+
+---
+
+**Full Changelog**: https://github.com/imanubdesigner/tomedown.koplugin/compare/v3.4.0...v3.4.1
+
 # v3.4.0 · 2026-12-15
 
 # Tomedown v3.4.0
@@ -103,18 +130,3 @@ This release hardens file operations, plugin self-updates, and local QR cloud pa
 - Added the step-by-step Obsidian Sync guide (`docs/OBSIDIAN_SYNC.md`) with diagrams, a dedicated chapter in the web docs, and a summary section in `README.md`.
 - Added a note in `README.md` that cloud QR pairing uses plain HTTP over local Wi-Fi and should only be used on a trusted network.
 - Added a tip on KOReader custom highlight color name patches in the Universal Highlights web docs (Discussion #61).
-
-# v3.2.1 · 2026-12-03
-
-## What's New in v3.2.1
-
-### Fixes & Export Reliability
-- **PDF, DjVu, and CBZ area highlights:** Image and region highlights on paged documents without extracted text now export with a localized `*Area highlight*` marker instead of being dropped.
-- **Reading-order sorting on paged documents:** Same-page highlights in PDF, DjVu, and CBZ are now ordered top-to-bottom, left-to-right (with `pboxes` fallback), and `sortAnnotationItems` enforces a strict weak order across mixed annotations.
-- **Resilient library and digest builds:** Added `pcall` guards around `buildBook` in the Library Index, Reading Digest, and plugin menu so a single malformed sidecar does not interrupt a full export.
-
-### Documentation & Translations
-- **Redesigned README:** Updated the repository homepage with clear output profiles (`Obsidian`, `Standard (GitHub / HTML)`, `CommonMark (no HTML)`), opt-in `Keep my notes` documentation, and refreshed banner and hero assets.
-- **About & translations:** Updated `_meta.lua` description and synchronized all 5 language catalogs (`it`, `de`, `es`, `fr`, `pt_BR`).
-
-**Full Changelog**: https://github.com/imanubdesigner/tomedown.koplugin/compare/v3.2.0...v3.2.1
