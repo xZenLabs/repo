@@ -1,3 +1,26 @@
+# 26.12.17.1 · 2026-12-17
+
+Screensavers get faster downloads, a way to submit your own, new collection covers, and ReaderBackdrop is back.
+
+## ReaderBackdrop is back
+- **Over 3,000 ReaderBackdrop wallpapers are back in Screensavers**, mixed in with Storefront's own as before. Thanks to ReaderBackdrop for approving it.
+- Each one is credited to its creator and ReaderBackdrop. On its page, tap the ReaderBackdrop link to open it in your browser on Android and desktop. On Kindle and Kobo it shows a QR code to scan with your phone.
+- Thumbnails come straight from ReaderBackdrop. The few without one show a placeholder.
+
+## Faster, more reliable downloads
+Screensaver images and catalogs now come from the new Storefront CDN. If the CDN can't be reached, Storefront switches to GitHub automatically, so browsing and downloading keep working either way. No settings to change.
+
+## Submit your own screensavers
+- Screensaver Settings has a new **Submit your own** button. It shows a QR code: scan it with your phone to open the submit page.
+- **New submission process:** No GitHub account needed. Just your email (we send one link to confirm it's you, only the first time on that browser).
+- Every submission is reviewed before it appears, to keep the catalog safe for all ages.
+- You'll get an email when yours is approved.
+
+## Fixes
+- **Screensaver tiles are no longer stretched on phones.** On tall, narrow screens, tiles were taller than their pictures and showed blank space above and below. They now match the picture's shape. Kindles and tablets are unchanged.
+
+**Full Changelog**: https://github.com/ultimatejimmy/storefront.koplugin/compare/26.12.17...26.12.17.1
+
 # 26.12.15 · 2026-12-15
 
 This release is mostly about making Storefront safer and steadier, especially on older devices and flaky connections.
@@ -76,16 +99,3 @@ Expanded the font catalog with 35 new open-license fonts across classic book ser
 - Update the logic for the "Check for updates" button
 
 **Full Changelog**: https://github.com/ultimatejimmy/storefront.koplugin/compare/26.10.28...26.11.1
-
-# 26.10.28 · 2026-10-28
-
-Mostly back-end performance improvements and bug fixes:
-- Fix bug with suspend https://github.com/ultimatejimmy/storefront.koplugin/issues/5079
-- Fix https://github.com/ultimatejimmy/storefront.koplugin/issues/5080
-- Fix https://github.com/ultimatejimmy/storefront.koplugin/issues/5081
-- Update font https://github.com/ultimatejimmy/storefront.koplugin/issues/5082
-
-New feature: 
-- Add screensaver collections feature
-
-**Full Changelog**: https://github.com/ultimatejimmy/storefront.koplugin/compare/26.10.20...26.10.28

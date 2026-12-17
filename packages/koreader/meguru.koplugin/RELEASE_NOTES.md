@@ -1,3 +1,27 @@
+# v1.9.0 · 2026-12-17
+
+# v1.9.0
+
+The Info button now shows your reading progress, and panel detection is more reliable on difficult pages.
+
+## Added
+
+- **Progress ring on the Info button:** see how far you are in the book without opening the popup.
+- **Go to page from Info:** tap the page line or progress bar to open Go to page.
+- **Auto-crop removes the `« READ THIS WAY «` marker** above the panels. Titles and credits stay.
+
+## Improved
+
+- **Panel detection:** panels are now split correctly on pages with skewed gutters, drawn borders and dark backgrounds.
+
+## Fixed
+
+- Captions and text blocks are no longer detected as panels.
+- Panels on skewed pages are no longer read in the wrong order.
+- Page numbers below wide captions or artwork are now removed correctly.
+
+**Full Changelog**: https://github.com/Craftwork2720/meguru/compare/v1.8.13...v1.9.0
+
 # v1.8.13 · 2026-12-10
 
 [Magnifier](https://github.com/Craftwork2720/magnifier.koplugin), my new plugin, uses the long-press, so Meguru's panel view can now open on a different gesture. You can pick a long-press or a two-finger tap, the same choice [Panels+](https://github.com/KristanLaimon/PanelsPlus) already offers.
@@ -37,21 +61,3 @@ This release's notes are included in [v1.8.13](https://github.com/Craftwork2720/
 - Fixed a two-page spread mixing one-page and two-page layouts after a retry following a load error.
 
 **Full Changelog**: https://github.com/Craftwork2720/meguru/compare/v1.8.9...v1.8.10
-
-# v1.8.9 · 2026-11-18
-
-## Added
-
-- Edge swipe gestures in panel views (off by default). Enable in Meguru → Settings → Edge swipe gestures in panel views. by @Charliechin in #15
-- "Meguru: toggle panel view" action, bindable to a gesture, quick menu or remote button. by @Charliechin in #17
-
-## Fixed
-
-- Panel Cut and Pan & Zoom now follow the Reading direction. by @Charliechin in #14
-- Bluetooth remote page buttons now work in Panel Cut and Pan & Zoom. by @Charliechin in #16
-
-## New contributors
-
-- @Charliechin made their first contribution in #14
-
-**Full Changelog**: https://github.com/Craftwork2720/meguru/compare/v1.8.7...v1.8.9
