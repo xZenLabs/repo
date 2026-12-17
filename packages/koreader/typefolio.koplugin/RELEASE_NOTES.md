@@ -1,3 +1,29 @@
+# v3.7.0 · 2026-12-17
+
+# Release v3.7.0
+
+## What's Changed / 变更说明
+
+### 中文 (Simplified Chinese)
+- **自动检测更新与 `gh-proxy.com` 加速下载**：新增启动后每 24 小时已联网静默检查 GitHub Releases 新版本（离线不弹窗打扰），并在阅读器「文笺 → 插件更新」及文件管理器「工具 → 文笺：插件更新」提供手动检查、更新日志预览与跳过此版本功能；默认通过 `https://gh-proxy.com/` 加速代理请求 Release 接口与 `.zip` 安装包下载（支持自定义代理地址，代理异常时自动回退至 GitHub 直连），经 `ffi/archiver` 暂存校验与备份回滚原位安装后提示重启 KOReader。
+- **兼容月读（Moon）的对话副本原书关系声明（PR #2 by `@AnkioTomas`）**：在生成单本缓存对话副本与批量导出副本时，在副本同目录写入/更新 `meta.json` 的 `editions` 映射（自动清理失效副本条目并保护已有非同格式文件），便于月读识别对话副本与原书的对应关系。
+- **竖排直排引擎全面升级**：重构统一列排器，支持连续段落流 / 每段另起一列、0–2 字首行缩进、竖排避头尾、按 KOReader 实际行高校准列距、列网格水平居中、单列章题垂直居中、界行与单/双边版框（粗细与边框留白可调）以及对话斜体字体支持。
+- **竖排侧边状态栏**：开启竖排时页眉/页脚自动移至页面右侧/左侧并正立竖排绘制，正文版心自动避让（计入内侧分割线宽度），新增「竖排仿古」状态栏预设并补充绘制异常 `pcall` 防护。
+- **内置全局预设与状态栏精简校准**：将「竖排 · 仿古刻本」升级为完整独立的一级预设（含字体、字号、行距、边距、左右双边版框与侧边状态栏）；新增「番茄小说风格」全局预设及配套状态栏；按真机校准微信读书与 KOBO 原生风格（新增「首行缩进」「正文对齐」微调及章节首页隐藏页眉/页脚修复）；精简 Kindle 及多余竖排预设。
+- **信笺线与正文彩色字体增强**：信笺线新增线条模式（逐行 / 整页单线）、线条长度（跟随文字 / 整行）、线条位置（自动 / 上 / 下 / 左 / 右）及文字间距调节；提亮 10 档护眼彩色字体预设，并按「阅读方向 → 正文排版 → 信笺线 → 对话/引用 → 章节」重排菜单分组。
+- **全仓架构瘦身与核心缺陷修复**：清理冗余模块与死词条；修复竖排切换字体不立即生效、竖排高亮颜色 cdata 比较导致崩溃、`PresetCodec` 缺失 `encode/decode` 与 `PLUGIN_VERSION` 导致的预设导入/导出失败、`DocSettings` 字段读取兼容、跨预设切换残留状态栏字段、对话副本前缀误匹配、首次写 CSS 目录缺失及批量处理进度框「隐藏」失效等问题。
+- **性能与墨水屏响应优化**：竖排高亮框定位改为 O(log N) 二分查找并新增字宽缓存；真正落实 `skip_persist`（新书不静默写 `style_tweaks` 且跳过多余 CSS 重载）；减少开书/关书的 ZIP 与缓存扫描，并将微调子菜单改为懒加载。
+
+### English
+- **Automatic Update Checker & `gh-proxy.com` Accelerated Downloads**: Quietly checks GitHub Releases once every 24 hours on startup when already online (without prompting to turn on Wi-Fi), and adds **Plugin updates** menus in both Reader and File Manager for manual checks, release notes preview, and skipping specific versions; routes Release API and `.zip` package downloads through `https://gh-proxy.com/` by default (with customizable proxy URL and automatic direct-GitHub fallback), validates staged packages via `ffi/archiver`, installs with backup/rollback protection, and prompts to restart KOReader.
+- **Moon Reader Edition Manifest for Dialogue Copies (PR #2 by `@AnkioTomas`)**: Writes/updates an `editions` entry in `<copy dir>/meta.json` when creating cached single-book or batch-exported dialogue EPUBs (pruning stale entries and preserving non-matching files) so Moon can map dialogue copies back to their source books.
+- **Upright Vertical Typesetting Overhaul**: Rebuilt the vertical column layout engine with continuous paragraph flow / per-paragraph columns, 0–2 character first-line indent, vertical kinsoku line-breaking, real CRE line-pitch column calibration, centered column grids, vertically centered single-column headings, column rules & single/double borders (adjustable thickness and padding), and italic dialogue font support.
+- **Vertical Side Status Bars**: Automatically relocates the custom header and footer to the right and left page edges with upright vertical rendering in vertical mode, reserves body margins (including inner dividers), adds a "Vertical Classic" bar preset, and guards vertical rendering with `pcall`.
+- **Built-in Global Presets & Status Bar Refinement**: Promoted "Vertical · Classic" to a full standalone top-level preset; added the "Fanqie Novel Style" global and status-bar presets; calibrated WeRead and Kobo Native styles (adding first-line indent, text alignment tweaks, and fixing hide-on-chapter-start); removed redundant Kindle and duplicate vertical presets.
+- **Ruled Lines & Vivid Reading Palette**: Added ruled-line mode (every line / single line), extent (follow text / full line), position (auto / top / bottom / left / right), and text gap controls; brightened the 10 color font presets for color e-ink panels and reorganized the "Body & chapters" menu hierarchy.
+- **Architecture Streamlining & Core Bug Fixes**: Removed redundant modules and dead i18n keys; fixed vertical font switching latency, vertical highlight Blitbuffer cdata crash, broken `.typefolio.json` preset import/export (`PresetCodec.encode`/`decode` and `PLUGIN_VERSION`), `DocSettings` `.data`/`.settings` compatibility, leftover status bar fields when switching horizontal presets, dialogue copy prefix collisions, missing `styletweaks/` directory on first write, and batch progress "Hide" behavior.
+- **Performance & E-Ink Responsiveness**: Upgraded vertical highlight box lookup to O(log N) binary search with glyph-width caching; enforced `skip_persist` cleanly on untouched books without redundant CSS reloads; eliminated redundant EPUB ZIP and cache scans on book open/close and made tweak submenus lazy-loaded.
+
 # v3.4.0 · 2026-11-25
 
 # 文笺 (Type Folio) v3.4.0
@@ -153,21 +179,3 @@
 - **Dialogue Highlighting Optimization**: Quote scanning is now performed once per paragraph; optimized fast-path rendering for single contiguous quotes; standardized full quote recall policy (100% recall on tested books).
 - **Full-page HTML Precheck & Blockquote Skipping**: Unified page-level and line-level blockquote tag matching; introduced full-page HTML precheck to reduce native engine calls by ~95% on non-quote pages with graceful fallback for older KOReader versions.
 - **Testing & Packaging**: Added 6 automated regression specs covering preset application, codec schemas, health check diagnostics, and dialogue offsets; included automated Python packaging script.
-
-# v2.1.2 · 2026-08-06
-
-# Release v2.1.2
-
-## What's Changed / 变更说明
-
-### 中文 (Simplified Chinese)
-- **目录/章节跳转绘制崩溃修复**：直接绘制模式下对 `crengine` 行框及双页 `xpointer` 查询增加 `pcall` 护栏机制并校验指针有序性。跳转瞬间若原生侧无法提供稳态行框，自动跳过当前帧画线，彻底解决崩进 `ReaderView.paintTo` 渲染循环引发闪退的问题。
-- **开书按书重写 CSS 状态**：在 `onReaderReady` 钩子中按当前书 `typefolio_config` 自动重写与同步 `99_typefolio.css`，避免多书切换导致样式相互污染；并在文档中补充单文件机制限制说明。
-- **模式切换与参数校验优化**：切换至直接绘制模式时，若选中仅 CSS 支持的样式（如段落底线/强调词下划线）自动重置为无；自定义粗细弹窗增加正数与范围校验（上限 20px）。
-- **菜单交互与文档/翻译补全**：所有子菜单弹窗、预设管理及使用指南完成后保持菜单打开状态（`keep_menu_open`）；完善 README 功能全景表与英文说明；补齐 `Save`/`Rename`/`Delete` 等双语翻译。
-
-### English
-- **Directory & Chapter Jump Crash Fix**: Added `pcall` safety guards and box boundary validations for `crengine` line boxes and dual-page `xpointer` queries in direct drawing mode. Silently skips invalid frames during chapter transitions to prevent crashes in `ReaderView.paintTo` loop.
-- **Per-Book CSS Synchronization**: Rewrites and synchronizes `99_typefolio.css` using current book's `typefolio_config` in `onReaderReady`, preventing style cross-contamination across books. Updated README with single-file CSS limitations.
-- **Mode Switching & Input Validation**: Automatically resets CSS-only underline styles when switching to direct paint mode. Added positive number range validation (max 20px) for custom line thickness input dialogs.
-- **Menu Interaction & i18n Completion**: Preserved menu open state (`keep_menu_open`) across popup dialogs, preset management, and help guides. Fully updated README feature matrix and filled missing bilingual translation keys for UI buttons.
