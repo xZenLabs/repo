@@ -1,3 +1,15 @@
+# v2.2.2 · 2026-12-16
+
+**Missing places**
+- Towns that a book calls by a shortened name are easier to find. If the book says "East Glacier", a scan now offers Gemini East Glacier Park Village in Montana. Before, it offered only "Glacier", a town in Washington state.
+
+**Please know**
+- Books you have already scanned keep their old results. To look for a missing place again, open its chapter and choose This Book → Scan This Chapter.
+- Gemini can still miss a place. You can add one yourself: select its name in the book and choose Show on Map.
+- This change was tested in KOReader on a computer, not yet on an e-reader.
+- There is no new map to download.
+- To update, replace the whole `whereabouts.koplugin` folder. Your map, API key and scanned books are kept.
+
 # v2.2.1 · 2026-12-16
 
 **Missing places**
@@ -64,19 +76,3 @@
 - Books with their own maps were used on a Kindle Paperwhite 4 during development. The final 2.0.0 build was tested in KOReader on a computer.
 - Pinning places sends the map pictures to Google. Google's free tier allows only a limited number of requests a day; long books with several maps can reach it. Finished chapters and maps are kept.
 - To update, replace the whole `whereabouts.koplugin` folder. Your map, API key and scanned books are kept.
-
-# v1.1.0 · 2026-12-15
-
-# Whereabouts v1.1.0
-
-**Kobo and Android**
-- Scans and Download Map now work on devices without `curl`, such as Kobo and Android. Whereabouts uses KOReader's own connection there, and checks Google's and GitHub's certificates before anything is sent. Kindles keep using `curl`.
-- When a map is refused, the message now says which file is wrong and why, for example a file that was not copied whole.
-
-**New**
-- **List of Mentions**, on a place's card: every time the place comes up in the book, with chapter, page and the words around it. Tap one to go to that page; Back returns you. With the Spoiler Guard on, it stops at your page.
-- **Show on Map** now opens the book map on the place, with Page, Chapter and Book as usual, so you see the book's other places around it.
-
-**Please know**
-- Tested in KOReader on a computer, with and without `curl`. Version 1.0.0 was used on a Kindle Paperwhite 4; 1.1.0 has not yet been tried on a real Kindle, Kobo or Android device. Reports are very welcome.
-- If your map was refused before, update to this version and open Whereabouts again: the message now says what is wrong. Please include it, and the lines with "Whereabouts" in `koreader/crash.log`, when you report a problem.

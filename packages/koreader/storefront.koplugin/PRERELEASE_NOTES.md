@@ -1,3 +1,24 @@
+# 26.12.16-beta3 · 2026-12-16
+
+## Screensavers
+
+**Faster, more reliable downloads**
+Screensaver images and catalogs now come from the new Storefront CDN. If the CDN can't be reached, Storefront switches to GitHub automatically, so browsing and downloading keep working either way. No settings to change.
+
+**Submit your own screensavers**
+Screensaver Settings has a new **Submit your own** button. It shows a QR code: scan it with your phone to open the submit page.
+- No GitHub account needed. Just your email (we send one link to confirm it's you, only the first time on that browser).
+- Every submission is reviewed before it appears, to keep the catalog safe for all ages.
+- You'll get an email when yours is approved.
+
+**New collection covers**
+Collections have new cover art: a 2×2 grid of the collection's most popular screensavers, at their full shape, so nothing gets cropped. Covers now also update on your device whenever a collection changes.
+
+## Other
+- Translations for the new button in all 18 languages.
+
+**Full Changelog**: https://github.com/ultimatejimmy/storefront.koplugin/compare/26.12.16-beta2...26.12.16-beta3
+
 # 26.12.16-beta2 · 2026-12-16
 
 ReaderBackdrop wallpapers are back.
@@ -52,26 +73,3 @@ A small beta ahead of the next stable release.
 - The Back button now closes Storefront's confirmation messages on devices with physical buttons.
 
 **Full Changelog**: https://github.com/ultimatejimmy/storefront.koplugin/compare/26.12.10-beta...26.12.14-beta
-
-# 26.12.10-beta · 2026-12-10
-
-This beta is mostly about making Storefront safer, plus some fixes for using it offline.
-
-## Safer installs
-- **Storefront can now check that its plugin and font lists really come from us** and haven't been tampered with along the way. You can see the result under *Settings > Catalog & Search*. Nothing gets blocked yet.
-- **Downloads are checked** to make sure they match what was published.
-- Storefront now **refuses plugin files that try to write outside their own folder**.
-
-## Offline fixes
-- Fixed freezes and stalls when your device has no connection, or Wi-Fi without internet (thanks @thaiphucc!)
-- Your cached catalog is no longer thrown away when a refresh fails.
-
-## Heads up
-- **Direct GitHub API mode is being retired.** The Storefront catalog updates every hour, so you shouldn't need it. If you do, please [let me know why](https://github.com/ultimatejimmy/storefront.koplugin/discussions).
-- Adding a GitHub token no longer switches you to Direct API mode.
-- Update checks for private repositories no longer work.
-
-## New Contributors
-* @thaiphucc made their first contribution in https://github.com/ultimatejimmy/storefront.koplugin/pull/5097
-
-**Full Changelog**: https://github.com/ultimatejimmy/storefront.koplugin/compare/26.12.9-beta2...26.12.10-beta
