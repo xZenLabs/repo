@@ -1,3 +1,38 @@
+# 26.12.16 · 2026-12-17
+
+This release brings multiple cloud accounts out of beta. If your books are spread across more than one cloud, Nimbus can now keep track of all of them.
+
+## New
+
+- **Multiple accounts.** Sign in to as many clouds as you like, including two from the same provider, and give each one a nickname. Add them under **Settings → Accounts**.
+- **Easy switching.** With two or more accounts, the Cloud tab shows the current one next to "All Books". Tap it to switch. If you only use one account, nothing looks different.
+- **Books on your device aren't tied to one cloud.** If a book is in more than one of your clouds, its reading progress, highlights, ratings and reading time sync to each of them.
+- **Nicknames follow you.** The nickname is saved in the cloud folder too, so your other devices suggest it when you add that account there.
+
+## Changed
+
+- **A proper back button inside folders.** It's now a larger button at the start of the row, so it's much easier to tap.
+- **Covers on the Device tab come from the book file itself,** so a book looks the same whichever account you're in. Cloud covers, including Calibre's, still show on the Cloud tab.
+- **Switching accounts and syncing are quicker,** especially if your books are on a network or Windows drive.
+- **Importing an older Nimbus library** no longer creates a Books folder with a folder for every title, and the progress bar now moves as each book is copied.
+
+## Fixed
+
+- **Less strain on low-memory devices.** If KOReader stops a sync to free up memory, Nimbus now waits about a minute before trying again instead of retrying straight away.
+
+## Also in the web app
+
+- Your accounts appear beside the Cloud Library heading and under **Settings → Accounts**.
+- You can set a book's reading status yourself, and marking a book unread now resets it to 0%.
+
+## Good to know
+
+- Your current setup becomes your first account when you update. Nothing moves.
+- To add a second account from the same provider, switch accounts on the provider's sign-in page or use a private window. Otherwise it may just sign you in to the first one again.
+- Moving books into your cloud folders only happens for books that are in a single account.
+
+**Full Changelog**: https://github.com/ultimatejimmy/nimbus/compare/26.12.7...26.12.16
+
 # calibre-26.12.11 · 2026-12-12
 
 ## Calibre plugin 26.12.11
@@ -82,18 +117,3 @@ Nimbus can now tell you when there's a new version of the Calibre plugin.
 
 
 **Full Changelog**: https://github.com/ultimatejimmy/nimbus/compare/calibre-26.12.6...calibre-26.12.7
-
-# calibre-26.12.6 · 2026-12-04
-
-This update protects your cloud library when Google Drive has trouble answering.
-
-## Fixed
-
-- **Your cloud library is protected from connection errors.** A failed Google Drive request could be mistaken for an empty library, which risked saving over your real one.
-- **No extra folders from failed requests.** A bad connection can no longer lead Nimbus to create a second copy of its folders.
-- **Clearer failures.** If Google Drive has a problem, the sync now stops and tells you, so you can try again.
-
-If you use Google Drive, please update.
-
-
-**Full Changelog**: https://github.com/ultimatejimmy/nimbus/compare/26.12.4-beta8...calibre-26.12.6
