@@ -1,3 +1,57 @@
+# v9.2.2 · 2026-12-17
+
+## 9.2.2 Update 
+
+### Summary
+
+This release brings a visual redesign to the dictionary. It adds screen position and size options for the **Quick Menu** and **Pin Browser**, instant `−`/`+` EPUB reading adjustments, **Pin Browser** filtering, and an **Open in** setting (Viewer or Gallery). It also includes improvements in reading pop-ups and several fixes.
+
+
+## What's new
+
+### Dictionary redesign
+- The definition text now sits in a light gray box, and the main buttons are grouped in a pill at the top right.
+- The ⋮ button, which lets you look up any word in the dictionary, now opens a panel that follows the plugin's visual style (with the plugin's own keyboard), so it matches the rest of the menus.
+- Gray scrollbar redesigned and shared across the dictionary, note editor, note menu, detail panel and study cards.
+
+### Quick Menu
+- **Position (gesture only):** new "Position" row in Quick Menu settings. Choose Top right (default), Top left, Bottom right or Bottom left. It only applies when the menu is opened by gesture. When opened from the scrubber button, the menu stays anchored to that button as before.
+- **Size:** 
+  - **Medium (default):** exactly the previous size, 5 rows per page.
+  - **Large:** 7 rows per page in the fonts, actions and "more" lists, and a wider card. The Aa tab, the Quick tab (day/night buttons, brightness block and a larger toggle), the pickers and the lists all use slightly larger text and controls, without changing the number of rows.
+- **− / + buttons in Aa options (EPUB):** Zoom (dpi), Word spacing, Word expansion, Contrast and Font weight now have − and + buttons and apply changes instantly, like text size. Tapping the name or value still opens the full picker.
+
+### Book title style
+- New **Panel** style.
+
+### Pin Browser
+- **Gallery counters (top left):** the bookmark and pin counters are now buttons that filter inside the gallery. The unselected one shows an outline icon and a gray number. Tap the active one again to go back to all entries.
+
+### Pin Browser settings (Reading Pop-Ups)
+New "Pin Browser menu" submenu, below "Reading Menus":
+- **Position of pin browser menu:** Top right, Top left, Bottom right (default, where it was before) or Bottom left.
+- **Size:** Small, Medium (default) or Large. Medium is exactly the previous size. Small reduces the window height to 86% and Large increases it to 112%, always limited by the screen. 
+- **Open in:** Viewer (default) or Gallery (the window opens directly in the gallery, on the page of the pin closest to where you are reading).
+- **Filter buttons:** In the viewer a bookmark and pin appear to filter in a pill (with gallery on the far right). Off by default, so the pill only has the gallery button. 
+
+### Reading highlights
+- Buttons now show a pressed effect when tapped in every reading highlight menu: the dictionary, tap on highlight, and the selection menu.
+- Holding an image now depends on the Selection menu setting (no separate entry in settings):
+  - **Selection menu on:** the popup with the two buttons (bookmark and expand) appears, as before.
+  - **Selection menu off:** KOReader's native image viewer opens directly.
+
+
+### Fixes and improvements
+- **Flash fix in quick menu:** removed the full-screen refresh (`setDirty(nil, "full")`) on Kindle when opening the menu by gesture. The menu now repaints only its own area with `"ui"`, so the screen no longer flashes.
+- Fixed the **Note** button of the Selection menu doing nothing on the selection menu.
+- Fixed the note editor keyboard on e-ink: it now appears as soon as the editor opens and no longer stays on screen after closing.
+- Small visual improvements across the plugin: the detail panel, the Quick Menu pickers and settings.
+- Fixed Kindle page-turn animations staying disabled after opening the index by gesture. #12 
+- New strings translated to Spanish and Portuguese (pt, pt_BR).
+
+### Thanks
+Special thanks to u/Kimthay on Reddit for the feedback that led to the Quick Menu updates in this release (the gesture flash fix, **Position**, and **Large** size).
+
 # v9.2.0 · 2026-12-06
 
 ## New: Pin Browser
@@ -125,50 +179,6 @@ This update is all about language support. Thanks to @danieldcastro  for the Por
 ### Fixed
 - A table of contents fallback title was written in Spanish in the code, so it showed "Capítulo" in every language. It's now translated properly.
 - The back button that appears when you zoom into an image had a very thick outline on Kindle. It now has a thinner outline in both the normal and expanded panel.
-
-## Installation
-1. Download the zip named `page_scrubber.koplugin-<version>.zip` from the **Assets** section below (not "Source code").
-2. Unzip it and copy the `page_scrubber.koplugin` folder into `koreader/plugins/`.
-3. Restart KOReader.
-
-To update, replace the folder. To uninstall, delete it (and `koreader/patches/2--page-scrubber-font.lua` if you used the system font).
-
-# v9.0.0 · 2026-11-25
-
-## Page Scrubber — Patch notes
-
-## Summary
-
-Version 9.0 adds a new notes editor with the KiKome keyboard, a compact menu when you tap a highlight, and draggable cursors to adjust selections and highlights. The split menu gets a filter button (order, bookmarks, highlights or notes, style and color). There is also a new Automatic text size; Small, Medium and Large will be removed in a future release. You can now also add your own buttons to the selection menu: any button other plugins put in the highlight dialog can become its own button, with the icon you pick.
-
-## What's new
-
-### Notes menu (new) — Reading Pop-Ups → Notes menu
-- **Menu notes**: a new editor for writing notes, with a gray rounded field, **Cancel** / **Save** in the bottom corners and **Paste** for the selected text. Tap outside to cancel. Falls back to KOReader's dialog if it fails to load.
-- **Menu on highlight tap** (a compact pill next to the highlight: Delete, Style, Note, Copy, More) moved here from *Selection menu*.
-- Both are **off by default**, but turn on by themselves if the Scrubber Selection Menu is already enabled.
-- **KiKome keyboard** (on by default): used in the note editor and the *Export as…* prompt. It has ñ and accents, slide on the space bar to move the caret, and hold delete to clear. Turn it off to go back to KOReader's keyboard.
-
-### Selection menu and cursors
-- Cursors at each end of a selection (and of a highlight): drag them to adjust it.
-- **Auto (follows selection)** menu position: above the selection, or below if there is no room.
-- **Add button**: turn any button other plugins add to the highlight dialog (under *More*) into its own button, and pick an SVG icon for it.
-- Dictionary and Selection Menu visual resign.
-
-### Split menu
-- New **filter button**: order, show (All / Bookmarks / Highlights / Notes), highlight style and color. It turns black while a filter is on.
-
-### Look and feel
-- KiKome-style dialogs (list picker, bottom sheets, toasts, SVG picker) replace KOReader's pop-ups, and fall back to them if they fail to load.
-- *Reading Pop-Ups* is now split into submenus: **Dictionary**, **Selection menu** and **Notes menu**.
-- New **Automatic** text size, matched to KiKome.
-
-> [!IMPORTANT]
-> **Small / Medium / Large text sizes will be removed in a future release.** Try **Automatic** (Settings → Text size) and tell me if you don't like it before they go.
-
-### Other
-- Spanish strings for everything new.
-
 
 ## Installation
 1. Download the zip named `page_scrubber.koplugin-<version>.zip` from the **Assets** section below (not "Source code").
