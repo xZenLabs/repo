@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v1.0.0","assets":[{"name":"zen-lamp-and-leaf.zip","url":"https://github.com/sabre-coder/lamp-and-leaf/releases/download/v1.0.0/zen-lamp-and-leaf.zip","size":250707,"digest":"sha256:813fefed9232724e7207503254db45d1464297f94ee3c03578f8ec5003114c90","color":false}],"name":"Lamp & Leaf 1.0 · Monochrome icons for ZenOS"}]
+}

@@ -1,3 +1,7 @@
+# v1.11.2 · 2026-12-17
+
+- Bug Fixes and support for SimpleUI customization
+
 # v1.11.1 · 2026-10-12
 
 - Updates health endpoint to read device modal and color support
@@ -22,9 +26,3 @@ Thanks to @imsudip for the contribution (#43, closes #42).
 
 - Installs from before v1.7.0 that still saved port 8080 now move to port 80, so http://filesync.local works with no ":8080" suffix. A port you set by hand is left alone. (#51)
 - On devices that cannot use port 80, the "needs root access" message now appears once per port instead of on every start. (#51)
-
-# v1.9.0 · 2026-09-17
-
-- The server is now reachable at http://filesync.local, so there is no IP to type. Rename it in the plugin menu. Works on macOS, iOS and Windows; Linux needs avahi; Android needs the IP. (#47)
-- Folders can now be uploaded from the web UI, with a Choose Folder button or by dropping one on the page. (#41)
-- Fixed: folders with a leading or trailing space could be listed but not opened on 2024+ Kindles. Failed opens now say why. (#46)
