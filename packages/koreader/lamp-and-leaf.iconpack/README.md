@@ -2,7 +2,7 @@
 
 A free monochrome icon pack for **ZenOS on KOReader**. Find your current book, tell an empty bookmark from a saved one and check the battery at a glance. The shapes use black strokes on transparent backgrounds, ready for inversion in night mode.
 
-[**Download the icon ZIP**](https://github.com/sabre-coder/lamp-and-leaf/releases/download/v1.0.0/zen-lamp-and-leaf.zip) · [Installation](#install) · [Matching sleep screens](#bookplate) · [Release and checksums](https://github.com/sabre-coder/lamp-and-leaf/releases/tag/v1.0.0)
+[**Download the icon ZIP**](https://github.com/sabre-coder/lamp-and-leaf/releases/download/v1.0.0/zen-lamp-and-leaf.zip) · [**Browse all 131 designs**](https://sabre-coder.github.io/ink-icons/) · [Installation](#install) · [Matching sleep screens](#bookplate) · [Release and checksums](https://github.com/sabre-coder/lamp-and-leaf/releases/tag/v1.0.0)
 
 ![Sampler of library, navigation, annotation, Wi-Fi and power icons in light and dark settings](preview.png)
 
@@ -22,15 +22,21 @@ To go back, select a different pack or switch off custom icons. See the [ZenOS i
 - 188 other supported names across menus, settings, the launcher, lookup, KOReader, ZenPM and quick controls.
 - Two extra choices for the icon picker, `reading_lamp` and `leaf`. This is a partial pack. Other controls keep their usual icons.
 
+The [interactive gallery](https://sabre-coder.github.io/ink-icons/) lets you search by filename, check 18–48 pixel previews in light or dark mode and save one MIT-licensed SVG at a time. Each SVG is identical to its file in the release ZIP.
+
 The preview is a render of the artwork. Tests cover the ZIP, SVG structure and browser rendering at 18, 24, 32 and 48 pixels. Physical reader installation remains untested. Independent, AI-assisted project with original geometry. No affiliation with ZenOS or KOReader.
 
 ## Bookplate
 
+[**Make a free calendar in your browser**](https://sabre-coder.github.io/ink-calendar/) · [**Open the offline editor project**](https://github.com/sabre-coder/bookplate)
+
 ![Sleep screens with a reading lamp, a book sprouting leaves and a personalised night view of a mountain lake](prints.png)
 
-[**Download Bookplate.html**](https://github.com/sabre-coder/lamp-and-leaf/releases/download/v1.0.0/Bookplate.html) and open the file locally on your computer. Select a preset or a custom portrait size. Choose dark or light ink and export a PNG. Copy only that PNG to a reader which supports custom sleep images. No account, server, wallet connection or name upload. The editor works independently of the icons.
+[Bookplate 1.1 preview](https://github.com/sabre-coder/bookplate/releases/tag/v1.1.0-beta.1) adds monthly calendars to all three designs. The Xteink X4 and X3 presets export 24-bit BMPs for CrossPoint. Select a PNG size for KOReader or another compatible app. Replace a calendar each month. See [setup instructions and limitations](https://github.com/sabre-coder/bookplate#reader-setup). The editor works independently of the icons.
 
-**All three designs are free for personal use without custom text.** Check the fit on your device first. Preview your name, initials or inscription for free. To keep a personalised print, buy one [personal licence](BOOKPLATE.md) for all designs and all your own devices. One payment of **3,000 sats or 0.001 ETH** covers version 1.0. There is no subscription or key. Keep your receipt and select the paid checkbox in the editor when saving.
+For PNG prints without calendars, [download Bookplate 1.0](https://github.com/sabre-coder/lamp-and-leaf/releases/download/v1.0.0/Bookplate.html). Open either HTML file locally and send only the finished image to the reader. No account, wallet connection or name upload.
+
+**All three designs are free for personal use without custom text.** Check the fit on your device first. Preview your name, initials or inscription for free. To keep a personalised print, buy one [personal licence](https://github.com/sabre-coder/lamp-and-leaf/blob/main/BOOKPLATE.md) for all designs and all your own devices. One payment of **3,000 sats or 0.001 ETH** covers both version 1.0 and the 1.1 preview. There is no subscription or key. Keep your receipt and select the paid checkbox in the editor when saving.
 
 ## Licence payment requests
 
@@ -57,6 +63,6 @@ python3 icons.py
 python3 -m unittest
 ```
 
-The builder writes `dist/zen-lamp-and-leaf.zip`. For a variation, edit the geometry in [icons.py](icons.py) and give your pack its own ID and display name. The [MIT licence](LICENSE) covers the icons, their generator and the tests. The separate Bookplate editor, its artwork and the prints in the preview are under the [Bookplate terms](BOOKPLATE.md).
+The builder writes `dist/zen-lamp-and-leaf.zip`. For a variation, edit the geometry in [icons.py](https://github.com/sabre-coder/lamp-and-leaf/blob/v1.0.0/icons.py) and give your pack its own ID and display name. The [MIT licence](https://github.com/sabre-coder/lamp-and-leaf/blob/v1.0.0/LICENSE) covers the icons, their generator and the tests. The separate Bookplate editor, its artwork and the prints in the preview are under the [Bookplate terms](https://github.com/sabre-coder/lamp-and-leaf/blob/v1.0.0/BOOKPLATE.md).
 
 [Report a problem](https://github.com/sabre-coder/lamp-and-leaf/issues) with the app version, screen size and steps to reproduce. Leave personal text and payment details out of public issues.

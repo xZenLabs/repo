@@ -1,3 +1,8 @@
+# v3.9.5 · 2026-12-17
+
+1. Fixes swiping down ppw6, Oasis.
+2. New Custom Sleep
+
 # v3.9.3 · 2026-12-16
 
 Add sleep screen options
@@ -55,12 +60,3 @@ Existing reading page calculations, EXP, levels, Reader Passport, and reading st
 ### 5. Weekly Challenge Recap & Popups
 * **Weekly recap:** Replaced multi-page weekly challenge reports with a single card/page keeping pages read, reading time, active days, book count, up to 5 objective progress bars, and rewards; removed Previous/Next buttons and kept close.
 * **Popup height:** Capped max height at 70% of the screen **only** for the weekly recap popup; all other popups keep their existing sizing and layout.
-
-# v3.8.2 · 2026-12-09
-
-- Home repaint fix after popup dismissal, while keeping toast and cover feedback regional.
-- Automatic offline update checks no longer trigger KOReader's Wi-Fi enable prompt; manual checks remain user-initiated.
-- Startup optimization using the saved library cache, deferred post-paint directory fingerprint and timing diagnostics.
-- Top 5 genres in weekly/monthly/yearly Reading Summary and Reading Calendar.
-- Annual Highlights Recap for January 1 through December 25 inclusive.
-- Refined Reading Summary/Calendar layout, with up to four completed-book cards per page.
