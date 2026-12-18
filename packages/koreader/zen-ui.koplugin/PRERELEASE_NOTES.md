@@ -1,3 +1,25 @@
+# v4.5.0-beta1 · 2026-12-18
+
+## What's Changed
+
+- Edit custom hidden flows by holding a page in the page browser (Reader > Page Browser > Edit hidden flows)
+- Change the icon of any Controls button, and Tailscale uses its own logo (Controls > Buttons)
+- Hold Rotate in Controls or the Launcher to rotate once by a different amount
+- Hide the menu tab bar when only one tab is left
+- Settings search finds KOReader settings
+- Turn off the Controls panel (Controls > Enable)
+- Battery icon fills with charge level; hide the percentage to show only the icon, default in the reader (Status bar > Battery > Hide percentage)
+- Add weekday date format, e.g. Wed, 21 (Status bar > Date)
+- Add progress bar to list view (Library > List > Show progress bar)
+- Add page buttons to bar and dots scroll bars (Library > Scroll bar > Page buttons)
+- Choose the format of time left in book (Reader > Bottom status bar > Time until book end)
+- Show Launcher row breaks as titled dividers (Launcher > Row break dividers)
+- Swipe to close the dictionary popup (Reader > Highlight / Lookup > Lookup > Swipe gesture to close)
+- Fix: 100% progress text overlapping the cover badge border
+- Fix: night mode schedule overriding a manual toggle after sleep
+- Fix: books deleted outside KOReader, e.g. over USB, staying on Home
+- Fix: page turns flashing unchanged parts of the status bars
+
 # v4.4.2-beta1 · 2026-12-13
 
 ## What's Changed
@@ -758,24 +780,3 @@ Run PASS; screen 1236×1648; 2 warm-ups + 10 measured; spawn → UI ready 618 ms
 | repeated_nav | PASS | 2/2 | 206.4 ms | 205.7 ms | 207.0 ms | 30.4 ms | 413.1 ms | 10 | 100.0% | 10.00× | 85.9% | 244 KiB |
 
 </details>
-
-# v4.3.0-beta5 · 2026-11-07
-
-## What's Changed
-
-- Add pinned pages (Hold text or image to pin)
-- Add footnote quick view
-- Pan and zoom pinned images, including illustrations embedded in EPUBs
-- Keep the reader status bar visible behind reference popups
-- Better Rakuyomi settings (Extras > Rakuyomi)
-- Add customizable reader controls (bottom tab menu in a book) (Reader > Reader controls)
-- Update page browser (Reader > Page browser > Tabs)
-- Show pinned pages in the annotation viewer, with an optional page browser tab
-- Table of contents marks read and unread chapters and outlines the current one with page progress and time left
-- Update highlight function
-- Update highlight submenu (Reader > Lookup / Highlight)
-- Background OPDS downloads with queueing and Read now
-- Library and OPDS context menu icons follow custom icon packs
-- Fix startup crash loop on books whose cover extraction keeps crashing
-- End of book page forward key opens the next book in the series, or the library if none
-- Bug fixes & performance improvements
