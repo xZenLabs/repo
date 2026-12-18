@@ -19,14 +19,18 @@
 ### Features at a glance
 
 - **Reading rewards food & extra challenges:** Set a daily reading goal (default: **30 min/day**). When you reach it while reading, a small smiling pet popup appears gently at the bottom-left and grants **1–3 random foods** (plus bonus treats on **3-day streaks**) and unlocks a **daily bonus challenge** (15, 20, or 25 extra minutes) right below the main bar!
-- **10 random adoptable animals:** Hatch an egg to discover a **Dog, Cat, Chicken, Frog, Axolotl, Squirrel, Dragon, Owl, Snake, or Hamster** — each with 3 growth stages (**Baby → Young → Adult**) and gentle e-ink animations. Tap the top-left evolution arrow icon to see exact days and reading minutes left for the next stage!
+- **15-minute egg incubation mission:** Instead of hatching instantly, read for **15 minutes** to incubate your egg! Once the reading mission completes, opening KindlePet lets you name your companion and watch it hatch.
+- **12 adoptable animals:** Discover a **Dog, Cat, Chicken, Frog, Axolotl, Squirrel, Dragon, Owl, Snake, Hamster, Shrimp, or Lobster** — each with 3 growth stages (**Baby → Young → Adult**) and gentle e-ink animations.
+- **Adoption Tickets:** Earn an **Adoption Ticket** guaranteed on every **7-day reading streak** (and a **2% chance** on daily goals), complete with a dedicated popup explaining your reward. When an egg hatches, spend 1 ticket to pick any of the 12 species from a visual 4×3 grid instead of hatching at random.
+- **Visual evolution & 2-day Vacation Mode:** Tap the top-left evolution arrow icon to view a silhouette preview of the next stage with progress bars for days and reading minutes. Going away from your e-reader? Tap the **island & umbrella** header icon to enable **48-hour Vacation Mode** and freeze hunger, hygiene, and mood.
 - **Automatic Color & B/W modes:** Looks razor-sharp on monochrome e-ink displays and automatically switches to soft pastel color sprites on color e-readers (Kobo Clara Colour, Kindle Colorsoft, etc.), with manual override in **General settings**.
-- **Clean, touch-first e-ink interface:** Big circular meters with **exact percentages** sit below your hatched pet and double as quick actions — tap the **pet** to pet them, **fork & knife** to open your food pantry, **soap** to clean up, and **smiley face** for the visual play menu.
-- **Visual Food Pantry (8 items):** Monochrome or color PNG icons for **Apple, Onigiri, Burger, Ramen, Ice Cream, Cake, Green Tea**, and the rare **Golden Candy** (restores a lost reading streak without altering stats), with out-of-stock foods dimmed.
+- **Clean, touch-first e-ink interface:** Big circular meters with **exact percentages** sit below your hatched pet and double as quick actions — tap the **pet** to pet them (with time-of-day & absence greetings), **fork & knife** to open the **paginated Food Pantry**, **soap** to clean up, and **smiley face** for the visual play menu.
+- **Visual Food Pantry (8 items):** Monochrome or color PNG icons for **Apple, Onigiri, Burger, Ramen, Ice Cream, Cake, Green Tea**, and the rare **Golden Candy** (restores a lost reading streak without altering stats), displayed across crisp paginated 2×2 pages with out-of-stock foods dimmed.
+- **Pets Album & Action History:** Tap the **book** header icon for a paginated list of every pet you have raised (open any entry to see its full visual **Profile Card** with days lived, reading minutes together, and status), and tap the **clock** header icon to browse your recent actions.
 - **2 Minigames + Cooldowns:** Tap the **Smiley** circle for a sprite-based menu with **Find Your Pet** (3 cups, 1h cooldown), **Rock, Paper, Scissors** (icon buttons, 1h cooldown), and **Pet** (30-min cooldown). Actions on cooldown turn gray with remaining minutes shown. (Manual living-pet resets also have a 24h cooldown.)
-- **5 Languages:** Full **English, Spanish, French, Italian, and Portuguese** localization (auto-detected from KOReader or selectable in General settings).
+- **5 Languages:** Full **English, Spanish, French, Italian, and Portuguese** localization (auto-detected from KOReader or selectable in icon-based General settings).
 - **Bookshelf & SimpleUI integration:** Works natively with [`AndyHazz/bookshelf.koplugin`](https://github.com/AndyHazz/bookshelf.koplugin) and registers a home screen widget card for [`simpleui.koplugin`](https://github.com/doctorhetfield-cmd/simpleui.koplugin) — tap either widget to launch KindlePet.
-- **Safe updates:** Your pet, inventory, streak, and history live in KOReader's `settings/` folder, completely safe when updating to newer versions.
+- **Safe updates:** Your pet, inventory, tickets, streak, and history live in KOReader's `settings/` folder, completely safe when updating to newer versions.
 
 ---
 
@@ -46,9 +50,13 @@
 | :---: |
 | <img src="docs/screenshots/color_and_rps.png" alt="Color mode, mood menu and RPS minigame" width="580" /> |
 
-| Adoptable Animals & Bookshelf Widget |
+| Adoptable Animals & Bookshelf/SimpleUI Widgets |
 | :---: |
-| <img src="docs/screenshots/animals_and_bookshelf.png" alt="Animals and Bookshelf integration" width="580" /> |
+| <img src="docs/screenshots/animals_and_bookshelf.png" alt="12 animals and Bookshelf/SimpleUI integration" width="580" /> |
+
+| Evolution Silhouette, Pets Album, Vacation Mode & Adoption Tickets |
+| :---: |
+| <img src="docs/screenshots/v14_features.png" alt="Evolution, Pets Album, Vacation Mode and Adoption Tickets" width="580" /> |
 
 </div>
 
@@ -90,14 +98,16 @@ Future updates will show up right inside **App Store → Updates** without losin
 
 | Action | How | Effect |
 | :--- | :--- | :--- |
-| **Hatch egg** | Tap **Hatch & Name** (or tap the egg) | Names your companion and hatches 1 of 10 random animals |
+| **Incubate egg** | Read for **15 minutes** | Completes the egg mission so you can name your pet and hatch 1 of 12 animals (or use an Adoption Ticket to choose) |
 | **Pet** | Tap your pet directly | Boosts mood (30-min cooldown) |
-| **Feed** | Tap the **Fork & Knife** circle | Opens the pantry; feeds your pet snacks earned by reading |
+| **Feed** | Tap the **Fork & Knife** circle | Opens the paginated pantry; feeds your pet snacks earned by reading |
 | **Clean** | Tap the **Soap** circle | Cleans floor messes and restores hygiene |
 | **Play & Care** | Tap the **Smiley** circle | Opens sprite menu for *Shell Game* (1h), *Rock, Paper, Scissors* (1h), and *Pet* (30 min) |
-| **Evolution** | Tap the **top-left arrow icon** | Shows remaining days and reading minutes needed to reach the next stage |
+| **Evolution** | Tap the **top-left arrow icon** | Shows next-stage silhouette plus days and reading minutes needed |
+| **Vacation Mode** | Tap the **island & umbrella** header icon | Freezes hunger, hygiene, and mood for 48 hours |
+| **Pets Album & Log** | Tap the **book** or **clock** header icon | Browse your raised pets' profile cards or recent activity log |
 
-- **Daily reader pace:** 1–2 quick check-ins a day keep your companion happy and growing. Neglecting them for **~2–3 days** makes them sick/sad; after **~5–6 days** with zero care, they pass on and are remembered in **History** (top-right clock icon), keeping your pantry for a fresh egg.
+- **Daily reader pace:** 1–2 quick check-ins a day keep your companion happy and growing (or use **48-hour Vacation Mode** when taking a break). Neglecting them for **~2–3 days** makes them sick/sad; after **~5–6 days** with zero care, they pass on and remain remembered in your **Pets Album**, keeping your pantry and tickets for a fresh egg.
 
 ---
 

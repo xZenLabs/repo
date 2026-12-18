@@ -1,3 +1,22 @@
+# 26.12.19-beta · 2026-12-18
+
+New font filters and a Traditional Chinese translation.
+
+## Fonts: filter by language and style
+- **New Language filter.** Find fonts that support Cyrillic, Greek, Vietnamese, Latin Extended or Devanagari. Tick as many as you need: a font must support all of them to show up.
+- **Font style is now a checkbox list.** Tick any of Serif, Sans-serif, Display, Slab serif, Dyslexia and Speed-reading, and fonts matching any of them are shown. Dyslexia and Speed-reading now also find families like OpenDyslexic and Fast.
+- Both filters show as chips in the toolbar and in the filter summary, and Reset clears them with the rest.
+- A font style filter you saved before this update carries over.
+
+## Traditional Chinese (Taiwan)
+Storefront is now available in Traditional Chinese (Taiwan). It's picked automatically when KOReader is set to Traditional Chinese. Thanks to @aminztw for the translation.
+
+## Notes
+- All 20 languages have the new filter labels.
+
+
+**Full Changelog**: https://github.com/ultimatejimmy/storefront.koplugin/compare/26.12.18...26.12.19-beta
+
 # 26.12.16-beta3 · 2026-12-16
 
 ## Screensavers
@@ -58,18 +77,3 @@ A quick beta that fixes the Featured tab in Screensavers.
 **Full Changelog**: https://github.com/ultimatejimmy/storefront.koplugin/compare/26.12.14-beta...26.12.14-beta2
 
 **Full Changelog**: https://github.com/ultimatejimmy/storefront.koplugin/compare/26.12.14-beta...26.12.14-beta2
-
-# 26.12.14-beta · 2026-12-14
-
-A small beta ahead of the next stable release.
-
-## Memory Conductor is now optional
-- *Memory Conductor* helps stop KOReader from running out of memory by making plugins take turns with heavy background work. It's still **experimental**, so it's now **off unless you turn it on** in *Settings*.
-- **If you've been using an earlier beta, you'll need to turn it back on.**
-- If KOReader closes unexpectedly, Storefront may offer to turn it on for you.
-
-## Fixes
-- The catalog signature no longer shows *Invalid* now and then when nothing is wrong.
-- The Back button now closes Storefront's confirmation messages on devices with physical buttons.
-
-**Full Changelog**: https://github.com/ultimatejimmy/storefront.koplugin/compare/26.12.10-beta...26.12.14-beta

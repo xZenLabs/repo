@@ -1,3 +1,26 @@
+# v1.9.1 · 2026-12-18
+
+# v1.9.1
+
+Panel view is smoother, and panel detection is more reliable on difficult manga layouts.
+
+## Improved
+
+- **Panel detection:** pages with skewed panels, solid black gutters or speech bubbles crossing a gutter now split correctly. Dark splash pages stay whole.
+- **Reading order:** panels in slanted layouts are read in the right order.
+
+## Fixed
+
+- **No full screen refresh between pages in panel view:** moving to the next page no longer flashes the screen.
+- Speech bubbles and framed captions are no longer lost or merged with neighbouring panels.
+- Large framed panels are no longer cut by thick dark bars, screentone or artwork lines.
+- 
+## Note
+
+Tested mostly on high-quality scans without watermarks. Results can differ between manga, but both detection accuracy and detection rate are high on my collection.
+
+**Full Changelog**: https://github.com/Craftwork2720/meguru/compare/v1.9.0...v1.9.1
+
 # v1.9.0 · 2026-12-17
 
 # v1.9.0
@@ -47,17 +70,3 @@ This release's notes are included in [v1.8.13](https://github.com/Craftwork2720/
 - CBZ books now send the series number from ComicInfo.xml to KOReader, so the library can be sorted by series and volume. Books scanned before this update need "Extract and cache book information" with Refresh.
 
 **Full Changelog**: https://github.com/Craftwork2720/meguru/compare/v1.8.10...v1.8.11
-
-# v1.8.10 · 2026-11-27
-
-## Added
-
-- Setting "Exclude from reading statistics" (Meguru → Settings, off by default). When enabled, everything read in Meguru is left out of KOReader's statistics: no reading time, page turns or sessions are recorded. Books opened outside Meguru are not affected.
-
-## Fixed
-
-- Fixed a crash when long-pressing a page that failed to load.
-- Fixed a page being stretched to fill the screen after a retry following a load error ([#18](https://github.com/Craftwork2720/meguru/issues/18)).
-- Fixed a two-page spread mixing one-page and two-page layouts after a retry following a load error.
-
-**Full Changelog**: https://github.com/Craftwork2720/meguru/compare/v1.8.9...v1.8.10

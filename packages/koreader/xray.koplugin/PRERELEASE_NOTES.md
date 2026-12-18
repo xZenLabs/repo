@@ -1,3 +1,19 @@
+# 26.12.18-beta2 · 2026-12-18
+
+## Timeline fixes and nicer summaries (beta)
+
+### Timeline
+- Pre-generated timeline entries now keep their correct chapter and page, so future chapters no longer show up early
+- Long chapters split into several parts now show every part
+- Reopening the Timeline no longer shuffles which entries appear
+
+### Summary
+- The summary button now says Summary, so it's easier to spot
+- Summaries read like a friend catching you up, with events linked by cause and effect and a closing line on where the story stands
+- Short and detailed summaries are split into short paragraphs that are easier to read on a small e-ink screen
+
+**Full Changelog**: https://github.com/ultimatejimmy/xray.koplugin/compare/26.12.16...26.12.18-beta2
+
 # 26.12.14-beta3 · 2026-12-14
 
 ## 26.12.14-beta3
@@ -60,26 +76,3 @@ Two fixes this time, both from detailed reports by **Lactorn**. Thank you!
 Thanks to @Pepe-PL for the idea behind the summaries.
 
 **Full Changelog**: https://github.com/ultimatejimmy/xray.koplugin/compare/26.12.10-beta...26.12.10-beta2
-
-# 26.12.10-beta · 2026-12-10
-
-## More ways to fix your X-Ray
-
-- **Change names and aliases.** Choose whether it's a *correction* for the whole book or something *revealed* from the page you're on.
-- **Your corrections carry forward.** After an edit, X-Ray rewrites the later history for that entry using your fix.
-- **Timeline events** can now be edited, deleted or regenerated.
-
-## Fixes
-
-- Updates no longer drop the edits you've made.
-- *Read More* now opens on top of the list.
-- Darker text in the editor, so it's easier to read on e-ink.
-- A cleaner alias editor and matching edit/delete icons.
-- *Rebuild X-Ray Data* now keeps your edits.
-
-## Good to know (beta)
-
-- Rewriting an entry's history uses your AI provider, so it may take a few requests.
-- The AI may reword your edit as the story develops.
-
-**Full Changelog**: https://github.com/ultimatejimmy/xray.koplugin/compare/26.12.5-beta...26.12.10-beta
