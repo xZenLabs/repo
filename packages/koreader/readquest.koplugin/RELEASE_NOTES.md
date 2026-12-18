@@ -1,3 +1,10 @@
+# v3.9.7 · 2026-12-18
+
+1. [ ] Home (long-press cover): Menu for Details, Mark finished (sync ReadQuest), Reset data (pick progress/bookmarks/highlights/notes/cover/metadata), Delete file (separate confirm, block invalid paths & open books), Cancel.
+2. [ ] Quick Controls: Page bookmark markers (excluding highlights/notes) on scrubber; tap to jump to exact XPointer.
+3. [ ] Weekly challenges: No in-reading toasts; recap queued on Home after completion; new week adds prior pass/progress line.
+4. [ ] Left-edge brightness: Swipe in 0–100% steps (10% increments).
+
 # v3.9.5 · 2026-12-17
 
 1. Fixes swiping down ppw6, Oasis.
@@ -33,30 +40,3 @@ Updates since 3.8.11
 Functionality Preservation
 
 Existing reading page calculations, EXP, levels, Reader Passport, and reading statistics mechanisms remain unchanged.
-
-# v3.8.11 · 2026-12-13
-
-### 1. Home and Title Bar
-* **Shared layout (6 Home modes):** Removed the leading book icon, shifted the ReadQuest/layout label left; placed the LV/rank card at the far right with **Settings** and **Theme** right beside it.
-* **Clock, date & battery:** Enlarged clock to 24pt, moved date below time, added a vertical divider after ReadQuest, and moved the group closer to the identity without overlap. Kept battery icon/percentage slots (showing `--%` if unavailable).
-* **Immersive & Classic:** Added white-outlined Settings/Theme pills in immersive Home mode; removed the duplicate Theme button from the Classic toolbar.
-* **Swipe hint & navigation:** Enlarged the down-chevron/notch hint below the title bar for Quick Controls (swipe gesture unchanged). Moved Settings to the title bar and filtered out legacy Settings/gear shortcuts from Home navigation (including saved entries).
-
-### 2. Gallery, Book Covers & Tree Home
-* **Gallery:** When titles/authors are hidden, reduced outer margins and inter-cover gaps to ~1dp so covers fill most of each cell while keeping aspect ratio and spine styling. Kept the 4×3 grid (12 covers/page) and reserved space when metadata is visible.
-* **Icon buttons:** Removed backgrounds and borders on icon-only Home/toolbar/navigation buttons while preserving hit targets and disabled states.
-* **Tree Home:** Enlarged small shelf covers by ~30%, then ~10% more over that adjusted size, with shelf-width and vertical-clearance caps to prevent overflow or overlap.
-
-### 3. Book Collection, Pinned Tags & Selected Book Panel
-* **Pinned Tags & Genres:** Raised the pin limit from 4 to 5 across selection, normalization, save/load, and sidebar rendering. Compacted filter rows and adjusted the Selected Book panel when all 5 show in the portrait sidebar.
-* **Action dock & covers:** Reworked the 5-button dock (*Open, Like, TBR, Edit, Hide*) so it never overlaps cover, progress, or metadata. When titles/authors are hidden, removed the fixed cover-width cap and sized covers to the available cell without overflow into adjacent cells.
-* **Info panel:** Removed the redundant bottom horizontal rule in the Selected Book panel.
-
-### 4. Shortcuts & Quick Controls
-* **Home shortcuts:** Increased visible Home navigation shortcuts from 3 to 4, then up to 5; extra items remain accessible via the expanded shortcut-management entry.
-* **Built-in Sleep shortcut:** Added **Sleep** under *Home & Navigation* using KOReader's `UIManager:suspend()`, preventing duplicates and keeping Home on the stack to resume after wake.
-* **Quick Controls:** Swipe-down gesture is unchanged; the arrow is purely a visual hint.
-
-### 5. Weekly Challenge Recap & Popups
-* **Weekly recap:** Replaced multi-page weekly challenge reports with a single card/page keeping pages read, reading time, active days, book count, up to 5 objective progress bars, and rewards; removed Previous/Next buttons and kept close.
-* **Popup height:** Capped max height at 70% of the screen **only** for the weekly recap popup; all other popups keep their existing sizing and layout.

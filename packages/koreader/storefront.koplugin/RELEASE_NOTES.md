@@ -1,3 +1,18 @@
+# 26.12.18 · 2026-12-18
+
+## 26.12.18
+
+### Fixes
+- **KOReader OTA update check on Kobo.** With Storefront enabled, checking for a KOReader update failed with "Unable to contact OTA server". The check worked again once Storefront was disabled. The cause was Storefront's process hook, which dropped part of the value KOReader's updater needs to talk to its download process. This happened even with Memory Conductor turned off. The hook now passes everything through unchanged.
+
+### Notes
+- Kindle and Android were not affected, because they update through a different path.
+- I couldn't test this on a Kobo. If you were hit by it, please confirm the OTA check now works.
+
+Thanks to everyone who reported and confirmed the problem on the issue tracker.
+
+**Full Changelog**: https://github.com/ultimatejimmy/storefront.koplugin/compare/26.12.17.1...26.12.18
+
 # 26.12.17.1 · 2026-12-17
 
 Screensavers get faster downloads, a way to submit your own, new collection covers, and ReaderBackdrop is back.
@@ -91,11 +106,3 @@ Expanded the font catalog with 35 new open-license fonts across classic book ser
 - Update version check logic to be more robust
 
 **Full Changelog**: https://github.com/ultimatejimmy/storefront.koplugin/compare/26.11.1...26.11.9
-
-# 26.11.1 · 2026-11-02
-
-- fix bug with branch install feature
-- Add cache limit feature/setting
-- Update the logic for the "Check for updates" button
-
-**Full Changelog**: https://github.com/ultimatejimmy/storefront.koplugin/compare/26.10.28...26.11.1
