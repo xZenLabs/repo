@@ -2,7 +2,7 @@
 
 See where the places in your book are, on an offline world map, or on the maps printed in the book itself. Scan a book once, then glance at the map while you read.
 
-**Version:** 2.3.0  
+**Version:** 2.4.0  
 **Works with:** EPUB books. Looking up a single name also works in PDFs.  
 **Needs:** a one-time 62 MB map download, and your own Google Gemini API key to scan books.
 
@@ -28,7 +28,7 @@ See where the places in your book are, on an offline world map, or on the maps p
 - **Scan Book for Places** finds the places for you, once per book. You can keep reading, stop, and carry on later. Tap it while it runs to see how far it is. The menu shows how much is done, and says **Not Complete** until everything is.
 - **More Scans** has **Scan Chapter**, for the chapter you are in, and **Scan Book Offline** and **Scan Chapter Offline**, which need no internet and no API key. The offline scans look for names from the map's own place list. They are quick, but they miss places and make more mistakes.
 - **Show on Map** looks up a name you select in the text and opens the map on it, with the book's other places around it. It needs no scan and no internet.
-- **Edit** a pin to correct it, or hold your finger on the map to add a place. Your changes are kept if you scan again.
+- **Edit** a pin to correct it, or hold your finger on the map to add a place. A place shown as Other can be given another symbol with **Change Symbol**. Your changes are kept if you scan again.
 - **Spoiler Guard** hides places that come up after your page. It is off until you turn it on, and each book has its own setting.
 
 After a scan, the map and the list work without internet.
@@ -38,7 +38,8 @@ After a scan, the map and the list work without internet.
 - Countries are in **bold capitals**. Capitals, cities and towns share one lettering, and their symbols tell them apart. A small country may only be named once you zoom in.
 - The **Places** switch at the left end of the line under the map hides the places, so the map's own names show. Switch it on again to bring them back.
 - The **Fade Map** switch beside it makes the world map paler, so the book's places stand out. Countries with one of the places shown keep their names in black. If you don't use it, turn off **Settings → Fade Map Switch**.
-- On a page that names no places, the map shows the last place mentioned before it and says so for a moment. If you turn off **Settings → Last Place Mentioned**, it opens on the chapter instead, and **Page** shows the map without places.
+- On a page or in a chapter that names no places, the map shows the last place mentioned before it, even in an earlier chapter, and says so for a moment. If you turn off **Settings → Last Place Mentioned**, it opens on the chapter instead, and **Page** shows the map without places.
+- **Settings → Map Opens On** chooses the view the map opens on: **Default** (the page, or the chapter or book when there is nothing to show), **Page**, **Chapter** or **Book**.
 - **Page**, **Chapter** and **Book** switch what is shown, and the map stays where it is. **List of Places**, opened from the map, starts on the same view.
 - A book's own map always opens showing the whole map, edge to edge across the screen. **+** and **−** zoom in small steps.
 - **Settings → Bold Place Names** makes all the book's places bold, which can be easier to read on some screens.
