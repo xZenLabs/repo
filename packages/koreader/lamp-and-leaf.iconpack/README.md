@@ -6,6 +6,8 @@ A free monochrome icon pack for **ZenOS on KOReader**. Find your current book, t
 
 ![Sampler of library, navigation, annotation, Wi-Fi and power icons in light and dark settings](preview.png)
 
+The icons are free under the MIT licence. You can [support the icon pack](https://github.com/sabre-coder/lamp-and-leaf/blob/main/SUPPORT.md) if you use it. The separate Bookplate licence only covers personalised sleep screens.
+
 ## Install
 
 1. Copy `zen-lamp-and-leaf.zip` into `/koreader/icons/zen/` on your reader. Use the release asset above. GitHub's source archive contains the builder.
