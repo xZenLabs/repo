@@ -4,7 +4,7 @@
 
 ### Summary
 
-This release brings a visual redesign to the dictionary. It adds screen position and size options for the **Quick Menu** and **Pin Browser**, instant `−`/`+` EPUB reading adjustments, **Pin Browser** filtering, and an **Open in** setting (Viewer or Gallery). It also includes improvements in reading pop-ups and several fixes.
+This release brings a visual redesign to the dictionary. It adds screen position and size options for the **Quick Menu** and **Pin Browser**, **Pin Browser** filtering, and an **Open in** setting (Viewer or Gallery). It also includes improvements in reading pop-ups and several fixes.
 
 
 ## What's new
@@ -18,11 +18,11 @@ This release brings a visual redesign to the dictionary. It adds screen position
 - **Position (gesture only):** new "Position" row in Quick Menu settings. Choose Top right (default), Top left, Bottom right or Bottom left. It only applies when the menu is opened by gesture. When opened from the scrubber button, the menu stays anchored to that button as before.
 - **Size:** 
   - **Medium (default):** exactly the previous size, 5 rows per page.
-  - **Large:** 7 rows per page in the fonts, actions and "more" lists, and a wider card. The Aa tab, the Quick tab (day/night buttons, brightness block and a larger toggle), the pickers and the lists all use slightly larger text and controls, without changing the number of rows.
+  - **Large:** 7 rows per page in the fonts, actions and "more" lists, and a wider card. The Aa tab, the Quick tab (day/night buttons, brightness block and a larger toggle), the pickers and the lists all use slightly larger text and controls.
 - **− / + buttons in Aa options (EPUB):** Zoom (dpi), Word spacing, Word expansion, Contrast and Font weight now have − and + buttons and apply changes instantly, like text size. Tapping the name or value still opens the full picker.
 
 ### Book title style
-- New **Panel** style.
+- New :**Panel** style.
 
 ### Pin Browser
 - **Gallery counters (top left):** the bookmark and pin counters are now buttons that filter inside the gallery. The unselected one shows an outline icon and a gray number. Tap the active one again to go back to all entries.
