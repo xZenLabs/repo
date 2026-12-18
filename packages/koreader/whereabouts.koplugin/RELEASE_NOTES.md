@@ -1,3 +1,30 @@
+# v2.5.0 · 2026-12-18
+
+**Map Sleep Screen**
+- New setting under Whereabouts → Settings, off until you turn it on. When the device sleeps, it shows the book's map with its places up to your page, and a strip below with the cover, title, chapter, "Chapter 14 of 40", how far you are and a progress bar.
+- It is always the whole book's map, and never shows places further on, even with Spoiler Guard off. A book with no places yet gets a plain map.
+- Nothing is sent: it only uses places already found. On power off or restart, for a book you've excluded from sleep screens, or if anything goes wrong, KOReader's own sleep screen is shown.
+- On a Kindle with ads, Amazon shows its own sleep screen instead.
+
+**Please know**
+- Tested on a Kindle Paperwhite 4 and in KOReader on a computer.
+- The chapter count is the entries of the book's own table of contents, so title and contents pages count too.
+- There is no new map to download.
+- To update, replace the whole `whereabouts.koplugin` folder. Your map, API key and scanned books are kept.
+
+# v2.4.2 · 2026-12-18
+
+**The map**
+- Where the whole world is narrower than the screen, a place that shows twice, such as Yokohama at both edges, is named only once, nearest the middle. The other copy is a small dot.
+
+**Also new since 2.4.0** (2.4.1)
+- A ship named after a place, a person with a title such as "Lord Albemarle", or an ocean that Gemini puts far inland is no longer put on the map. This works on new scans; a book scanned before keeps its places until you scan it again, or you can remove a wrong place yourself: tap it, then Edit → Remove from This Book.
+
+**Please know**
+- This version was tested in KOReader on a computer, with made-up answers in place of Gemini's. It has not been tried on an e-reader or with a real scan yet.
+- There is no new map to download.
+- To update, replace the whole `whereabouts.koplugin` folder. Your map, API key and scanned books are kept.
+
 # v2.4.1 · 2026-12-18
 
 **Fewer wrong places**
@@ -53,31 +80,5 @@
 **Please know**
 - This version was tested in KOReader on a computer, with made-up answers in place of Gemini's. It has not been tried on an e-reader or with a real scan yet.
 - Books you have already scanned keep their places. To look for a missing place again, open its chapter and choose More Scans → Scan Chapter.
-- There is no new map to download.
-- To update, replace the whole `whereabouts.koplugin` folder. Your map, API key and scanned books are kept.
-
-# v2.2.2 · 2026-12-16
-
-**Missing places**
-- Towns that a book calls by a shortened name are easier to find. If the book says "East Glacier", a scan now offers Gemini East Glacier Park Village in Montana. Before, it offered only "Glacier", a town in Washington state.
-
-**Please know**
-- Books you have already scanned keep their old results. To look for a missing place again, open its chapter and choose This Book → Scan This Chapter.
-- Gemini can still miss a place. You can add one yourself: select its name in the book and choose Show on Map.
-- This change was tested in KOReader on a computer, not yet on an e-reader.
-- There is no new map to download.
-- To update, replace the whole `whereabouts.koplugin` folder. Your map, API key and scanned books are kept.
-
-# v2.2.1 · 2026-12-16
-
-**Missing places**
-- Places that Gemini had found could be left off the map without a word. That no longer happens when:
-  - the book prints the name in capitals, as in a chapter heading;
-  - Gemini gives a longer name than the book does, such as "East Glacier Park" or "Browning, Montana" where the book says "East Glacier" or "Browning".
-- With Spoiler Guard on, a place now shows from the page that first names it. Before, it could stay hidden until a later mention.
-
-**Please know**
-- Books you have already scanned keep their old results. To bring back a missing place, open its chapter and choose This Book → Scan This Chapter, or scan the whole book again.
-- These fixes were tested in KOReader on a computer, not yet on an e-reader.
 - There is no new map to download.
 - To update, replace the whole `whereabouts.koplugin` folder. Your map, API key and scanned books are kept.

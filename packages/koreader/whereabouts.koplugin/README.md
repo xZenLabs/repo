@@ -2,7 +2,7 @@
 
 See where the places in your book are, on an offline world map, or on the maps printed in the book itself. Scan a book once, then glance at the map while you read.
 
-**Version:** 2.4.2  
+**Version:** 2.5.0  
 **Works with:** EPUB books. Looking up a single name also works in PDFs.  
 **Needs:** a one-time 62 MB map download, and your own Google Gemini API key to scan books.
 
@@ -42,6 +42,7 @@ After a scan, the map and the list work without internet.
 - **Settings → Map Opens On** chooses the view the map opens on: **Default** (the page, or the chapter or book when there is nothing to show), **Page**, **Chapter** or **Book**.
 - **Page**, **Chapter** and **Book** switch what is shown, and the map stays where it is. **List of Places**, opened from the map, starts on the same view.
 - A book's own map always opens showing the whole map, edge to edge across the screen. **+** and **−** zoom in small steps.
+- **Settings → Map Sleep Screen** shows the book's map when the device sleeps: the places up to your page on the whole book's map, with the cover, title, chapter, how far you are and a progress bar below. It never shows places further on, and sends nothing. A book with no places yet gets a plain map. On a Kindle with ads, Amazon shows its own sleep screen instead.
 - **Settings → Bold Place Names** makes all the book's places bold, which can be easier to read on some screens.
 - **List of Places** can be A–Z, By Kind, or **In Story Order**: the order places first come up in the book, so reading down the list follows the story.
 
@@ -96,7 +97,7 @@ To update, replace the whole `whereabouts.koplugin` folder. Your map, API key an
 
 ## Tested on
 
-Kindle Paperwhite 4 with KOReader 2026.07.1, including books with their own maps. It has not been tested on Kobo, Android or other devices yet. From 1.1.0, devices without `curl`, such as Kobo and Android, use KOReader's own connection for scans and the map download. Reports from those devices are very welcome.
+Kindle Paperwhite 4 with KOReader 2026.07.1, including books with their own maps and the Map Sleep Screen. It has not been tested on Kobo, Android or other devices yet. From 1.1.0, devices without `curl`, such as Kobo and Android, use KOReader's own connection for scans and the map download. Reports from those devices are very welcome.
 
 ## Report a problem
 
