@@ -1,3 +1,16 @@
+# v2.4.1 · 2026-12-18
+
+**Fewer wrong places**
+- A ship named after a place, such as the steamer *China* in Around the World in Eighty Days, is no longer put on the map as that place.
+- A person with a title, such as "Lord Albemarle", is no longer put on the map. Places like "Lord Howe Island" still are.
+- An ocean or sea that Gemini puts far inland is left off the map, and an ocean is never matched to a town or county of the same name, such as Atlantic County.
+
+**Please know**
+- These checks work on new scans. A book scanned before keeps its places until you scan it again, or you can remove a wrong place yourself: tap it, then Edit → Remove from This Book.
+- This version was tested in KOReader on a computer, with made-up answers in place of Gemini's. It has not been tried on an e-reader or with a real scan yet.
+- There is no new map to download.
+- To update, replace the whole `whereabouts.koplugin` folder. Your map, API key and scanned books are kept.
+
 # v2.4.0 · 2026-12-18
 
 **Opening the map**
@@ -67,21 +80,4 @@
 - Books you have already scanned keep their old results. To bring back a missing place, open its chapter and choose This Book → Scan This Chapter, or scan the whole book again.
 - These fixes were tested in KOReader on a computer, not yet on an e-reader.
 - There is no new map to download.
-- To update, replace the whole `whereabouts.koplugin` folder. Your map, API key and scanned books are kept.
-
-# v2.2.0 · 2026-12-16
-
-**Map screen**
-- The symbols under the map, and their words, are bigger and easier to read. The line under the map takes extra height only when the symbols need two rows.
-- **A scale**, in kilometres and miles, on the world map. Turn it off under Settings → Scale.
-- Places whose spot is approximate have a dashed ring and a smaller symbol, so guesses look like guesses.
-- On a page that names no places, a small card says which place was mentioned last, and goes by itself. Turn it off under Settings → Last Place Mentioned.
-- **Page**, **Chapter** and **Book** can always be tapped, also when there are no places to show.
-
-**List of Places**
-- Opened from the map, it starts on the same view as the map: page, chapter or book.
-
-**Please know**
-- Tried on a Kindle Paperwhite 4 and tested in KOReader on a computer. Not tested on Kobo or Android.
-- There is no new map to download, and no need to scan your books again.
 - To update, replace the whole `whereabouts.koplugin` folder. Your map, API key and scanned books are kept.

@@ -1,3 +1,15 @@
+# v1.20.1 · 2026-12-18
+
+### What's new
+
+- Resume from Seekquel says where Seekquel has the book. When there is no newer place to move to, it now tells you Seekquel's place (for example that Seekquel has the book at the same spot, that you are further along here, or that the book is finished). If Seekquel cannot be reached, it says so.
+
+### Install
+
+Already paired? The add-on updates itself: open Seekquel in KOReader's menu and accept the update when it is offered.
+
+New install: download seekquel.koplugin-v1.20.1.zip below, unzip it, and copy the seekquel.koplugin folder into KOReader's plugins folder. Restart KOReader, then open Seekquel from the menu to pair.
+
 # v1.20.0 · 2026-12-16
 
 ### What's new
@@ -48,16 +60,3 @@ New install: download seekquel.koplugin-v1.18.3.zip below, unzip it, and copy th
 Already paired? The add-on updates itself: open Seekquel in KOReader's menu and accept the update when it is offered.
 
 New install: download seekquel.koplugin-v1.18.2.zip below, unzip it, and copy the seekquel.koplugin folder into KOReader's plugins folder. Restart KOReader, then open Seekquel from the menu to pair.
-
-# v1.18.1 · 2026-11-14
-
-### What's new
-
-- If you remove your e-reader in Seekquel, the add-on now tells you it is disconnected instead of quietly retrying with the old connection. The Seekquel menu offers Connect again.
-- Reading time Seekquel turned away while the device was disconnected is sent once you connect again.
-
-### Install
-
-Already paired? The add-on updates itself: open Seekquel in KOReader's menu and accept the update when it is offered.
-
-New install: download seekquel.koplugin-v1.18.1.zip below, unzip it, and copy the seekquel.koplugin folder into KOReader's plugins folder. Restart KOReader, then open Seekquel from the menu to pair.
