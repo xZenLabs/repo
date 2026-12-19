@@ -1,3 +1,23 @@
+# test-build · 2026-12-18
+
+**Unofficial test build, for testing only. Every test publish replaces it.**
+
+- built: 2026-12-18 23:10 UTC
+- source: `c49c4aaa519a565eb1903f59df169571ce6521c2`
+- books: 262
+- epubcheck: not run in this build (the books are not validated)
+- OPDS for KOReader: `https://zeeyado.github.io/quran-ebook/test/opds/root.xml`
+
+### What changed in the books
+
+6 of 262 books changed. The other 256 are the same files as were published before, and keep their version.
+
+- 6 book(s): the book's own settings changed
+- 6 book(s): the translation Spanish, Sheikh Isa Garcia added
+- 6 book(s): the translation Spanish, Sheikh Isa Garcia removed
+
+Official releases: see the [latest release](../../releases/latest).
+
 # v1.0.0-beta1 · 2026-12-08
 
 **This is a pre-release of v1.0.0 (beta 1).** The books are complete and checked, but details can still change before v1.0.0. The last finished release is [here](https://github.com/zeeyado/quran-ebook/releases/latest). Found a problem? [Tell us](https://github.com/zeeyado/quran-ebook/issues).
@@ -73,28 +93,6 @@ If you read Warsh and IndoPak, please open an issue when you see wrong or missin
 Reader settings and the KOReader plugin: see the [README](https://github.com/zeeyado/quran-ebook/blob/v1.0.0-beta1/README.md).
 
 **Full Changelog**: https://github.com/zeeyado/quran-ebook/compare/v0.10.0...v1.0.0-beta1
-
-# test-build · 2026-12-08
-
-**Unofficial test build, for testing only. Every test publish replaces it.**
-
-- built: 2026-12-08 15:17 UTC
-- source: `ea085053f2de0dff1139bcf594fe6b12fa0f3ee6`
-- books: 262
-- epubcheck: not run in this build (the books are not validated)
-- OPDS for KOReader: `https://zeeyado.github.io/quran-ebook/test/opds/root.xml`
-
-### What changed in the books
-
-25 of 262 books changed. The other 237 are the same files as were published before, and keep their version.
-
-- 7 book(s): the translation Urdu, Fatah Muhammad Jalandhari changed
-- 5 book(s): the translation Albanian, Sherif Ahmeti changed
-- 5 book(s): the translation Amharic, Sadiq and Sani changed
-- 5 book(s): the translation Dutch, Sofian S. Siregar changed
-- 3 book(s): the translation English, Muhammad Asad (The Message of the Quran) changed
-
-Official releases: see the [latest release](../../releases/latest).
 
 # test-build-2026-07 · 2026-07-25
 
