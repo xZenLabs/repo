@@ -1,3 +1,7 @@
+# v3.9.8 · 2026-12-19
+
+Fix Custom layout sleep screen
+
 # v3.9.7 · 2026-12-18
 
 1. [ ] Home (long-press cover): Menu for Details, Mark finished (sync ReadQuest), Reset data (pick progress/bookmarks/highlights/notes/cover/metadata), Delete file (separate confirm, block invalid paths & open books), Cancel.
@@ -22,21 +26,3 @@ Add sleep screen options
 - 8-Step Left-Edge Brightness: Swipe up or down along the left edge to step through 8 fixed brightness levels (5%, 10%, 20%, 35%, 50%, 70%, 85%, 100%) for smoother, lower-latency adjustments on E-Ink screens.
 - Respects Your Setup: Preserves any custom left-edge gestures you have already configured, and automatically syncs with the actual brightness level if adjusted via Quick Controls or other buttons.
 - Better Battery Efficiency: Pauses background sync tasks when leaving Home/Book Collection and resumes them when you return.
-
-# v3.9.0 · 2026-12-15
-
-ReadQuest 3.9.0 – Release Notes
-
-Updates since 3.8.11
-
-- 4-inch Reading Mode: Narrows the reading content area to simulate a mini e-reader.
-- Decorative Backgrounds: Replaced the previous backgrounds with a new collection of 11 designs.
-- Automatic Reading Area: The text area is dynamically adjusted to the central white space of each background instead of using a fixed 4-inch width.
-- Image Optimization: Background artwork is embedded directly in Lua modules; no separate image files are required.
-- Night Mode: Fixed inverted background rendering when Night Mode is enabled.
-- Background Selection Fix: Fixed an issue that caused KOReader to exit when selecting a background.
-- Quick Controls: Expanded the downward-swipe detection area to open Quick Controls, improving gesture compatibility with Kindle Oasis 3.
-
-Functionality Preservation
-
-Existing reading page calculations, EXP, levels, Reader Passport, and reading statistics mechanisms remain unchanged.
