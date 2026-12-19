@@ -1,3 +1,18 @@
+# 26.12.18-beta3 · 2026-12-19
+
+**Timeline and summary fixes (beta)**
+
+**Timeline**
+- *Future chapters no longer show up early.* Pre-generated entries keep their correct chapter and page, so the Timeline only shows what you've read
+- **Long chapters now show every part.** Pre-generate was only creating the first part of a long chapter and skipping the rest. If you already ran it, run **pre-generate entire book** again and the missing parts will fill in
+- Reopening the Timeline no longer shuffles which entries appear
+
+**Summary**
+- The summary button now says **Summary**, so it's easier to spot
+- Summaries read more like a friend catching you up, and are split into short paragraphs that are easier to read on e-ink
+
+**Full Changelog**: https://github.com/ultimatejimmy/xray.koplugin/compare/26.12.18-beta2...26.12.18-beta3
+
 # 26.12.18-beta2 · 2026-12-18
 
 ## Timeline fixes and nicer summaries (beta)
@@ -60,19 +75,3 @@ Two fixes this time, both from detailed reports by **Lactorn**. Thank you!
 - **The progress bar for underline and unit scans now actually moves** while a manual scan runs. It used to sit still until the scan finished.
 
 **Full Changelog**: https://github.com/ultimatejimmy/xray.koplugin/compare/26.12.10-beta2...26.12.14-beta
-
-# 26.12.10-beta2 · 2026-12-11
-
-## What's new
-
-- **Timeline summaries.** Tap the new book icon in the Timeline for a *Short* or *Detailed* recap of the story so far. It only uses what's already in your timeline, up to the page you're on, so no spoilers.
-- **Timeline Reminder.** Been away from a book for a while? X-Ray can offer to open the Timeline so you can catch up. It's off by default; turn it on in Settings.
-
-## Improvements
-
-- Asking for a summary or rewriting a timeline event no longer says X-Ray is busy just because something is running in the background.
-- Updated the AI model options. If you were using an older Gemini or DeepSeek model, you'll be moved to a current one.
-
-Thanks to @Pepe-PL for the idea behind the summaries.
-
-**Full Changelog**: https://github.com/ultimatejimmy/xray.koplugin/compare/26.12.10-beta...26.12.10-beta2
