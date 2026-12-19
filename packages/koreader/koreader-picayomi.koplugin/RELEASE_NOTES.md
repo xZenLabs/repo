@@ -1,3 +1,21 @@
+# v1.6.13 · 2026-12-19
+
+### 中文
+
+- 漫画列表新增“开始阅读”，未读漫画可直接从第一话第一页打开，读过的漫画点“继续阅读”恢复进度。
+- 修复短时间内连续阅读多本漫画时，最近阅读的作品偶尔排在后面的问题。
+- 阅读时遇到短暂连接中断会自动重连，减少重复弹窗，并优先加载当前页。
+- 改善唤醒后网络尚未就绪时的加载体验，封面请求过于频繁时会暂缓加载。
+- 减少内存紧张时重复处理大图造成的翻页等待。
+
+### English
+
+- Tap “Start reading” on a comic in a list to open its first page, or “Continue reading” to resume where you left off.
+- Fixed recent comics appearing out of order when reading several titles in quick succession.
+- Reading now retries brief connection interruptions with fewer pop-ups and prioritizes the current page.
+- Improved loading while the network reconnects after wake and paused cover requests when a server limits their rate.
+- Reduced delays on page turns by avoiding repeated processing of large images when memory is tight.
+
 # v1.6.12 · 2026-12-13
 
 ### 中文
@@ -63,13 +81,3 @@
 - Failed updates, skipped sources, and messages that need your attention stay visible until dismissed.
 - Switching sources refreshes the entire home screen to keep the bottom controls visible.
 - Increased manga sharpening strength for clearer fine lines and text edges.
-
-# v1.6.8 · 2026-11-25
-
-### 中文
-
-- 修复源状态发生冲突后，关闭更新失败提示仍反复弹出、无法退出首页的问题。
-
-### English
-
-- Fixed an update error that repeatedly reopened after dismissal and prevented leaving the home screen when source settings conflicted.
