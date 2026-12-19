@@ -12,6 +12,7 @@ from scrape_common import (
     KOREADER_DIR,
     MIN_STARS,
     PATCH_CATEGORY,
+    abandoned_reason,
     build_meta,
     cache_release_notes,
     cache_readme,
@@ -22,7 +23,6 @@ from scrape_common import (
     fetch_releases,
     fetch_repo,
     fetch_tree,
-    is_inactive,
     load_blacklist,
     looks_like_koreader_patch_repo,
     looks_like_zen_icon_pack_repo,
@@ -32,6 +32,8 @@ from scrape_common import (
     normalize_repo_ref,
     package_dir_name,
     pinned_name,
+    removal_reason,
+    remove_package,
     repository_identity,
     scraper_timestamp,
     token,
@@ -47,9 +49,8 @@ PATCH_QUERIES = (
 def is_eligible_patch_repo(repo, exclude_forks):
     return (
         repo.get("stargazers_count", 0) >= MIN_STARS
-        and not repo.get("archived")
         and (not exclude_forks or not repo.get("fork"))
-        and not is_inactive(repo)
+        and not abandoned_reason(repo)
         and looks_like_koreader_patch_repo(repo)
     )
 
@@ -116,6 +117,10 @@ def main():
         if record["ref"] in blacklist:
             continue
         repo = fetch_repo(record["ref"])
+        reason = removal_reason(record["ref"], repo)
+        if reason:
+            updated.append(remove_package(record, reason, args.dry_run))
+            continue
         if not repo:
             print(f"Could not refresh {record['rel_path']}: repo not found",
                   file=sys.stderr)

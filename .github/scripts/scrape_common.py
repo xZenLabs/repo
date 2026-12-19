@@ -8,6 +8,7 @@ import hashlib
 import json
 import os
 import re
+import shutil
 import sys
 import time
 import urllib.error
@@ -23,6 +24,9 @@ SCRAPED_MARKER = "zenpm:auto-scraped"
 
 MIN_STARS = 5
 MAX_INACTIVE_DAYS = 730
+# A quiet repository with unanswered reports is abandoned sooner than a finished one.
+STALE_DAYS = 365
+STALE_OPEN_ISSUES = 5
 
 KIND_PLUGIN = "plugin"
 KIND_PATCH = "patch"
@@ -618,7 +622,7 @@ def save_category_cache(cache):
         fh.write("\n")
 
 
-def is_inactive(repo):
+def is_inactive(repo, max_days=MAX_INACTIVE_DAYS):
     pushed = repo.get("pushed_at")
     if not pushed:
         return False
@@ -627,7 +631,41 @@ def is_inactive(repo):
     except (ValueError, TypeError):
         return False
     age = datetime.datetime.utcnow() - when
-    return age.days > MAX_INACTIVE_DAYS
+    return age.days > max_days
+
+
+def abandoned_reason(repo):
+    """Return why a repository counts as abandoned, or None when it does not."""
+    if repo.get("archived"):
+        return "archived"
+    if is_inactive(repo):
+        return f"no push in {MAX_INACTIVE_DAYS} days"
+    # GitHub's open_issues_count includes open pull requests.
+    open_issues = repo.get("open_issues_count") or 0
+    if open_issues >= STALE_OPEN_ISSUES and is_inactive(repo, STALE_DAYS):
+        return f"no push in {STALE_DAYS} days with {open_issues} open issues or pull requests"
+    return None
+
+
+def removal_reason(ref, repo):
+    """Return why a cataloged package must be removed, or None to keep it.
+
+    fetch_repo also returns None for rate limits and outages, so a missing
+    repository is only treated as gone when GitHub answers with a 404.
+    """
+    if repo:
+        return abandoned_reason(repo)
+    status, _data, _headers = http_json(f"{API}/repos/{ref}")
+    return "repository deleted or private" if status == 404 else None
+
+
+def remove_package(record, reason, dry_run=False):
+    """Delete a package directory and return its scraper result entry."""
+    verb = "Would remove" if dry_run else "Removing"
+    print(f"{verb} {record['rel_path']}: {reason}", file=sys.stderr)
+    if not dry_run:
+        shutil.rmtree(os.path.dirname(record["path"]))
+    return {"id": record["id"], "path": record["rel_path"], "removed": True}
 
 
 def scraper_timestamp():

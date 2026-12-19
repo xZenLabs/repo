@@ -13,10 +13,13 @@ needed for automatic discovery. Other package types are outside this process.
 
 - **Public GitHub repository.** Plugins and patches require at least 5 stars;
   repositories tagged `zen-icon-pack` have no star minimum. Forks are eligible too.
-- **Not archived.**
-- **Recent activity:** the scraper rejects repositories whose GitHub
-  `pushed_at` timestamp is more than 730 whole days old. It does not reject a
-  repository if that timestamp is missing or cannot be parsed.
+- **Not abandoned.** A repository counts as abandoned when any of these is true:
+  - It is archived.
+  - Its GitHub `pushed_at` timestamp is more than 730 whole days old.
+  - Its `pushed_at` timestamp is more than 365 whole days old and it has 5 or
+    more open issues and pull requests combined.
+
+  A missing or unreadable timestamp does not count as inactivity.
 - **Not a duplicate:** the repository must not already be cataloged, its
   generated package ID must not already be taken, and its normalized
   owner/repository identity must not match an existing package. Package IDs
@@ -88,10 +91,13 @@ ZenFM (`xzenlabs/zen-fm`) and ZenPM (`xzenlabs/zen-pm`) are explicitly listed in
 They bypass the star minimum and plugin name/topic requirement. The other
 eligibility checks still apply.
 
-These rules govern **new additions**. Already scraped packages continue to be
-refreshed without rechecking the star or inactivity threshold; blacklisted
-repositories are excluded from refreshes too. GitHub API failures or rate
-limits can delay discovery or addition, even when a repository qualifies.
+Already scraped packages are rechecked on every scan and **removed from the
+catalog** when their repository is abandoned, deleted, or made private. Removal
+does not uninstall anything from devices. A package can be added again once its
+repository meets the requirements. The star minimum applies only to new
+additions, and blacklisted repositories are excluded from refreshes too. GitHub
+API failures or rate limits can delay discovery or addition, even when a
+repository qualifies, but never cause a removal.
 
 ## Key Generation
 
