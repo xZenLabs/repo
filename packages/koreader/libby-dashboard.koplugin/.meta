@@ -1,0 +1,18 @@
+# Libby Dashboard plugin for KOReader
+# https://github.com/blackTieV2/libby-dashboard.koplugin
+# zenpm:auto-scraped
+id=libby-dashboard
+name=Libby Dashboard
+version=source
+description=KOReader plugin for browsing Libby loans, downloading EPUB/PDF books, and managing Adobe/ByteBooks authorization.
+author=blackTieV2
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/blackTieV2/libby-dashboard.koplugin
+stars=8
+updated_at=2026-12-19T20:05:46Z
+readme_url=packages/koreader/libby-dashboard.koplugin/README.md
+readme_hash=b29db457a50bca4e6f336b4b4704fa453bd8c79a
+source_type=source
+source_url=https://codeload.github.com/blackTieV2/libby-dashboard.koplugin/zip/refs/heads/main

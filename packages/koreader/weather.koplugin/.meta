@@ -1,0 +1,23 @@
+# Weather plugin for KOReader
+# https://github.com/holyspiritomb/weather.koplugin
+# zenpm:auto-scraped
+id=weather
+name=Weather
+version=0.0.2
+description=
+author=holyspiritomb
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/holyspiritomb/weather.koplugin
+stars=5
+updated_at=2026-12-19T20:05:46Z
+published_at=2025-05-14T14:24:13Z
+readme_url=packages/koreader/weather.koplugin/README.md
+readme_hash=de1ffab8efff13593c4a51561e4a6bac793f5da4
+release_notes_url=packages/koreader/weather.koplugin/RELEASE_NOTES.md
+release_notes_hash=3b1e7d9c21297970946ba132a8154ff0018b81abe7471216f90b58afe8571b75
+releases=[{"tag_name":"v0.0.2","assets":[{"name":"weather-v0.0.2.zip","url":"https://github.com/holyspiritomb/weather.koplugin/releases/download/v0.0.2/weather-v0.0.2.zip","size":7828}],"name":"v0.0.2"}]
+source_type=release
+source_asset=weather-v0.0.2.zip
+size=7828
