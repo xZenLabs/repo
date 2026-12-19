@@ -1,0 +1,22 @@
+# Ircchat Koreader plugin for KOReader
+# https://github.com/W31N3R/IRCchat-KOReader
+# zenpm:auto-scraped
+id=ircchat-koreader
+name=Ircchat Koreader
+version=functioning
+description=Reading, writing, and viewing message history of an IRC channel in KOReader
+author=W31N3R
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/W31N3R/IRCchat-KOReader
+stars=5
+updated_at=2026-12-19T22:01:13Z
+published_at=2026-02-21T07:33:08Z
+readme_url=packages/koreader/ircchat-koreader.koplugin/README.md
+readme_hash=c97da35b256c4efe8290e6cd44d93e1635c62a75
+release_notes_url=packages/koreader/ircchat-koreader.koplugin/RELEASE_NOTES.md
+release_notes_hash=c7e16c913c743b20b12c22edcbbf69e96e9e37aca01269e47c65e0024d7396b3
+releases=[{"tag_name":"functioning","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/W31N3R/IRCchat-KOReader/zipball/functioning"}],"name":"v1.0.14"}]
+source_type=source
+source_url=https://codeload.github.com/W31N3R/IRCchat-KOReader/zip/refs/heads/main
