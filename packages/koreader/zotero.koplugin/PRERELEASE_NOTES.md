@@ -1,26 +1,7 @@
-# 1.0.0-rc.1 · 2024-10-12
+# pr26-test-d1cc67c · 2026-10-24
 
-**Full Changelog**: https://github.com/stelzch/zotero.koplugin/compare/0.2.1...1.0.0-rc.1
+Test build for the fixes in #26 addressing the Kindle report in #25.
 
-* **Use SQLite3 to store item metadata** instead of dumping API responses into JSON file (issue #19). Feel free to delete `items.json` and `collections.json` after upgrading.
-* **Support uploading annotations of PDF files via Zotero API** (issue #13). Limitations as outlined in the README apply (one-way sync, no updates/deletes)
-* **Collections can now be marked as offline collection**. All attachments of offline-attachments are downloaded during synchronization, making them available without network connectivity.
-* Show sync progress
-* Support choosing from multiple attachments using tap-hold
+Built from commit d1cc67c03de774bd876ecce0d1f9c9c99abf5e1a. Package contents were verified against that commit. The 140 targeted integration tests passed. Confirmation on the affected Kindle is still pending.
 
-This is a pre-release. Feedback and bug reports are highly appreciated before we can release it as final v1.0.
-
-# 0.2.1 · 2024-10-04
-
-## Changelog
-* Add dispatcher action for *browse* and *sync*. Allows assigning gestures to these actions. (#7)
-* Make number of items per page in browse screen customizable  (#8)
-* Display attachments that do not have a parent item with metadata (#14)
-* Also show EPUBs (#10)
-
-# 0.2 · 2023-11-03
-
-In this version, support for Zoteros web API is added.
-PDFs are downloaded ad-hoc.
-
-It also supports WebDAV attachment storage.
+Close KOReader, extract the ZIP, and replace only the `plugins/zotero.koplugin` folder. Keep the existing `zotero` data directory, documents, and sidecars.

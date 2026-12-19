@@ -1,54 +1,83 @@
+<div align="center">
+
 # Zotero for KOReader
 
-This addon for [KOReader](https://github.com/koreader/koreader) allows you to view your Zotero collections.
+Browse your Zotero library, download and read PDFs and EPUBs, and sync highlights
+and reading positions with Zotero.
 
-> [!NOTE]
-> **Beta version**! Please report bugs, pull requests are welcome.
+[Install](#install) | [Features](#features) | [Configuration](#configuration) | [Compatibility](#compatibility-and-requirements) | [Help](#help) | [Contributing](#contributing)
 
-<div align="center"><img width="600" alt="Screenshot of this plugin displaying a list of papers alongside a search button" src="https://raw.githubusercontent.com/stelzch/screencasts/main/zotero-koplugin-screenshot.png"></div>
+<br>
+
+<img src="screenshots/home.png" width="23%" alt="Zotero home with Continue reading, Collections, All items, On device and Search">&nbsp;
+<img src="screenshots/collection.png" width="23%" alt="A collection listing papers with author, year, format and download status">&nbsp;
+<img src="screenshots/search.png" width="23%" alt="Search results for the word learning">&nbsp;
+<img src="screenshots/notes.png" width="23%" alt="Zotero notes for a paper, shown offline">
+
+</div>
 
 ## Features
-* Synchronize via Web API
-* Display collections, navigate to sub-collections
-* Download & open attached PDF files
-* Supports WebDAV storage backend
-* Search entries by the title of the publication, name of the first author or DOI.
 
+| Feature | Description |
+| --- | --- |
+| Browse your library | Collections, subcollections, All items and personal or group libraries |
+| Search | Titles, first authors and DOIs, with an optional tag filter |
+| Download on demand | One tap per paper, or a whole collection at once. Zotero storage or WebDAV |
+| Read offline | Downloaded files open without Wi-Fi or credentials. *On device* lists them |
+| Continue reading | Jump back into the last document, and return to where you were in the library |
+| Zotero notes | Read a paper's notes from the last sync, offline |
+| Highlight sync | Two-way PDF and EPUB highlights, with offline edits and conflict review *(opt-in)* |
+| Reading position | Pick up on Zotero desktop at the page you left on your e-reader *(opt-in)* |
+| Background sync | Never blocks reading. Optional sync on startup or when the cache is a day old |
+| Sorting | Alphabetical, or by date added |
 
+Metadata sync is read-only. The plugin writes to Zotero only when you turn on highlight or reading-position sync.
 
+## Install
 
-## Installation Guide
-1. Copy the files in this repository to `<KOReader>/plugins/zotero.koplugin`
-2. Obtain an API token for your account by generating a new key in your [Zotero Settings](https://www.zotero.org/settings/keys). Note the userID and the private key.
-3. Set your credentials for Zotero either directly in KOReader or edit the configuration file as described [below](#manual-configuration).
+1. Download `zotero.koplugin.zip` from the [latest release](https://github.com/firilisinof/zotero.koplugin/releases/latest), or build it with `make package`.
+2. Extract it into `<KOReader>/plugins/` and restart KOReader.
+3. Create an API key in your [Zotero settings](https://www.zotero.org/settings/keys) and note your user ID.
+4. Open **Zotero** from the search tab (magnifying glass) of the top menu, then **Settings > Configure Zotero account**.
 
-In KOReader, the Zotero plugin will be visible in the search tab (magnifying glass icon) inside the top menu.
-
-### Differences to previous  versions
-In previous versions, you had to copy your entire Zotero directory to your device.
-The new version however works with the Zotero Web API and downloads attachments ad-hoc.
-If you are not interested in syncing your collection and would rather access your entire collection offline, you can take a look at version [0.1](https://github.com/stelzch/zotero.koplugin/releases/tag/0.1).
+When updating, replace the plugin folder. Your downloads, reading progress and settings live in `<KOReader>/zotero` and stay put.
 
 ## Configuration
 
-### WebDAV support
-If you do not want to pay Zotero for more storage, you can also store the attachments in a WebDAV folder like [Nextcloud](https://nextcloud.com).
-You can read more about how to set up WebDAV in the [Zotero manual](https://www.zotero.org/support/sync).
+Everything is under **Zotero > Settings**.
 
-The WebDAV URL should point to a directory named zotero. If you use Nextcloud, it will look similar to this: [http://your-instance.tld/remote.php/dav/files/your-username/zotero](). It is probably a good idea to use an app password instead of your user password, so that you can easily revoke it in the security settings should you ever lose your device.
+| Setting | What it does |
+| --- | --- |
+| Configure Zotero account | Personal library (user ID) or group library (group ID), plus API key |
+| Enable WebDAV storage | Download attachments from your own WebDAV server, e.g. [Nextcloud](https://nextcloud.com). Personal libraries only |
+| Filter by tag | Show only items with one exact tag |
+| Sort items | Alphabetical, newest first or oldest first |
+| Sync on startup / on browse | Automatic sync when already online. Off by default |
+| Sync highlights | Two-way annotation sync. Needs write access. |
+| Share reading position | Shares the PDF page or EPUB location with Zotero |
 
-### Manual configuration
+Hold a collection to download its direct attachments, or hold a paper to read its notes.
 
-If you do not want to type in the account credentials on your E-Reader, you can also edit the settings file directly.
-Edit the `zotero/meta.lua` file inside the koreader directory and supply needed values:
-```lua
--- we can read Lua syntax here!
-return {
-    ["api_key"] = "", -- API secret key
-    ["user_id"] = "", -- API user ID, should be an integer number
-    ["webdav_enabled"] = false,
-    ["webdav_url"] = "", -- URL to WebDAV zotero directory
-    ["webdav_user"] = "",
-    ["webdav_password"] = "",
-}
-```
+## Compatibility and requirements
+
+Use an API key with [permissions for the features you need](docs/faq.md#what-permissions-does-my-api-key-need).
+Attachments must be available through Zotero storage or, for personal libraries,
+WebDAV. Linked files can only be opened from an existing local copy.
+
+Tested software: KOReader desktop emulator `v2026.07.2-130-g92bf75f03` and
+Zotero desktop **10.0.1**.
+
+## Help
+
+- [Library, downloads and settings FAQ](docs/faq.md)
+- [Reading-position sharing](docs/position-sharing.md)
+- [Highlight sync](docs/highlight-sync.md)
+
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for development setup and tests.
+LLM contributors should also read [AGENTS.md](AGENTS.md).
+
+## Credits
+
+Forked from [stelzch/zotero.koplugin](https://github.com/stelzch/zotero.koplugin). Licensed under the [GPL-3.0](LICENSE). Bug reports and pull requests are welcome.

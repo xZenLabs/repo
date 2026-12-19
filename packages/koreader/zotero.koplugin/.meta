@@ -1,23 +1,27 @@
 # Zotero plugin for KOReader
-# https://github.com/stelzch/zotero.koplugin
+# https://github.com/firilisinof/zotero.koplugin
 # zenpm:auto-scraped
 id=zotero
 name=Zotero
-version=source
+version=1.0.1
 description=Display Zotero collection on E-Readers with KOReader
-author=stelzch
+author=firilisinof
 category=productivity
 platforms=koreader
 dependencies=
-source=https://github.com/stelzch/zotero.koplugin
-stars=183
-updated_at=2026-12-19T19:01:20Z
-prerelease_version=1.0.0-rc.1
-prerelease_published_at=2024-10-12T15:00:55Z
+source=https://github.com/firilisinof/zotero.koplugin
+stars=30
+updated_at=2026-12-19T19:30:24Z
+published_at=2026-11-15T13:34:02Z
+prerelease_version=pr26-test-d1cc67c
+prerelease_published_at=2026-10-24T12:01:41Z
 readme_url=packages/koreader/zotero.koplugin/README.md
-readme_hash=77d44a381b82e9c2472f4388e0055c9bf67fde9b
+readme_hash=ac2e75f8a8ddc6f98d35c3f06a9bc7f279407a50
+release_notes_url=packages/koreader/zotero.koplugin/RELEASE_NOTES.md
+release_notes_hash=e12dbe39cccdf41fcb35fd5dc54d002f60e863a99d28bfb4283df9db842a70c7
 prerelease_notes_url=packages/koreader/zotero.koplugin/PRERELEASE_NOTES.md
-prerelease_notes_hash=9d33e1c756040a2c8720ab442a1ba76e44625d3f2ce1105c56dd25ed7963ce7a
-releases=[{"tag_name":"1.0.0-rc.1","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/stelzch/zotero.koplugin/zipball/1.0.0-rc.1"}],"name":"1.0.0-rc.1","prerelease":true},{"tag_name":"0.2.1","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/stelzch/zotero.koplugin/zipball/0.2.1"}],"name":"0.2.1","prerelease":true},{"tag_name":"0.2","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/stelzch/zotero.koplugin/zipball/0.2"}],"name":"0.2 beta","prerelease":true}]
-source_type=source
-source_url=https://codeload.github.com/stelzch/zotero.koplugin/zip/refs/heads/master
+prerelease_notes_hash=ec7f27b7fd9d5d1ff3c85e0f1e2e1959900a390950601a142913127595a51d05
+releases=[{"tag_name":"v1.0.1","assets":[{"name":"zotero.koplugin.zip","url":"https://github.com/firilisinof/zotero.koplugin/releases/download/v1.0.1/zotero.koplugin.zip","size":94560,"digest":"sha256:5c674b9e853278d2354bee4cae047117ef208cb319f193dc8695a6b46c3285ed"}],"name":"v1.0.1"},{"tag_name":"pr26-test-d1cc67c","assets":[{"name":"zotero.koplugin-pr26-d1cc67c.zip","url":"https://github.com/firilisinof/zotero.koplugin/releases/download/pr26-test-d1cc67c/zotero.koplugin-pr26-d1cc67c.zip","size":94560,"digest":"sha256:f403009ee785d753701e2796f2fef49b1e9f260c26ed09f8fd5eeae7649ebaa8"}],"name":"PR #26 test build for Kindle feedback","prerelease":true},{"tag_name":"v1.0.0","assets":[{"name":"zotero.koplugin.zip","url":"https://github.com/firilisinof/zotero.koplugin/releases/download/v1.0.0/zotero.koplugin.zip","size":92574,"digest":"sha256:f528ab190f9ed0544bd9af7e71b0f1b878192a725f567f6904854147a9f28eba"}],"name":"v1.0.0"}]
+source_type=release
+source_asset=zotero.koplugin.zip
+size=94560
