@@ -1,3 +1,8 @@
+# v3.9.9 · 2026-12-20
+
+1. New UI: Full-screen (100% viewport) cover layout.
+2. Performance Mode: Added options to toggle levels, popups, events, and challenges—allowing a clean, UI-only experience with significantly faster responsiveness.
+
 # v3.9.8 · 2026-12-19
 
 Fix Custom layout sleep screen
@@ -17,12 +22,3 @@ Fix Custom layout sleep screen
 # v3.9.3 · 2026-12-16
 
 Add sleep screen options
-
-# v3.9.2 · 2026-12-16
-
-- Instant Update Check on Wi-Fi: Automatically checks for new releases as soon as you connect to Wi-Fi on the Home screen, without waiting for the 24-hour cycle.
-- Clean Update Prompt: Displays a popup with two clear options—Install and Skip this version. Skipped versions won't prompt again, while newer releases will still notify you normally.
-- Non-Intrusive While Reading: If Wi-Fi connects while you are reading a book, the update notification waits until you return to Home.
-- 8-Step Left-Edge Brightness: Swipe up or down along the left edge to step through 8 fixed brightness levels (5%, 10%, 20%, 35%, 50%, 70%, 85%, 100%) for smoother, lower-latency adjustments on E-Ink screens.
-- Respects Your Setup: Preserves any custom left-edge gestures you have already configured, and automatically syncs with the actual brightness level if adjusted via Quick Controls or other buttons.
-- Better Battery Efficiency: Pauses background sync tasks when leaving Home/Book Collection and resumes them when you return.
