@@ -10872,6 +10872,7 @@
       "size": "130844",
       "source": "https://github.com/jopidovba-a11y/Paperdots-for-Koreader",
       "source_asset": "paperdots_v6.3.koplugin.zip",
+      "plugin_module": "paperdots",
       "source_type": "release",
       "stars": "24",
       "updated_at": "2026-12-20T03:40:48Z",

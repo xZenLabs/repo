@@ -10,6 +10,7 @@ category=utility
 platforms=koreader
 dependencies=
 source=https://github.com/jopidovba-a11y/Paperdots-for-Koreader
+plugin_module=paperdots
 stars=24
 updated_at=2026-12-20T03:40:48Z
 published_at=2026-12-19T23:46:30Z
