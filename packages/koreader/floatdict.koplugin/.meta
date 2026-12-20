@@ -1,0 +1,23 @@
+# Floatdict plugin for KOReader
+# https://github.com/imanubdesigner/FloatDict.koplugin
+# zenpm:auto-scraped
+id=floatdict
+name=Floatdict
+version=6.2.5
+description=DisastrousPatience83's Floating Dictionary: open fork for bug reports & new ideas. Compact card, FastDict engine & Word Review for KOReader.
+author=imanubdesigner
+category=reference
+platforms=koreader
+dependencies=
+source=https://github.com/imanubdesigner/FloatDict.koplugin
+stars=5
+updated_at=2026-12-20T15:01:17Z
+published_at=2026-12-20T10:59:08Z
+readme_url=packages/koreader/floatdict.koplugin/README.md
+readme_hash=e69cb2d7ab8f104bcae4abf971ddb1d33cf7dae1
+release_notes_url=packages/koreader/floatdict.koplugin/RELEASE_NOTES.md
+release_notes_hash=e6a9b5998c83588f83b7df499bf426ebd05d539045119e770984a80c0c812179
+releases=[{"tag_name":"v6.2.5","assets":[{"name":"FloatDict.koplugin.zip","url":"https://github.com/imanubdesigner/FloatDict.koplugin/releases/download/v6.2.5/FloatDict.koplugin.zip","size":212264,"digest":"sha256:6f530f45bf6e15ba45909987ff015a5ab29dc54470292e286a308f9bfd74d596"}],"name":"v6.2.5"}]
+source_type=release
+source_asset=FloatDict.koplugin.zip
+size=212264

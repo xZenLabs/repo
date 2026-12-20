@@ -1,3 +1,9 @@
+# v0.5.1 · 2026-12-20
+
+## Version 0.5.1
+
+See [CHANGELOG.md](CHANGELOG.md) for details.
+
 # v0.5.0 · 2026-11-01
 
 
@@ -56,23 +62,3 @@
   returns **404** (Goodreads’ usual response for a dead authenticity_token)
   retries once after `GET /`. Failed progress posts are throttled so they
   do not fire on every page turn.
-
-# v0.2.0 · 2026-08-28
-
-
-### Added
-- Menu item **Update progress: N%** (and a gesture) to post the current percent
-  to Goodreads on demand. Independent of auto-tracking and of **Sync reading
-  progress**. Want to read is switched to Currently reading; Finished / DNF /
-  ~100% still go through Change status.
-
-### Fixed
-- Switching to a custom exclusive shelf (e.g. Paused) no longer leaves a
-  leftover Finished/DNF/`-2` in sidecar `status`. Lua omits `status = nil`;
-  the write now UNSETs it. Update progress trusts `shelf` when it is set.
-- Auto-track sets **Currently reading** as soon as the book is linked (and on
-  the first pages). It no longer waits for 1% progress, so a
-  new book is not left unshelved after autolink.
-- After Kobo resume, do not show a blocking “no network” dialog while Wi-Fi
-  is up but DHCP has not finished. Background sync waits for a real
-  connection and retries once; a leftover network error is a 3s toast.

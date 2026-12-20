@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v6.2.5","assets":[{"name":"FloatDict.koplugin.zip","url":"https://github.com/imanubdesigner/FloatDict.koplugin/releases/download/v6.2.5/FloatDict.koplugin.zip","size":212264,"digest":"sha256:6f530f45bf6e15ba45909987ff015a5ab29dc54470292e286a308f9bfd74d596"}],"name":"v6.2.5"}]
+}
