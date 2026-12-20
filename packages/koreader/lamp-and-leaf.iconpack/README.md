@@ -30,6 +30,8 @@ The preview is a render of the artwork. Tests cover the ZIP, SVG structure and b
 
 ## Bookplate
 
+[See a sleep screen with a name and the one-time price](https://buck-pack-check-au.heroicpeacock128.chatgpt.site/bookplate/lamp-and-leaf). You can preview a name for free. When the optional question appears, the page counts opens, price views, clicks and answers in aggregate. No sign-in or purchase is required.
+
 [**Make a free calendar in your browser**](https://sabre-coder.github.io/ink-calendar/) · [**Open the offline editor project**](https://github.com/sabre-coder/bookplate)
 
 ![Sleep screens with a reading lamp, a book sprouting leaves and a personalised night view of a mountain lake](prints.png)

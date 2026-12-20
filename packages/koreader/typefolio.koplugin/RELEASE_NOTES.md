@@ -1,3 +1,21 @@
+# v3.8.0 · 2026-12-20
+
+# Release v3.8.0
+
+## What's Changed / 变更说明
+
+### 中文 (Simplified Chinese)
+- **对话底色彩色模式与中心对称高度**：保留默认灰阶，新增 10 档面向彩墨屏调校的荧光笔底色（暖黄、琥珀橙、薄荷绿、青碧、天蓝、靛蓝、樱粉、珊瑚红、淡紫、羊皮纸）及自定义 `#RGB` / `#RRGGBB` 十六进制色号；新增 `20%–120%` 底色高度调节（默认 `100%`）。横排在 `100%` 时继续由 CSS 原生绘制零额外开销；自定义高度由 `Painter` 以文本行中线上下对称绘制（支持跨行对话，彩色优先 `multiplyRectRGB` 正片叠底保持文字锐利）；竖排沿列水平中线左右对称缩放并保持列内连续。
+- **预设校验与解析统一**：`.typefolio.json` 预设导入/导出同步支持校验 `tint_color` 与 `tint_height`；抽取共享函数 `TextNodes.extractDialogueSpans`（支持嵌套 `<span>`），统一横竖排对话标签解析。
+- **对话字体显示中文名**：修复 `fontlist` 模块引入路径并懒加载字体元数据，对话字体列表及父菜单当前项支持优先显示中文字体中文名（即使 KOReader 全局语言为英文而插件为 `zh_CN` 仍生效）；实际保存值保持 crengine 内部字体名，重名项自动附加内部名消歧。
+- **文档与多语言**：同步更新中英双语语言包、应用内帮助说明与 `README.md`。
+
+### English
+- **Dialogue tint color mode & center-symmetric height**: Keeps default grayscale and adds 10 color e-ink highlighter presets (Warm yellow, Amber orange, Mint green, Soft teal, Sky blue, Soft indigo, Blush pink, Coral red, Lavender, Parchment) plus custom `#RGB` / `#RRGGBB` hex colors, alongside adjustable tint height (`20%–120%`, default `100%`). At `100%` height, horizontal mode uses native CSS `background-color` with zero page-turn overhead; custom heights are painted symmetrically around the line center by `Painter` (multi-line spans supported, using `multiplyRectRGB` for crisp text on colored tints). Vertical mode scales tint width symmetrically along the column centerline continuously.
+- **Preset validation & shared span parsing**: `.typefolio.json` presets now validate `tint_color` and `tint_height`; extracted shared `TextNodes.extractDialogueSpans` (with nested `<span>` support) for both horizontal and vertical rendering.
+- **Localized Chinese dialogue font names**: Fixed the `fontlist` require path and lazily loaded font metadata so the dialogue font picker and summary row display localized Chinese font names (including when Type Folio is set to `zh_CN` under an English KOReader UI). Internal crengine font family names continue to be persisted, and duplicate display names are disambiguated automatically.
+- **Docs & i18n**: Updated bilingual locales, in-app help text, and `README.md`.
+
 # v3.7.0 · 2026-12-17
 
 # Release v3.7.0
@@ -153,29 +171,3 @@
 - **Native Status Bar Integration**: Seamlessly toggle native KOReader top/bottom status bars directly within the plugin to prevent overlap.
 - **Menu Preview & Lifecycle Enhancements**: Added full-screen live preview with touch dismissal and improved window cleanup on document close.
 - **Packaging & Compliance**: Added root AGPL-3.0 LICENSE file, expanded test specifications, and improved build packaging filters.
-
-# v3.0.5 · 2026-08-17
-
-# Release v3.0.5
-
-## What's Changed / 变更说明
-
-### 中文 (Simplified Chinese)
-- **内置预设保护**：修复套用内置预设（如研读笔记）时静默关闭对话高亮、强调点与跳过引用块绘制器的问题。现在仅覆盖预设声明的字段，读者已调好的绘制器与个性化设置完整保留。
-- **预设导入导出健壮性**：修复首字下沉倍数（`drop_caps.scale`）因浮点数被整数规则误拒导致无法跨设备导入的缺陷；补充标题边框居中与章节分页规则；加入显式 NaN 防护。
-- **排版体检可视化标记**：修复体检问题标记画笔空转的问题。开启后可直接在页面上高亮标出「首字下沉首段全角空格」与「未开启跳过时的居中段落」。
-- **跨页段落对话精准着色**：修复从上一页跨页续接的段落因偏移叠加导致引号着色错位的问题；改用语义索引清洗后的文本基准，彻底杜绝着色漂移。
-- **对话高亮引擎与性能优化**：段落引号扫描改为单次执行多处共用；优化整句连续引号的快速着色通道；明确「有引号即高亮」的判定原则，真机实测对话召回率达 100%。
-- **全页 HTML 预检与引用块跳过**：统一整页与逐行引用判定规则；引入整页结构化 HTML 预检机制，普通页面翻页原生调用开销降低约 95%，且对旧版 KOReader 自动兼容降级。
-- **工程化与自动化测试**：新增 6 项针对预设套用、编解码校验、体检标记、跨页对话着色的自动化回归测试；提供标准的 Python 自动化打包脚本。
-
----
-
-### English
-- **Built-in Presets Protection**: Fixed an issue where applying built-in presets (e.g. Study Notes) inadvertently disabled dialogue highlights, emphasis marks, and blockquote skip painters. Presets now clone the current configuration and only override explicitly defined fields.
-- **Preset Import/Export Robustness**: Fixed drop caps scale (`drop_caps.scale`) float rejection during import; added missing validation rules for centered heading borders and chapter page breaks; added explicit NaN guards.
-- **Visual Health Check Markings**: Fixed non-rendering health check findings overlay. Visual markers now accurately flag leading full-width spaces under drop caps and unskipped centered paragraphs on the visible page.
-- **Cross-page Dialogue Alignment**: Fixed highlighting offsets on paragraphs continued from previous pages caused by overlapping coordinate baselines; now references sanitized semantic index text.
-- **Dialogue Highlighting Optimization**: Quote scanning is now performed once per paragraph; optimized fast-path rendering for single contiguous quotes; standardized full quote recall policy (100% recall on tested books).
-- **Full-page HTML Precheck & Blockquote Skipping**: Unified page-level and line-level blockquote tag matching; introduced full-page HTML precheck to reduce native engine calls by ~95% on non-quote pages with graceful fallback for older KOReader versions.
-- **Testing & Packaging**: Added 6 automated regression specs covering preset application, codec schemas, health check diagnostics, and dialogue offsets; included automated Python packaging script.

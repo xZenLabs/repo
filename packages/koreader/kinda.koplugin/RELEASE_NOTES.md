@@ -1,3 +1,19 @@
+# v2.8.1 · 2026-12-20
+
+A fix release for crashes and missing covers on some Kindles.
+
+• **Works on KOReader 2024.07 and later:** Kinda 2.8.0 used parts of KOReader that only newer versions have. On older versions, choosing Collections under FILTER or turning on **Show collections in ALL** could crash KOReader. Kinda now checks what your KOReader has and uses the older way where needed: opening books, collections, marking books finished, the store, shortcuts, updates and more.
+
+• **Collections can't crash the Library:** if Kinda can't build the collection tiles, it shows your books and one short notice instead. On KOReader older than 2024.07, the collection tiles are hidden.
+
+• **Covers and titles on Home:** books you'd never seen in the Library showed only their file name and a blank cover on Home. Home now reads those books in the background and fills in their covers and real titles a few seconds later.
+
+• **Needs KOReader 2024.07 or newer.** You can see your version under Help → Version in KOReader's main menu.
+
+Tested on a Kindle with KOReader 2026.07, and in the KOReader desktop emulator with a 2,494-book library.
+
+Install: unzip into KOReader's plugins folder, or use Kinda → Check for updates.
+
 # v2.8.0 · 2026-12-19
 
 • **Collections in the Library:** FILTER → **Collections** shows your KOReader collections as Kindle-style tiles. Tap a tile to see its books, hold it for its menu, and ✕ goes back. Inside a collection, SORT has a **Collection order** choice. Turn on **Show collections in ALL** (Settings → Home and Library) to put the tiles above your books too.
@@ -44,15 +60,5 @@ Install: unzip into KOReader's plugins folder, or use Kinda → Check for update
 • **Home folder on first run:** if none is set, Kinda asks where your books are. Change it any time under Tools → Kinda → Home folder.
 • **Library crash fix (low-memory devices like Kindle):** "All books in one list" now only looks inside your home folder (up to 6 folders deep, 5,000 books, skipping KOReader's own folder). Elsewhere the Library shows folders, so it can't crawl the whole device anymore.
 • **Library as a cover grid:** on first run the Library switches to covers (KOReader's fresh-install default is a detailed list) and the home folder is locked, so there's no "../" row.
-
-Install: unzip into KOReader's plugins folder, or use Kinda → Check for updates.
-
-# v2.5.0 · 2026-12-04
-
-• **Reading stats:** Added a Kindle-style Reading stats page in the Library `⋮` menu and Settings showing Today, Last 7 Days, daily streak, 7-day reading bars, and recent books.
-• **Kindle Paperwhite 5 stability & RAM fix:** Eliminated leaked native `Blitbuffer` allocations and duplicate cover decodes across Home, Library, Navbar, and Book List while keeping flat library and fill-frame covers enabled.
-• **Gallery cover cleanup (`.nomedia`):** Moved Store cover thumbnails to `cache/.kinda-store` with `.nomedia` (migrating/removing old `cache/kinda-store`) and added `screenshots/.nomedia` so covers don't clutter device photo galleries.
-• **Lock screen clock toggle:** Added **Settings → Appearance → Lock screen: show clock (time at sleep)** (default on) and documented why e-ink deep sleep shows sleep time rather than live ticks.
-• **Automatic Wi-Fi update alerts:** Added **Settings → Appearance → Check for updates automatically on Wi-Fi** (default on) to prompt once per new release while connected on Home/Library.
 
 Install: unzip into KOReader's plugins folder, or use Kinda → Check for updates.

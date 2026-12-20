@@ -68,6 +68,8 @@ Every part can be switched off in **Settings**, on the page it belongs to (KORea
 
 ## Install
 
+Kinda needs **KOReader 2024.07 or newer**. If yours is older, update KOReader first (in KOReader's main menu, **Update**, or download it from [koreader.rocks](https://koreader.rocks)). Your version is shown under **Help → Version** in the same menu.
+
 1. Download `kinda.koplugin` (or the release zip and unzip it).
 2. Copy the `kinda.koplugin` folder into KOReader's `plugins` folder:
    - Android: `koreader/plugins/` on internal storage
