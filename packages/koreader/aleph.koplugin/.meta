@@ -10,6 +10,7 @@ category=theme
 platforms=koreader
 dependencies=
 source=https://github.com/lara-2-ko/aleph.koplugin
+conflicts=zen-ui
 stars=85
 updated_at=2026-12-20T03:40:48Z
 published_at=2026-12-16T11:50:45Z
