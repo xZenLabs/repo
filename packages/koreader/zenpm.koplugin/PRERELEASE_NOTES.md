@@ -1,3 +1,19 @@
+# v1.7.6-beta3 · 2026-12-20
+
+## What's Changed
+
+- Updates for ZenOS v5
+- Installs run in the background with a progress banner showing download progress
+- Actions started while the queue runs join the queue
+- Cancel the current action or the rest of the queue
+- Faster uninstalls
+- Fix: slow changelogs
+- Say why a README or release notes could not load
+- Keep ZenPM responsive during repository refreshes and show which sources could not load
+- Start update downloads without a separate probe and retry timeouts
+- Limit memory used by bug report logs and show where to report submission errors
+- Fix: plugins failing to install when the zip name doesn't match the plugin folder, e.g. Paperdots
+
 # v1.7.6-beta2 · 2026-12-20
 
 ## What's Changed
@@ -34,13 +50,3 @@
 ## What's Changed
 
 - Update wallpapers/screensavers api
-
-# v1.7.4-beta6 · 2026-12-04
-
-## What's Changed
-
-- Fix blank update count badge for 10+ updates on high-res screens
-- ReaderBackdrop is no longer added by default, and is removed from existing installs that got it automatically
-- Wallpapers and Screensavers are temporarily unavailable
-- Replace Nerd Font glyphs with Material Design icons that ZenOS icon packs can theme
-- Bug fixes
