@@ -5,18 +5,18 @@
 ## What's Changed / 变更说明
 
 ### 中文 (Simplified Chinese)
-- **游戏式新手引导**：新增首次安装 / 首次升级到本版本时触发的交互式引导（`settings/onboarding.lua`），包含趣味「文笺高手/小白」问答与连点彩蛋、改动后预览教学、6 张分步技能卡片（支持跳过介绍与上下翻卡）、EPUB 对话样式批量处理引导（包含当前打开的书，重命名为「书名-作者.epub」，支持备份到隐藏文件夹 / 留在原处 / 删除原文件三选一，完成后一键重开）以及开局风格推荐。
-- **批量设置记忆**：引导执行批量处理时自动将目录、输出模式、备份策略与命名规则同步至 `typefolio_batch_settings`，后续新导入书籍只需重新打开批量菜单即可增量处理（已标注图书自动跳过）。
-- **未标注 EPUB 无副本轻提示**：打开尚未添加对话标记且已开启对话样式的 EPUB 时，自动弹出无副本处理提示（按偏好支持备份原书 / 直接覆盖 / 保留原书、批量处理所在文件夹、本书不再提示与稍后再说）；修改对话字体时亦切换为该弹窗，不再强制生成 `.tf_dlg.epub` 副本（原手动副本入口保留兼容旧书）。
-- **重玩入口、弹窗安全与双语对齐**：在「使用指南」新增「重新体验新手引导」；统一管理引导弹窗栈与关书清理避免叠层卡死；抽取内置预设共用辅助函数并完成中英双语 1:1 对齐与 `README.md` 更新。
+- **游戏式新手引导**：新增首次安装 / 首次升级到本版本时触发的交互式引导（`settings/onboarding.lua`），包含趣味「文笺高手/小白」问答与连点彩蛋、改动后预览教学、6 张分步技能卡片（支持跳过与上下翻卡）、EPUB 对话样式批量处理引导（包含当前书，重命名为「书名-作者.epub」，支持原书隐藏 / 不变 / 删除三选一，完成后一键重开）与开局风格推荐；在「使用指南」新增「重新体验新手引导」入口，并统一弹窗栈管理防叠层卡死。
+- **开启即检测与对话菜单精简**：开启对话样式（勾选项、子菜单开关、选对话字体）或打开已开启对话样式的未标注新书时，自动检测是否支持并统一弹出「导出规范命名『书名-作者.epub』到当前文件夹」的三选一弹窗（原书隐藏 / 不变 / 删除）；对话子菜单移除冗余的副本生成/导出/覆盖入口，仅保留 **修复对话**、**批量处理文件夹内的图书** 与 **清理对话副本缓存**（历史 `.tf_dlg.epub` 副本保留 **返回原书**）。
+- **批量设置记忆**：新手引导与修复对话的选择自动写入 `typefolio_batch_settings`，后续新增书籍可直接在批量菜单增量处理（已标注图书自动跳过）。
 - **对话字体分页预览弹窗**：对话字体选择改用自定义分页弹窗（`settings/font_picker_dialog.lua`），按当前页懒加载字体并用字体本身渲染预览，支持自动定位当前字体页、滑动/翻页键翻页与加载失败回退。
+- **双语与文档同步**：抽取内置预设共用辅助函数，完成 `zh_CN` / `en` 双语 1:1 对齐并更新 `README.md`。
 
 ### English
-- **Game-style First-run Onboarding**: Added an interactive onboarding wizard (`settings/onboarding.lua`) triggered once on fresh install or first upgrade to this version (`typefolio_onboarding_version`). Includes a playful pro/newbie prompt with a hidden Easter egg, live preview tutorial, 6 step-by-step skill cards (with back/next/skip), guided EPUB dialogue batch tagging (includes the currently open book, renames to `Title-Author.epub`, offers backup / keep in place / delete source, and reopens the book when done), and a starter preset picker.
-- **Remembered Batch Preferences**: Onboarding now saves chosen folder, output mode, backup policy, and naming options to `typefolio_batch_settings`, making incremental processing of newly added books one tap away (already-tagged EPUBs are skipped automatically).
-- **Copy-free Untagged EPUB Auto-prompt**: Opening an untagged EPUB while dialogue styling is enabled now prompts to process it directly without cached `.tf_dlg.epub` copies (honoring saved preferences for backup / overwrite / keep original, plus batch folder, per-book mute, and defer options). Selecting a dialogue font on an untagged EPUB now uses the same copy-free prompt (manual copy menu entries remain for legacy compatibility).
-- **Replay Entry, Safe Dialog Lifecycle & i18n Parity**: Added **Replay beginner guide** under **Help / user guide**; centralized dialog stack cleanup on `onCloseDocument` to prevent stacked or stuck modals; extracted shared built-in preset helpers and updated `zh_CN` / `en` locales (1:1 parity) and `README.md`.
-- **Paginated Dialogue Font Picker**: Replaced the dialogue font list with a custom paginated dialog (`settings/font_picker_dialog.lua`) that lazy-loads fonts per page, renders each name in its own typeface, jumps to the active font page, supports swipe/page-turn keys, and falls back gracefully if a font fails to load.
+- **Game-style First-run Onboarding**: Added an interactive onboarding wizard (`settings/onboarding.lua`) triggered once on fresh install or first upgrade to this version (`typefolio_onboarding_version`), featuring a pro/newbie Easter egg, live preview tutorial, 6 step-by-step skill cards (with back/next/skip), guided EPUB dialogue batch tagging (includes the open book, renames to `Title-Author.epub`, offers hide / keep / delete original, and reopens the book), and a starter preset picker. Added **Replay beginner guide** under **Help / user guide** with centralized modal stack cleanup.
+- **Auto-detect on Enable & Simplified Dialogue Menu**: Turning on dialogue styling (checkbox, submenu toggle, or font picker) or opening an untagged EPUB with dialogue styling enabled now auto-checks support and prompts to export `Title-Author.epub` into the current folder (hide / keep / delete original). Removed redundant generate/export/overwrite entries from the dialogue submenu, leaving **Fix dialogue**, **Batch process folder**, and **Clear dialogue copy cache** (**Return to original book** remains for legacy `.tf_dlg.epub` copies).
+- **Remembered Batch Preferences**: Onboarding and fix-dialogue choices sync to `typefolio_batch_settings` for effortless incremental batch processing of newly imported books (already-tagged EPUBs are skipped automatically).
+- **Paginated Dialogue Font Picker**: Replaced the dialogue font list with a custom paginated dialog (`settings/font_picker_dialog.lua`) that lazy-loads fonts per page, renders each name in its own typeface, jumps to the active font page, supports swipe/page-turn keys, and falls back gracefully on load failure.
+- **i18n & Docs**: Extracted shared built-in preset helpers, kept `zh_CN` and `en` locales in 1:1 parity, and updated `README.md`.
 
 # v3.8.0 · 2026-12-20
 
