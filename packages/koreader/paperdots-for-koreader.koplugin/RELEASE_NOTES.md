@@ -1,3 +1,8 @@
+# v6.3 · 2026-12-19
+
+- Some new margins and modifications to some  styles.
+- Now you can use background images in the top and bottom menu (just inside books).
+
 # v6.2 · 2026-12-06
 
 ## Optimizations
@@ -38,12 +43,3 @@ Ink Variation: Fixed an issue that could cause pages to appear excessively dark 
 # v5.2 · 2026-11-21
 
 **New margin styles**
-
-# v5.1 · 2026-11-19
-
-**Frame margins:** 
-fixed the frame flashing (disappearing and redrawing) on every page turn on e-ink devices in day mode. Page turns now refresh with the same waveform the page animation uses, so the frame stays still. I didn't notice this happened as I only tested it with my own page animation turned on.
-
-
-**Page animation:**
- removed the automatic step limits on e-ink (Wipe was capped at 5 steps and Blinds at 2). You can now choose any value up to 15 and decide what works best for your device, keep in mind that the higher the steps the higher the battery consumption (this is all in theory, you can do your own tests as I'm not really sure how much battery consumption each step will take).
