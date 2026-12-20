@@ -1,0 +1,29 @@
+# Nook Koreader First plugin for KOReader
+# https://github.com/apastuszak/nook-koreader-first
+# zenpm:auto-scraped
+id=nook-koreader-first
+name=Nook Koreader First
+version=1.6.0
+description=Make a Nook GlowLight 4 or 4 Plus a KOReader-first e-reader: Wi-Fi, Bluetooth page turners, power-off timer and KOReader as Home, no root.
+author=apastuszak
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/apastuszak/nook-koreader-first
+stars=5
+updated_at=2026-12-20T08:01:15Z
+published_at=2026-12-01T23:01:10Z
+readme_url=packages/koreader/nook-koreader-first.koplugin/README.md
+readme_hash=fc19306836af278e73ba51f992be3d399e81f293
+release_notes_url=packages/koreader/nook-koreader-first.koplugin/RELEASE_NOTES.md
+release_notes_hash=cbd6ed57a8f180ecd9d24f028a17968c69ef8ee06227d9559086450e49a47cbc
+releases=[{"tag_name":"v1.6.0","assets":[{"name":"fonts.zip","url":"https://github.com/apastuszak/nook-koreader-first/releases/download/v1.6.0/fonts.zip","size":2418813,"digest":"sha256:35bbc30469d8ea6ff88b266ff59e4dd2e1cabed3f6b3915b989db682e5cec134"},{"name":"nookwifi.koplugin-1.6.0.zip","url":"https://github.com/apastuszak/nook-koreader-first/releases/download/v1.6.0/nookwifi.koplugin-1.6.0.zip","size":25724,"digest":"sha256:a6d8b3e189c42249aa3acb4cb4fbbea5e5978e3696b7c79b36b6a69541a32fc5"}],"name":"KOReader-first Nook 1.6.0"},{"tag_name":"v1.5.0","assets":[{"name":"fonts.zip","url":"https://github.com/apastuszak/nook-koreader-first/releases/download/v1.5.0/fonts.zip","size":2418813,"digest":"sha256:35bbc30469d8ea6ff88b266ff59e4dd2e1cabed3f6b3915b989db682e5cec134"},{"name":"nookwifi.koplugin-1.5.0.zip","url":"https://github.com/apastuszak/nook-koreader-first/releases/download/v1.5.0/nookwifi.koplugin-1.5.0.zip","size":25724,"digest":"sha256:e17bacbc51b4ab7cb7aecd22eeecd90efe510cb20a6aa8ac889e624bcabf2f9e"}],"name":"KOReader-first Nook 1.5.0"},{"tag_name":"v1.4.0","assets":[{"name":"fonts.zip","url":"https://github.com/apastuszak/nook-koreader-first/releases/download/v1.4.0/fonts.zip","size":2418813,"digest":"sha256:35bbc30469d8ea6ff88b266ff59e4dd2e1cabed3f6b3915b989db682e5cec134"},{"name":"nookwifi.koplugin-1.4.0.zip","url":"https://github.com/apastuszak/nook-koreader-first/releases/download/v1.4.0/nookwifi.koplugin-1.4.0.zip","size":25723,"digest":"sha256:9d119814c9969e901683a1dceab25b8cf63378c59212380c309be474fb05f5c5"}],"name":"KOReader-first Nook 1.4.0"},{"tag_name":"v1.3.0","assets":[{"name":"fonts.zip","url":"https://github.com/apastuszak/nook-koreader-first/releases/download/v1.3.0/fonts.zip","size":5468914,"digest":"sha256:bcff729d24be0a48f91c4bbe74eed7e3dd89443609bca815d1935109d8978f32"},{"name":"nookwifi.koplugin-1.3.0.zip","url":"https://github.com/apastuszak/nook-koreader-first/releases/download/v1.3.0/nookwifi.koplugin-1.3.0.zip","size":25720,"digest":"sha256:ebac187591be58b8d4ec028c0a67e09339bfa67bd1740644de2a4171c90c149f"}],"name":"KOReader-first Nook 1.3.0"},{"tag_name":"v1.2.0","assets":[{"name":"fonts.zip","url":"https://github.com/apastuszak/nook-koreader-first/releases/download/v1.2.0/fonts.zip","size":5468914,"digest":"sha256:bcff729d24be0a48f91c4bbe74eed7e3dd89443609bca815d1935109d8978f32"},{"name":"nookwifi.koplugin-1.2.0.zip","url":"https://github.com/apastuszak/nook-koreader-first/releases/download/v1.2.0/nookwifi.koplugin-1.2.0.zip","size":23032,"digest":"sha256:b3c9b387869f9cbe669cb05c8f399530df61def705a2edc011e2e6a0abcba5b6"}],"name":"KOReader-first Nook 1.2.0"},{"tag_name":"v1.1.0","assets":[{"name":"nookwifi.koplugin-1.1.0.zip","url":"https://github.com/apastuszak/nook-koreader-first/releases/download/v1.1.0/nookwifi.koplugin-1.1.0.zip","size":23032,"digest":"sha256:c1266857f4faee797aa1176f3e59a8e392f7e5b1f9eac05a83889e20c1cdfb08"}],"name":"KOReader-first Nook 1.1.0"}]
+source_type=release
+assets.0.arch=any
+assets.0.asset=fonts.zip
+assets.0.url=https://github.com/apastuszak/nook-koreader-first/releases/download/v1.6.0/fonts.zip
+assets.0.size=2418813
+assets.1.arch=any
+assets.1.asset=nookwifi.koplugin-1.6.0.zip
+assets.1.url=https://github.com/apastuszak/nook-koreader-first/releases/download/v1.6.0/nookwifi.koplugin-1.6.0.zip
+assets.1.size=25724

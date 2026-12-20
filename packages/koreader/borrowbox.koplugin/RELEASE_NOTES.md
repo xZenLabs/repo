@@ -1,3 +1,27 @@
+# 1.0.3 · 2026-12-20
+
+## Fixed
+
+- **Renew and Return failed with "HTTP 500 (err.unknown)".** BorrowBox changed how its website renews and returns loans in December 2026, and the old method now gives a server error. The plugin now renews and returns loans the same way the BorrowBox website does. A failed attempt didn't change anything, so try again after updating.
+
+## Updating
+
+If you installed with Storefront, it will offer the update. If you installed manually, replace the `borrowbox.koplugin` folder in `koreader/plugins/` with the one from the zip below, then restart KOReader. Your settings and saved sign-in are kept.
+
+# 1.0.2 · 2026-12-20
+
+## Fixed
+
+- **Refreshing loans failed with "Could not find any active loans in the My Loans page".** BorrowBox changed how its My Loans page sends loan details in December 2026, so the plugin couldn't find your loans even though you were signed in. The plugin now reads the new format, and still understands the old one in case BorrowBox switches back.
+
+Downloads weren't affected.
+
+## Updating
+
+If you installed with Storefront, it will offer the update. If you installed manually, replace the `borrowbox.koplugin` folder in `koreader/plugins/` with the one from the zip below, then restart KOReader. Your settings and saved sign-in are kept.
+
+After updating, tap **Refresh** on the loans page to load your current loans.
+
 # 1.0.1 · 2026-12-14
 
 ## Fixed

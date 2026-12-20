@@ -3,7 +3,7 @@
 # zenpm:auto-scraped
 id=borrowbox
 name=Borrowbox
-version=1.0.1
+version=1.0.3
 description=KOReader plugin for BorrowBox library loans: browse your loans, download eBooks straight to your e-reader, and renew or return them.
 author=8bither0
 category=media
@@ -11,13 +11,13 @@ platforms=koreader
 dependencies=
 source=https://github.com/8bither0/borrowbox.koplugin
 stars=5
-updated_at=2026-12-20T03:40:48Z
-published_at=2026-12-14T10:01:18Z
+updated_at=2026-12-20T08:01:15Z
+published_at=2026-12-20T07:58:54Z
 readme_url=packages/koreader/borrowbox.koplugin/README.md
 readme_hash=ffacf991e67488b0c0576fd05e486f7951955c71
 release_notes_url=packages/koreader/borrowbox.koplugin/RELEASE_NOTES.md
-release_notes_hash=8ffc0c366d339181aec9e36f5f24022568f3097d77734aebc5ca08cbd44c544b
-releases=[{"tag_name":"1.0.1","assets":[{"name":"borrowbox.koplugin.zip","url":"https://github.com/8bither0/borrowbox.koplugin/releases/download/1.0.1/borrowbox.koplugin.zip","size":764728,"digest":"sha256:3075754e8e57000461f8ae278bec699c37daf86c7bd8e682be603542149402b2"}],"name":"BorrowBox for KOReader 1.0.1"},{"tag_name":"1.0.0","assets":[{"name":"borrowbox.koplugin.zip","url":"https://github.com/8bither0/borrowbox.koplugin/releases/download/1.0.0/borrowbox.koplugin.zip","size":764707,"digest":"sha256:74f297a349a6cefcf79e5d45faf027e10b43716b8641f463f6e3d67868fe82ad"}],"name":"BorrowBox for KOReader 1.0.0"}]
+release_notes_hash=252cf5645d1a5b398f56918bc0694a8eddccf3b528f2f33b9a52fc2c9e513cb2
+releases=[{"tag_name":"1.0.3","assets":[{"name":"borrowbox.koplugin.zip","url":"https://github.com/8bither0/borrowbox.koplugin/releases/download/1.0.3/borrowbox.koplugin.zip","size":766532,"digest":"sha256:3b396c022202f500dc2df5fc268615acc5e30ec352000936a20e3ad2c0a19c0e"}],"name":"BorrowBox for KOReader 1.0.3"},{"tag_name":"1.0.2","assets":[{"name":"borrowbox.koplugin.zip","url":"https://github.com/8bither0/borrowbox.koplugin/releases/download/1.0.2/borrowbox.koplugin.zip","size":766238,"digest":"sha256:ad531d55841e6e87941d251b284d1630e77fc361c25ec2b75515b4d4843d4133"}],"name":"BorrowBox for KOReader 1.0.2"},{"tag_name":"1.0.1","assets":[{"name":"borrowbox.koplugin.zip","url":"https://github.com/8bither0/borrowbox.koplugin/releases/download/1.0.1/borrowbox.koplugin.zip","size":764728,"digest":"sha256:3075754e8e57000461f8ae278bec699c37daf86c7bd8e682be603542149402b2"}],"name":"BorrowBox for KOReader 1.0.1"},{"tag_name":"1.0.0","assets":[{"name":"borrowbox.koplugin.zip","url":"https://github.com/8bither0/borrowbox.koplugin/releases/download/1.0.0/borrowbox.koplugin.zip","size":764707,"digest":"sha256:74f297a349a6cefcf79e5d45faf027e10b43716b8641f463f6e3d67868fe82ad"}],"name":"BorrowBox for KOReader 1.0.0"}]
 source_type=release
 source_asset=borrowbox.koplugin.zip
-size=764728
+size=766532
