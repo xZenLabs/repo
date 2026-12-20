@@ -24,6 +24,7 @@ from scrape_common import (
     fetch_repo,
     fetch_tree,
     load_blacklist,
+    load_retired_ids,
     looks_like_koreader_patch_repo,
     looks_like_zen_icon_pack_repo,
     make_id,
@@ -217,6 +218,7 @@ def main():
         updated.append(summary)
 
     added = []
+    retired_ids = load_retired_ids()
     for full_name, item in sorted(discovered.items()):
         norm = normalize_repo_ref(full_name)
         if norm in blacklist or norm in known_refs:
@@ -225,9 +227,8 @@ def main():
         if not is_eligible_patch_repo(repo, args.exclude_forks):
             continue
 
-        candidate_id = make_id(repo.get("name", ""), set())
         candidate_identity = repository_identity(repo.get("full_name", full_name))
-        if candidate_id in known_ids or candidate_identity in known_repository_identities:
+        if candidate_identity in known_repository_identities:
             print(f"Skipping duplicate package {full_name}", file=sys.stderr)
             continue
 
@@ -247,7 +248,9 @@ def main():
         prerelease = newest_prerelease(releases)
 
         meta_id, meta_text, summary = build_meta(
-            repo, release, known_ids, PATCH_CATEGORY, kind=KIND_PATCH,
+            repo, release, known_ids, PATCH_CATEGORY,
+            meta_id=make_id(repo.get("name", ""), known_ids, retired_ids, norm),
+            kind=KIND_PATCH,
             patch_assets=assets, releases=releases, scraped_at=scraped_at,
         )
         known_refs.add(norm)

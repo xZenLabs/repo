@@ -89,7 +89,7 @@ jobs:
 
           # The category cache is an implementation detail; package metadata is the source of truth.
           git restore -- .github/scripts/plugin_categories.json
-          git add --all -- manifest.json packages
+          git add --all -- manifest.json packages .github/scripts/retired_ids.json
           if git diff --cached --quiet; then
               echo "No scraped package changes to commit."
               echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"

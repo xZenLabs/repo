@@ -121,6 +121,37 @@ class PatchScraperTests(unittest.TestCase):
             self.assertEqual(added, [])
             self.assertEqual(len(updated), 1)
 
+    def test_colliding_patch_ids_receive_a_numeric_suffix(self):
+        repos = [{
+            "owner": {"login": owner}, "name": "KOReader.patches",
+            "full_name": f"{owner}/KOReader.patches",
+            "html_url": f"https://github.com/{owner}/KOReader.patches",
+            "default_branch": "main", "stargazers_count": 10, "topics": [],
+        } for owner in ("first", "second")]
+        assets = [{"name": "2-example.lua", "path": "2-example.lua",
+                   "url": "https://example.com/2-example.lua", "size": 123}]
+        with tempfile.TemporaryDirectory() as temp_dir:
+            koreader_dir = os.path.join(temp_dir, "packages", "koreader")
+            with mock.patch.object(scrape_common, "REPO_ROOT", temp_dir), mock.patch.object(
+                scrape_common, "KOREADER_DIR", koreader_dir
+            ), mock.patch.multiple(
+                scrape_kopatches, KOREADER_DIR=koreader_dir,
+                discover=mock.Mock(return_value={repo["full_name"]: repo for repo in repos}),
+                existing_repo_refs=mock.Mock(return_value=(set(), {"koreader"})),
+                patch_assets=mock.Mock(return_value=assets),
+                fetch_releases=mock.Mock(return_value=[]),
+                cache_readme=mock.Mock(return_value=(None, None, False, True)),
+                cache_release_notes=mock.Mock(return_value=(None, None, False, True)),
+                load_blacklist=mock.Mock(return_value=set()),
+                load_retired_ids=mock.Mock(return_value={"koreader-2": "gone/koreader.patches"}),
+                write_results=mock.DEFAULT,
+            ) as mocks, mock.patch.object(sys, "argv", ["scrape_kopatches.py"]):
+                self.assertEqual(scrape_kopatches.main(), 0)
+            added = mocks["write_results"].call_args.args[0]
+            self.assertEqual([item["id"] for item in added], ["koreader-3", "koreader-4"])
+            for item in added:
+                self.assertTrue(os.path.isfile(os.path.join(temp_dir, item["path"])))
+
 
 if __name__ == "__main__":
     unittest.main()

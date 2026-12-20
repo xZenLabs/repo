@@ -29,6 +29,7 @@ from scrape_common import (
     fetch_repo,
     load_blacklist,
     load_category_cache,
+    load_retired_ids,
     looks_like_koreader_patch_repo,
     looks_like_zen_icon_pack_repo,
     make_id,
@@ -41,6 +42,7 @@ from scrape_common import (
     removal_reason,
     remove_package,
     repository_identity,
+    retire_id,
     scraper_timestamp,
     save_category_cache,
     token,
@@ -237,6 +239,7 @@ def main():
                 for path in (record["path"], os.path.join(os.path.dirname(record["path"]), "versions.json")):
                     if os.path.isfile(path):
                         os.remove(path)
+                retire_id(record["id"], record["ref"])
             updated.append({"id": record["id"], "path": record["rel_path"], "removed": True})
             continue
         icon_pack_colors = fetch_icon_pack_colors(releases, record["fields"]) if kind == KIND_ICON_PACK else None
@@ -308,6 +311,7 @@ def main():
         updated.append(summary)
 
     added = []
+    retired_ids = load_retired_ids()
     for full_name, item in sorted(discovered.items()):
         norm = normalize_repo_ref(full_name)
         if norm in blacklist or norm in known_refs:
@@ -323,9 +327,10 @@ def main():
         extra = EXTRA_PLUGIN_REPOS.get(norm)
         kind = KIND_ICON_PACK if looks_like_zen_icon_pack_repo(repo) else KIND_PLUGIN
         candidate_id = extra["id"] if extra else make_id(
-            repo.get("name", ""), known_ids if kind == KIND_ICON_PACK else set()
+            repo.get("name", ""), known_ids, retired_ids, norm
         )
         candidate_identity = repository_identity(repo.get("full_name", full_name))
+        # Only a fixed EXTRA_PLUGIN_REPOS ID can be taken here; make_id numbers the rest.
         if candidate_id in known_ids or candidate_identity in known_repository_identities:
             print(f"Skipping duplicate package {full_name}", file=sys.stderr)
             continue

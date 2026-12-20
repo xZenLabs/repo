@@ -20,13 +20,13 @@ needed for automatic discovery. Other package types are outside this process.
     more open issues and pull requests combined.
 
   A missing or unreadable timestamp does not count as inactivity.
-- **Not a duplicate:** the repository must not already be cataloged, its
-  generated package ID must not already be taken, and its normalized
-  owner/repository identity must not match an existing package. Package IDs
-  are derived from repository names, so a name collision can prevent addition
-  even when the repositories have different owners. Icon packs receive a numeric
-  suffix when their generated ID is already taken, allowing a converted pack
-  to coexist with its original plugin.
+- **Not a duplicate:** the repository must not already be cataloged, and its
+  normalized owner/repository identity must not match an existing package.
+  Package IDs are derived from repository names. When an ID is already taken by
+  a different repository, the new package receives a numeric suffix, such as
+  `example-2`. IDs of removed packages stay reserved for their original
+  repository in [retired_ids.json](.github/scripts/retired_ids.json). Add an
+  entry there when deleting a package by hand; the scraper does it for its own removals.
 
 ### Plugin requirements
 

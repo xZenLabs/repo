@@ -20,6 +20,7 @@ REPO_ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 KOREADER_DIR = os.path.join(REPO_ROOT, "packages", "koreader")
 CATEGORY_CACHE = os.path.join(os.path.dirname(__file__), "plugin_categories.json")
 SCRAPE_BLACKLIST = os.path.join(os.path.dirname(__file__), "scrape_blacklist.json")
+RETIRED_IDS = os.path.join(os.path.dirname(__file__), "retired_ids.json")
 SCRAPED_MARKER = "zenpm:auto-scraped"
 
 MIN_STARS = 5
@@ -438,6 +439,28 @@ def load_blacklist():
     return {ref for value in values if (ref := normalize_repo_ref(str(value)))}
 
 
+def load_retired_ids():
+    """Return {package ID: repository ref} for packages removed from the catalog.
+
+    An unreadable list raises instead of being treated as empty, which would
+    release every retired ID and overwrite the list on the next removal.
+    """
+    try:
+        with open(RETIRED_IDS, "r", encoding="utf-8") as fh:
+            return json.load(fh)
+    except FileNotFoundError:
+        return {}
+
+
+def retire_id(meta_id, ref):
+    """Reserve a removed package's ID for the repository that held it."""
+    retired = load_retired_ids()
+    retired[meta_id] = ref
+    with open(RETIRED_IDS, "w", encoding="utf-8") as fh:
+        json.dump(dict(sorted(retired.items())), fh, indent=2)
+        fh.write("\n")
+
+
 def parse_meta(meta_path):
     fields = {}
     scraped = False
@@ -521,13 +544,19 @@ def slugify(text):
     return text.strip("-")
 
 
-def make_id(repo_name, existing_ids):
+def make_id(repo_name, existing_ids, retired_ids=None, ref=""):
+    """Derive a package ID, numbering past IDs used by other repositories.
+
+    Retired IDs stay reserved: installed copies of a removed package must not
+    be matched to an unrelated one. Only the original repository gets its ID back.
+    """
+    retired_ids = retired_ids or {}
     stripped = re.sub(r"\.koplugin$", "", repo_name, flags=re.IGNORECASE)
     stripped = re.sub(r"\.(ko)?patch(es)?$", "", stripped, flags=re.IGNORECASE)
     base = slugify(stripped) or slugify(repo_name)
     candidate = base
     n = 2
-    while candidate in existing_ids:
+    while candidate in existing_ids or retired_ids.get(candidate, ref) != ref:
         candidate = f"{base}-{n}"
         n += 1
     return candidate
@@ -660,11 +689,12 @@ def removal_reason(ref, repo):
 
 
 def remove_package(record, reason, dry_run=False):
-    """Delete a package directory and return its scraper result entry."""
+    """Delete a package, retire its ID, and return its scraper result entry."""
     verb = "Would remove" if dry_run else "Removing"
     print(f"{verb} {record['rel_path']}: {reason}", file=sys.stderr)
     if not dry_run:
         shutil.rmtree(os.path.dirname(record["path"]))
+        retire_id(record["id"], record["ref"])
     return {"id": record["id"], "path": record["rel_path"], "removed": True}
 
 

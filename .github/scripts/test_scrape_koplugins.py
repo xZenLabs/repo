@@ -102,9 +102,10 @@ class PluginScraperTests(unittest.TestCase):
                         )
                     with open(os.path.join(os.path.dirname(meta_path), "versions.json"), "w") as versions:
                         versions.write('{"releases": []}')
+                retired_path = os.path.join(temp_dir, "retired_ids.json")
                 with mock.patch.object(scrape_common, "REPO_ROOT", temp_dir), mock.patch.object(
                     scrape_common, "KOREADER_DIR", koreader_dir
-                ), mock.patch.multiple(
+                ), mock.patch.object(scrape_common, "RETIRED_IDS", retired_path), mock.patch.multiple(
                     scrape_koplugins, KOREADER_DIR=koreader_dir, EXTRA_PLUGIN_REPOS={},
                     discover=mock.Mock(return_value={repo["full_name"]: repo}),
                     existing_repo_refs=mock.Mock(return_value=(set(), {"solar"} if collision else set())),
@@ -123,6 +124,7 @@ class PluginScraperTests(unittest.TestCase):
                     continue
                 if not scrape_common.newest_stable_release(releases).get("assets"):
                     self.assertEqual(os.path.exists(meta_path), existing and dry_run)
+                    self.assertEqual(os.path.exists(retired_path), existing and not dry_run)
                     self.assertEqual(os.path.exists(os.path.join(os.path.dirname(meta_path), "versions.json")), existing and dry_run)
                     self.assertEqual(len(mocks["write_results"].call_args.args[1]), int(existing))
                     continue
@@ -249,6 +251,55 @@ class PluginScraperTests(unittest.TestCase):
             self.assertIn("name=ZenFM\n", meta)
             self.assertIn("version=1.1.0\n", meta)
             self.assertIn("source=https://github.com/xZenLabs/zen-fm\n", meta)
+
+    def test_colliding_plugin_ids_receive_a_numeric_suffix(self):
+        def make_repo(owner, name="example.koplugin"):
+            return {
+                "owner": {"login": owner}, "name": name,
+                "full_name": f"{owner}/{name}",
+                "html_url": f"https://github.com/{owner}/{name}",
+                "default_branch": "main", "stargazers_count": 10, "topics": [],
+            }
+
+        repos = [
+            make_repo("first"), make_repo("second"), make_repo("blocked"),
+            # Same owner and normalized name as a cataloged package.
+            make_repo("listed", "ex-ample.koplugin"),
+        ]
+        with tempfile.TemporaryDirectory() as temp_dir:
+            koreader_dir = os.path.join(temp_dir, "packages", "koreader")
+            listed_dir = os.path.join(koreader_dir, "example.koplugin")
+            os.makedirs(listed_dir)
+            listed_meta = (
+                "id=example\nname=Example\nversion=source\ncategory=utility\n"
+                "source=https://github.com/listed/example.koplugin\n"
+            )
+            with open(os.path.join(listed_dir, ".meta"), "w", encoding="utf-8") as meta:
+                meta.write(listed_meta)
+            with mock.patch.object(scrape_common, "REPO_ROOT", temp_dir), mock.patch.object(
+                scrape_common, "KOREADER_DIR", koreader_dir
+            ), mock.patch.multiple(
+                scrape_koplugins, KOREADER_DIR=koreader_dir, EXTRA_PLUGIN_REPOS={},
+                discover=mock.Mock(return_value={repo["full_name"]: repo for repo in repos}),
+                fetch_releases=mock.Mock(return_value=[]),
+                cache_readme=mock.Mock(return_value=(None, None, False, True)),
+                cache_release_notes=mock.Mock(return_value=(None, None, False, True)),
+                load_blacklist=mock.Mock(return_value={"blocked/example.koplugin"}),
+                load_retired_ids=mock.Mock(return_value={"example-2": "gone/example.koplugin"}),
+                load_category_cache=mock.Mock(return_value={}),
+                save_category_cache=mock.Mock(), write_results=mock.DEFAULT,
+            ) as mocks, mock.patch.object(sys, "argv", ["scrape_koplugins.py"]):
+                self.assertEqual(scrape_koplugins.main(), 0)
+            with open(os.path.join(listed_dir, ".meta"), encoding="utf-8") as meta:
+                self.assertEqual(meta.read(), listed_meta)
+            added = mocks["write_results"].call_args.args[0]
+            self.assertEqual(
+                [(item["id"], item["repo"]) for item in added],
+                [("example-3", "first/example.koplugin"),
+                 ("example-4", "second/example.koplugin")],
+            )
+            for item in added:
+                self.assertTrue(os.path.isfile(os.path.join(temp_dir, item["path"])))
 
     def test_eligible_manual_package_is_refreshed_in_place(self):
         repo = {

@@ -2,6 +2,7 @@
 """Tests for excluding and removing abandoned packages."""
 
 import datetime
+import json
 import os
 import sys
 import tempfile
@@ -40,7 +41,7 @@ class AbandonedPackageTests(unittest.TestCase):
         self.assertFalse(scrape_kopatches.is_eligible_patch_repo(stale | {"name": "KOReader.patches"}, False))
 
     def run_scraper(self, scraper, category, repo, status=200, dry_run=False, marker=True):
-        """Return whether the package survived and the scraper's updated list."""
+        """Return whether the package survived, the updated list, and retired IDs."""
         with tempfile.TemporaryDirectory() as temp_dir:
             koreader_dir = os.path.join(temp_dir, "packages", "koreader")
             package_dir = os.path.join(koreader_dir, "example.koplugin")
@@ -67,12 +68,18 @@ class AbandonedPackageTests(unittest.TestCase):
             else:
                 patches["patch_assets"] = mock.Mock(return_value=[])
             argv = ["scraper"] + (["--dry-run"] if dry_run else [])
+            retired_path = os.path.join(temp_dir, "retired_ids.json")
             with mock.patch.multiple(
                 scrape_common, REPO_ROOT=temp_dir, KOREADER_DIR=koreader_dir,
+                RETIRED_IDS=retired_path,
                 http_json=mock.Mock(return_value=(status, None, {})),
             ), mock.patch.multiple(scraper, **patches) as mocks, mock.patch.object(sys, "argv", argv):
                 self.assertEqual(scraper.main(), 0)
-            return os.path.exists(package_dir), mocks["write_results"].call_args.args[1]
+            retired = {}
+            if os.path.exists(retired_path):
+                with open(retired_path, encoding="utf-8") as fh:
+                    retired = json.load(fh)
+            return os.path.exists(package_dir), mocks["write_results"].call_args.args[1], retired
 
     def test_cataloged_packages_are_removed_only_when_abandoned_or_gone(self):
         active = {"name": "example", "full_name": "owner/example", "pushed_at": pushed(1)}
@@ -89,9 +96,36 @@ class AbandonedPackageTests(unittest.TestCase):
         for scraper, category in ((scrape_koplugins, "utility"), (scrape_kopatches, "patches")):
             for label, options, kept, reported in cases:
                 with self.subTest(scraper=scraper.__name__, case=label):
-                    exists, updated = self.run_scraper(scraper, category, **options)
+                    exists, updated, retired = self.run_scraper(scraper, category, **options)
                     self.assertEqual(exists, kept)
                     self.assertEqual([item.get("removed") for item in updated], [True] if reported else [])
+                    self.assertEqual(retired, {} if kept else {"example": "owner/example"})
+
+    def test_retired_ids_are_only_reused_by_their_original_repository(self):
+        existing = {"koreader"}
+        retired = {"koreader-2": "original/koreader.patches", "gone": "original/gone.koplugin"}
+        cases = (
+            ("KOReader.patches", "other/koreader.patches", "koreader-3"),
+            ("KOReader.patches", "original/koreader.patches", "koreader-2"),
+            ("gone.koplugin", "other/gone.koplugin", "gone-2"),
+            ("gone.koplugin", "original/gone.koplugin", "gone"),
+        )
+        for name, ref, expected in cases:
+            with self.subTest(ref=ref):
+                self.assertEqual(scrape_common.make_id(name, existing, retired, ref), expected)
+
+    def test_retiring_keeps_other_entries_and_refuses_an_unreadable_list(self):
+        with tempfile.TemporaryDirectory() as temp_dir:
+            path = os.path.join(temp_dir, "retired_ids.json")
+            with mock.patch.object(scrape_common, "RETIRED_IDS", path):
+                self.assertEqual(scrape_common.load_retired_ids(), {})
+                scrape_common.retire_id("b", "owner/b")
+                scrape_common.retire_id("a", "owner/a")
+                self.assertEqual(scrape_common.load_retired_ids(), {"a": "owner/a", "b": "owner/b"})
+                with open(path, "w", encoding="utf-8") as fh:
+                    fh.write("{broken")
+                with self.assertRaises(ValueError):
+                    scrape_common.retire_id("c", "owner/c")
 
 
 if __name__ == "__main__":
