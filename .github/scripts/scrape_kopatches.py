@@ -23,6 +23,7 @@ from scrape_common import (
     fetch_releases,
     fetch_repo,
     fetch_tree,
+    keep_unchanged_meta,
     load_blacklist,
     load_retired_ids,
     looks_like_koreader_patch_repo,
@@ -185,6 +186,7 @@ def main():
             prerelease_notes_hash=prerelease_notes_hash,
             releases=releases, preserved_fields=record["fields"], scraped_at=scraped_at,
         )
+        meta_text = keep_unchanged_meta(meta_text, record["content"])
         summary["path"] = record["rel_path"]
         summary["versions_path"] = os.path.join(
             os.path.dirname(record["rel_path"]), "versions.json"

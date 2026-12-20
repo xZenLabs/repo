@@ -27,6 +27,7 @@ from scrape_common import (
     existing_scraped_meta,
     fetch_releases,
     fetch_repo,
+    keep_unchanged_meta,
     load_blacklist,
     load_category_cache,
     load_retired_ids,
@@ -278,6 +279,7 @@ def main():
             alpha=alpha,
             icon_pack_colors=icon_pack_colors,
         )
+        meta_text = keep_unchanged_meta(meta_text, record["content"])
         summary["path"] = record["rel_path"]
         summary["versions_path"] = os.path.join(
             os.path.dirname(record["rel_path"]), "versions.json"

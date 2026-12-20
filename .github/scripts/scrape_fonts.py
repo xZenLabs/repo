@@ -13,7 +13,7 @@ import urllib.parse
 import urllib.request
 import zipfile
 
-from scrape_common import REPO_ROOT, scraper_timestamp, write_results
+from scrape_common import REPO_ROOT, keep_unchanged_meta, scraper_timestamp, write_results
 
 UPSTREAM = "nicoverbruggen/ebook-fonts"
 UPSTREAM_URL = f"https://github.com/{UPSTREAM}"
@@ -162,6 +162,16 @@ def write_if_changed(path, content):
     return True
 
 
+def refreshed_meta(path, meta_text):
+    """Return the .meta bytes to store, keeping the old timestamp if nothing changed."""
+    try:
+        with open(path, encoding="utf-8") as file:
+            meta_text = keep_unchanged_meta(meta_text, file.read())
+    except OSError:
+        pass
+    return meta_text.encode()
+
+
 def family_zip(files, directory="fonts"):
     output = io.BytesIO()
     with zipfile.ZipFile(output, "w", zipfile.ZIP_DEFLATED) as archive:
@@ -195,12 +205,13 @@ def cache_junicode(updated_at, dry_run=False):
 
     package_dir = os.path.join(FONTS_ROOT, JUNICODE_PACKAGE_ID.removeprefix("font-"))
     archive = family_zip(font_files, JUNICODE_PACKAGE_ID.removeprefix("font-"))
+    meta_path = os.path.join(package_dir, ".meta")
     meta = junicode_package_meta(
         tag.lstrip("vV"), tag, release.get("published_at", ""), updated_at,
         len(archive),
-    ).encode()
+    )
     targets = {
-        os.path.join(package_dir, ".meta"): meta,
+        meta_path: refreshed_meta(meta_path, meta),
         os.path.join(package_dir, f"{JUNICODE_PACKAGE_ID}.zip"): archive,
     }
 
@@ -272,11 +283,12 @@ def main():
                 if existing != content:
                     raise RuntimeError(f"Conflicting font file in release: {filename}")
             archive = family_zip(font_files, dirname)
+            meta_path = os.path.join(package_dir, ".meta")
             meta = package_meta(
                 package_id, family, version, tag, published_at, updated_at, len(archive)
-            ).encode()
+            )
             targets = {
-                os.path.join(package_dir, ".meta"): meta,
+                meta_path: refreshed_meta(meta_path, meta),
                 os.path.join(package_dir, "assets", "featured.png"): preview,
                 os.path.join(package_dir, f"{package_id}.zip"): archive,
             }

@@ -311,7 +311,7 @@ def cache_readme(full_name, package_dir, dry_run=False):
         return None, None, changed, True
 
     try:
-        with open(path, "r", encoding="utf-8") as fh:
+        with open(path, "r", encoding="utf-8", newline="") as fh:
             changed = fh.read() != content
     except OSError:
         changed = True
@@ -360,7 +360,7 @@ def cache_release_notes(releases, package_dir, dry_run=False,
     content = "\n\n".join(sections) + "\n"
     release_notes_hash = hashlib.sha256(content.encode("utf-8")).hexdigest()
     try:
-        with open(path, "r", encoding="utf-8") as fh:
+        with open(path, "r", encoding="utf-8", newline="") as fh:
             changed = fh.read() != content
     except OSError:
         changed = True
@@ -701,6 +701,17 @@ def remove_package(record, reason, dry_run=False):
 def scraper_timestamp():
     """Return the current UTC time in the manifest timestamp format."""
     return datetime.datetime.now(datetime.UTC).replace(microsecond=0).isoformat().replace("+00:00", "Z")
+
+
+def keep_unchanged_meta(meta_text, previous):
+    """Return previous when meta_text differs from it only in updated_at.
+
+    Without this, every scrape would rewrite and commit every package.
+    """
+    def without_timestamp(text):
+        return re.sub(r"^updated_at=.*\n", "", text, flags=re.MULTILINE)
+
+    return previous if without_timestamp(meta_text) == without_timestamp(previous) else meta_text
 
 
 def build_meta(repo, release, existing_ids, category, meta_id=None, kind=KIND_PLUGIN,

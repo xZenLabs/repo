@@ -224,7 +224,7 @@ Each package in `manifest.json` may include:
 | `featured_image` | string | Path to a larger preview/featured image (e.g. `packages/<id>/assets/featured.png`) |
 | `featured` | boolean | Marks a package for the featured section. |
 | `featured_order` | non-negative integer | Display priority within featured packages; lower values appear first. Requires `featured=true`. |
-| `updated_at` | string | Timestamp when ZenPM's scraper last refreshed the package, in UTC ISO 8601 format. |
+| `updated_at` | string | Timestamp when ZenPM's scraper last changed the package's catalog entry, in UTC ISO 8601 format. |
 | `published_at` | string | Timestamp of the upstream package's most recent GitHub release, in UTC ISO 8601 format. |
 | `readme_url` | string | Path to the cached package README. |
 | `readme_hash` | string | Git blob SHA of the cached README; changes when its source README changes. |
