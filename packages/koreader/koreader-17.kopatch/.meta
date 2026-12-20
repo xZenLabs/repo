@@ -1,0 +1,21 @@
+# Koreader patch for KOReader
+# https://github.com/dxvgs/KOReader.patches
+# zenpm:auto-scraped
+id=koreader-17
+name=Koreader
+version=source
+description=Custom Lua patches to enhance KOReader’s interface
+author=dxvgs
+category=patches
+platforms=koreader
+dependencies=
+source=https://github.com/dxvgs/KOReader.patches
+stars=6
+updated_at=2026-12-20T03:47:58Z
+readme_url=packages/koreader/koreader-17.kopatch/README.md
+readme_hash=c6540277337e71b8e7af76e82fa256321cda1368
+source_type=source
+assets.0.arch=any
+assets.0.asset=2-reader-header-enhanced.lua
+assets.0.url=https://raw.githubusercontent.com/dxvgs/KOReader.patches/main/2-reader-header-enhanced.lua
+assets.0.size=2992

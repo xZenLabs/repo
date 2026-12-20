@@ -1,0 +1,23 @@
+# Customisablesleepscreen plugin for KOReader
+# https://github.com/joemk88/customisablesleepscreen.koplugin
+# zenpm:auto-scraped
+id=customisablesleepscreen-2
+name=Customisablesleepscreen
+version=2.2.0-live.1
+description=Fork of pxlflux's Customisable Sleep Screen: live image export while reading with a Bigme-safe staging+copy write, plus auto cover fill colour and vertical cover alignment.
+author=joemk88
+category=theme
+platforms=koreader
+dependencies=
+source=https://github.com/joemk88/customisablesleepscreen.koplugin
+stars=6
+updated_at=2026-12-20T03:40:48Z
+published_at=2026-08-16T06:40:31Z
+readme_url=packages/koreader/customisablesleepscreen-2.koplugin/README.md
+readme_hash=c333ea8883ed60ef0951083dbec163063c40be19
+release_notes_url=packages/koreader/customisablesleepscreen-2.koplugin/RELEASE_NOTES.md
+release_notes_hash=557b86bf71c91938194276e32916f5f8cc554398d4baad9fbfcf02598df46bf3
+releases=[{"tag_name":"v2.2.0-live.1","assets":[{"name":"customisablesleepscreen.v2.2.0-live.1.zip","url":"https://github.com/joemk88/customisablesleepscreen.koplugin/releases/download/v2.2.0-live.1/customisablesleepscreen.v2.2.0-live.1.zip","size":16123207,"digest":"sha256:9137f6ddac5adda6c6bd0315a0b73c32d94cd7bb8cb6f69a276644811a770d88"}],"name":"2.2.0-live.1"}]
+source_type=release
+source_asset=customisablesleepscreen.v2.2.0-live.1.zip
+size=16123207

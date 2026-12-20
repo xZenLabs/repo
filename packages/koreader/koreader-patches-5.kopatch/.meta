@@ -1,0 +1,33 @@
+# Koreader Patches patch for KOReader
+# https://github.com/tmfsd/KOReader-patches
+# zenpm:auto-scraped
+id=koreader-patches-5
+name=Koreader Patches
+version=source
+description=
+author=tmfsd
+category=patches
+platforms=koreader
+dependencies=
+source=https://github.com/tmfsd/KOReader-patches
+stars=7
+updated_at=2026-12-20T03:47:58Z
+readme_url=packages/koreader/koreader-patches-5.kopatch/README.md
+readme_hash=0476fac91beed4919420f8599413a7b965f9f113
+source_type=source
+assets.0.arch=any
+assets.0.asset=2-pt-hide-author.lua
+assets.0.url=https://raw.githubusercontent.com/tmfsd/KOReader-patches/main/2-pt-hide-author.lua
+assets.0.size=849
+assets.1.arch=any
+assets.1.asset=2-pt-modify-series-subseries-format.lua
+assets.1.url=https://raw.githubusercontent.com/tmfsd/KOReader-patches/main/2-pt-modify-series-subseries-format.lua
+assets.1.size=8244
+assets.2.arch=any
+assets.2.asset=2-pt-no-blank-foldercovers.lua
+assets.2.url=https://raw.githubusercontent.com/tmfsd/KOReader-patches/main/2-pt-no-blank-foldercovers.lua
+assets.2.size=7693
+assets.3.arch=any
+assets.3.asset=2-pt-year-pages-tags.lua
+assets.3.url=https://raw.githubusercontent.com/tmfsd/KOReader-patches/main/2-pt-year-pages-tags.lua
+assets.3.size=13811

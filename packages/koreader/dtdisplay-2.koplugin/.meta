@@ -1,0 +1,18 @@
+# Dtdisplay plugin for KOReader
+# https://github.com/fvelsg/dtdisplay.koplugin
+# zenpm:auto-scraped
+id=dtdisplay-2
+name=Dtdisplay
+version=source
+description=A Koreader plugin to display the time and day in a fullscreen widget (with rotation option added)
+author=fvelsg
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/fvelsg/dtdisplay.koplugin
+stars=7
+updated_at=2026-12-20T03:40:48Z
+readme_url=packages/koreader/dtdisplay-2.koplugin/README.md
+readme_hash=8ec44739ce52030678ba90ea1806f365c93841c9
+source_type=source
+source_url=https://codeload.github.com/fvelsg/dtdisplay.koplugin/zip/refs/heads/main

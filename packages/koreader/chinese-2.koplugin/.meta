@@ -1,0 +1,23 @@
+# Chinese plugin for KOReader
+# https://github.com/yangyingchao/chinese.koplugin
+# zenpm:auto-scraped
+id=chinese-2
+name=Chinese
+version=0.1.1
+description=
+author=yangyingchao
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/yangyingchao/chinese.koplugin
+stars=7
+updated_at=2026-12-20T03:40:48Z
+published_at=2026-07-15T08:46:16Z
+readme_url=packages/koreader/chinese-2.koplugin/README.md
+readme_hash=6a8b31e3b725be81820504578203e8bbee2b4b17
+release_notes_url=packages/koreader/chinese-2.koplugin/RELEASE_NOTES.md
+release_notes_hash=ab52ef73c062c3f07640621cd1f592662235ad87f6cca14f9b8bfd64a3c48791
+releases=[{"tag_name":"v0.1.1","assets":[{"name":"chinese.koplugin.zip","url":"https://github.com/yangyingchao/chinese.koplugin/releases/download/v0.1.1/chinese.koplugin.zip","size":251097,"digest":"sha256:5ef535c3f04f94f3cc8d03eb174a0ea1f7ef57840a7b34fbae446c120ddf1953"}],"name":"v0.1.1"},{"tag_name":"v0.1.0","assets":[{"name":"chinese.koplugin.zip","url":"https://github.com/yangyingchao/chinese.koplugin/releases/download/v0.1.0/chinese.koplugin.zip","size":251122,"digest":"sha256:8587b252d51d7ae9deb18f77dbb382503dde1c7b03c089c769617362046f1d0b"}],"name":"v0.1.0"}]
+source_type=release
+source_asset=chinese.koplugin.zip
+size=251097

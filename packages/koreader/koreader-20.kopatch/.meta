@@ -1,0 +1,25 @@
+# Koreader patch for KOReader
+# https://github.com/koma52/koreader.patches
+# zenpm:auto-scraped
+id=koreader-20
+name=Koreader
+version=source
+description=Koreader patches made or modified by me
+author=koma52
+category=patches
+platforms=koreader
+dependencies=
+source=https://github.com/koma52/koreader.patches
+stars=10
+updated_at=2026-12-20T03:47:58Z
+readme_url=packages/koreader/koreader-20.kopatch/README.md
+readme_hash=be91cabcd207f6863cf030237fc0a1f95f19640f
+source_type=source
+assets.0.arch=any
+assets.0.asset=2-cloudflare-auth.lua
+assets.0.url=https://raw.githubusercontent.com/koma52/koreader.patches/main/2-cloudflare-auth.lua
+assets.0.size=7397
+assets.1.arch=any
+assets.1.asset=2-footnotewidget-window.lua
+assets.1.url=https://raw.githubusercontent.com/koma52/koreader.patches/main/2-footnotewidget-window.lua
+assets.1.size=5106

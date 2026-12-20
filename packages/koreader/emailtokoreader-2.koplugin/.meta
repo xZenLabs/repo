@@ -1,0 +1,22 @@
+# Emailtokoreader plugin for KOReader
+# https://github.com/dumpster-dev/emailtokoreader.koplugin
+# zenpm:auto-scraped
+id=emailtokoreader-2
+name=Emailtokoreader
+version=2.0.0
+description=Automatically download attachement files from your email directly to your KOReader device.
+author=dumpster-dev
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/dumpster-dev/emailtokoreader.koplugin
+stars=5
+updated_at=2026-12-20T03:40:48Z
+published_at=2025-12-10T22:39:15Z
+readme_url=packages/koreader/emailtokoreader-2.koplugin/README.md
+readme_hash=1951871d33ffa0c9a1c85a7c2c978496c3440d98
+release_notes_url=packages/koreader/emailtokoreader-2.koplugin/RELEASE_NOTES.md
+release_notes_hash=851400fa6decc006de53324e9acde4fe49f3c7d5c5a9a33a8fc410d5017d779d
+releases=[{"tag_name":"v2.0.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/dumpster-dev/emailtokoreader.koplugin/zipball/v2.0.0"}],"name":"V2.0.0"}]
+source_type=source
+source_url=https://codeload.github.com/dumpster-dev/emailtokoreader.koplugin/zip/refs/heads/main

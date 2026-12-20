@@ -1,0 +1,26 @@
+# Zotero plugin for KOReader
+# https://github.com/jarlt/zotero.koplugin
+# zenpm:auto-scraped
+id=zotero-2
+name=Zotero
+version=JAJD1.2RC1
+description=Display Zotero collection on E-Readers with KOReader
+author=jarlt
+category=productivity
+platforms=koreader
+dependencies=
+source=https://github.com/jarlt/zotero.koplugin
+stars=14
+updated_at=2026-12-20T03:40:48Z
+published_at=2026-05-03T16:32:55Z
+prerelease_version=JA1.0RC3
+prerelease_published_at=2025-01-05T18:42:08Z
+readme_url=packages/koreader/zotero-2.koplugin/README.md
+readme_hash=4c8d4d5753ae6aad66598fcd912fdfe42ef3bb99
+release_notes_url=packages/koreader/zotero-2.koplugin/RELEASE_NOTES.md
+release_notes_hash=6d273bcae0c757e13be1a9d49f2444a2300b07217e91521b8970d89abdcc5c73
+prerelease_notes_url=packages/koreader/zotero-2.koplugin/PRERELEASE_NOTES.md
+prerelease_notes_hash=b58f200bbaaf1095b676fda6e250cc852d35c06a48b57bc3a7d6c76daa1208fd
+releases=[{"tag_name":"vJAJD1.2RC1","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/jarlt/zotero.koplugin/zipball/vJAJD1.2RC1"}],"name":"version JA-JD 1.2 RC1"},{"tag_name":"vJAJD1.1RC1","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/jarlt/zotero.koplugin/zipball/vJAJD1.1RC1"}],"name":"version JA-JD 1.1 RC1"},{"tag_name":"vJA1.0RC3","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/jarlt/zotero.koplugin/zipball/vJA1.0RC3"}],"name":"version JA1.0 RC3","prerelease":true},{"tag_name":"vJA1.0RC2","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/jarlt/zotero.koplugin/zipball/vJA1.0RC2"}],"name":"version JA1.0 RC2","prerelease":true}]
+source_type=source
+source_url=https://codeload.github.com/jarlt/zotero.koplugin/zip/refs/heads/master

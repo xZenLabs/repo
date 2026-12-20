@@ -1,0 +1,33 @@
+# Koreader patch for KOReader
+# https://github.com/mysiak/KOReader.patches
+# zenpm:auto-scraped
+id=koreader-22
+name=Koreader
+version=source
+description=KOReader user patches, inspired by other user patches and adapted with the help of AI
+author=mysiak
+category=patches
+platforms=koreader
+dependencies=
+source=https://github.com/mysiak/KOReader.patches
+stars=9
+updated_at=2026-12-20T03:47:58Z
+readme_url=packages/koreader/koreader-22.kopatch/README.md
+readme_hash=492c1d547a135844302440ca31d0208ec28615d8
+source_type=source
+assets.0.arch=any
+assets.0.asset=2--ui-font.lua
+assets.0.url=https://raw.githubusercontent.com/mysiak/KOReader.patches/main/2--ui-font.lua
+assets.0.size=10113
+assets.1.arch=any
+assets.1.asset=2-brightness-tweaks.lua
+assets.1.url=https://raw.githubusercontent.com/mysiak/KOReader.patches/main/2-brightness-tweaks.lua
+assets.1.size=12980
+assets.2.arch=any
+assets.2.asset=2-pages-badge_estimate.lua
+assets.2.url=https://raw.githubusercontent.com/mysiak/KOReader.patches/main/2-pages-badge_estimate.lua
+assets.2.size=28930
+assets.3.arch=any
+assets.3.asset=2-reader-header.lua
+assets.3.url=https://raw.githubusercontent.com/mysiak/KOReader.patches/main/2-reader-header.lua
+assets.3.size=124695

@@ -1,0 +1,29 @@
+# Koreader patch for KOReader
+# https://github.com/thatcrazygame/koreader.patches
+# zenpm:auto-scraped
+id=koreader-24
+name=Koreader
+version=source
+description=
+author=thatcrazygame
+category=patches
+platforms=koreader
+dependencies=
+source=https://github.com/thatcrazygame/koreader.patches
+stars=9
+updated_at=2026-12-20T03:47:58Z
+readme_url=packages/koreader/koreader-24.kopatch/README.md
+readme_hash=305c93a8e100645833430e4031d40c238c27e98d
+source_type=source
+assets.0.arch=any
+assets.0.asset=2-profile-actions.lua
+assets.0.url=https://raw.githubusercontent.com/thatcrazygame/koreader.patches/main/2-profile-actions.lua
+assets.0.size=3262
+assets.1.arch=any
+assets.1.asset=2-screensaver-presets.lua
+assets.1.url=https://raw.githubusercontent.com/thatcrazygame/koreader.patches/main/2-screensaver-presets.lua
+assets.1.size=38732
+assets.2.arch=any
+assets.2.asset=29-screensaver-blur.lua
+assets.2.url=https://raw.githubusercontent.com/thatcrazygame/koreader.patches/main/29-screensaver-blur.lua
+assets.2.size=21073

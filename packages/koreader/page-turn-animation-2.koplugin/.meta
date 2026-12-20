@@ -1,0 +1,23 @@
+# Page Turn Animation plugin for KOReader
+# https://github.com/SMUsamaShah/page-turn-animation.koplugin
+# zenpm:auto-scraped
+id=page-turn-animation-2
+name=Page Turn Animation
+version=0.1.0
+description=KOReader page turn animation plugin
+author=SMUsamaShah
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/SMUsamaShah/page-turn-animation.koplugin
+stars=6
+updated_at=2026-12-20T03:40:48Z
+published_at=2026-09-14T23:22:13Z
+readme_url=packages/koreader/page-turn-animation-2.koplugin/README.md
+readme_hash=bea39b52b58106ada2536ef01b1e98c60e4b8001
+release_notes_url=packages/koreader/page-turn-animation-2.koplugin/RELEASE_NOTES.md
+release_notes_hash=dce253d5482e3c4bf149f8bef0583d5e4ff94db48dc64e88195e0a1176f3bc3a
+releases=[{"tag_name":"v0.1.0","assets":[{"name":"page-turn-animation.koplugin.zip","url":"https://github.com/SMUsamaShah/page-turn-animation.koplugin/releases/download/v0.1.0/page-turn-animation.koplugin.zip","size":25215,"digest":"sha256:fc46666b81c3a40216a7f4f2ea281e3ce4384146547ba44af26baa1df417cee2"}],"name":"Page Turn Animation 0.1.0"}]
+source_type=release
+source_asset=page-turn-animation.koplugin.zip
+size=25215

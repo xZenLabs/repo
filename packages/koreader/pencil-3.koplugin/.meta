@@ -1,0 +1,22 @@
+# Pencil plugin for KOReader
+# https://github.com/yanllsama/pencil.koplugin
+# zenpm:auto-scraped
+id=pencil-3
+name=Pencil
+version=Koreader-plugin
+description=Koreader plugin that allows Kobo Libra Color users to use a stylus to take notes in Epubs.
+author=yanllsama
+category=productivity
+platforms=koreader
+dependencies=
+source=https://github.com/yanllsama/pencil.koplugin
+stars=6
+updated_at=2026-12-20T03:40:48Z
+published_at=2026-07-03T16:25:52Z
+readme_url=packages/koreader/pencil-3.koplugin/README.md
+readme_hash=cf2f62bcb22d8888d5de6f47af4f6b92155e3f4f
+release_notes_url=packages/koreader/pencil-3.koplugin/RELEASE_NOTES.md
+release_notes_hash=bb9298c7e41780f8aa129c3431aa0fed21f6bf4d3ecf3807b30305482c28b9d4
+releases=[{"tag_name":"v0.6.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/yanllsama/pencil.koplugin/zipball/v0.6.0"}],"name":"v0.6.0 - KOReader Pencil Plugin (pencil.koplugin)"},{"tag_name":"koplugin","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/yanllsama/pencil.koplugin/zipball/koplugin"}],"name":"v0.6.1 - KOReader Pencil Plugin (pencil.koplugin)"},{"tag_name":"Koreader-plugin","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/yanllsama/pencil.koplugin/zipball/Koreader-plugin"}],"name":"v0.6.2 - KOReader Kalem Eklentisi (pencil.koplugin)"}]
+source_type=source
+source_url=https://codeload.github.com/yanllsama/pencil.koplugin/zip/refs/heads/main

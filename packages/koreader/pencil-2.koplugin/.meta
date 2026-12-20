@@ -1,0 +1,18 @@
+# Pencil plugin for KOReader
+# https://github.com/Meju81/pencil.koplugin
+# zenpm:auto-scraped
+id=pencil-2
+name=Pencil
+version=source
+description=Koreader plugin that allows Kobo Libra Color users to use a stylus to take notes in Epubs.
+author=Meju81
+category=productivity
+platforms=koreader
+dependencies=
+source=https://github.com/Meju81/pencil.koplugin
+stars=5
+updated_at=2026-12-20T03:40:48Z
+readme_url=packages/koreader/pencil-2.koplugin/README.md
+readme_hash=cf2f62bcb22d8888d5de6f47af4f6b92155e3f4f
+source_type=source
+source_url=https://codeload.github.com/Meju81/pencil.koplugin/zip/refs/heads/main

@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v0.1.1","assets":[{"name":"chinese.koplugin.zip","url":"https://github.com/yangyingchao/chinese.koplugin/releases/download/v0.1.1/chinese.koplugin.zip","size":251097,"digest":"sha256:5ef535c3f04f94f3cc8d03eb174a0ea1f7ef57840a7b34fbae446c120ddf1953"}],"name":"v0.1.1"},{"tag_name":"v0.1.0","assets":[{"name":"chinese.koplugin.zip","url":"https://github.com/yangyingchao/chinese.koplugin/releases/download/v0.1.0/chinese.koplugin.zip","size":251122,"digest":"sha256:8587b252d51d7ae9deb18f77dbb382503dde1c7b03c089c769617362046f1d0b"}],"name":"v0.1.0"}]
+}

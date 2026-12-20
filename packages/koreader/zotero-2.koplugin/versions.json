@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"vJAJD1.2RC1","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/jarlt/zotero.koplugin/zipball/vJAJD1.2RC1"}],"name":"version JA-JD 1.2 RC1"},{"tag_name":"vJAJD1.1RC1","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/jarlt/zotero.koplugin/zipball/vJAJD1.1RC1"}],"name":"version JA-JD 1.1 RC1"},{"tag_name":"vJA1.0RC3","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/jarlt/zotero.koplugin/zipball/vJA1.0RC3"}],"name":"version JA1.0 RC3","prerelease":true},{"tag_name":"vJA1.0RC2","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/jarlt/zotero.koplugin/zipball/vJA1.0RC2"}],"name":"version JA1.0 RC2","prerelease":true}]
+}

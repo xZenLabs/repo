@@ -1,0 +1,25 @@
+# Koreader patch for KOReader
+# https://github.com/nahuelpucciarelli/KOReader.patches
+# zenpm:auto-scraped
+id=koreader-23
+name=Koreader
+version=source
+description=User patches for KOReader. Requires Project: Title.
+author=nahuelpucciarelli
+category=patches
+platforms=koreader
+dependencies=
+source=https://github.com/nahuelpucciarelli/KOReader.patches
+stars=9
+updated_at=2026-12-20T03:47:58Z
+readme_url=packages/koreader/koreader-23.kopatch/README.md
+readme_hash=ff9e66bac0ebc3f9ebbf25a538f7df7befad1f21
+source_type=source
+assets.0.arch=any
+assets.0.asset=2-modular-tags.lua
+assets.0.url=https://raw.githubusercontent.com/nahuelpucciarelli/KOReader.patches/main/2-modular-tags.lua
+assets.0.size=7703
+assets.1.arch=any
+assets.1.asset=2-series-first.lua
+assets.1.url=https://raw.githubusercontent.com/nahuelpucciarelli/KOReader.patches/main/2-series-first.lua
+assets.1.size=1385

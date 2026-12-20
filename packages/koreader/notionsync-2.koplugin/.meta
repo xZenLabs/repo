@@ -1,0 +1,27 @@
+# Notionsync plugin for KOReader
+# https://github.com/Erik262/notionsync.koplugin
+# zenpm:auto-scraped
+id=notionsync-2
+name=Notionsync
+version=1.2.0
+description=KOReader Plugin that sync highlights to Notion databases.
+author=Erik262
+category=productivity
+platforms=koreader
+dependencies=
+source=https://github.com/Erik262/notionsync.koplugin
+stars=5
+updated_at=2026-12-20T03:40:48Z
+published_at=2026-09-23T07:54:17Z
+prerelease_version=1.1.0-beta.1
+prerelease_published_at=2026-06-02T14:17:56Z
+readme_url=packages/koreader/notionsync-2.koplugin/README.md
+readme_hash=c544f39f5cbc2ce62551816979bdb5e8decfec90
+release_notes_url=packages/koreader/notionsync-2.koplugin/RELEASE_NOTES.md
+release_notes_hash=110f52e2a4909fe80a3527b14fa5819dd3ca07557c43c8e5700fab49a1603e17
+prerelease_notes_url=packages/koreader/notionsync-2.koplugin/PRERELEASE_NOTES.md
+prerelease_notes_hash=1d766b1857d73cd083f56d7cc08417a7d9c528e80e904608d1243f9c7cbb9efc
+releases=[{"tag_name":"v1.2.0","assets":[{"name":"notionsync.koplugin-v1.2.0.zip","url":"https://github.com/Erik262/notionsync.koplugin/releases/download/v1.2.0/notionsync.koplugin-v1.2.0.zip","size":41679,"digest":"sha256:bb33176f56b87dd53d0e4adc3b8f20b819a4ffc2e9bff4bd31fcb2a380af6b31"}],"name":"v1.2.0"},{"tag_name":"v1.1.1","assets":[{"name":"notionsync.koplugin-v1.1.1.zip","url":"https://github.com/Erik262/notionsync.koplugin/releases/download/v1.1.1/notionsync.koplugin-v1.1.1.zip","size":32521,"digest":"sha256:3c4f852c8120ce8c09086fb17b09ae22302cfc98055f2a7b187c672250920d76"}],"name":"v1.1.1"},{"tag_name":"v1.1.0","assets":[{"name":"notionsync.koplugin-v1.1.0.zip","url":"https://github.com/Erik262/notionsync.koplugin/releases/download/v1.1.0/notionsync.koplugin-v1.1.0.zip","size":31727,"digest":"sha256:7cf0db029af4aa288c299ba95aaff965bca699a60fef6e98d4769e4ad958b31d"}],"name":"v1.1.0"},{"tag_name":"v1.1.0-beta.1","assets":[{"name":"notionsync.koplugin-v1.1.0-beta.1.zip","url":"https://github.com/Erik262/notionsync.koplugin/releases/download/v1.1.0-beta.1/notionsync.koplugin-v1.1.0-beta.1.zip","size":31733,"digest":"sha256:05c92f8b32860952f306fbe55858df967b8a5daab6958f5dc5a53e3e5b3f8637"}],"name":"v1.1.0-beta.1 (in-app updater — beta)","prerelease":true},{"tag_name":"v1.0.0","assets":[{"name":"notionsync.koplugin-v1.0.0.zip","url":"https://github.com/Erik262/notionsync.koplugin/releases/download/v1.0.0/notionsync.koplugin-v1.0.0.zip","size":25495,"digest":"sha256:733fd01b4daabd2fad1ca3ae4e2b2308b653b6b5d7c06cfc451b4fe636163978"}],"name":"v1.0.0"}]
+source_type=release
+source_asset=notionsync.koplugin-v1.2.0.zip
+size=41679

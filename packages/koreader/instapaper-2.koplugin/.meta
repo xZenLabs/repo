@@ -1,0 +1,18 @@
+# Instapaper plugin for KOReader
+# https://github.com/ebanDev/instapaper.koplugin
+# zenpm:auto-scraped
+id=instapaper-2
+name=Instapaper
+version=source
+description=An instapaper downloader KoReader plugin
+author=ebanDev
+category=productivity
+platforms=koreader
+dependencies=
+source=https://github.com/ebanDev/instapaper.koplugin
+stars=9
+updated_at=2026-12-20T03:40:48Z
+readme_url=packages/koreader/instapaper-2.koplugin/README.md
+readme_hash=69c1c5df6872fa7b6e339e25325582b3e07868ec
+source_type=source
+source_url=https://codeload.github.com/ebanDev/instapaper.koplugin/zip/refs/heads/main

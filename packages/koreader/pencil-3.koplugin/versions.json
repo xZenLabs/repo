@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v0.6.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/yanllsama/pencil.koplugin/zipball/v0.6.0"}],"name":"v0.6.0 - KOReader Pencil Plugin (pencil.koplugin)"},{"tag_name":"koplugin","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/yanllsama/pencil.koplugin/zipball/koplugin"}],"name":"v0.6.1 - KOReader Pencil Plugin (pencil.koplugin)"},{"tag_name":"Koreader-plugin","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/yanllsama/pencil.koplugin/zipball/Koreader-plugin"}],"name":"v0.6.2 - KOReader Kalem Eklentisi (pencil.koplugin)"}]
+}

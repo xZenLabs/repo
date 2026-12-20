@@ -1,0 +1,18 @@
+# Annas plugin for KOReader
+# https://github.com/agaragou/annas.koplugin
+# zenpm:auto-scraped
+id=annas-2
+name=Annas
+version=source
+description=Annas KOReader plugin! Search and download documents from Anna's Archive directly to your KOReader (tested on Kindle 11th gen).
+author=agaragou
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/agaragou/annas.koplugin
+stars=18
+updated_at=2026-12-20T03:40:48Z
+readme_url=packages/koreader/annas-2.koplugin/README.md
+readme_hash=521e99cb949923d2e5cd3757f6e2cd0989846951
+source_type=source
+source_url=https://codeload.github.com/agaragou/annas.koplugin/zip/refs/heads/main

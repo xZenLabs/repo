@@ -1,0 +1,22 @@
+# Charactertracker plugin for KOReader
+# https://github.com/seilesi/charactertracker.koplugin
+# zenpm:auto-scraped
+id=charactertracker-2
+name=Charactertracker
+version=2.1.2
+description=KOReader character tracker for tracking reading progress and stats.
+author=seilesi
+category=productivity
+platforms=koreader
+dependencies=
+source=https://github.com/seilesi/charactertracker.koplugin
+stars=19
+updated_at=2026-12-20T03:40:48Z
+published_at=2026-11-03T01:52:07Z
+readme_url=packages/koreader/charactertracker-2.koplugin/README.md
+readme_hash=7d1dd7a270094098daf0cd6c00e8308104d9d77b
+release_notes_url=packages/koreader/charactertracker-2.koplugin/RELEASE_NOTES.md
+release_notes_hash=65741f1d0942f8e9c43bac08cc3f5fc63a58fa8dd3ca2ae053beff61b1311077
+releases=[{"tag_name":"v2.1.2","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/seilesi/charactertracker.koplugin/zipball/v2.1.2"}],"name":"v2.1.2"},{"tag_name":"v2.1.1","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/seilesi/charactertracker.koplugin/zipball/v2.1.1"}],"name":"v2.1.1"},{"tag_name":"v2.1.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/seilesi/charactertracker.koplugin/zipball/v2.1.0"}],"name":"v2.1.0"},{"tag_name":"2.0.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/seilesi/charactertracker.koplugin/zipball/2.0.0"}],"name":"v2.0.0"}]
+source_type=source
+source_url=https://codeload.github.com/seilesi/charactertracker.koplugin/zip/refs/heads/main

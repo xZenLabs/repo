@@ -1,0 +1,21 @@
+# Koreader patch for KOReader
+# https://github.com/ksaMask123/Koreader.patches
+# zenpm:auto-scraped
+id=koreader-21
+name=Koreader
+version=source
+description=Koreader补丁“阅读小票”，含有胶片、墨痕、菜单三种可选样式，支持锁屏界面与手势唤出，是对现存的几种美观小票样式的整合与修改。
+author=ksaMask123
+category=patches
+platforms=koreader
+dependencies=
+source=https://github.com/ksaMask123/Koreader.patches
+stars=32
+updated_at=2026-12-20T03:47:58Z
+readme_url=packages/koreader/koreader-21.kopatch/README.md
+readme_hash=1518cb25d22ed992f7cd99efbd7fcc0c3cf3b1a1
+source_type=source
+assets.0.arch=any
+assets.0.asset=2-book-receipt-shortcut-and-lockscreen.lua
+assets.0.url=https://raw.githubusercontent.com/ksaMask123/Koreader.patches/main/2-book-receipt-shortcut-and-lockscreen.lua
+assets.0.size=245418
