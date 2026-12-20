@@ -44,7 +44,7 @@ Install the [GitHub CLI](https://cli.github.com/) and sign in with `gh auth logi
 Commit and push the intended release commit first; the working tree must be clean.
 
 ```sh
-npm run release -- v0.2.14
+npm run release -- v0.2.15
 ```
 
 Use a new `vMAJOR.MINOR.PATCH` tag each time. The script checks that the commit is
