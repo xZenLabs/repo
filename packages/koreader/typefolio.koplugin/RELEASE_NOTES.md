@@ -1,3 +1,23 @@
+# v3.9.0 · 2026-12-20
+
+# Release v3.9.0
+
+## What's Changed / 变更说明
+
+### 中文 (Simplified Chinese)
+- **游戏式新手引导**：新增首次安装 / 首次升级到本版本时触发的交互式引导（`settings/onboarding.lua`），包含趣味「文笺高手/小白」问答与连点彩蛋、改动后预览教学、6 张分步技能卡片（支持跳过介绍与上下翻卡）、EPUB 对话样式批量处理引导（包含当前打开的书，重命名为「书名-作者.epub」，支持备份到隐藏文件夹 / 留在原处 / 删除原文件三选一，完成后一键重开）以及开局风格推荐。
+- **批量设置记忆**：引导执行批量处理时自动将目录、输出模式、备份策略与命名规则同步至 `typefolio_batch_settings`，后续新导入书籍只需重新打开批量菜单即可增量处理（已标注图书自动跳过）。
+- **未标注 EPUB 无副本轻提示**：打开尚未添加对话标记且已开启对话样式的 EPUB 时，自动弹出无副本处理提示（按偏好支持备份原书 / 直接覆盖 / 保留原书、批量处理所在文件夹、本书不再提示与稍后再说）；修改对话字体时亦切换为该弹窗，不再强制生成 `.tf_dlg.epub` 副本（原手动副本入口保留兼容旧书）。
+- **重玩入口、弹窗安全与双语对齐**：在「使用指南」新增「重新体验新手引导」；统一管理引导弹窗栈与关书清理避免叠层卡死；抽取内置预设共用辅助函数并完成中英双语 1:1 对齐与 `README.md` 更新。
+- **对话字体分页预览弹窗**：对话字体选择改用自定义分页弹窗（`settings/font_picker_dialog.lua`），按当前页懒加载字体并用字体本身渲染预览，支持自动定位当前字体页、滑动/翻页键翻页与加载失败回退。
+
+### English
+- **Game-style First-run Onboarding**: Added an interactive onboarding wizard (`settings/onboarding.lua`) triggered once on fresh install or first upgrade to this version (`typefolio_onboarding_version`). Includes a playful pro/newbie prompt with a hidden Easter egg, live preview tutorial, 6 step-by-step skill cards (with back/next/skip), guided EPUB dialogue batch tagging (includes the currently open book, renames to `Title-Author.epub`, offers backup / keep in place / delete source, and reopens the book when done), and a starter preset picker.
+- **Remembered Batch Preferences**: Onboarding now saves chosen folder, output mode, backup policy, and naming options to `typefolio_batch_settings`, making incremental processing of newly added books one tap away (already-tagged EPUBs are skipped automatically).
+- **Copy-free Untagged EPUB Auto-prompt**: Opening an untagged EPUB while dialogue styling is enabled now prompts to process it directly without cached `.tf_dlg.epub` copies (honoring saved preferences for backup / overwrite / keep original, plus batch folder, per-book mute, and defer options). Selecting a dialogue font on an untagged EPUB now uses the same copy-free prompt (manual copy menu entries remain for legacy compatibility).
+- **Replay Entry, Safe Dialog Lifecycle & i18n Parity**: Added **Replay beginner guide** under **Help / user guide**; centralized dialog stack cleanup on `onCloseDocument` to prevent stacked or stuck modals; extracted shared built-in preset helpers and updated `zh_CN` / `en` locales (1:1 parity) and `README.md`.
+- **Paginated Dialogue Font Picker**: Replaced the dialogue font list with a custom paginated dialog (`settings/font_picker_dialog.lua`) that lazy-loads fonts per page, renders each name in its own typeface, jumps to the active font page, supports swipe/page-turn keys, and falls back gracefully if a font fails to load.
+
 # v3.8.0 · 2026-12-20
 
 # Release v3.8.0
@@ -149,25 +169,3 @@
 1. 下载 Release 压缩包解压得到 `typefolio.koplugin` 文件夹。
 2. 将其完整复制到阅读设备的 KOReader 插件目录（例如 `koreader/plugins/typefolio.koplugin`）。
 3. 重启 KOReader 即可体验全新特性。
-
-# v3.1.0 · 2026-08-30
-
-# Release v3.1.0
-
-## What's Changed / 变更说明
-
-### 中文 (Simplified Chinese)
-- **自定义底部页脚与状态栏**：新增基于 ViewModule 与 Blitbuffer 的独立绘制页脚，突破原生 ReaderFooter 限制，支持两端对齐、居中、古典页码与微型阅读进度条。
-- **9 组精选设备与状态栏预设**：涵盖 Kindle、Kobo、Kobo 双端、掌阅、汉王、文石、微信读书、极简纯页码与现代全功能风格。
-- **丰富插槽类型与分割线**：支持 12h/24h 时钟、章节名、书名、作者、动态电池图标与电量、组合进度、预计剩余时间、普通/古典页码、实线/虚线/点线/微型进度条等。
-- **原生状态栏智能联动**：支持在插件内一键切换隐藏/显示 KOReader 原生顶部与底部状态栏，避免双重状态栏重叠。
-- **菜单交互优化**：新增改动后实时预览机制（无缝接管层），优化关闭文档时的常驻窗口清理。
-- **规范与工程化完善**：新增根目录 AGPL-3.0 LICENSE 文件，完善测试用例与打包过滤规则。
-
-### English
-- **Custom Bottom Footer & Status Bar**: Added standalone ViewModule and Blitbuffer rendering for footers, supporting justified/centered text, classical page numbering, and micro progress bars.
-- **9 Curated Device & Status Bar Presets**: Includes Kindle, Kobo, Kobo Dual, iReader, Hanvon, BOOX, WeChat Read, Minimalist, and Modern layouts.
-- **Rich Slot Items & Dividers**: Supports 12h/24h clocks, chapter title, book title, author, dynamic battery icons, combined progress, estimated reading time, classical page numbers, and custom divider lines/progress bars.
-- **Native Status Bar Integration**: Seamlessly toggle native KOReader top/bottom status bars directly within the plugin to prevent overlap.
-- **Menu Preview & Lifecycle Enhancements**: Added full-screen live preview with touch dismissal and improved window cleanup on document close.
-- **Packaging & Compliance**: Added root AGPL-3.0 LICENSE file, expanded test specifications, and improved build packaging filters.
