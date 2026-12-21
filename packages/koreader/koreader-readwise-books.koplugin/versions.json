@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v1.0.0","assets":[{"name":"readwisebooks.koplugin.zip","url":"https://github.com/maneetpaul/koreader-readwise-books/releases/download/v1.0.0/readwisebooks.koplugin.zip","size":23210,"digest":"sha256:ba7db43613fb91d0b730560cb2e31990390df2d43118175df48ad99b1ec8019a"}],"name":"v1.0.0"}]
+}

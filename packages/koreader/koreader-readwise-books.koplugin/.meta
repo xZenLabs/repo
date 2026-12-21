@@ -1,0 +1,23 @@
+# Koreader Readwise Books plugin for KOReader
+# https://github.com/maneetpaul/koreader-readwise-books
+# zenpm:auto-scraped
+id=koreader-readwise-books
+name=Koreader Readwise Books
+version=1.0.0
+description=KOReader plugin that uploads your reading sessions, and optionally your highlights, to Readwise.
+author=maneetpaul
+category=productivity
+platforms=koreader
+dependencies=
+source=https://github.com/maneetpaul/koreader-readwise-books
+stars=5
+updated_at=2026-12-21T07:01:07Z
+published_at=2026-12-15T18:04:07Z
+readme_url=packages/koreader/koreader-readwise-books.koplugin/README.md
+readme_hash=0e6f04a6006e11cf66dbb8de33e99f11725e206e
+release_notes_url=packages/koreader/koreader-readwise-books.koplugin/RELEASE_NOTES.md
+release_notes_hash=5bdad0d9a15bc1b5ff2b39a7bb90b87117c46c2f06c503186e6d97fb1ab1b8a9
+releases=[{"tag_name":"v1.0.0","assets":[{"name":"readwisebooks.koplugin.zip","url":"https://github.com/maneetpaul/koreader-readwise-books/releases/download/v1.0.0/readwisebooks.koplugin.zip","size":23210,"digest":"sha256:ba7db43613fb91d0b730560cb2e31990390df2d43118175df48ad99b1ec8019a"}],"name":"v1.0.0"}]
+source_type=release
+source_asset=readwisebooks.koplugin.zip
+size=23210
