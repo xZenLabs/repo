@@ -1,3 +1,29 @@
+# v1.5.1 · 2026-12-21
+
+Suwayomi Client v1.5.1 fixes Extensions list layout, spacing, and dialog chrome issues introduced in v1.5.0.
+
+## Extensions UI fixes
+
+- **Compact, centered `Update all (N)` row:** **Update all (N)** now renders at a compact button height with centered bold text instead of inheriting full three-line extension row height and left alignment.
+- **Section header spacing:** Fixed a blank gap below section header divider lines (`Updates`, `Obsolete`, `Installed`, `Available`) and centered header labels vertically within their row.
+- **Keep section headers with their first item:** Non-empty section headers no longer stay orphaned at the bottom of a page when their first extension moves to the next page.
+- **Cleaner `Extension details` dialog:** Removed the unrelated top-left TextViewer menu icon from **Extension details**.
+
+## Updating
+
+### KOReader App Store
+
+With the [KOReader App Store plugin](https://github.com/omer-faruq/appstore.koplugin), open **Tools > App Store**, select **Check plugin updates**, then **Check all updates**. Update `suwayomi.koplugin` and restart KOReader.
+
+### Manual update
+
+1. Download **`suwayomi.koplugin-v1.5.1.zip`** from the release assets, not GitHub's source archives.
+2. Quit KOReader normally. Replace the existing `koreader/plugins/suwayomi.koplugin` folder, then relaunch. Keep your KOReader settings and downloaded chapters.
+
+Existing settings, downloaded chapters, and reading progress are preserved.
+
+**Full changelog:** [v1.5.0...v1.5.1](https://github.com/LK4D4/suwayomi.koplugin/compare/v1.5.0...v1.5.1)
+
 # v1.5.0 · 2026-12-21
 
 Suwayomi Client v1.5.0 lets you filter which server categories Library loads and improves Extensions navigation, speed, and batch updates.
@@ -109,39 +135,3 @@ With the [KOReader App Store plugin](https://github.com/omer-faruq/appstore.kopl
 Existing settings, downloaded chapters, and reading progress are preserved.
 
 **Full changelog:** [v1.4.0...v1.4.1](https://github.com/LK4D4/suwayomi.koplugin/compare/v1.4.0...v1.4.1)
-
-# v1.4.0 · 2026-10-07
-
-Suwayomi Client v1.4.0 makes Library updates follow your saved scanlator filters and remembers your preferred Library order.
-
-## Library updates for your scanlators
-
-**Server unread**, **Latest found**, and **Latest arrivals** now use each manga's saved scanlator filter. Manga without a restriction retain the All scanlators view.
-
-- Releases from an excluded group no longer increase the filtered unread count or move a manga upward. Matching discoveries affect the arrival date even when already read.
-- A confirmed empty matching set shows zero unread and an unknown arrival date. Missing or unsupported filtered information stays unknown; failed or malformed responses can retain previously confirmed information for the same endpoint, manga, and filter.
-- Confirmed filtered counts and dates remain available offline and after restart. Changing or removing a filter does not reuse information from a different restriction.
-- Counts remain server observations. **Sync pending** identifies local read choices awaiting synchronization without subtracting them from the displayed count. Refresh reads known server information; it does not discover source chapters or start downloads.
-
-## Clearer Library controls
-
-- Compact status moves into the native title subtitle, leaving the list for categories and manga. **About Library** explains counts, discovery dates, retained information, and refresh behavior.
-- Manga lists offer **Sort by latest arrivals** and **Sort by title**, with one checkmark showing the displayed order. Every explicit sort selection returns to the first page; ordinary Refresh keeps the current page when possible.
-- Your chosen order survives Library reopening, reader return, and KOReader restart, including offline. Failed or unconfirmed saves report that persistence could not be confirmed while keeping the current order usable.
-- Older servers without discovery metadata temporarily use Title without overwriting your saved preference. A supported refresh restores the requested arrivals order.
-- **Latest found** clarifies that dates describe server discovery, including imported older chapters. Row layout keeps dates, unread counts, and pending status visible in narrow rows, including four-digit counts and long titles.
-
-## Updating
-
-### KOReader App Store
-
-With the [KOReader App Store plugin](https://github.com/omer-faruq/appstore.koplugin), open **Tools > App Store**, select **Check plugin updates**, then **Check all updates**. Update `suwayomi.koplugin` and restart KOReader.
-
-### Manual update
-
-1. Download **`suwayomi.koplugin-v1.4.0.zip`** from the release assets, not GitHub's source archives.
-2. Quit KOReader normally. Replace the existing `koreader/plugins/suwayomi.koplugin` folder, then relaunch. Keep your KOReader settings and downloaded chapters.
-
-After updating, open **Search > Suwayomi** and Refresh Library while connected to load filtered counts and dates. Choose your preferred order from the Library title menu. Existing downloads and reading progress are preserved.
-
-**Full changelog:** [v1.3.0...v1.4.0](https://github.com/LK4D4/suwayomi.koplugin/compare/v1.3.0...v1.4.0)
