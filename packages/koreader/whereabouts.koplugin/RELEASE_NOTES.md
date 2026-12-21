@@ -1,3 +1,36 @@
+# v2.6.1 · 2026-12-21
+
+# Whereabouts v2.6.1
+
+Mostly fixes to what was new in 2.6.0.
+
+**Sleep screen**
+- On a Kindle with ads, **Map Sleep Screen** is offered again, and the map is shown instead of Amazon's sleep screen while it is on.
+- With no book open, the sleep screen shows the last book's map, or My Atlas when that book is gone.
+- KOReader no longer crashes if the device goes to sleep, or you close the picture, just as the Endpaper Map or a book's own map is coming up.
+
+**Your books**
+- A book's scan now goes along when you rename, move or copy the book in KOReader, and is found when you change where KOReader keeps its book data.
+- Deleting a book in KOReader deletes its scan too. Deleting a PDF no longer deletes the scan of an EPUB with the same name.
+- My Atlas shows the books on this device. The places of a deleted book come back if you put the book back, or turn on the new setting **Keep Deleted Books in My Atlas** to always see them.
+
+**Coordinates**
+- Some quotes went missing when a map came from another device. They come back the next time you open the book.
+- Syncing a long book no longer freezes the page for a few seconds.
+- You are no longer asked to choose between two maps that are the same.
+- My Atlas now ends up the same on every device, also for a finished book you change later.
+
+**Spoiler Guard**
+- A quote that goes on after your page is not shown until you get there.
+
+**Gestures**
+- New under KOReader's gestures: **Whereabouts: Open Menu**, **My Atlas**, **Spoiler Guard On/Off** and **Sync Coordinates**.
+
+**Please know**
+- This version was tested in KOReader on a computer, with made-up answers in place of Gemini's. It has not been tried on a Kobo or an Android device, so reports are very welcome.
+- There is no new map to download.
+- To update, replace the whole `whereabouts.koplugin` folder. Your map, API key and scanned books are kept.
+
 # v2.6.0 · 2026-12-21
 
 **Coordinates: the same maps on all your devices**
@@ -62,21 +95,5 @@
 **Please know**
 - These checks work on new scans. A book scanned before keeps its places until you scan it again, or you can remove a wrong place yourself: tap it, then Edit → Remove from This Book.
 - This version was tested in KOReader on a computer, with made-up answers in place of Gemini's. It has not been tried on an e-reader or with a real scan yet.
-- There is no new map to download.
-- To update, replace the whole `whereabouts.koplugin` folder. Your map, API key and scanned books are kept.
-
-# v2.4.0 · 2026-12-18
-
-**Opening the map**
-- New setting **Map Opens On**: Default, Page, Chapter or Book. Default works as before: the map opens on the page, or on the chapter or the whole book when there is nothing to show. Page, Chapter or Book always opens on that view.
-- On a page or in a chapter that names no places, the map now shows the last place mentioned even when it was in an earlier chapter. Before, it only looked back ten pages and otherwise went to another view.
-
-**Places**
-- **Change Symbol**: a place shown with the square Other symbol can be given another one, such as City or Town. Edit the place and choose Change Symbol. Only Other places can be changed, and your choice is kept if you scan again.
-- A name that comes straight after a dash or a curly quote, such as "across town—Miller Flats", is no longer missed. Names followed by Flats, Heights, Meadows, Butte, Ridge or Hollow are now taken as places.
-
-**Please know**
-- This version was tested in KOReader on a computer, with made-up answers in place of Gemini's. It has not been tried on an e-reader or with a real scan yet.
-- A place that was missed before comes back after a new scan of its chapter: open the chapter and choose More Scans → Scan Chapter.
 - There is no new map to download.
 - To update, replace the whole `whereabouts.koplugin` folder. Your map, API key and scanned books are kept.
