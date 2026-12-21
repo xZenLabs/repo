@@ -1,3 +1,19 @@
+# v2.6.2 · 2026-12-21
+
+# Whereabouts v2.6.2
+
+**My Atlas**
+- New page **Settings → Atlas Settings**, under Map Sleep Screen.
+- **Places to Show**: choose which of towns, cities, capitals and countries My Atlas shows.
+- **Finished Books Only**: leaves out the books you are still reading. A book counts as finished when you reach its last chapter, or mark it as finished in KOReader.
+- **Keep Deleted Books in My Atlas** is now on this page too.
+- These also apply to My Atlas as a sleep screen. Nothing is deleted: what you leave out comes back when you turn it on again.
+
+**Please know**
+- This version was tested in KOReader on a computer. It has not been tried on a Kobo or an Android device, so reports are very welcome.
+- There is no new map to download.
+- To update, replace the whole `whereabouts.koplugin` folder. Your map, API key and scanned books are kept.
+
 # v2.6.1 · 2026-12-21
 
 # Whereabouts v2.6.1
@@ -81,19 +97,6 @@ Mostly fixes to what was new in 2.6.0.
 - A ship named after a place, a person with a title such as "Lord Albemarle", or an ocean that Gemini puts far inland is no longer put on the map. This works on new scans; a book scanned before keeps its places until you scan it again, or you can remove a wrong place yourself: tap it, then Edit → Remove from This Book.
 
 **Please know**
-- This version was tested in KOReader on a computer, with made-up answers in place of Gemini's. It has not been tried on an e-reader or with a real scan yet.
-- There is no new map to download.
-- To update, replace the whole `whereabouts.koplugin` folder. Your map, API key and scanned books are kept.
-
-# v2.4.1 · 2026-12-18
-
-**Fewer wrong places**
-- A ship named after a place, such as the steamer *China* in Around the World in Eighty Days, is no longer put on the map as that place.
-- A person with a title, such as "Lord Albemarle", is no longer put on the map. Places like "Lord Howe Island" still are.
-- An ocean or sea that Gemini puts far inland is left off the map, and an ocean is never matched to a town or county of the same name, such as Atlantic County.
-
-**Please know**
-- These checks work on new scans. A book scanned before keeps its places until you scan it again, or you can remove a wrong place yourself: tap it, then Edit → Remove from This Book.
 - This version was tested in KOReader on a computer, with made-up answers in place of Gemini's. It has not been tried on an e-reader or with a real scan yet.
 - There is no new map to download.
 - To update, replace the whole `whereabouts.koplugin` folder. Your map, API key and scanned books are kept.
