@@ -1,3 +1,10 @@
+# v1.4.2 · 2026-12-21
+
+What's Changed:
+- Fixed issues with custom tabs.
+
+**Full Changelog**: https://github.com/SeriousHornet/vos.koplugin/compare/v1.4.1...v1.4.2
+
 # v1.4.1 · 2026-10-26
 
 What's Changed:
@@ -34,11 +41,3 @@ What's changed:
 - Minor bug fixes
 
 **Full Changelog**: https://github.com/SeriousHornet/vos.koplugin/compare/v1.3.3...v1.3.4
-
-# v1.3.3 · 2026-08-21
-
-Changelog:
-- fixed folder count bug
-- fixed crash on some devices
-
-**Full Changelog**: https://github.com/SeriousHornet/vos.koplugin/compare/v1.3.2...v1.3.3
