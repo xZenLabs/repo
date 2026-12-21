@@ -1,3 +1,38 @@
+# v0.7.9 · 2026-12-21
+
+Choose how new EPUB and CBZ downloads are named directly in KOReader. The
+new filename editor shows a live example as you type. Your current naming
+profile stays selected, and existing files keep their names.
+
+## Try it
+
+1. Open **Library Sync → Download file naming**.
+2. Choose **Manga**, **Book series** or **Standalone books**, or select
+   **Edit filename template…** to combine the title, author, series and volume
+   number. Tap the preview to switch between a comic and a standalone book.
+3. Choose the minimum number of digits for series numbers. With two digits,
+   `1.0` becomes `01` and `2.50` becomes `02.5`. Choose **Save and use** to
+   activate a custom template.
+
+## Safer downloads
+
+- Two series can each have an `01.cbz` in their own folders. If different books
+  would use the same path, Library Sync stops before downloading and shows
+  both titles. The new profiles also protect files of unknown origin.
+- Advanced users can define filenames in the same [Lua rules file](https://github.com/komadorirobin/library-sync.koplugin/blob/v0.7.9/examples/path_rules.lua)
+  as their folder rules. Library Sync reads the file once per sync.
+- When BookOrbit download routing is enabled, simple filename templates with
+  flat or author folders avoid extra requests for genres and tags.
+
+Thanks to [Martin Ried](https://github.com/MartinRied/library-sync.koplugin)
+for the original filename rules and series-number formatting.
+
+## Installation
+
+Use **Library Sync → Check for updates** and restart KOReader. For a new
+installation, download `library-sync.koplugin.zip`. Use `grimmory-sync.koplugin.zip`
+only if your installation uses the older folder name. Install one package.
+
 # v0.7.8 · 2026-12-17
 
 Library Sync can now show the cover you picked in Grimmory or BookOrbit in KOReader. This works even when the book has no embedded cover. Your EPUB and CBZ files keep their original hashes for progress sync.
@@ -169,43 +204,3 @@ syntax compilation. Both runtime packages and their SHA-256 sidecars are built
 with the repository packaging script. The fallback API route was also verified
 against a live BookOrbit server using an EPUB whose OPDS route returned HTTP 409;
 the fallback returned a valid EPUB archive.
-
-# v0.7.4 · 2026-10-20
-
-# Library Sync 0.7.4
-
-Clearer installation and discovery for ordinary KOReader users.
-
-Library Sync downloads missing EPUB books and CBZ comics from Grimmory or
-BookOrbit, organizes local files and refreshes server metadata. It does not
-require Bookshelf, OrbitUI or SimpleUI.
-
-## What's new
-
-- Updated English introduction, feature overview and requirements.
-- Separate Storefront/AppStore and manual installation instructions, with a clear
-  distinction between new installations and the legacy Grimmory directory.
-- Explicit explanation of optional UI integrations, opt-in Mirror/automatic
-  refresh, and what belongs to BookOrbit's separate progress-sync plugin.
-- Reproducible runtime packages, SHA-256 sidecars and automated packaging checks.
-
-This is a documentation and packaging release. Server providers, sync behavior,
-saved credentials, local paths, routing profiles and manifests are unchanged from
-0.7.3. That version's Grimmory library-source support remains included.
-
-## Install or update
-
-New installation: choose **library-sync.koplugin.zip**, extract it into
-`koreader/plugins/`, and restart. Storefront/AppStore users should choose the
-**komadorirobin/library-sync.koplugin** entry and this stable release.
-
-Existing installations can use **Library Sync > Check for updates**.
-If your installation still uses `grimmory-sync.koplugin`, the built-in updater
-selects **grimmory-sync.koplugin.zip**. Do not install both directories.
-All settings and reading data are retained.
-
-## Verification
-
-Provider contract tests pass under Lua 5.1 and LuaJIT. Runtime ZIP contents,
-canonical/legacy equivalence and checksums are validated. No physical e-reader
-installation or live server sync was performed for this documentation release.

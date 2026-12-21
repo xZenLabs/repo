@@ -1,3 +1,30 @@
+# v2.6.0 · 2026-12-21
+
+**Coordinates: the same maps on all your devices**
+- Scan a book on one device and its map comes to your others. Choose Settings → Coordinates (Sync Devices) → Get Coordinates, and type the code on the other device. It is off until you do this, and needs no account.
+- What is sent is locked with your code before it leaves the device. The book's text, the quotes and your Gemini key are never sent. The [README](https://github.com/kar1walsh/whereabouts.koplugin#what-is-sent-if-you-use-coordinates) says exactly what is sent, where it goes and how to erase it.
+
+**My Atlas**
+- A world map of the countries, capitals, cities and towns from all your scanned books, as far as you've read them, with a list you can filter.
+
+**Sleep screen**
+- The map now moves with the story and shows a line from the book. Or it shows My Atlas, at another place each time.
+- Endpaper Map: when you finish a scanned book, a map of all its places comes up once and is saved as a picture.
+
+**Places and books**
+- Hide from Map keeps a place off the map.
+- The map always uses the book's own name for a place; its card shows today's name.
+- Places a scan passed over are filled in, also for books you've already scanned.
+- Spoiler Guard is now on for fiction and off for history, until you change it for a book. A scan works out which it is.
+- Hold a map in the Maps list to make it the one a book opens on.
+
+**Please know**
+- Coordinates, My Atlas and the sleep screens were tried on two Kindles. The last fixes were tested in KOReader on a computer only. It has not been tried on a Kobo or an Android device, so reports are very welcome.
+- The history or fiction guess is new. If it is wrong, change it under This Book → Book Type.
+- Coordinates needs the same book file on each device.
+- There is no new map to download.
+- To update, replace the whole `whereabouts.koplugin` folder. Your map, API key and scanned books are kept.
+
 # v2.5.0 · 2026-12-18
 
 **Map Sleep Screen**
@@ -51,34 +78,5 @@
 **Please know**
 - This version was tested in KOReader on a computer, with made-up answers in place of Gemini's. It has not been tried on an e-reader or with a real scan yet.
 - A place that was missed before comes back after a new scan of its chapter: open the chapter and choose More Scans → Scan Chapter.
-- There is no new map to download.
-- To update, replace the whole `whereabouts.koplugin` folder. Your map, API key and scanned books are kept.
-
-# v2.3.0 · 2026-12-17
-
-**Scanning**
-- The menu shows how much of a book is done, such as "Scan Book for Places (45%, Not Complete)". It reaches 100% only when every chapter is scanned, the places are checked, and they are pinned on the book's own maps.
-- Tap the scan in the menu while it runs to see its progress, the chapters it is working on and what it is waiting for, with Stop Scan, Refresh and Close.
-- Places are now pinned on a book's own maps by themselves at the end of a scan, or when you add a map to a scanned book. The estimate before a scan includes these requests, 1 per map.
-- If something is missed or Google stops the scan, the message starts with how much is done and has a Scan Again button.
-- The first time you open the map for a book, it offers to scan it. A finished scan asks whether to open the map or keep reading.
-- When Google is busy, the scan tries again after 15, 30 and 60 seconds, instead of a minute each time.
-- Google's own messages are shown as they are.
-
-**Scans without internet**
-- Scan Book Offline and Scan Chapter Offline, under More Scans, find names from the map's own place list. They need no internet and no Gemini API key. They miss places and make more mistakes, so their places are marked "Offline match, not checked by Gemini". Where Gemini has scanned a chapter, its places are shown instead.
-
-**Missing and wrong places**
-- A place named only in a heading, or in a passage Gemini quoted without the name, is no longer lost.
-- A small lake, pass, fort, mission or historic site is no longer matched to one of the same name far away.
-
-**Menu**
-- Scan Chapter is now under More Scans. This Book holds Book's Maps and Where It's Set.
-- Gemini Models is no longer in Settings: every scan uses the models Whereabouts is made for.
-- The world map is in Settings only when there is one to download or update. Its version is in About.
-
-**Please know**
-- This version was tested in KOReader on a computer, with made-up answers in place of Gemini's. It has not been tried on an e-reader or with a real scan yet.
-- Books you have already scanned keep their places. To look for a missing place again, open its chapter and choose More Scans → Scan Chapter.
 - There is no new map to download.
 - To update, replace the whole `whereabouts.koplugin` folder. Your map, API key and scanned books are kept.

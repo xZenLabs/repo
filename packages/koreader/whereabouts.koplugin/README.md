@@ -2,7 +2,7 @@
 
 See where the places in your book are, on an offline world map, or on the maps printed in the book itself. Scan a book once, then glance at the map while you read.
 
-**Version:** 2.5.0  
+**Version:** 2.6.0  
 **Works with:** EPUB books. Looking up a single name also works in PDFs.  
 **Needs:** a one-time 62 MB map download, and your own Google Gemini API key to scan books.
 
@@ -13,6 +13,12 @@ See where the places in your book are, on an offline world map, or on the maps p
 | <img src="images/chapter-map.png" width="300" alt="Map of India with the places in one chapter and a scale in kilometres and miles"> | <img src="images/last-place.png" width="300" alt="Map of India with Bombay pinned and a card saying it is the last place mentioned"> |
 | **Places switched off: the map and its countries** | **Fade Map: the book's places stand out** |
 | <img src="images/places-off.png" width="300" alt="The world map with its country names in bold capitals and the book's places hidden"> | <img src="images/fade-map.png" width="300" alt="The same map, paler, with the book's places in black"> |
+| **My Atlas: the places from all your books** | **Every country, capital, city and town in it** |
+| <img src="images/atlas-map.png" width="300" alt="World map with the places collected from two books"> | <img src="images/atlas-list.png" width="300" alt="List of the atlas's places with buttons for All, Countries, Capitals, Cities and Towns"> |
+| **Map Sleep Screen: where the story is now** | **Or My Atlas, at another place each time** |
+| <img src="images/sleep-book.png" width="300" alt="Sleep screen with a map of the South China Sea, the book's cover, chapter, a quote and a progress bar"> | <img src="images/sleep-atlas.png" width="300" alt="Sleep screen close up on one place of the atlas, with a quote from the book it is in"> |
+| **Endpaper Map: when you finish a book** | **Coordinates: the same maps on all your devices** |
+| <img src="images/endpaper-map.png" width="300" alt="Picture of a finished book's map with its most mentioned places below"> | <img src="images/coordinates.png" width="300" alt="The Coordinates menu: Show My Coordinates, Sync Coordinates, Remove Coordinates"> |
 | **Fictional places in the real world: the book's own map** | **Every place, on whichever map shows it** |
 | <img src="images/treasure-island-map.png" width="300" alt="The map in Treasure Island with its places pinned on it"> | <img src="images/places-list.png" width="300" alt="List of places in Treasure Island, with Bristol under On Other Maps"> |
 | **A fictional world** | **A place on the book's map** |
@@ -29,12 +35,15 @@ See where the places in your book are, on an offline world map, or on the maps p
 - **More Scans** has **Scan Chapter**, for the chapter you are in, and **Scan Book Offline** and **Scan Chapter Offline**, which need no internet and no API key. The offline scans look for names from the map's own place list. They are quick, but they miss places and make more mistakes.
 - **Show on Map** looks up a name you select in the text and opens the map on it, with the book's other places around it. It needs no scan and no internet.
 - **Edit** a pin to correct it, or hold your finger on the map to add a place. A place shown as Other can be given another symbol with **Change Symbol**. Your changes are kept if you scan again.
-- **Spoiler Guard** hides places that come up after your page. It is off until you turn it on, and each book has its own setting.
+- **Hide from Map**, under Edit, keeps a place off the map, the sleep screen and My Atlas. It stays in the List of Places, marked (Hidden), and **Show on Map Again** brings it back.
+- **My Atlas** is a world map of the countries, capitals, cities and towns from all the books you've scanned, as far as you've read them. Its list can show just one of those kinds.
+- **Spoiler Guard** hides places that come up after your page. It is on for fiction and off for history. A scan works out which the book is, and you can change either: **This Book → Book Type**, or Spoiler Guard itself, which each book remembers.
 
 After a scan, the map and the list work without internet.
 
 ## Reading the map
 
+- The map uses the book's own name for a place, such as Bombay. Tap it to see today's name.
 - Countries are in **bold capitals**. Capitals, cities and towns share one lettering, and their symbols tell them apart. A small country may only be named once you zoom in.
 - The **Places** switch at the left end of the line under the map hides the places, so the map's own names show. Switch it on again to bring them back.
 - The **Fade Map** switch beside it makes the world map paler, so the book's places stand out. Countries with one of the places shown keep their names in black. If you don't use it, turn off **Settings → Fade Map Switch**.
@@ -42,16 +51,36 @@ After a scan, the map and the list work without internet.
 - **Settings → Map Opens On** chooses the view the map opens on: **Default** (the page, or the chapter or book when there is nothing to show), **Page**, **Chapter** or **Book**.
 - **Page**, **Chapter** and **Book** switch what is shown, and the map stays where it is. **List of Places**, opened from the map, starts on the same view.
 - A book's own map always opens showing the whole map, edge to edge across the screen. **+** and **−** zoom in small steps.
-- **Settings → Map Sleep Screen** shows the book's map when the device sleeps: the places up to your page on the whole book's map, with the cover, title, chapter, how far you are and a progress bar below. It never shows places further on, and sends nothing. A book with no places yet gets a plain map. On a Kindle with ads, Amazon shows its own sleep screen instead.
 - **Settings → Bold Place Names** makes all the book's places bold, which can be easier to read on some screens.
 - **List of Places** can be A–Z, By Kind, or **In Story Order**: the order places first come up in the book, so reading down the list follows the story.
+
+## Sleep screen and Endpaper Map
+
+Turn on **Settings → Map Sleep Screen → Use the Map as Sleep Screen** to see a map when the device sleeps, with the cover, chapter, a line from the book and how far you are below it. It never shows anything past your page, and sends nothing.
+
+- **Show the Book's Map** moves with the story: it shows the part of the world your chapter is in. Turn off **Zoom In on the Story** for the whole book's map.
+- **Show My Atlas** goes to another of your places each time, close up, with a quote from the book it is in. Turn off **Rotate Places in My Atlas** for the whole world, or **Show Quotes in My Atlas** for the names only.
+- **Endpaper Map** is like the maps printed inside the covers of a book. When you finish a scanned book, a map of all its places comes up, once for each book, and is saved as a picture in `koreader/whereabouts_maps`. It is on until you turn it off.
+
+A book with no places yet gets a plain map. On a Kindle with ads, Amazon shows its own sleep screen instead. Android and PocketBook devices draw their own sleep screen too, so there you only get the Endpaper Map.
+
+## Coordinates: the same maps on all your devices
+
+Scan a book on one device, and its map can come to your others by itself. It is off until you set it up, and needs no account.
+
+1. On the first device choose **Settings → Coordinates (Sync Devices) → Get Coordinates**. You get a code of 12 letters and numbers.
+2. On the other device choose **Enter Coordinates** and type the code.
+
+After that it syncs whenever Wi-Fi is already on: when you open or close a book, and soon after you change its map. **Sync Coordinates** does it at once. The book must be the same file on both devices. Your settings and API key are not synced.
+
+If the same book's map was changed on two devices, you are asked which one to keep. **Remove Coordinates** stops syncing on that device, and can erase what is online. **Show My Coordinates** shows your code again on any device that has it. Once it is off all of them, it can't be recovered.
 
 ## Books with their own map
 
 For a story with a fictional world, or fictional places in the real one, Whereabouts can use the map printed in the book instead of the world map.
 
 1. Choose **Scan Book for Places**. It also works out whether the book is set in the real world, the real world with fictional places, or a fictional world. You can change this under **This Book → Where It's Set**.
-2. For a fictional world it offers to choose the map after the scan, and for a real-world book with fictional places when one of its pictures is clearly a map. Any time, use **This Book → Book's Maps → Choose Maps from the Book…**. The book's pictures are shown one at a time, likely maps first; close a picture to choose **Add This Map**, **Next Picture** or **Done**. A book can have up to 6 maps, such as an overview and its close-ups.
+2. For a fictional world it offers to choose the map after the scan, and for a real-world book with fictional places when one of its pictures is clearly a map. Any time, use **This Book → Book's Maps → Choose Maps from the Book…**. The book's pictures are shown one at a time, likely maps first; close a picture to choose **Add This Map**, **Next Picture** or **Done**. A book can have up to 6 maps, such as an overview and its close-ups. Hold a map in the **Maps** list to make it the one the book opens on.
 3. The scan ends by pinning the places on the book's maps: Gemini finds where each place's name is written on each map. This takes 1 request per map. If you add a map after the scan, the places are pinned on it straight away. A place a map leaves out is pinned beside the place the book puts it by, shown as approximate.
 
 The map opens on whichever map holds most of the places on the page or in the chapter: a close-up when the story is in one area, the world map for places in the real world. The **Maps** button on the map screen switches between the world map and the book's maps. A place on more than one map has **Show on …** on its card, which opens the other map with the place in the middle. In **List of Places**, places shown on another map are listed under **On Other Maps**, and places no map shows under **Not on the Map**.
@@ -60,7 +89,7 @@ Each map is named by the title printed on it, such as "The South", which Gemini 
 
 ## Install
 
-1. Install **Whereabouts** from the Storefront plugin, or do it by hand: download `Whereabouts_v2.3.0_Manual_Install.zip` from [Releases](https://github.com/kar1walsh/whereabouts.koplugin/releases), unzip it, and copy the `whereabouts.koplugin` folder into `koreader/plugins/`.
+1. Install **Whereabouts** from the Storefront plugin, or do it by hand: download `Whereabouts_v2.6.0_Manual_Install.zip` from [Releases](https://github.com/kar1walsh/whereabouts.koplugin/releases), unzip it, and copy the `whereabouts.koplugin` folder into `koreader/plugins/`.
 2. Restart KOReader and open a book.
 3. Open **Tools → Whereabouts → Open Map**. The first time, it offers to download the world map. You can keep reading while it downloads, and carry on later if the Wi-Fi drops.
 
@@ -81,14 +110,24 @@ To update, replace the whole `whereabouts.koplugin` folder. Your map, API key an
 - **Book text is sent only when you start a scan.** Opening a book, turning a page or opening the map sends nothing. The first time you open the map for a book, it offers to scan it; nothing is sent unless you say yes. The offline scans never send anything.
 - A scan sends the text of the chapters being scanned, with the book's title and author, to Google's Gemini API, using your own key.
 - **A book's own maps are sent only if you have added them** under Book's Maps. Each map picture goes to Gemini with the names of the book's places, 1 request per map, at the end of a scan or when you add a map to a scanned book.
-- There is no other server, and no tracking. The map comes from GitHub.
+- There is no tracking. The map comes from GitHub, and the only other server is the one for Coordinates, below.
 - Your key is kept in KOReader's settings on your device. It is not encrypted, so take care when sharing settings or backups.
 - Google may use text sent on its free tier to improve its products. Check its [terms](https://ai.google.dev/gemini-api/terms) before you scan.
+
+## What is sent if you use Coordinates
+
+Nothing, until you choose **Get Coordinates** or **Enter Coordinates**.
+
+- **What is sent:** each scanned book's places, your changes to them, the choice of maps, and My Atlas, with the titles of its books. The book's text, the quotes and your Gemini key are never sent. Each device puts the quotes back from its own copy of the book.
+- **It is locked before it leaves your device**, with a key made from your Coordinates. The server is never sent your Coordinates, so whoever runs it can't read your books' titles or places. Anyone who has your Coordinates can see and change your maps, so keep them to yourself.
+- **Where it goes:** a small server the maintainer runs on Cloudflare. It keeps the locked data, its size and when it was last used. Like any website, Cloudflare sees your device's internet address.
+- **How long:** what hasn't been used for 400 days is deleted. **Remove Coordinates → Remove and Erase What's Online** deletes it at once.
+- This is a free service run by one person, with no promise that it will always be there. Your maps stay on your devices either way.
 
 ## Good to know
 
 - **Some places will be wrong.** Gemini can mistake a ship or a person for a place, or pick the wrong town of the same name. History books with many small places are the hardest. You can edit or remove any pin.
-- **Scale**: the bottom left corner of the world map shows kilometres and miles, for the middle of the screen. It changes as you zoom. Turn it off under **Settings → Scale**. A book's own map has none.
+- **Scale**: the bottom left corner of the world map shows kilometres and miles, for the middle of the screen. It changes as you zoom. Turn it off under **Settings → Map Scale**. A book's own map has none.
 - **A dashed ring around a symbol means its spot is approximate**: Gemini's estimate, or a fictional place.
 - **Google is sometimes busy.** The scan shows Google's own message and tries again after 15, 30 and 60 seconds, then stops. Finished chapters are kept: choose **Scan Again**, or Scan Book for Places later, to carry on.
 - **The map shows today's borders.**
@@ -97,7 +136,7 @@ To update, replace the whole `whereabouts.koplugin` folder. Your map, API key an
 
 ## Tested on
 
-Kindle Paperwhite 4 with KOReader 2026.07.1, including books with their own maps and the Map Sleep Screen. It has not been tested on Kobo, Android or other devices yet. From 1.1.0, devices without `curl`, such as Kobo and Android, use KOReader's own connection for scans and the map download. Reports from those devices are very welcome.
+Kindle Paperwhite 4 with KOReader 2026.07.1. Coordinates, My Atlas and the new sleep screens were tried on two Kindles; the last fixes of 2.6.0 were tested in KOReader on a computer only. It has not been tested on Kobo, Android or other devices yet. From 1.1.0, devices without `curl`, such as Kobo and Android, use KOReader's own connection for scans and the map download. Reports from those devices are very welcome.
 
 ## Report a problem
 
