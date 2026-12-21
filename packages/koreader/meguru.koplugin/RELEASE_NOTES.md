@@ -1,3 +1,15 @@
+# v1.10.0 · 2026-12-20
+
+## Maki support
+
+Meguru now streams from [Maki](https://github.com/OrbitMPGH/Maki) over OPDS alongside Kavita, Suwayomi and Komga.
+
+- Books opened from a series feed keep their series: folder, cover and **Open next/previous in series** work.
+- `On deck` / `Recent` entries resolve their series when Maki's Komga-compatible API is enabled; otherwise they open standalone.
+- With **Track reading progress from OPDS** on, Maki records progress from the OPDS page fetches, so reading in Meguru shows up in Maki.
+
+Thanks to @264-bit for the request and details (#20).
+
 # v1.9.1 · 2026-12-18
 
 # v1.9.1
@@ -62,11 +74,3 @@ The Info button now shows your reading progress, and panel detection is more rel
 # v1.8.12 · 2026-12-10
 
 This release's notes are included in [v1.8.13](https://github.com/Craftwork2720/meguru/releases/tag/v1.8.13), together with a follow-up fix.
-
-# v1.8.11 · 2026-12-03
-
-## Fixed
-
-- CBZ books now send the series number from ComicInfo.xml to KOReader, so the library can be sorted by series and volume. Books scanned before this update need "Extract and cache book information" with Refresh.
-
-**Full Changelog**: https://github.com/Craftwork2720/meguru/compare/v1.8.10...v1.8.11
