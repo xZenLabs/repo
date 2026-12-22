@@ -2,7 +2,7 @@
 
 See where the places in your book are, on an offline world map, or on the maps printed in the book itself. Scan a book once, then glance at the map while you read.
 
-**Version:** 2.6.2  
+**Version:** 2.6.4  
 **Works with:** EPUB books. Looking up a single name also works in PDFs.  
 **Needs:** a one-time 62 MB map download, and your own Google Gemini API key to scan books.
 
@@ -32,7 +32,7 @@ See where the places in your book are, on an offline world map, or on the maps p
 - **List of Mentions**, on a place's card, lists every time the place comes up in the book, with chapter, page and the words around it. Tap one to go to that page.
 - **List of Places** shows every place from A to Z or by kind, with how often it is mentioned. Filter it to this page, this chapter or this book.
 - **Scan Book for Places** finds the places for you, once per book. You can keep reading, stop, and carry on later. Tap it while it runs to see how far it is. The menu shows how much is done, and says **Not Complete** until everything is.
-- **More Scans** has **Scan Chapter**, for the chapter you are in, and **Scan Book Offline** and **Scan Chapter Offline**, which need no internet and no API key. The offline scans look for names from the map's own place list. They are quick, but they miss places and make more mistakes.
+- **More Scans** has **Scan Chapter**, for the chapter you are in, and **Scan Book Offline** and **Scan Chapter Offline**, which need no internet and no API key. The offline scans look for names from the map's own place list. They are quick, but they miss places and make more mistakes. **Auto Scan** scans each new book by itself when you first open it. It is off until you turn it on; without Wi-Fi it waits, and if you close the book it goes on the next time.
 - **Show on Map** looks up a name you select in the text and opens the map on it, with the book's other places around it. It needs no scan and no internet.
 - **Edit** a pin to correct it, or hold your finger on the map to add a place. A place shown as Other can be given another symbol with **Change Symbol**. Your changes are kept if you scan again.
 - **Hide from Map**, under Edit, keeps a place off the map, the sleep screen and My Atlas. It stays in the List of Places, marked (Hidden), and **Show on Map Again** brings it back.
@@ -50,7 +50,8 @@ After a scan, the map and the list work without internet.
 - On a page or in a chapter that names no places, the map shows the last place mentioned before it, even in an earlier chapter, and says so for a moment. If you turn off **Settings → Last Place Mentioned**, it opens on the chapter instead, and **Page** shows the map without places.
 - **Settings → Map Opens On** chooses the view the map opens on: **Default** (the page, or the chapter or book when there is nothing to show), **Page**, **Chapter** or **Book**.
 - **Page**, **Chapter** and **Book** switch what is shown, and the map stays where it is. **List of Places**, opened from the map, starts on the same view.
-- A book's own map always opens showing the whole map, edge to edge across the screen. **+** and **−** zoom in small steps.
+- **+** and **−** zoom in small steps. On the world map, pinching with two fingers moves three steps at once. The closest zooms enlarge the most detailed map there is, so they pull places apart but show no more detail, and the map's own lettering gets large.
+- A book's own map always opens showing the whole map, edge to edge across the screen.
 - **Settings → Bold Place Names** makes all the book's places bold, which can be easier to read on some screens.
 - **List of Places** can be A–Z, By Kind, or **In Story Order**: the order places first come up in the book, so reading down the list follows the story.
 
@@ -89,7 +90,7 @@ Each map is named by the title printed on it, such as "The South", which Gemini 
 
 ## Install
 
-1. Install **Whereabouts** from the Storefront plugin, or do it by hand: download `Whereabouts_v2.6.2_Manual_Install.zip` from [Releases](https://github.com/kar1walsh/whereabouts.koplugin/releases), unzip it, and copy the `whereabouts.koplugin` folder into `koreader/plugins/`.
+1. Install **Whereabouts** from the Storefront plugin, or do it by hand: download `Whereabouts_v2.6.4_Manual_Install.zip` from [Releases](https://github.com/kar1walsh/whereabouts.koplugin/releases), unzip it, and copy the `whereabouts.koplugin` folder into `koreader/plugins/`.
 2. Restart KOReader and open a book.
 3. Open **Tools → Whereabouts → Open Map**. The first time, it offers to download the world map. You can keep reading while it downloads, and carry on later if the Wi-Fi drops.
 
@@ -107,7 +108,8 @@ To update, replace the whole `whereabouts.koplugin` folder. Your map, API key an
 
 ## What is sent to Google
 
-- **Book text is sent only when you start a scan.** Opening a book, turning a page or opening the map sends nothing. The first time you open the map for a book, it offers to scan it; nothing is sent unless you say yes. The offline scans never send anything.
+- **Book text is sent only when you start a scan, or if you turn on Auto Scan.** Otherwise opening a book, turning a page or opening the map sends nothing. The first time you open the map for a book, it offers to scan it; nothing is sent unless you say yes. The offline scans never send anything.
+- **Auto Scan** (under More Scans, off until you turn it on) sends each new book's text the first time you open it, without asking, and uses your requests.
 - A scan sends the text of the chapters being scanned, with the book's title and author, to Google's Gemini API, using your own key.
 - **A book's own maps are sent only if you have added them** under Book's Maps. Each map picture goes to Gemini with the names of the book's places, 1 request per map, at the end of a scan or when you add a map to a scanned book.
 - There is no tracking. The map comes from GitHub, and the only other server is the one for Coordinates, below.
@@ -136,7 +138,7 @@ Nothing, until you choose **Get Coordinates** or **Enter Coordinates**.
 
 ## Tested on
 
-Kindle Paperwhite 4 with KOReader 2026.07.1. Coordinates, My Atlas and the new sleep screens were tried on two Kindles; the changes in 2.6.1 and 2.6.2 were tested in KOReader on a computer only, with made-up answers in place of Gemini's. It has not been tested on Kobo, Android or other devices yet. From 1.1.0, devices without `curl`, such as Kobo and Android, use KOReader's own connection for scans and the map download. Reports from those devices are very welcome.
+Kindle Paperwhite 4 with KOReader 2026.07.1. Coordinates, My Atlas and the new sleep screens were tried on two Kindles; the changes from 2.6.1 on were tested in KOReader on a computer only, with made-up answers in place of Gemini's. It has not been tested on Kobo, Android or other devices yet. From 1.1.0, devices without `curl`, such as Kobo and Android, use KOReader's own connection for scans and the map download. Reports from those devices are very welcome.
 
 ## Report a problem
 
