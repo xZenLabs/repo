@@ -1,3 +1,9 @@
+# v1.4.4 · 2026-12-22
+
+
+- While the year is still going, the cover now says to come back in January to see the whole year, instead of December.
+- On a Kindle, a sharing session longer than about 15 minutes without a touch no longer makes KOReader's auto suspend spin in a loop that could freeze the e-reader when it went to sleep. The loop is a bug in KOReader, already fixed for its next version.
+
 # v1.4.3 · 2026-11-20
 
 
@@ -21,8 +27,3 @@
 
 
 - In books where you turned on KOReader's stable page numbers, pages count in them: the year, the biggest day, the devoured book, the pace and the other cards with pages. Other books keep counting screen pages.
-
-# v1.3.1 · 2026-11-08
-
-
-- The Book Rewind cover on the sleep screen while the plugin is open.
