@@ -1,3 +1,192 @@
+# v0.26.1 · 2026-12-22
+
+# KOAssistant v0.26.1 Release Notes
+
+This is a small release on top of v0.26.0: Anthropic's two new models with what they need to work, and one fix. The notes of v0.26.0 follow below.
+
+- **Claude Opus 5.6 and Claude Sonnet 5.6 are in the model menus** for Anthropic, OpenRouter and Requesty, and Sonnet 5.6 for Perplexity.
+- **Sonnet 5.6 is the new default for Anthropic and OpenRouter.** If you never picked a model yourself, you move to it from Sonnet 5.5 at the first start, at the same price, and a short notice says so. A model you picked stays.
+- **Every action works with them.** They always reason a little, so an action that asks for no reasoning (X-Ray, Summarize, ELI5, Dictionary and others) gets as little as they allow. If you had added one of them by hand, those actions and the book search failed with an error.
+- **You see how far they are while they think.** These two hand over the summary of their thinking only when they have finished. With an Anthropic key the window now says how much they have thought ("Thinking: about 1,250 tokens so far"), and **Show Reasoning** has the summary once the answer is there. Through OpenRouter the window shows its dots until the answer starts.
+- **A hard question at Extra High or Max gets its whole answer.** The thinking could use up nearly all the room an answer has, so the answer stopped after a few lines. With an Anthropic key it now has as much room as the model allows. Such an answer can take several minutes and, in the extreme case, cost about $2.60 on Opus 5.6.
+- **The next new Claude model works as soon as you add it.** A model newer than your KOAssistant, added with Add custom model... for Anthropic, is sent only what every recent Claude accepts.
+- **Claude Opus 4.6 and Sonnet 4.6 offer the reasoning levels they really have**, if you still use one of them.
+- **Fixed: picking a section could cost you a longer saved result.** With Key Arguments saved up to 42% of a book, running it on chapter 1 alone asked to replace the saved one, and Replace deleted it before the new one was made. Now both are kept.
+- **Updating from v0.25.0 or older?** The note about what changed in v0.26.0 still comes after the update, and asks what that release would have asked.
+
+**These changes in full:** [Release Notes v0.26.1](https://github.com/zeeyado/koassistant.koplugin/wiki/Release-Notes-v0-26-1) on the wiki.
+
+---
+
+## v0.26.0 Release Notes
+
+This release is about keeping what you look up: an answer becomes a note on your highlight with one tap, and the translations and definitions you saved can be exported for Anki. Translate can use Google instead of AI, KOReader's own dictionary can show in the small popup beside a word, text inside any window can be asked about, and pictures, X-Ray and the model lists were improved, with many fixes.
+
+### Highlights
+
+- **Keep an answer as a note with one tap.** Save to Note saves at once, the Minimal Popup has a small **+** that keeps its answer, and the actions you tick save every answer by themselves.
+- **Saved answers can go to Anki**: the translations and definitions you kept as notes are written as a file Anki imports, for one book or for all.
+- **Translate with Google instead of AI**, if you like: free, fast and without a key, in the same popup or window.
+- **KOReader's own dictionary in the small popup beside the word**, and a **+Note** button that keeps a definition as the word's note, without AI.
+- **Ask about text inside any window**: select words in a chat, a footnote, a dictionary window or an X-Ray page, then run a quick action or start a chat on them.
+- **Change the model, or the answer language, from inside a chat**, with its gear.
+- **Keep reading while a picture is made**, and have pictures made by Replicate, by a server of your own or by another provider you already use.
+- **X-Ray is easier to browse**: its lists say who each entry is, a long-press on an entry opens its menu, and an entry's page has fewer buttons, which you choose.
+
+### What Changes When You Update
+
+- **Save to Note saves with one tap**, and so does **+Note** in the dictionary windows. They used to open KOReader's note editor first. Long-press the button to choose what goes in the note, or pick **Edit before saving…** for the editor.
+- **The Minimal Popup shows long answers too.** A long answer scrolls in the popup, which stays beside the text you selected; it used to open the full window. The update moves everyone who had When it fits to **Always**, once. To go back, pick **When it fits** under Settings → Minimal Popup.
+- **A question about a selection takes its sentence along**, so the AI knows who "he" is: a question you type, and Explain, Quick Explain and the other actions that answer about selected words. The update moves everyone who had None to **Sentence**, once. To send your selection alone: Settings → Highlight Settings → Surrounding Context → None (off).
+- **Spoiler protection also holds back your later highlights and notes.** While it is on for a book, an action that reads them sends only those up to the page you are on, and a notice says how many were left out. To send them all, turn the chat's Spoiler chip off, or spoiler protection off for the book.
+- **Explain in Context, Analyze in Context and Thematic Connection send the book's text when tapped in the highlight menu** (up to your reading position, or all of it with spoiler protection off), where they used to answer from your passage alone. On a long book they take longer and cost more; with book text on Never nothing changes.
+- **A bypass works whatever KOReader's long-press action is.** A bypass that was ON did nothing unless KOReader's own long-press settings had one particular choice. Now a bypass that is on takes the touch (except under KOReader's Do nothing, where it says so); turn it off and KOReader does its own thing again.
+- **The (KOA) mark shows only where a button shares its name with one of KOReader's**, such as Translate (KOA) and Dictionary (KOA). For every button, or none: Settings → Menus & Buttons → (KOA) Mark. A mark you had turned off stays off.
+- **The marks after an action's name mean one thing: this tap will use it**, with your settings as they are (🌐 web search, 📄 the book's text or 🔍 a search of it, ⚡ the Quick preset). The setting is now called Emoji Action Indicators.
+- **A long-press on the Translate or the Dictionary tile opens that feature's most-used settings.** It used to open the book's languages, now one row there: **This Book's Languages…**.
+- **Regenerate draws a picture the way it was made** (provider, model, shape and detail), where it used to follow your image settings of the moment. The **Draw** button above it still offers **With the settings now**.
+- **Some default models changed.** If you never picked a model yourself, Gemini moves to Gemini 4 Hydrogen and draws pictures with Nano Banana 3. OpenAI Subscription moves from gpt-5.6-terra, which leaves that service on December 23, to gpt-6-luna, which works on every plan. A setting that names a model its provider retired moves to the replacement, once, with a short note.
+- **Some settings moved or have new names.** Saved answers and Anki have their own screen, Settings → Saved Answers & Anki. Translate Settings has one row, **Translation Language**, where it had a switch and a list. "Question + Response" is now **Whole chat**, and "Full (metadata + chat)" is **Whole chat + metadata**. Nothing you set has changed.
+
+### New and Improved
+
+#### Saving answers and Anki
+
+- **The Minimal Popup can keep its answer.** Tap the small **+** in its corner and the answer is saved as a note on the text you selected. The + becomes a tick, and a tap on the tick takes the note back out. Long-press it to choose what goes in the note.
+- **Answers saved by themselves.** Tick an action under Settings → Saved Answers & Anki → Auto-save Answers as Notes and each of its answers is saved the moment it arrives. Nothing is ticked by default. Translate has the switch in its own settings too: with the highlight bypass and the Minimal Popup on, selecting a sentence shows its translation and keeps it, in one step.
+- **Tap a highlight that has a saved answer and KOAssistant's popup shows the note**, formatting included. Tap the popup for Edit note, Delete note and the rest. To switch this off: Settings → Saved Answers & Anki → Show Saved Answers in the Minimal Popup.
+- **Export for Anki.** In a book's Book Hub, ☰ → Export saved answers for Anki writes one card per highlight: the passage on one side, its note on the other. Settings → Saved Answers & Anki has the export for all your books at once (each card carries its book as a tag) and **Anki Columns**, where you choose, order and rename the file's columns. Anki recognises the notes it already has, so export again whenever you like.
+- A saved answer shows its bold words, lists and headings in KOReader's note window, where it used to show its asterisks.
+- A note saved from an action is shorter: one line with the action's name, such as `Explain:`, then the answer.
+- Saving an answer to a passage that is already highlighted adds the note to that highlight. It used to make a second highlight on top.
+
+#### The Minimal Popup
+
+- It is easier to move: long-press it where there is no text (its edge, or the white after a short line) and drag. A long-press without a drag puts it back where it appeared; once more and it turns see-through.
+- The text you selected stays marked while the answer is on its way and while you read it.
+- It can have its own font size (Settings → Minimal Popup → Popup Font Size), and the menus that open from its corner end with **Minimal Popup Settings…**.
+- The floating box is a little narrower, and only as wide as its text for a short answer.
+
+#### Chat windows
+
+- **Change the model from inside a chat.** The gear of a chat window, and of its Reply box, starts with the chat's model: pick another one **For this chat**, or as your **Global** model for everything. The window's title names the model that gave the latest answer.
+- **Pick the language one chat answers in.** With two or more of Your Languages, the same gear has an **AI response language** row, and the chat keeps your pick when you continue it later.
+
+#### Dictionary and translation
+
+- **Translate with Google.** Settings → Translate Settings → **Translate With** lets Translate (KOA), Translate Page and a bypass set to Translate use Google Translate, the free service behind KOReader's own Translate button. Only the text you translate and the two languages go to Google: no book title, no text around your selection. **With AI** in the translate window gives the AI's reading of the same text, and a book can have its own choice. Off by default.
+- **Take Over KOReader's Translate** (Settings → Translate Settings, off by default) makes KOReader's own Translate button answer in KOAssistant's popup or translate window, so its translation can be kept as a note.
+- **KOReader's dictionary in the Minimal Popup.** With Settings → Dictionary Settings → **Show KOReader's Dictionary in the Minimal Popup** on, a long-pressed word shows your dictionaries' definitions in the small popup beside it. With several dictionaries, tap an arrow or swipe to go from one to the next. A tap on the popup opens KOReader's own window. Off by default.
+- **Keep a definition.** KOReader's dictionary popup has a **+Note** button that saves the definition as a note on the word in your book. To keep only a part, select it and tap **Save Selection to Note**. When the dictionary lists your word under another form ("sow" for "sowed"), that headword stands above the definition.
+- **Open KOReader's dictionary** is offered wherever an AI answer about a word shows: in the long-press menu of the popup's **+**, in a saved answer's menu and in a dictionary window.
+- **Short Selections as a Word** (Settings → Highlight Settings, off by default) sends a selection of two to five words where a long-pressed word goes.
+- **Add to vocabulary builder** is in the long-press menu of the popup's **+** for a dictionary answer. A word added from KOAssistant, or looked up through the dictionary bypass, is now stored with the sentence around it.
+
+#### Text you select inside a window
+
+- The small menu for text selected in a chat window lists your quick actions too, **Quick Define** and **Quick Explain** to start with. The answer comes in the Minimal Popup beside the words. Settings → Menus & Buttons → **Selection Menu Actions** sets which actions, in which order.
+- **Chat/Action**, the menu's last row, opens the input window on the words you selected, with the window's own text as context. The **Ctx** chip changes how much goes along for one chat, and Settings → Menus & Buttons → **Text Sent Along from a Window** for every chat.
+- **Select** and **Select all** start the menu. Select works as in the book: scroll, hold a word where the selection should end, and the menu opens on everything in between.
+- With **Enhance text selection** on (Settings → Menus & Buttons), the same menu opens in KOReader's footnote popups, as it already did in its dictionary popup and text viewers. The switch now works without a restart, and a note after the update asks once whether you want it.
+- KOReader's dictionary and Wikipedia windows have a **Chat** button that opens the input window on the whole entry.
+
+#### X-Ray
+
+- **Lists say who each entry is**: the name in bold, a person's role beside it, and the start of the description below. Settings → Reading & Library → X-Ray → Entry Lists picks the look: Roomy (the default), Two lines, Compact, or Names only (as before).
+- **Long-press an entry in a list for its menu**: everything the entry's page offers, without opening it.
+- **An entry's page has two rows of buttons.** The first is yours: Connections, Appearances, History and Chat about this to start with, and **More… → Buttons on this page…** changes them. Connections opens the connected entries as a list over the page. If you liked a button for each connection, **More… → Entry Page Connections** brings them back.
+- **X-Ray Settings…**, in the X-Ray browser's ☰ menu and in the X-Ray button's popup, opens one short panel with the X-Ray's settings for this book. Automatic X-Ray and Marking & lookup… are now inside it.
+- The floating card that opens on a marked name is shown like an answer in the Minimal Popup: hold a word to look it up, or select text for the menu.
+- **A checkpoint build shows a small window with its progress.** Keep reading sends it away and the build goes on. A build started before the connection is up says "No connection yet" and starts by itself once it is.
+- A story guide file from BookOrbit can be imported as a book's X-Ray once Settings → Advanced → Import Story Guides (BookOrbit) is on. It is off by default, since BookOrbit stopped sharing guide files.
+
+#### Pictures
+
+- **Keep reading while a picture is made.** The window has a **Background** button beside Stop. When the picture is ready, a question names it, with View and Later. Until you open it, it is listed under **Background tasks** in the Quick Actions and Quick Settings panels (suggested in #131, contributed in #134).
+- **Replicate can make your pictures.** Enter its token under Settings → API Keys & Auth and pick Replicate as the image Provider (contributed in #136).
+- **Pictures from a server of your own, or from another provider you use**, where the server offers pictures the way OpenAI does. Under Settings → Advanced → Image Generation → Provider your custom providers are listed, and **Another provider…** lists the others; enter the image model's ID. Z.AI is the one tested, with `glm-image` (contributed in #130).
+- **A refused picture can be tried again.** When a provider's safety check refuses a picture, the message has **Try a plainer description** and a button for each other image provider you have a key for (reported in #129).
+- **A book can have its own picture style** (the popup's Style button, or Book Settings → Image style), and there are two new styles, **Film still** and **Storyboard** (contributed in #132 and #133).
+- **Prompt writer** has a third choice, **Another model…**: any model from your list can write the picture's description (suggested in #130).
+- Illustrate draws a person as a portrait, from the front.
+
+#### Models and providers
+
+- **Web search on DeepSeek**, with its deepseek-flash model (contributed in #128).
+- **New models**: OpenAI's gpt-6.3-astra, Gemini's gemini-4-neon (paid accounts), Z.AI's glm-5.4, A2Agent's MiniMax-M4, and Mistral Large 4, which now follows the reasoning setting. Models their providers stopped offering left the menus.
+- **Together is now a tested provider**, with a new model list: DeepSeek V4.1 Flash, GLM-5.2 and Kimi K3.1 Pro.
+- Qwen's quick actions run on Qwen 3.8 Flash, since Qwen stops selling 3.5 Flash to new accounts.
+- Mistral is no longer listed as free: since November its API needs credit bought in advance.
+
+#### Languages
+
+- **Answer in the Book's Language** (Settings → AI Language Settings, off by default): a book written in one of Your Languages is answered in that language (contributed in #135).
+- A question or a reply you write in another of your languages comes back in that language more often.
+
+#### Settings and menus
+
+- **Search Settings**, a new row in the KOAssistant menu, finds a setting by a word of its name and takes you there.
+- The ☰ menu of every full page (Book Hub, X-Ray browser, Chat History and the others) ends with **Quick Settings**.
+- Dictionary Settings and Translate Settings are grouped under headings; Text Mode for Dictionary moved to Dictionary Settings.
+- Document Summary gives a clearly shorter summary of one section, or of what you have read so far: about a tenth of its length.
+
+### Fixed
+
+#### Chat windows and the popup
+
+- In a line that mixes Arabic and English, a finger on a word often took another word in the Markdown view. The word under your finger is now the one that is taken.
+- With the dictionary bypass on, holding a word inside KOReader's dictionary window left "Searching dictionary for…" on the screen over the answer.
+- Translate on text selected in a chat window went by the settings of the moment that chat was opened. It now follows your settings as they are.
+- With Auto-save Translations as Notes on, the translation of a sentence of an AI answer was saved on the book's passage. Nothing is kept on the passage now.
+- Words selected in a footnote popup, a formatted dictionary entry or the Markdown view came with a line-end hyphen ("em- bankment") or a split apostrophe. They are handed on as written.
+
+#### X-Ray
+
+- An X-Ray could open as a window of code, and a checkpoint update fail as "not valid", when the AI misplaced one bracket in its answer.
+- After you cancel a checkpoint build, the X-Ray popup offers Resume right away. The row used to come back only after the book was reopened.
+- With spoiler protection off, picking X-Ray updates: Follow my reading position left the newest version in place. The X-Ray now goes back to where you are.
+- Back from an entry's connections ended on the first page of the category. It now returns to the entry, and lists come back on the page you left.
+- A search in a later book of a series listed an earlier book's entry several times.
+- A chat about an X-Ray entry that you continued left the X-Ray chats row, and some models answered about "the X-Ray feature" instead of the entry.
+
+#### Pictures
+
+- The gallery's ☰ button asked to delete every picture as soon as you tapped it. It now opens a menu.
+- Image prompts used a book's own made-up words, which mean nothing to an image model (reported in #129).
+
+#### Providers and answers
+
+- With web search on, a model that cannot search was still told to search, and some models then answered with broken, code-like text.
+- A short answer after a web search could go missing on Gemini ("The model produced only reasoning and no answer text"), or lose its first sentence on OpenRouter with a Claude model.
+- On a free Gemini key a refused web search said only to wait or to pick another model. It now says that this is Google's limit for free keys, and what works.
+- Every request to Hyperbolic failed after it shut down its old address.
+- On a small, fast model an action sometimes answered in English although your answer language is another one.
+
+#### Privacy
+
+- An AI answer you had kept on a highlight was sent as your own note by the actions that read your notes. It now goes marked as a saved answer (answers saved from this version on).
+- A reply that goes to a model of another provider asks first, when the chat was given something of yours that is set to Ask. A model picked with a long-press on Send was not asked about.
+- Continue Chat asked about a chat's data before the chat even opened. The question now comes when you send your first reply, and Cancel keeps what you typed. The same goes for **Chat about this** on an X-Ray entry and **→ Chat** on a saved result.
+- Allow once stayed behind when you stopped the search of the book, and a later action on that book could have used it without asking.
+
+#### Actions and settings
+
+- An answer about text selected in a window of another book than the open one used the open book's languages, Background and domain, and with no book open such a chat was saved nowhere.
+- With Quick Answer On by Default, turning the ⚡ chip off and then tapping an action still gave the short Quick answer.
+- A book's own Web search setting was ignored by an action tapped in the highlight menu or in a dictionary window.
+- Translate Page ignored a model or behavior you gave the Translate action.
+- With the dictionary bypass on, holding a number or a lone symbol ran your dictionary action. KOReader's own lookup gets it now, and other plugins' dictionary additions are no longer skipped.
+- Group Settings opened twice after Apply.
+
+And many smaller fixes.
+
+### How You Can Help
+
+- **Bug reports, device reports and feature requests**: [open an issue](https://github.com/zeeyado/koassistant.koplugin/issues) and say which device you use.
+- **Translations**: review passes on [Weblate](https://hosted.weblate.org/engage/koassistant/).
+
+**Every change of this release, in full:** [Release Notes v0.26.0](https://github.com/zeeyado/koassistant.koplugin/wiki/Release-Notes-v0-26-0) on the wiki, where every feature is described too.
+
 # v0.26.0 · 2026-12-21
 
 # KOAssistant v0.26.0 Release Notes
@@ -725,126 +914,6 @@ KOAssistant now asks before it sends your data, a Setup Wizard checks what each 
 - **Artifact lists open faster** for books with many artifacts.
 - **Requests name this plugin's own version**, even with another AI plugin installed.
 - **Artifacts, pinned answers and AI Wiki articles record the provider that made them** and what they were built from.
-
-## How You Can Help
-
-- **Device reports.**
-- **Translations**: review passes on [Weblate](https://hosted.weblate.org/engage/koassistant/).
-- **Bug reports and feature requests.**
-
-# v0.23.0 · 2026-09-30
-
-# KOAssistant v0.23.0 Release Notes
-
-Run any action with another model in one long-press, X-Ray marking and book search that no longer stall large books on e-readers, Perplexity on its new API, a new provider and a round of new models, and many fixes. 
-
-## Highlights
-
-- **Run an action once with another model, or switch models from the highlight menu (#86).** Long-press any action button for Quick answer, your favorite and recent models, No reasoning, web search on or off. The highlight menu's first KOAssistant button shows your model and switches it.
-- **X-Ray underlines no longer freeze the reader**, and Chapter Appearances and Mentions open at once from a name index kept next to the book.
-- **Perplexity moves to its new Agent API**, with Sonar and other companies' models on one key; the old API was ended on 2026-09-27.
-- **AI Book Tools search long books without stalling**, read short texts whole, and search Japanese, Chinese, Korean, Arabic and other scripts properly.
-- **X-Ray builds are steadier:** they survive the device sleeping, respect hidden sections, skip front matter, resume where they stopped, and you can set a book's X-Ray type (Fiction, Nonfiction, Academic).
-- **New provider A2Agent (#108)** and new models on most providers: Claude Sonnet 5.5, Opus 5.5 and Fable 5.1, GPT-6 and GPT-6.1, Gemini 3.8 Flash, Grok 4.7, GLM-5.3, Kimi K3 and more, with new defaults on Anthropic, OpenRouter, Gemini and xAI.
-- **Fixes that mattered:** backups on e-readers (#110), a Mac-copied install that failed every action (#112), an empty reply closing KOReader (#111), Kimi and regional servers, and updates that check the download before installing.
-
-## Models and Run Options
-
-- **Run an action once another way.** Long-press an action button (highlight menu, dictionary popup, Quick Actions, input dialogs, file browser): the menu opens with Quick answer, up to three models (favorites, then recent picks, then your provider's fast model), No reasoning, with or without web search, and More models… for any model you have a key for. The action runs that one time with your pick; your settings do not change. An action's own settings still hold, but a model you pick beats even a model pinned on the action. Artifact actions (X-Ray, summaries, recaps, the quiz, AI Wiki) carry the pick through their popup to the run you start there; checkpoint builds and automatic updates keep your default model. The chat that opens stays on the picked model, also when you resume it later. Below a double line sit the rows that change the action for good: Add to or Remove from that menu, Edit… and More….
-- **Favorite models.** Long-press a model in any model list to add it to your favorites; ♥ marks them (★ still marks a custom model). Favorites take the first model buttons of every long-press menu and lead the More models… list.
-- **Send with another model.** Long-press Send in an input dialog, the reply window or when starting a chat about an artifact: your model buttons, No reasoning and More models…. The pick applies to that message and the rest of the chat.
-- **Switch your model from the highlight menu (#86).** The highlight menu's first KOAssistant button shows your model; tap it for favorites, recent picks or More models…, and the model changes for everything after while the menu and your selection stay open. It is the **Switch model** entry of Settings ▸ Menus & Buttons ▸ Highlight Menu Actions; Dictionary Popup Actions can add it to the dictionary popup.
-- **Your model in the input dialog's gear menu**, with the same list; a pick changes your model and the dialog reopens on it.
-- **Model lists open on the model you use** instead of the first page, in Settings and in AI Quick Settings.
-- **The model list's tier tags follow your own tier picks** ("· fast", "· ultrafast").
-
-## X-Ray
-
-- **Underlines no longer freeze the reader.** Passive marking searched the whole book for each name on the reader's thread (seconds per name on an e-reader, minutes for an Arabic name), which could stall pages until Android closed KOReader. Marks are now found on the page you are on, after it settles, at the same cost on any size of book. They land on the right words with soft hyphens and Japanese furigana.
-- **Chapter Appearances and Mentions open at once.** Where each name appears is found once, in the background, and kept next to the book (seconds for a novel, a minute or two for a collected works on an e-reader). New names and aliases are added on their own; a font or margin change indexes again for the new layout. Opened before the index is ready, Chapter Appearances searches right then, with a message you can tap to cancel. A section X-Ray opens on its own pages at once.
-- **"After 10/25 unseen pages" and "First appearance only" are exact** now that they read the name index; until the index is ready, a name is marked once per page.
-- **One way of counting everywhere.** Chapter Appearances counts whole names, as Mentions and the underlines always did ("Ann" no longer counts inside "Annual"). A bracketed part of a name counts as a name only when it is the name in another script ("Tokyo (東京)"), not a label like "(archetype)". A leading "The" is optional while two words remain. Whole-book Mentions no longer stops after the first 5 MB of text. Chinese, Japanese, Korean and Arabic names are underlined and counted like the rest.
-- **Arabic names no longer match inside other words.** They match at the start of a word or after its prefixes (و, ف, ب, ك, س, ل, the article), with at most three letters after; a word's first alef is required, and a name needs three letters. Each book's index is rebuilt once for the rule. The X-Ray instructions also say aliases are names, never pronouns.
-- **Tapping an underlined name opens its card when the name has a part in brackets**, and a name in another script inside the brackets finds it too.
-- **X-Ray cards say when an entry comes from a section X-Ray** ("From the section X-Ray:" and the section's name). "Marking & lookup…" names what marks and lookups read (this book's X-Ray, its section X-Rays, the other books in its group) and is offered for books with only section or group X-Rays too.
-- **Choose an X-Ray's type.** "New X-Ray type" in Book Settings ▸ X-Ray picks Fiction, Nonfiction or Academic (for every book: Settings ▸ Reading & Library ▸ X-Ray ▸ Type of New X-Rays; groups can set it). Auto, the default, lets the AI decide. A set type sends that schema alone, so the request is smaller. The creation form shows the type, and picking a type a book's X-Ray does not have offers a rebuild. Updates keep an X-Ray's type.
-- **Fiction is no longer typed as nonfiction because of its introduction.** The AI judges the work itself (a known title and author, otherwise the main text), never an editor's introduction or a chronology. New X-Rays also see the table of contents of the text they receive. A very small model can still be misled when the first checkpoint ends inside the introduction; "New X-Ray type" sets it right with a rebuild.
-- **A checkpoint with nothing to build from is skipped.** In an annotated edition the first checkpoint may hold only front matter; an empty step is skipped and the next reads further, at most three times and never past half the book, after which the build stops with "nothing to build from so far". Section X-Rays are built whatever the section holds.
-- **The checkpoint introduction is an introduction again.** Since v0.22.1 it came out as a full X-Ray of the first stretch whenever the default categories applied, and the first checkpoint was built on top of it. It covers the premise, the setting and the first characters again.
-- **Checkpoints in books with hidden sections.** Checkpoint positions and section targets now count the visible pages, as your reading position does, so builds no longer fall into text hidden with KOReader's hidden flows, and a step that would send no book text stops the build and says so.
-- **Checkpoints carry on after the device sleeps.** On e-readers where KOReader turns Wi-Fi off for sleep, a request in flight stops, the popup says the build is waiting for Wi-Fi, and the checkpoint is built again seconds after Wi-Fi reconnects. Checkpoints already built keep installing meanwhile.
-- **A stopped build tells you, and resumes in one tap.** The notice stays until you close it, with a Resume button; a step that fails for a passing reason is tried twice first. Resume continues the build that stopped (to your position, to a section's end, or as one request) rather than planning to the end of the book, and is not offered after a build that found nothing to build from.
-- **A rebuild works like a new X-Ray.** It starts with the same introduction, and your current X-Ray stays until that first part is saved, so a rebuild cancelled or failed before then changes nothing. Each step counts only what it saved itself.
-- **Section X-Rays follow your X-Ray settings** (the categories, depth and type of Book Settings ▸ X-Ray or the global X-Ray settings) instead of every category at standard depth.
-- **A cut-off answer is never passed off as done.** An answer cut at its length limit or ended early by the provider is not saved, and you now see it marked as cut off instead of the old saved copy (an X-Ray update no longer opens your old X-Ray as if it had worked, nor a Recap update the old Recap). "X-Ray not saved" says what helps: a lighter depth or fewer categories, updating in checkpoints, or a model that allows longer answers. When the AI declines an X-Ray, you see its answer instead of the X-Ray already on the device.
-- **X-Ray popups update while open** (build progress, the Wi-Fi wait, background updates), and the popup names the checkpoint being built ("The next checkpoint (20%) is being built and installs when you reach it.").
-- **Smaller fixes:** the duplicate-entries question waits for a checkpoint build to finish; Extend and Rebuild stay in the popup after a cancelled automatic build; "Resume building checkpoints" no longer appears while Automatic X-Ray is on; a tap outside the large-request question counts as Cancel instead of leaving the build waiting.
-
-## Book Groups and Cross-Book X-Ray (#90)
-
-- **One carried entry per character**, even when earlier books name them differently (a short name in one volume, the full name in the next): the carried list shows one row, with the other volume's description as a "From earlier books" line. A carried entry's full view opens with its description; the "Not seen in this book yet" note closes it.
-- **Japanese names keep their middle dot.** Models that write "_" or "-" for "・" split one character into two entries; names, aliases and carried entries are repaired when read, and the duplicate review and search treat the spellings as one.
-- **Underlines no longer vanish** when a character is known under two names across a series; each name paints once.
-- **Look up in X-Ray ignores a stop or bracket the selection dragged along** in Japanese or Chinese text.
-- **Fixed a crash** when a search hit a carried entry from a book with a long title; the title is shortened beside the name.
-
-## AI Book Tools
-
-- **Long books no longer freeze the reader.** Search asks KOReader's own document search for the pages worth reading, in a background process a tap on Stop cancels, instead of copying the whole text on every question (minutes, and more memory than an e-reader has, on a 6,000-page collected works). Typo-tolerant matching is gone; the AI retries a spelling instead.
-- **Short texts are read whole.** When the readable text fits (about 64,000 characters at Quick and Standard effort, 128,000 at Thorough) the AI gets it in one piece instead of search snippets, and the usage line reads "Book text read in full". Toggle "AI Book Tools: Read Short Texts Whole" in Settings ▸ Advanced, on by default.
-- **Better hits.** The 12 best hits per query (up to 40 on request), spread over pages, with exact totals; whole-word hits rank above hits inside longer words; sentences holding most words of a longer query are listed below full matches with the missing words named; very common words (decided from the book itself) are not required; a small word index built at the first lookup serves the rest of the request.
-- **Every script.** Japanese, Chinese and Korean queries match literally; Arabic, Hebrew, Cyrillic, Greek and accented words are words (any order, the partial rule, case folded); Chinese, Japanese and Arabic sentence marks end sentences.
-- **Book text language.** New setting "Tell the AI the Book's Language" (Settings ▸ AI Language Settings, off by default): set to "From the book's metadata", book-tool sessions name the language the text is in, so an English question about an Arabic novel gets Arabic searches. Book Settings ▸ Languages and group settings gain a "Book text language" row (Follow global, Off, From metadata, a listed or typed language). The model is also told to write queries in the text's language.
-- **A smarter table of contents tool.** Exact entry counts, narrowing to the top level or to titles containing a phrase (each with its parent chapters), and when the list is too long the chapter levels that fit are kept rather than the first entries. Before its first lookup the model sees a short outline of the contents and its lookup budget in lookups and rounds.
-- **Honest results.** Tool results say what they left out (caps, cut passages, pages out of reach because of spoiler protection or hidden sections), and the model is told to pass that on. An answer given without a lookup says the book was not consulted. Sources and Lookups lists the pages where each query hit, and the filters behind a "toc: 0 entries" line.
-- **Fewer caveats.** Answers no longer end with a paragraph about hit counts and partial matches; a limit is mentioned in one sentence, only when part of the book was out of reach.
-
-## Providers and Models
-
-- **Perplexity moves to its new Agent API.** Perplexity ended the API older versions use (Sonar chat completions) on 2026-09-27; once it is switched off, every Perplexity request on an older version fails. Perplexity now serves Sonar and other companies' models on the same key: the list holds Sonar (the default), GPT-6 Luna, GPT-6 Sol, Claude Sonnet 5.5, Gemini 3.8 Flash and Grok 4.7, and Fetch models lists the rest. With web search on, the model answers through Perplexity's search with numbered citations, as in Perplexity's app; off, it answers without a search. Old Sonar model names move to Sonar with a one-time note. Sources shows only the cited sources; Show Sources lists everything found. Test provider is not offered for Perplexity; Settings ▸ Advanced ▸ Test Connection checks it.
-- **New provider: A2Agent (#108).** A paid gateway to DeepSeek, GLM, Kimi, Qwen and MiniMax behind one key (Tools ▸ KOAssistant ▸ API Keys & Auth, or `a2agent` in apikeys.lua). Reasoning follows each model's settings; GLM models always reason. Book tools work on its DeepSeek, GLM, Kimi and MiniMax models.
-- **New models**, each tested against its provider's API: Claude Sonnet 5.5, Opus 5.5 and Fable 5.1; GPT-6 Sol, Luna and Astra, and GPT-6.1 Sol; Gemini 3.8 Flash; Grok 4.7; GLM-5.3, 5.3 Flash and 5.3 FlashX; Kimi K3; Qwen 3.8 Max, Flash and 27B; MiniMax M3; DeepSeek V4.1 Flash on Fireworks; and the same models on OpenRouter, Requesty, Perplexity, Groq and Fireworks where they serve them. GPT-6 models reason by default; GPT-6 Astra, GPT-6.1 Sol, Claude Opus 5.5 and GLM-5.3 cannot turn reasoning off, so Minimal and the Quick chip give them their lowest level; Claude Sonnet 5.5's Off sends Anthropic's lowest setting, which does not think on ordinary questions. GPT-6.1 Sol is OpenAI's Flagship-tier model.
-- **New default models.** Anthropic and OpenRouter start on Claude Sonnet 5.5 (same price as Sonnet 5), Gemini on Gemini 3.8 Flash (same price as 3.7 Flash), xAI on Grok 4.7 (cheaper than 4.6), DeepSeek on deepseek-flash (V4 Pro stays in the list and the flagship tier), Together on DeepSeek V4 Pro 0813 (from its catalog, untested). If you never picked a model you move at the next start, with a one-time note; a picked model stays. The tiers point at the new models: Claude Opus 5.5, GPT-6.1 Sol, Grok 4.7 and GLM-5.3 flagship; Claude Fable 5.1 and GPT-6 Astra frontier; Claude Sonnet 5.5 and Gemini 3.8 Flash standard.
-- **Retired models are replaced.** NVIDIA (Nemotron 3 Nano, gpt-oss-120b, MiniMax M3), Groq (Compound, Compound Mini), Fireworks (DeepSeek V4 Pro and V4 Flash 0731, Kimi K2.6, gpt-oss-20b, GLM-5.2), OpenCode Go (GLM-5.1, GLM-5, MiniMax M2.5, Qwen 3.7 Max, 3.6 Plus, 3.5 Plus, Kimi K2.6) and OpenCode Zen (GLM-5, Kimi K2.6 and K2.5, DeepSeek V4 Flash Vision, the free Nemotron) stopped serving these; a saved pick moves to a replacement with a one-time note, and tiered actions use models that answer. No NVIDIA model offers book tools any more.
-- **Kimi chats work again.** Since v0.21.0 kimi-k2.6 refused every chat over its temperature; it now gets temperature 1 while it thinks and none when reasoning is off. Forced values under `constraints` in custom_models.lua now apply to every provider.
-- **Z.AI, Qwen and Kimi use the region you set.** The Region setting had no effect, so keys from the China or US platforms were refused. If one of these stops working after this update, set its region to the platform that issued your key.
-- **X-Rays work on Cohere**, and so do Command R7B and Command A: KOAssistant knows each model's output limit and retries once at the limit Cohere names.
-- **Reasoning fixes.** Grok 4.5 and Grok 4.20 Reasoning at Minimal work (the lowest level, or no setting on a model that always reasons); turning reasoning off works on Fireworks (GLM-5.3 and gpt-oss get their lowest level there); Claude Fable 5, Grok 4.6 and gpt-oss through OpenRouter, and Claude Fable 5, Sonnet 5.5 and Opus 5.5 through Requesty, get their lowest level at Minimal instead of a refused off; reasoning from models that end their thinking with a bare `</think>` (Qwen3 Thinking, DeepSeek R1 on some hosts) goes to the reasoning view instead of the answer.
-- **Book tools work on Claude Sonnet 5.5, Opus 5.5 and Fable 5.1**, on Anthropic and through OpenRouter: they refuse a forced lookup, so they are asked without the force.
-- **Test provider tests the requests KOAssistant really sends.** Each step is built like a real request (route, region, thinking off for tool steps), so it no longer fails where nothing is wrong, and a failed step shows the provider's explanation. It is offered for OpenAI-style providers; the others have Settings ▸ Advanced ▸ Test Connection.
-- **Also:** Qwen at temperature 2.0 works (1.9 is sent); longer answers on NVIDIA (16,384 tokens) and on OpenRouter's GPT-6 (32,768); custom providers and hand-typed model ids ignore stray spaces once saved again.
-
-## Chat Windows
-
-- **Dictionary lookups can show the word in its sentence.** Settings ▸ Dictionary Settings ▸ Show Excerpt (off by default, also on the gear menu of dictionary windows) opens the answer with a short excerpt around the word, the word in bold. It needs Ctx on; nothing extra is sent.
-- **The compact dictionary popup grows to fit a long answer**, from 60% of the screen up to 80%, and rotating the device no longer snaps it to full height. Its Expand button is now → Chat, one tap to the full chat; actions set to the full-size dictionary view (Deep Analysis) still open in it.
-- **Translate and artifact windows fit their text** as laid out, without a band of empty space at the bottom.
-- **A long Quick Explain answer opens the normal chat window** instead of the compact dictionary window.
-- **The dictionary bypass works in artifact windows** (a book's About from the file browser, AI Wiki entries, pinned answers, X-Ray versions).
-- **Smaller fixes:** no reasoning line in dictionary windows (Show Reasoning still has it); the response window names the action while an answer streams; the reply window's ⚡ chip reads ON or OFF instead of "SET".
-
-## Actions and Menus
-
-- **Book passages and an attached notebook go only where your privacy settings allow.** Both are now checked against the provider that receives the request (the Quick preset's model, or a one-run pick), and left out with a notice where book text or notebook sharing is not allowed for it.
-- **X-Ray (Simple) is a button in the input dialog of a book that is not open** (a long-press in the file browser); it was the one action behind Show More Actions… there.
-- **Quick Settings and Quick Actions** are the first rows of Tools ▸ KOAssistant, for readers without a gesture for them.
-- **The "(KOA)" mark can be turned off** per surface in Settings ▸ Menus & Buttons (highlight menu, dictionary popup, file browser).
-- **Fixes:** switching actions in the compact window no longer keeps the last action's model; the action wizard no longer leaves a second settings screen behind; "+ Dict. Popup" on an action's details screen says "Added"; Generate Image no longer shows the web search icon; dictionary lookups in PDF and DjVu get the plain word (no trailing punctuation or "'s"), as KOReader's dictionary does.
-
-## Backups and Updates
-
-- **Backups work on e-readers again (#110).** "Create Backup" reported success with 0 B and an empty folder on every e-reader; backups are written for real, a failing backup says so, and a restore makes its restore point again.
-- **A failed restore can undo itself again**; the rollback no longer waits on a lock the restore holds.
-- **Safer updates.** Update Now checks the download against the release's size and checksum, so a cut or damaged download never replaces your plugin; slow Wi-Fi gets up to 10 minutes; your files are checked before anything is deleted, and a file that cannot be carried over keeps the old folder and tells you where it is; a linked `domains/` or `behaviors/` folder keeps its files; a git checkout is never replaced. These protect the update after this one: an update always runs the updater you already have.
-- **No more "Don't warn again"** on the large-text and cut-text warnings; they offer Cancel or Continue, and Settings ▸ Privacy & Data ▸ Text Extraction turns one off.
-
-## Other Fixes
-
-- **Actions no longer fail with "there was an error parsing the body" (#112).** A plugin copied from a Mac carries hidden companion files next to every file; one next to a behavior or domain file could be loaded as the AI's instructions, and the provider then refused every request (only Dictionary, Quick Definition and Translate worked). Those files are ignored, a damaged behavior or domain falls back to the built-in one, and every request is checked and repaired before it is sent. The same fix covers text cut mid-character in Japanese, Chinese, Korean and other multi-byte books, for X-Ray chapters, book-tool results and the long-text notice.
-- **An empty reply from a provider no longer closes KOReader (#111).** You get "Empty response from <provider>. Please try again."; a reply the plugin cannot read ends in a message too; a checkpoint run tries that checkpoint again, up to twice, before stopping.
-- **A tap outside a step goes back one step**, everywhere a screen closes to open the next: the X-Ray creation form's lists, checkpoint and version cards, section X-Ray options, Marking & lookup, Merge from another book, the duplicates list, the alias picker, a group's "Move to position", a book's Groups screen, the Quiz numbers, the action wizard and editors. A tap outside does what Back or Cancel does.
-- **The note about a changed model names KOAssistant**, so it no longer appears out of nowhere.
-- **Translations.** This release's 94 new strings are machine-translated in all 26 languages (marked for review on Weblate), and labels keep their edge spaces: prefixes such as "Provider:" and suffixes such as "(book)" had lost the space that joins them to a value, so a German screen read "Anbieter:Anthropic". About 50 labels per language are repaired, and the translation tooling keeps the spaces from now on.
 
 ## How You Can Help
 
