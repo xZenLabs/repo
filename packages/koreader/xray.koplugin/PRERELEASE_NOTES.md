@@ -1,3 +1,15 @@
+# 26.12.21-beta2 · 2026-12-21
+
+## 26.12.21-beta2
+
+### Fixed
+- **Reasoning models on OpenRouter should no longer run out of room before they answer.** Your *AI Model Reasoning Effort* setting wasn't being passed along, so some models (like Muse Ember 1.1) could use up their whole limit thinking and features like the Timeline summary would fail.
+
+To use this, turn on **Is Reasoning Model** for your custom API slot. If you haven't picked a reasoning effort, it now uses *Medium*. If you still run into the limit, try *Low*.
+
+
+**Full Changelog**: https://github.com/ultimatejimmy/xray.koplugin/compare/26.12.21-beta...26.12.21-beta2
+
 # 26.12.21-beta · 2026-12-21
 
 ## 26.12.21-beta
@@ -48,17 +60,3 @@
 - Your underlines will be rebuilt once the next time you open each book, so the old stray ones clear up on their own. (#184)
 
 **Full Changelog**: https://github.com/ultimatejimmy/xray.koplugin/compare/26.12.14-beta2...26.12.14-beta3
-
-# 26.12.14-beta2 · 2026-12-14
-
-## 26.12.14-beta2
-
-A quick follow-up to 26.12.14-beta, again thanks to **Lactorn**, whose pull requests helped me spot these.
-
-### Find Mentions
-
-- **Jumps are accurate in books with no table of contents.** In these books, many mentions opened a page or so away from the name. They now land on the right page.
-- **Much faster in books with a single chapter entry.** Some books list the whole text as one chapter, and finding mentions in them could take minutes on an e-reader. It now takes a few seconds.
-- *One thing to expect:* mention lists you've already opened will refresh themselves once, the next time you open them. After that they open right away again.
-
-**Full Changelog**: https://github.com/ultimatejimmy/xray.koplugin/compare/26.12.14-beta...26.12.14-beta2
