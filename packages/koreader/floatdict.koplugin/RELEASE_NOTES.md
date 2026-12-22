@@ -1,3 +1,29 @@
+# v6.3.0 · 2026-12-22
+
+## What's New in v6.3.0
+
+Thanks to everyone on r/koreader for the feedback, feature ideas, and bug reports that shaped this release.
+
+### Added
+- **Kobo Compact** popup style with header buttons placed beside the headword to save vertical space.
+- **Visual SVG icon picker** modal for choosing button icons.
+- **Nearby dictionary words** browsing (**Previous word** / **Next word** buttons via FastDict, hidden by default).
+- **Edit word** optional action (hidden by default) to remove diacritics or adjust letters and re-run lookups inside the floating card.
+- **Cascade lookups** directly from Word Review definitions.
+- **Italian translation** (`l10n/it.po`) and complete translations across all existing catalogs (37 previously missing strings added, including Spanish).
+
+### Fixed
+- **Dictionary presets and profiles** are now respected by default: FloatDict preserves KOReader's active dictionary order and per-book preferences (with a **Reset to default** option in **Dictionary order**), scopes Word Review and FastDict nearby-word fallbacks to enabled dictionaries only, and schedules on-open Word Review after Profiles auto-exec runs.
+- **Word Review** now defaults **Word source** to **Only saved words** (avoiding unsolicited random-word popups and startup lookup delays on books with no saved words; random words remain selectable in **Word Review > Word source**).
+- **Built-in Vocabulary Builder** detection now checks `ui.vocabbuilder` (with `ui.vocabulary_builder` as fallback), fixing both the dimmed **Save destination** menu item and word mirroring.
+- **Highlight styles** submenu now reliably captures and opens.
+- **Small selection menu** no longer overlaps the dictionary card near screen edges.
+
+### Updating
+- Open **Floating Dictionary > Check for updates** inside KOReader.
+- Update via [Storefront](https://github.com/ultimatejimmy/storefront.koplugin) if you have it installed.
+- Or download `FloatDict.koplugin.zip` below and extract it into your KOReader `plugins/` directory.
+
 # v6.2.5 · 2026-12-20
 
 First release of FloatDict.

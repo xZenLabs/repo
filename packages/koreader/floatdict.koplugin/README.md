@@ -10,10 +10,10 @@
 **A compact floating dictionary card for KOReader: instant StarDict lookups, cascade navigation and per-book word review.**
 
 [![KOReader Plugin](https://img.shields.io/badge/KOReader-Plugin-2EA44F?style=for-the-badge)](https://koreader.rocks)
-[![Version](https://img.shields.io/badge/Version-6.2.5-1F6FEB?style=for-the-badge)](https://github.com/imanubdesigner/FloatDict.koplugin/releases)
+[![Version](https://img.shields.io/github/v/release/imanubdesigner/FloatDict.koplugin?label=Version&color=1F6FEB&style=for-the-badge)](https://github.com/imanubdesigner/FloatDict.koplugin/releases/latest)
 [![Lua](https://img.shields.io/badge/Lua-LuaJIT-2C2D72?style=for-the-badge&logo=lua&logoColor=white)](https://luajit.org)
 [![Platforms](https://img.shields.io/badge/Kobo_·_Kindle_·_Android_·_Linux-555555?style=for-the-badge)](https://koreader.rocks)
-[![i18n](https://img.shields.io/badge/i18n-EN_·_ES_·_PT_·_PT--BR-0E8A16?style=for-the-badge)](l10n)
+[![i18n](https://img.shields.io/badge/i18n-EN_·_ES_·_IT_·_PT_·_PT--BR-0E8A16?style=for-the-badge)](l10n)
 [![Carrying the light](https://img.shields.io/badge/Carrying_the_light_of-DisastrousPatience83-8957E5?style=for-the-badge)](#a-light-left-on-the-path)
 
 [Quick Start](#quick-start) · [Architecture](#architecture) · [Usage](#usage-and-examples) · [Contributing](#contributing) · [The Story](#a-light-left-on-the-path)
@@ -35,33 +35,37 @@ It also ships with **FastDict**, an in-process StarDict engine that answers exac
 
 <table align="center">
   <tr>
-    <td align="center"><img src="docs/screenshots/floatdict-classic.webp" alt="Classic popup style" width="240"><br><sub>Classic</sub></td>
-    <td align="center"><img src="docs/screenshots/floatdict-kobo.webp" alt="Kobo popup style" width="240"><br><sub>Kobo</sub></td>
-    <td align="center"><img src="docs/screenshots/floatdict-kindle.webp" alt="Kindle popup style" width="240"><br><sub>Kindle</sub></td>
+    <td align="center"><img src="docs/screenshots/floatdict-classic.webp" alt="Classic popup style" width="280"><br><sub>Classic</sub></td>
+    <td align="center"><img src="docs/screenshots/floatdict-kindle.webp" alt="Kindle popup style" width="280"><br><sub>Kindle</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/screenshots/floatdict-kobo.webp" alt="Kobo popup style" width="280"><br><sub>Kobo</sub></td>
+    <td align="center"><img src="docs/screenshots/floatdict-kobo-compact.webp" alt="Kobo Compact popup style" width="280"><br><sub>Kobo Compact</sub></td>
   </tr>
 </table>
 
-| Popup style | Description                                                                                            |
-| ----------- | ------------------------------------------------------------------------------------------------------ |
-| **Classic** | Default. Rounded floating card with a full-width footer row of buttons.                                |
-| **Kobo**    | Inspired by Kobo's dictionary: word, definition, dictionary name; compact buttons grouped on the left. |
-| **Kindle**  | Full-width panel docked to the screen edge; bold headword, italic body, buttons as tabs.               |
+| Popup style   | Description                                                                                            |
+| ------------- | ------------------------------------------------------------------------------------------------------ |
+| **Classic**   | Default. Rounded floating card with a full-width footer row of buttons.                                |
+| **Kindle**    | Full-width panel docked to the screen edge; bold headword, italic body, buttons as tabs.               |
+| **Kobo**      | Inspired by Kobo's dictionary: word, definition, dictionary name; compact buttons grouped on the left. |
+| **Kobo Compact** | Slimmer Kobo layout without a footer bar: compact buttons sit in the header right beside the headword. |
 
 ---
 
 ## Key Features
 
-- **Floating card** instead of the full-screen dictionary window, in three popup styles.
-- **Cascade lookups:** tap any word inside a definition to open a new card, with a breadcrumb trail back through the chain.
-- **Multiple results:** browse every matching dictionary with a `1/3` counter and previous/next arrows; choose which dictionary is searched first.
+- **Floating card** instead of the full-screen dictionary window, in four popup styles.
+- **Cascade lookups:** tap any word inside a definition (including Word Review definitions) to open a new card, with a breadcrumb trail back through the chain.
+- **Multiple results and nearby words:** browse every matching dictionary with a `1/3` counter and previous/next arrows, follow KOReader's dictionary presets and profiles by default (or set a custom order), and step to adjacent dictionary headwords (**Previous word** / **Next word**, via FastDict).
 - **FastDict:** pure LuaJIT + FFI StarDict engine (`.idx`, `.syn`, `.dict.dz`) with automatic fallback to `sdcv`.
-- **Configurable footer:** show, hide, reorder, rename and re-icon buttons (Highlight, Wikipedia, Translate, Fulltext, Save for review). Every button can show a letter or an SVG icon, in Classic and in Kobo.
+- **Configurable buttons & visual SVG icon picker:** show, hide, reorder, rename and re-icon buttons (Highlight, Wikipedia, Translate, Fulltext, Save for review, Edit word, Previous/Next word). Choose icons from a visual SVG picker modal or use letters, in Classic, Kobo and Kobo Compact.
 - **Third-party buttons:** surface buttons from other dictionary plugins (X-Ray, AI assistants) and manage them alongside your own.
-- **Small selection menu:** up to five configurable actions when selecting text.
+- **Small selection menu:** up to five configurable actions when selecting text, placed automatically to avoid overlapping the dictionary card.
 - **Smart Highlight:** turn any 2+ word selection into an instant highlight (off by default).
-- **Word Review:** save words while reading, review them per book, optionally mirror them to **Vocabulary Builder**.
+- **Word Review:** save words while reading, review them per book with cascade lookup support, and optionally mirror them to **Vocabulary Builder**.
 - **Appearance controls:** font, size, card height, border, position, highlight style, transition animations.
-- **Localization:** English, Spanish, Portuguese and Brazilian Portuguese.
+- **Localization:** English, Spanish, Italian, Portuguese and Brazilian Portuguese.
 - **Built-in updater** that checks GitHub Releases from inside KOReader.
 
 ---
@@ -81,7 +85,7 @@ flowchart LR
     FD -- "fuzzy / unsupported / error" --> SDCV["KOReader sdcv<br/>fallback"]
 
     DZ --> CARD
-    SDCV --> CARD["Floating card<br/>Classic · Kobo · Kindle"]
+    SDCV --> CARD["Floating card<br/>Classic · Kobo · Kobo Compact · Kindle"]
 
     CARD --> ACT["Footer actions"]
     CARD --> CASC["Cascade lookup<br/>breadcrumb"]
@@ -92,23 +96,25 @@ flowchart LR
     WR -. optional .-> VB["Vocabulary Builder"]
 
     MAIN --> UPD["updater.lua<br/>GitHub Releases"]
-    MAIN --> I18N["l10n.lua + l10n/*.po<br/>en · es · pt · pt-BR"]
+    MAIN --> I18N["l10n.lua + l10n/*.po<br/>en · es · it · pt · pt-BR"]
 ```
 
 <details>
 <summary><b>Module map</b></summary>
 
-| File                | Responsibility                                                                                                                 |
-| ------------------- | ------------------------------------------------------------------------------------------------------------------------------ |
-| `main.lua`          | Plugin entry point: popup widgets, styles, buttons, small menu, settings menu, FastDict patch.                                 |
-| `engine.lua`        | Scans dictionary directories for `.ifo` files and answers batched exact lookups with `sdcv`-compatible filtering and ordering. |
-| `stardict.lua`      | StarDict reader replicating sdcv 0.5.5 exact-search behavior, with sidecar offset caches.                                      |
-| `dictzip.lua`       | Random-access reader for `.dz` files (chunked, independently inflatable).                                                      |
-| `wordreview.lua`    | Word Review: per-book history, review card, mastered words, Vocabulary Builder bridge.                                         |
-| `updater.lua`       | Checks and installs releases from GitHub.                                                                                      |
-| `l10n.lua`, `l10n/` | Self-contained gettext loader and the `.po` translations.                                                                      |
-| `tests/`            | LuaJIT test suite: `run.sh`, shared `common.lua`, KOReader stubs in `kostubs/`, StarDict `fixtures/`.                          |
-| `tools/`            | `release-zip.sh` (builds the release package) and `parity_dump.lua`.                                                           |
+| File                | Responsibility                                                                                                                          |
+| ------------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
+| `main.lua`          | Thin plugin entry point: lifecycle hooks, main menu registration, and plugin-scoped module loading.                                     |
+| `modules/`          | 16 single-responsibility modules: popup widgets, styles, button settings & SVG icon picker, overlay widgets, highlight styles, FastDict bridge, preview flow, animations, actions, and reader patches. |
+| `engine.lua`        | Scans dictionary directories for `.ifo` files, answers batched exact lookups with `sdcv`-compatible filtering/ordering, and queries adjacent entries. |
+| `stardict.lua`      | StarDict reader replicating sdcv 0.5.5 exact-search behavior, with sidecar `.fdx` offset caches and neighbor lookups.                   |
+| `dictzip.lua`       | Random-access reader for `.dz` files (chunked, independently inflatable).                                                               |
+| `wordreview.lua`    | Word Review: per-book history, review card, mastered words, Vocabulary Builder bridge.                                                  |
+| `about.lua`         | About dialog with bundled monochrome SVG logo and attribution.                                                                          |
+| `updater.lua`       | Checks and installs releases from GitHub.                                                                                               |
+| `l10n.lua`, `l10n/` | Self-contained gettext loader and the `.po` translations.                                                                               |
+| `tests/`            | LuaJIT test suite: `run.sh`, shared `common.lua`, KOReader stubs in `kostubs/`, StarDict `fixtures/`.                                   |
+| `tools/`            | `release-zip.sh` (builds the release package) and `parity_dump.lua`.                                                                    |
 
 </details>
 
@@ -148,7 +154,7 @@ unzip FloatDict.koplugin.zip -d "[KOREADER_DIR]/plugins/"
 
 1. Long-press a word: the floating card appears.
 2. Open **Floating Dictionary** in the menu and make sure **Enable Floating Dictionary** is on.
-3. Pick a look under **Appearance > Popup style** (Classic, Kobo, Kindle).
+3. Pick a look under **Appearance > Popup style** (Classic, Kobo, Kobo Compact, Kindle).
 4. Choose your footer buttons under **Context menu > Buttons shown in preview**.
 
 <details>
@@ -171,12 +177,14 @@ The suite covers the FastDict modules (`dictzip`, `stardict`, `engine`), Word Re
 
 ### Look up and navigate
 
-| Gesture                        | Result                                                             |
-| ------------------------------ | ------------------------------------------------------------------ |
-| Long-press a word              | Opens the floating card.                                           |
-| Tap a word inside a definition | Opens a cascade card; use the breadcrumb to go back.               |
-| Previous / next arrows         | Move between results from different dictionaries (`1/3`).          |
-| Footer button                  | Highlight, Wikipedia, Translate, Fulltext search, Save for review. |
+| Gesture                        | Result                                                                                                  |
+| ------------------------------ | ------------------------------------------------------------------------------------------------------- |
+| Long-press a word              | Opens the floating card.                                                                                |
+| Tap a word inside a definition | Opens a cascade card (also works inside Word Review definitions); use the breadcrumb to go back.        |
+| Previous / next arrows         | Move between results from different dictionaries (`1/3`).                                               |
+| Previous / next word buttons   | Step to adjacent headwords in the active dictionary (via FastDict; enable in button settings).          |
+| Edit word button               | Edit the looked-up word (e.g. remove accents or diacritics) and re-run the lookup (enable in button settings). |
+| Action button                  | Highlight, Wikipedia, Translate, Fulltext search, Save for review, or third-party plugin actions.       |
 
 ### Menu paths
 
@@ -190,12 +198,13 @@ Floating Dictionary
 |-- Dictionary    > Dictionary Order, Fast Lookups (FastDict)
 |-- Context Menu  > Buttons Shown in Preview, Enable Small Menu,
 |                   Small Menu Buttons, Other Plugins, Smart Highlight
-`-- Word Review
+|-- Word Review
+`-- About
 ```
 
 ### Word Review
 
-Use **Save for review** from the card or the small selection menu. Saved words are tied to the book they came from, and a review card can appear when you open a book (mastered words are never picked). The destination is configurable:
+Use **Save for review** from the card or the small selection menu. Saved words are tied to the book they came from, and a review card appears when you open or resume a book (defaults to **Only saved words**, so books with no saved words show no popup, and mastered words are never picked). The destination is configurable:
 
 | Destination          | Behavior                                    |
 | -------------------- | ------------------------------------------- |
@@ -224,7 +233,7 @@ Use **Floating Dictionary > Check for Updates**, or replace the `FloatDict.koplu
 
 - **Language:** interface language of the plugin.
 - **Preview Font / Popup Font Size:** typography inside the card.
-- **Popup Style:** Classic, Kobo or Kindle.
+- **Popup Style:** Classic, Kobo, Kobo Compact or Kindle.
 - **Popup Position:** *Near word* or *Screen edge*. Kindle always uses *Screen edge*; switching back restores your previous choice.
 - **Card Height:** maximum height as a percentage of the screen.
 - **Popup Border:** thickness and darkness.
@@ -232,12 +241,12 @@ Use **Floating Dictionary > Check for Updates**, or replace the `FloatDict.koplu
 
 **Dictionary**
 
-- **Dictionary Order:** select a dictionary, then *Move up* / *Move down*; the top one is searched first.
+- **Dictionary Order:** respects KOReader's dictionary presets, profiles and per-book order by default. Select a dictionary and use *Move up* / *Move down* to override the order, or *Reset to default* to return to KOReader's order.
 - **Fast Lookups (FastDict):** on/off. See [Acknowledgements](#acknowledgements).
 
 **Context menu**
 
-- **Buttons Shown in Preview:** show/hide, reorder, rename (empty text restores the default label) and re-icon text buttons. Icons are the `.svg` files in `floatingdictionary-images/` (pencil, translate, bookmark, highlighter, Wikipedia, magnifier and more); drop your own black 40×40 SVG there and it shows up in the picker without a restart.
+- **Buttons Shown in Preview:** show/hide, reorder, rename (empty text restores the default label) and re-icon buttons through the visual SVG icon picker modal. Optional **Edit word** (off by default) opens a pre-filled input dialog to tweak the looked-up word and re-run the lookup without closing the card on cancel. Optional **Previous word** and **Next word** buttons (off by default) step through adjacent FastDict entries. Icons are the `.svg` files in `floatingdictionary-images/` (pencil, translate, bookmark, highlighter, Wikipedia, magnifier, arrows and more); drop your own black 40×40 SVG there and it shows up in the picker without a restart.
 - **Enable Small Menu / Small Menu Buttons:** up to five buttons, including *Add Note* and third-party buttons, each with its own text.
 - **Other Plugins:** master switch plus per-button *Move up/down*, *Hide/Show*, *Button text*, *Button icon*. When activated, the card closes, the other plugin runs, and the original highlight clears when its window closes.
 - **Smart Highlight:** 2+ word selections become instant highlights; single words are unaffected. Off by default.
@@ -272,6 +281,11 @@ Word Review keeps a per-book history file named `wordreview_history.lua`.
 
 <details>
 <summary><b>Changelog</b></summary>
+
+**6.3.0**
+
+- *Added:* **Kobo Compact** popup style with header buttons beside the headword; visual SVG icon picker modal for button icons; optional **Edit word** action (off by default) to edit the looked-up word and re-run the lookup; nearby dictionary word browsing (**Previous word** / **Next word** buttons via FastDict); cascade lookups from Word Review definitions; Italian translation (`l10n/it.po`) and complete translations across all catalogs.
+- *Fixed:* Highlight styles submenu now reliably captures and opens; small selection menu avoids overlapping the dictionary card near screen edges; built-in Vocabulary Builder detection now checks `ui.vocabbuilder` (enabling the **Save destination** menu and word mirroring); dictionary lookups now respect KOReader dictionary presets, profiles and per-book order by default (with **Reset to default** in Dictionary Order); Word Review and FastDict nearby-word lookups stay scoped to active dictionaries; Word Review now defaults its word source to **Only saved words** (preventing unwanted popups or startup scans on books without saved words).
 
 **6.2.5: first FloatDict release**
 
@@ -311,6 +325,16 @@ The original author left the code free to use "with complete freedom," and Float
 - **DisastrousPatience83**, author of the original [Floating Dictionary](https://github.com/DisastrousPatience83/Floating-Dictionary.koplugin).
 - **asxelot** and [fastdict.koplugin](https://github.com/asxelot/fastdict.koplugin), the project behind FastDict.
 - The **[KOReader](https://github.com/koreader/koreader)** project and the authors of **StarDict** and **sdcv**, whose formats and behavior FastDict follows.
+
+## Star History
+
+<a href="https://www.star-history.com/#imanubdesigner/floatdict.koplugin&Date">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=imanubdesigner/floatdict.koplugin&type=Date&theme=dark">
+    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=imanubdesigner/floatdict.koplugin&type=Date">
+    <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=imanubdesigner/floatdict.koplugin&type=Date">
+  </picture>
+</a>
 
 ---
 
