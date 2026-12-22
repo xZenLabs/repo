@@ -2,7 +2,7 @@
 
 See where the places in your book are, on an offline world map, or on the maps printed in the book itself. Scan a book once, then glance at the map while you read.
 
-**Version:** 2.6.4  
+**Version:** 2.6.5  
 **Works with:** EPUB books. Looking up a single name also works in PDFs.  
 **Needs:** a one-time 62 MB map download, and your own Google Gemini API key to scan books.
 
@@ -36,7 +36,7 @@ See where the places in your book are, on an offline world map, or on the maps p
 - **Show on Map** looks up a name you select in the text and opens the map on it, with the book's other places around it. It needs no scan and no internet.
 - **Edit** a pin to correct it, or hold your finger on the map to add a place. A place shown as Other can be given another symbol with **Change Symbol**. Your changes are kept if you scan again.
 - **Hide from Map**, under Edit, keeps a place off the map, the sleep screen and My Atlas. It stays in the List of Places, marked (Hidden), and **Show on Map Again** brings it back.
-- **My Atlas** is a world map of the countries, capitals, cities and towns from the scanned books on this device, as far as you've read them. Its list can show just one of those kinds. Under **Settings → Atlas Settings**, **Places to Show** picks the kinds on the map, **Finished Books Only** leaves out what you are still reading, and **Keep Deleted Books in My Atlas** also shows books you deleted and books that are only on your other devices.
+- **My Atlas** is a world map of the countries, capitals, cities and towns from the scanned books on this device, as far as you've read them. Its list can show just one of those kinds. The **shuffle** button (two crossing arrows) goes to a random place, close up, with a quote from the book it is in. Tap the card, or the button again, for another. Under **Settings → Atlas Settings**, **Places to Show** picks the kinds on the map, **Finished Books Only** leaves out what you are still reading, and **Keep Deleted Books in My Atlas** also shows books you deleted and books that are only on your other devices.
 - **Spoiler Guard** hides places that come up after your page. It is on for fiction and off for history. A scan works out which the book is, and you can change either: **This Book → Book Type**, or Spoiler Guard itself, which each book remembers.
 
 After a scan, the map and the list work without internet.
@@ -90,7 +90,7 @@ Each map is named by the title printed on it, such as "The South", which Gemini 
 
 ## Install
 
-1. Install **Whereabouts** from the Storefront plugin, or do it by hand: download `Whereabouts_v2.6.4_Manual_Install.zip` from [Releases](https://github.com/kar1walsh/whereabouts.koplugin/releases), unzip it, and copy the `whereabouts.koplugin` folder into `koreader/plugins/`.
+1. Install **Whereabouts** from the Storefront plugin, or do it by hand: download `Whereabouts_v2.6.5_Manual_Install.zip` from [Releases](https://github.com/kar1walsh/whereabouts.koplugin/releases), unzip it, and copy the `whereabouts.koplugin` folder into `koreader/plugins/`.
 2. Restart KOReader and open a book.
 3. Open **Tools → Whereabouts → Open Map**. The first time, it offers to download the world map. You can keep reading while it downloads, and carry on later if the Wi-Fi drops.
 

@@ -1,3 +1,15 @@
+# v2.6.5 · 2026-12-22
+
+**My Atlas**
+- A new **shuffle** button (two crossing arrows) goes to a random place from your books, close up, with a card like the sleep screen's: the place, a quote and the book it is in. A place with no quote comes with its name and book.
+- Every place comes up once before any comes again. It picks from the places that Atlas Settings show.
+- Tap the card, or the button again, for another place. Drag the map, or tap beside the card, to put it away.
+
+**Please know**
+- This version was tested in KOReader on a computer. It has not been tried on a Kobo or an Android device, so reports are very welcome.
+- There is no new map to download.
+- To update, replace the whole `whereabouts.koplugin` folder. Your map, API key and scanned books are kept.
+
 # v2.6.4 · 2026-12-22
 
 **World map**
@@ -70,32 +82,5 @@ Mostly fixes to what was new in 2.6.0.
 
 **Please know**
 - This version was tested in KOReader on a computer, with made-up answers in place of Gemini's. It has not been tried on a Kobo or an Android device, so reports are very welcome.
-- There is no new map to download.
-- To update, replace the whole `whereabouts.koplugin` folder. Your map, API key and scanned books are kept.
-
-# v2.6.0 · 2026-12-21
-
-**Coordinates: the same maps on all your devices**
-- Scan a book on one device and its map comes to your others. Choose Settings → Coordinates (Sync Devices) → Get Coordinates, and type the code on the other device. It is off until you do this, and needs no account.
-- What is sent is locked with your code before it leaves the device. The book's text, the quotes and your Gemini key are never sent. The [README](https://github.com/kar1walsh/whereabouts.koplugin#what-is-sent-if-you-use-coordinates) says exactly what is sent, where it goes and how to erase it.
-
-**My Atlas**
-- A world map of the countries, capitals, cities and towns from all your scanned books, as far as you've read them, with a list you can filter.
-
-**Sleep screen**
-- The map now moves with the story and shows a line from the book. Or it shows My Atlas, at another place each time.
-- Endpaper Map: when you finish a scanned book, a map of all its places comes up once and is saved as a picture.
-
-**Places and books**
-- Hide from Map keeps a place off the map.
-- The map always uses the book's own name for a place; its card shows today's name.
-- Places a scan passed over are filled in, also for books you've already scanned.
-- Spoiler Guard is now on for fiction and off for history, until you change it for a book. A scan works out which it is.
-- Hold a map in the Maps list to make it the one a book opens on.
-
-**Please know**
-- Coordinates, My Atlas and the sleep screens were tried on two Kindles. The last fixes were tested in KOReader on a computer only. It has not been tried on a Kobo or an Android device, so reports are very welcome.
-- The history or fiction guess is new. If it is wrong, change it under This Book → Book Type.
-- Coordinates needs the same book file on each device.
 - There is no new map to download.
 - To update, replace the whole `whereabouts.koplugin` folder. Your map, API key and scanned books are kept.
