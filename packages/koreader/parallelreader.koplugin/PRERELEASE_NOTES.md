@@ -1,3 +1,11 @@
+# experimental1.1 · 2026-12-22
+
+Second pre-release for v2.0:
+
+1. Option to change day/night mode 
+2. Switch the active panel quickly by tapping the separator bar. 
+3. Session names
+
 # experimental1.0 · 2026-12-21
 
 ## Changes: 
