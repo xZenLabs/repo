@@ -1,3 +1,26 @@
+# 26.12.21-beta · 2026-12-22
+
+This beta brings your **X-Ray** data to the Nimbus web reader.
+
+### New
+
+- **X-Ray in the web reader.** If you use the X-Ray plugin, Nimbus now syncs what it knows about your books. Open the contents panel in the web app to browse characters, places and terms, or select a name and tap look up.
+- **No spoilers.** The web reader only shows what X-Ray has unlocked up to the page you're on.
+
+### Good to know
+
+- You need the X-Ray plugin, and X-Ray data already created for the book in KOReader. The web reader shows that data but can't create new entries.
+- Your X-Ray data goes to your own cloud storage the next time the book syncs. This is part of the ratings and book details sync, so it's off if you turned that off.
+- Nimbus only reads X-Ray's files and never changes them.
+
+### Also new in the web app
+
+The web reader got a big update too, and *you don't need this beta for it*: more fonts and themes, search, footnote popups, a dictionary, read aloud, and bookmarks that sync with KOReader.
+
+If something looks off, please [open an issue](https://github.com/ultimatejimmy/nimbus/issues).
+
+**Full Changelog**: https://github.com/ultimatejimmy/nimbus/compare/26.12.16...26.12.21-beta
+
 # 26.12.14-beta · 2026-12-14
 
 A small follow-up to the multiple accounts beta.
@@ -91,28 +114,3 @@ This is a beta, so please let me know how the import goes, especially with a big
 
 
 **Full Changelog**: https://github.com/ultimatejimmy/nimbus/compare/26.12.5-beta...26.12.7-beta
-
-# 26.12.5-beta · 2026-12-05
-
-This beta gives you a say before Nimbus moves any books, and carries your ratings, reviews and covers between devices.
-
-## New
-
-- **Ratings, reviews and covers now sync.** Your star rating, review, custom cover and edited book details follow you to your other e-readers. They show up when you open the book. Turn off *Sync Ratings & Covers* under **Reading Sync** if you'd rather not.
-
-## Changed
-
-- **Nimbus asks before moving books.** After a sync, you'll see how many books would move and where. Choose **Move**, **Not now** or **Always move**.
-- **Tidier folders.** Folders left empty by a move are removed.
-- **You decide about leftovers.** If a folder only has hidden files or old reading data in it, Nimbus asks whether to keep or remove it.
-- **Nothing gets left behind.** Extra files in a book's `.sdr` folder now move with the book.
-
-## Good to know
-
-- Update all your e-readers so ratings and covers can sync between them.
-- The web app doesn't show ratings, reviews or custom covers yet.
-- Books that an earlier beta already moved stay where they are.
-
-This is a beta, so please let me know if anything moves, or doesn't, in a way you didn't expect.
-
-**Full Changelog**: https://github.com/ultimatejimmy/nimbus/compare/calibre-26.12.7...26.12.5-beta

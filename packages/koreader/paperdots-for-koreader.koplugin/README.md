@@ -33,7 +33,7 @@ A KOReader plugin that adds paper-like textures and visual enhancements to your 
 - **Paper Dots:** Procedural paper textures with multiple styles.
 - **Ink Variation:** Adds subtle variations to text ink for a more natural appearance.
 - **Background Images:** Use custom reading backgrounds with adjustable opacity and blur, including Warm Light support.
-- **Page-Turn Animations:** Three animation styles.
+- **Page-Turn Animations** 
 - **Margin Styles** 
 
 ## Installation
