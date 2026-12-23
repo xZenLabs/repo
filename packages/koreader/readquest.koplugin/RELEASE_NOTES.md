@@ -1,3 +1,11 @@
+# v4.0.0 · 2026-12-23
+
+ReadQuest-4.0.0
+- Customize KOReader's native menu appearance (Settings > ReadQuest > ReadQuest Menu).
+- Customize ReadQuest UX: font family, font size, button corner radius, and icon size.
+- Add a custom name in the Reader Profile info panel.
+- Switch Decorative Image options to a popup UI in Background Reading Frames.
+
 # v3.9.9 · 2026-12-20
 
 1. New UI: Full-screen (100% viewport) cover layout.
@@ -18,7 +26,3 @@ Fix Custom layout sleep screen
 
 1. Fixes swiping down ppw6, Oasis.
 2. New Custom Sleep
-
-# v3.9.3 · 2026-12-16
-
-Add sleep screen options

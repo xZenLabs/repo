@@ -1,3 +1,15 @@
+# v0.8.12 · 2026-12-23
+
+本次为 `v0.8.11` 的紧急兼容性修复版本，恢复了因主仓代码清理误删的外部书源插件公共接口，并补充了对应的回归测试。
+
+### 问题修复
+- **微信读书等书源兼容**：恢复 `StatsDB.bookTotals`、`BookDB.hideMissing` 与 `Mem.chapterUnpackWhat`，修复微信读书同步阅读统计、书架分批导入及章节解包时报错的问题。
+- **书源详情页落库兼容**：恢复 `Store.rememberDetail`，修复 31 个外部书源插件在拉取书籍详情落库时报错的问题。
+- **番茄漫画等书源解密兼容**：恢复 `Gcm.ctr` 与 `crypto.des` 模块，修复番茄漫画页图解密及依赖 DES 的旧版书源兼容问题。
+- **旧版外部书源模块兼容**：恢复 `source.ua_setting` 与 `source.with_chapter_uid` 模块，兼容仍引用主仓旧模块的已安装书源插件。
+
+**完整变更对比**：https://github.com/AnkioTomas/moon/compare/v0.8.11...v0.8.12
+
 # v0.8.11 · 2026-12-23
 
 ## 月读 v0.8.11
@@ -162,44 +174,3 @@ KOReader 插件包：`book.koplugin-v0.8.8.zip`
 ### 完整对比
 
 https://github.com/AnkioTomas/moon/compare/v0.8.7...v0.8.8
-
-# v0.8.7 · 2026-12-04
-
-## 月读 v0.8.7
-
-KOReader 插件包：`book.koplugin-v0.8.7.zip`
-
-输入法词库（整库，手动 sideload）：`dictionary.sqlite3 dictionary-wubi.sqlite3 dictionary-cangjie.sqlite3 dictionary-zhuyin.sqlite3`
-
-安装：解压后将 `book.koplugin` 复制到 `koreader/plugins/`，然后重启。
-
-词库 sideload：下载对应布局的词库，直接放入 `koreader/.moon/`
-（与 `book.sqlite3` 同级）。附件已使用最终文件名，无需重命名。
-
-### 更新内容
-
-相对上一版本 `v0.8.6`：
-
-#### 新功能
-
-- :sparkles: (typeset): 新增排版功能：可混搭的 CSS 排版风格，不改书籍文件 (f9cf3da8)
-- :sparkles: (ui): 设置列表支持分组标题与分页，用分组代替二级目录 (6d8d2a9b)
-- :sparkles: (reader): 衍生版 meta.json 支持 editions 多副本声明，兼容第三方副本（如文笺） (c229fec1)
-- :sparkles: (desktop): 长按底栏页签可左移 / 右移调整顺序 (aac61c6b)
-
-#### 修复
-
-- :bug: (ui): 页内页签改用不可被扩展改写的 Tabbar.plain (d3c15541)
-- :bug: (nightmode): K4 白天文字不再反相 (dff504ac)
-
-#### 重构
-
-- :recycle: (sidebar): 侧栏页改由 reader.side_pages 挂点登记，侧栏不再认识功能 (866b5b45)
-
-#### 变更
-
-- :globe_with_meridians: (desktop): 补底栏「左移 / 右移」的英文与繁体译文 (6cf2d42b)
-
-### 完整对比
-
-https://github.com/AnkioTomas/moon/compare/v0.8.6...v0.8.7
