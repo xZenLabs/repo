@@ -2,7 +2,7 @@
 
 See where the places in your book are, on an offline world map, or on the maps printed in the book itself. Scan a book once, then glance at the map while you read.
 
-**Version:** 2.6.5  
+**Version:** 2.7.0  
 **Works with:** EPUB books. Looking up a single name also works in PDFs.  
 **Needs:** a one-time 62 MB map download, and your own Google Gemini API key to scan books.
 
@@ -18,7 +18,9 @@ See where the places in your book are, on an offline world map, or on the maps p
 | **Map Sleep Screen: where the story is now** | **Or My Atlas, at another place each time** |
 | <img src="images/sleep-book.png" width="300" alt="Sleep screen with a map of the South China Sea, the book's cover, chapter, a quote and a progress bar"> | <img src="images/sleep-atlas.png" width="300" alt="Sleep screen close up on one place of the atlas, with a quote from the book it is in"> |
 | **Endpaper Map: when you finish a book** | **Coordinates: the same maps on all your devices** |
-| <img src="images/endpaper-map.png" width="300" alt="Picture of a finished book's map with its most mentioned places below"> | <img src="images/coordinates.png" width="300" alt="The Coordinates menu: Show My Coordinates, Sync Coordinates, Remove Coordinates"> |
+| <img src="images/endpaper-map.png" width="300" alt="Picture of a finished book's map with its most mentioned places below"> | <img src="images/coordinates.png" width="300" alt="The Coordinates menu: Show My Coordinates, Sync Coordinates, Sync All Books, Remove Coordinates"> |
+| **My Atlas and Sync All Books, with no book open** | **Changed on two devices: which map to keep** |
+| <img src="images/main-menu.png" width="300" alt="The Whereabouts page in KOReader's main menu with My Atlas and Sync All Books"> | <img src="images/which-map.png" width="300" alt="Question which map to keep: this device Pinned, the other device Unpinned, each with its number of places"> |
 | **Fictional places in the real world: the book's own map** | **Every place, on whichever map shows it** |
 | <img src="images/treasure-island-map.png" width="300" alt="The map in Treasure Island with its places pinned on it"> | <img src="images/places-list.png" width="300" alt="List of places in Treasure Island, with Bristol under On Other Maps"> |
 | **A fictional world** | **A place on the book's map** |
@@ -36,7 +38,7 @@ See where the places in your book are, on an offline world map, or on the maps p
 - **Show on Map** looks up a name you select in the text and opens the map on it, with the book's other places around it. It needs no scan and no internet.
 - **Edit** a pin to correct it, or hold your finger on the map to add a place. A place shown as Other can be given another symbol with **Change Symbol**. Your changes are kept if you scan again.
 - **Hide from Map**, under Edit, keeps a place off the map, the sleep screen and My Atlas. It stays in the List of Places, marked (Hidden), and **Show on Map Again** brings it back.
-- **My Atlas** is a world map of the countries, capitals, cities and towns from the scanned books on this device, as far as you've read them. Its list can show just one of those kinds. The **shuffle** button (two crossing arrows) goes to a random place, close up, with a quote from the book it is in. Tap the card, or the button again, for another. Under **Settings → Atlas Settings**, **Places to Show** picks the kinds on the map, **Finished Books Only** leaves out what you are still reading, and **Keep Deleted Books in My Atlas** also shows books you deleted and books that are only on your other devices.
+- **My Atlas** is a world map of the countries, capitals, cities and towns from the scanned books on this device, as far as you've read them. It also opens without a book, under **Tools → Whereabouts** in KOReader's main menu. Its list can show just one of those kinds. The **shuffle** button (two crossing arrows) goes to a random place, close up, with a quote from the book it is in. Tap the card, or the button again, for another. Under **Settings → Atlas Settings**, **Places to Show** picks the kinds on the map, **Finished Books Only** leaves out what you are still reading, and **Keep Deleted Books in My Atlas** also shows books you deleted and books that are only on your other devices.
 - **Spoiler Guard** hides places that come up after your page. It is on for fiction and off for history. A scan works out which the book is, and you can change either: **This Book → Book Type**, or Spoiler Guard itself, which each book remembers.
 
 After a scan, the map and the list work without internet.
@@ -74,7 +76,9 @@ Scan a book on one device, and its map can come to your others by itself. It is 
 
 After that it syncs whenever Wi-Fi is already on: when you open or close a book, and soon after you change its map. **Sync Coordinates** does it at once. The book must be the same file on both devices. Your settings and API key are not synced.
 
-If the same book's map was changed on two devices, you are asked which one to keep. **Remove Coordinates** stops syncing on that device, and can erase what is online. **Show My Coordinates** shows your code again on any device that has it. Once it is off all of them, it can't be recovered.
+**Sync All Books** does it for every book on the device. It is under **Settings → Coordinates** in a book, and under **Tools → Whereabouts** in KOReader's main menu when no book is open. There is a gesture for it too. It runs in the background: keep reading, and open or close books. Choose it again to see how far it is or to stop it. If Wi-Fi goes, it waits and carries on when Wi-Fi is back. Books you haven't opened yet get their maps as well, ready for when you do, and KOReader still shows them as new. A map that was changed on two devices is left alone until you open that book.
+
+If the same book's map was changed on two devices, you are asked which one to keep when you open the book. The question shows how many places each map has, and whether it is **Pinned** (Gemini has scanned the book) or **Unpinned** (it hasn't). **Remove Coordinates** stops syncing on that device, and can erase what is online. **Show My Coordinates** shows your code again on any device that has it. Once it is off all of them, it can't be recovered.
 
 ## Books with their own map
 
@@ -90,7 +94,7 @@ Each map is named by the title printed on it, such as "The South", which Gemini 
 
 ## Install
 
-1. Install **Whereabouts** from the Storefront plugin, or do it by hand: download `Whereabouts_v2.6.5_Manual_Install.zip` from [Releases](https://github.com/kar1walsh/whereabouts.koplugin/releases), unzip it, and copy the `whereabouts.koplugin` folder into `koreader/plugins/`.
+1. Install **Whereabouts** from the Storefront plugin, or do it by hand: download `Whereabouts_v2.7.0_Manual_Install.zip` from [Releases](https://github.com/kar1walsh/whereabouts.koplugin/releases), unzip it, and copy the `whereabouts.koplugin` folder into `koreader/plugins/`.
 2. Restart KOReader and open a book.
 3. Open **Tools → Whereabouts → Open Map**. The first time, it offers to download the world map. You can keep reading while it downloads, and carry on later if the Wi-Fi drops.
 
@@ -138,7 +142,7 @@ Nothing, until you choose **Get Coordinates** or **Enter Coordinates**.
 
 ## Tested on
 
-Kindle Paperwhite 4 with KOReader 2026.07.1. Coordinates, My Atlas and the new sleep screens were tried on two Kindles; the changes from 2.6.1 on were tested in KOReader on a computer only, with made-up answers in place of Gemini's. It has not been tested on Kobo, Android or other devices yet. From 1.1.0, devices without `curl`, such as Kobo and Android, use KOReader's own connection for scans and the map download. Reports from those devices are very welcome.
+Kindle Paperwhite 4 with KOReader 2026.07.1. Coordinates, Sync All Books, My Atlas and the sleep screens were tried on two Kindles; the other changes from 2.6.1 on were tested mostly in KOReader on a computer, with made-up answers in place of Gemini's. It has not been tested on Kobo, Android or other devices yet. From 1.1.0, devices without `curl`, such as Kobo and Android, use KOReader's own connection for scans and the map download. Reports from those devices are very welcome.
 
 ## Report a problem
 

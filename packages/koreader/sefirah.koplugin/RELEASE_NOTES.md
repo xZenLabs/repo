@@ -1,3 +1,51 @@
+# v1.9 · 2026-12-23
+
+## New features
+
+**Notification center**: a bell at the top of the Library, with a black dot when there is something new. All alerts are kept there, newest first: new chapters, finished downloads and exports, source updates, new extensions in the catalogue, sources down or back online, new Sefirah versions, new quests, progress and levels, streaks at risk, friend requests, ranking changes and manga storage almost full. Tapping a notification about a title or a source opens it; “Clear all” empties the list.
+
+**Hideable header bar** (novel reader): a new option to hide the whole top bar and give the text more room. When it is hidden, tap the top-left corner to go back and the top-right corner to open the settings. Thanks to @Mr-EmPee for this contribution! (#17)
+
+**Update all**: as soon as an extension update is pending, a button at the top of Browse installs them all.
+
+**Continuous reading for manhwa**: a chapter’s images are chained without breaks. Tap the screen to move down (a tap on the side scrolls a full screen) or swipe up; swipe down to go back up. A tap never goes backwards any more, so no more jumping from page 4/15 to page 3. Long press on a panel and zoom are still available, and a tap returns to the strip. AUTO mode switches to continuous reading when at least a third of the images are tall; choose MANHWA in the reader menu to force it, or MANGA to go back to page by page.
+
+**18+ content blocking**: on by default, it hides titles that sites mark as adult (flag, title or genres) from Browse and search. It isn’t perfect: an untagged adult title can still get through, and the first time you open a Spanish manga source is slower. Setting: Settings › “Block 18+ content” (turning it off asks for confirmation). The Library is not filtered.
+
+**Clock and battery** shown at the top of every Sefirah screen.
+
+**Images and GIFs in comments**: comments and reviews with an attachment show it under the text (reviews, paragraph comments and end-of-chapter comments). A comment containing only a GIF is finally visible. On an e-reader, a GIF is shown as a still image; tap it to open it larger.
+
+**Cached ranking**: the ranking (all-time and weekly) and popular titles are saved on the e-reader. Offline, or if the server doesn’t respond, the last copy is shown with a “Last refreshed” line.
+
+**Mixed extensions (manga + novels)**: a new “Mixed” column next to Novels and Manga, in Browse and Sources. First extension concerned: Inmortal Scan.
+
+## Changes
+
+**Ranking**: 15 players on the first page, then 20 per page (instead of 10).
+
+**Novel reader**: the option to hide the chapter title has been removed, replaced by the one that hides the whole header bar.
+
+**Larger images and GIFs in comments**: up to 90% of the screen width and 50% of its height, instead of a blurry thumbnail.
+
+**NovelFire**: long novels load much faster; older chapters show as “Chapter N”.
+
+**Extension name**: tapping the extension name takes you back to its home page, from any page or search, and resets the filters.
+
+## Fixes
+
+**Browse: no more duplicate novels**: when a site repeated a title or returned the same page past the last one, the same novel showed up several times.
+
+**Missing images and GIFs in comments**: old comment caches are ignored and comments are downloaded again with their images.
+
+**Author search**: works on Royal Road, AO3, ZonaTMO, MangaLivre and LNCrawler; the button is hidden for sources that don’t offer it.
+
+**NovelFire**: when the site is down (error 522), the extension switches to its NovelPhoenix mirror.
+
+## Thanks
+
+A big thank you to @Mr-EmPee for his help on this version!
+
 # v1.8.1 · 2026-12-06
 
 ### Fixes
@@ -60,17 +108,3 @@ Translations: missing messages added in all languages.
 
 ### New
 - "Manga · Auto-add to library" option in Settings, to turn this off.
-
-# v1.6 · 2026-11-08
-
-### New
-
-- **10 new extensions**: NovelFull, NovelNinja, BeastNovels, Blume-Verse, Azora Manga, Cenele, RewayahFans, SeaNovel, IxDzs8, Linovelib
-- **Reading speed (words/min)**: measured while reading in the built-in reader, from pages actually read (not a sleeping device, not a skimmed page). Details in the progress centre, can be turned off in Settings.
-- **Leaderboard**: your stats (pages read, chapters, streak, words/min) are shown in the ranking and in a friend's menu.
-- **Novel reader**: option to hide the chapter title (the back arrow and the gear stay, the text gets the room). Asked on first opening, changeable in Settings and in the reading settings.
-- **Chapter list**: opens on the page of the chapter you are reading (option in Settings).
-
-### Changes
-
-No more sources bundled in the plugin: all of them are downloaded from Sefirah Source Hub (Sources tab › “Refresh the catalogue”, Wi-Fi required). The plugin is much lighter. Sources already on your e-reader keep working. Catalogue icons show up right in the Sources tab, and sources you had installed are restored automatically when the catalogue refreshes (if a plugin update wiped them).
