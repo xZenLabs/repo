@@ -14430,7 +14430,7 @@
     {
       "id": "zenpm",
       "name": "ZenPM",
-      "version": "1.7.5",
+      "version": "1.8.0",
       "description": "Zen Package Manager - A package manager (App Store) for E-Readers using KOReader and Kindles",
       "author": "ZenLabs",
       "category": "utility",
@@ -14439,47 +14439,47 @@
       "source": "https://github.com/xZenLabs/zen-pm",
       "source_type": "release",
       "stars": "121",
-      "updated_at": "2026-12-23T05:01:11Z",
-      "published_at": "2026-12-12T10:08:42Z",
+      "updated_at": "2026-12-23T09:50:11Z",
+      "published_at": "2026-12-23T09:49:40Z",
       "prerelease_version": "1.8.0-beta2",
       "prerelease_published_at": "2026-12-21T06:00:48Z",
       "readme_url": "packages/koreader/zenpm.koplugin/README.md",
       "readme_hash": "b0c44d3fe6e49613ed3f4f850d57e14f862cf9d3",
       "release_notes_url": "packages/koreader/zenpm.koplugin/RELEASE_NOTES.md",
-      "release_notes_hash": "cf660e44a74289c1c18584ff41482a5133fac150b7c5d574e9599b112648d78b",
+      "release_notes_hash": "5dc987545c8fdaa99b2a7460f4451a1dddbd01f3b2dd3986a4f746c492f3dc10",
       "prerelease_notes_url": "packages/koreader/zenpm.koplugin/PRERELEASE_NOTES.md",
       "prerelease_notes_hash": "25ef2a7db228026b4af20cae5061f6ad5d38730cd738873d45d1dfffce3590b1",
       "versions_url": "packages/koreader/zenpm.koplugin/versions.json",
       "assets": [
         {
           "arch": "kindle",
-          "asset": "ZenPM-kindle-standalone-1.7.5.zip",
-          "url": "https://github.com/xZenLabs/zen-pm/releases/download/v1.7.5/ZenPM-kindle-standalone-1.7.5.zip",
-          "size": "10279179"
+          "asset": "ZenPM-kindle-standalone-1.8.0.zip",
+          "url": "https://github.com/xZenLabs/zen-pm/releases/download/v1.8.0/ZenPM-kindle-standalone-1.8.0.zip",
+          "size": "10350618"
         },
         {
           "arch": "any",
-          "asset": "ZenPM-koreader-android-1.7.5.zip",
-          "url": "https://github.com/xZenLabs/zen-pm/releases/download/v1.7.5/ZenPM-koreader-android-1.7.5.zip",
-          "size": "315348"
+          "asset": "ZenPM-koreader-android-1.8.0.zip",
+          "url": "https://github.com/xZenLabs/zen-pm/releases/download/v1.8.0/ZenPM-koreader-android-1.8.0.zip",
+          "size": "327175"
         },
         {
           "arch": "any",
-          "asset": "ZenPM-koreader-ereader-1.7.5.zip",
-          "url": "https://github.com/xZenLabs/zen-pm/releases/download/v1.7.5/ZenPM-koreader-ereader-1.7.5.zip",
-          "size": "10056489"
+          "asset": "ZenPM-koreader-ereader-1.8.0.zip",
+          "url": "https://github.com/xZenLabs/zen-pm/releases/download/v1.8.0/ZenPM-koreader-ereader-1.8.0.zip",
+          "size": "10139762"
         },
         {
           "arch": "any",
-          "asset": "ZenPM-koreader-linux-1.7.5.zip",
-          "url": "https://github.com/xZenLabs/zen-pm/releases/download/v1.7.5/ZenPM-koreader-linux-1.7.5.zip",
-          "size": "7740167"
+          "asset": "ZenPM-koreader-linux-1.8.0.zip",
+          "url": "https://github.com/xZenLabs/zen-pm/releases/download/v1.8.0/ZenPM-koreader-linux-1.8.0.zip",
+          "size": "7804112"
         },
         {
           "arch": "any",
-          "asset": "ZenPM-koreader-macos-1.7.5.zip",
-          "url": "https://github.com/xZenLabs/zen-pm/releases/download/v1.7.5/ZenPM-koreader-macos-1.7.5.zip",
-          "size": "10360232"
+          "asset": "ZenPM-koreader-macos-1.8.0.zip",
+          "url": "https://github.com/xZenLabs/zen-pm/releases/download/v1.8.0/ZenPM-koreader-macos-1.8.0.zip",
+          "size": "10450644"
         }
       ]
     },
