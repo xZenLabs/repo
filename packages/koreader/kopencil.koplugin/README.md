@@ -22,7 +22,6 @@
 > | **Current Version** | `v1.02` |
 > | **Author** | [`yanllsama`](https://github.com/yanllsama) |
 > | **Compatibility** | KOReader (`2026.07+` native stylus hook · automatic bridge on older versions) |
-> | **System File Changes** | None required (no `input.lua` modification) |
 > | **Languages** | 10 languages (`en`, `tr`, `de`, `fr`, `es`, `it`, `pt`, `ru`, `ar`, `ja`) |
 
 **KOPencil** is a fast, minimal stylus annotation, drawing, and highlighting plugin for **KOReader** on e-readers (Kobo, Kindle, Android, and more).
