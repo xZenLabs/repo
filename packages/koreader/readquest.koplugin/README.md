@@ -22,8 +22,6 @@ ReadQuest 3.5.xx is a major redesign of the classic ReadQuest experience. It mov
 ---
 
 ## Contents
-
-- [ReadQuest 3.5.xx overview](#highlights)
 - [Screenshot guide — v3.5.66](#screenshots-and-user-guide--v3566)
 - [Getting started](#getting-started)
 - [Book Collection](#book-collection--library-management)
@@ -37,24 +35,6 @@ ReadQuest 3.5.xx is a major redesign of the classic ReadQuest experience. It mov
 - [Data storage and privacy](#data-storage-and-privacy)
 - [Troubleshooting](#troubleshooting)
 - [Archived v3.4.0 RPG documentation](#archived-edition-readquest-v340--rpg-game-rank)
-
----
-## What's New in v3.6.5 (Compared to v3.5.73)
-
-ReadQuest **v3.6.5** refines the ReadQuest UX experience with a new Coverflow library layout, deeper customization for Quick Controls, Home & Navigation shortcuts, and tracked file formats, an upgraded Reader Profile with a 30-day reading enthusiasm gauge, and a unified Weekly Reading Goal dashboard.
-
-| Area | v3.5.73 | v3.6.5 |
-|---|---|---|
-| **Library View Modes** | Grid and List views | Adds **Coverflow / Carousel view** with a bottom thumbnail strip and quick open button |
-| **Top Status Header** | Basic title bar | Displays live clock, date, battery level, a **Quick Controls** shortcut, and a clickable **Rank Badge** |
-| **Library Sidebar** | Tags, Authors, Series, Status, Collections | Adds **Home folder...** shortcut for direct root-folder browsing |
-| **Reader Profile** | Rank, Top 5 books, Quick Stats | Adds a **30-Day Reading Enthusiasm gauge** (0–100 scale from *Low motivation* to *Passionate*) |
-| **Book Details** | Book info and basic actions | Adds explicit **KOReader reading status** toggles (*Currently Reading*, *On hold*, *Finished*, *Reset*) alongside *Like*, *TBR*, *Read again*, *Collections*, *Hide*, and *Delete file* |
-| **Weekly Reading Goal** | Simple weekly page counter | Expanded with 4 structured weekly reading objective cards (*Pages of Perseverance*, *Steady Scholar*, *Library Explorer*, *Daily Discipline*) |
-| **Statistics Data Sources** | Fixed/automatic format filtering | Granular toggle across **55 KOReader-supported file formats** (*E-books*; *PDF, fixed-layout & comics*, etc.) |
-| **Quick Controls & Navigation** | Fixed system toggles & basic shortcuts | Add **+ Plugin** actions in Quick Controls, add **+ Add KOReader plugin shortcut** in Home & Navigation, rename/re-icon shortcuts, and toggle labels |
-
----
 
 ## Screenshots and user guide — v3.6.5
 

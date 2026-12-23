@@ -1,3 +1,26 @@
+# v0.23.0 · 2026-12-23
+
+## 🚀 Features
+- feat(updater): start "Update All" automatically after a delay
+
+## 🐛 Bug Fixes
+- fix(epub): self-close img tags whose src contains a slash
+- fix(epub): point the cover guide reference at the cover page
+- fix(settings): stop saving display-only story fields
+- fix(delete): remove the sidecar wherever KOReader keeps it
+- fix(sidecar): stop rewriting the reading position after a rebuild
+- fix(ui): forget the downloads list when it closes
+- fix(menu): file the menu entry under Tools
+- fix(http): enforce the total request timeout
+- fix(resume): compare chapters by identity key when resuming
+- fix(updater): keep unfetched chapters queued when an update stops early
+- fix(download): stop at a failed chapter instead of saving a placeholder
+- fix(updater): download chapters left over from a cancelled download
+- fix(covers): stop the downloads list drawing freed cover images
+
+## 🧰 Maintenance
+- refactor(menu): remove the unused submenu table
+
 # v0.22.2 · 2026-12-03
 
 ## 🐛 Bug Fixes
@@ -34,8 +57,3 @@
 
 ## 🐛 Bug Fixes
 - fix(http): solve Royal Road's Anubis bot check
-
-# v0.21.1 · 2026-10-12
-
-## 🐛 Bug Fixes
-- fix(updater): pick up a changed cover on update, even with no new chapters
