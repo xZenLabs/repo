@@ -1,3 +1,30 @@
+# v1.2.1 · 2026-12-23
+
+Download **kindledashboard.koplugin.zip** below. Unzip it and copy the `kindledashboard.koplugin` folder into `koreader/plugins/` on your Kindle, then restart KOReader.
+
+Step-by-step install: https://github.com/JohnBumstead/kindle-dashboard/blob/main/docs/INSTALL.md
+
+You need a jailbroken Kindle that already runs KOReader. This zip does not jailbreak a Kindle. KOReader's install page: https://github.com/koreader/koreader/wiki/Installation-on-Kindle-devices
+
+Stock prices need a free Finnhub API key that you create and type in on the Kindle. The zip does not contain a key.
+
+## 1.2.1 — 2026-12-23
+
+### Fixed
+
+- The plugin's one-line description in KOReader's plugin list no longer says stocks stay blank. It now describes the clock, weather, battery meter, and optional stocks.
+- **Clock details** now names the timezone you picked instead of always saying Central. The daylight-saving line matches that zone: US rules for US zones, UK or EU rules for London and Central Europe, and a plain note for zones with no daylight saving.
+- Stock quotes now know the NYSE market holidays. On a holiday the stocks heading shows **Closed**, and the plugin fetches once for the last closing prices instead of polling every 15 minutes. On early-close days (July 3, the day after Thanksgiving, and December 24), the session ends at 12:00 p.m. Central. Holiday dates are worked out by rule, so there is no yearly list to update.
+- The **Stocks** heading now uses the same font size as the weather heading. On the tested Paperwhite the two were already the same size (28), so nothing changes there. On smaller screens the Stocks heading was smaller, and now it matches.
+- **Search for a city** now tries again when nothing is found, so a city typed with a country or region after it, such as "Galway Ireland", still finds the city. If the lookup itself fails, for example with no connection, the message now says the city search failed instead of "No matching city".
+
+### Docs
+
+- Added the market holiday and early-close behavior to the stocks sections.
+- The Paperwhite 1 section in the install guide now points to the quick start, and the jailbreak files link to the right MobileRead thread (Snapshots).
+- Removed the stale note about the plugin list description, and the notes about an older plugin folder name.
+- Wording and date cleanups across the guides.
+
 # v1.2.0 · 2026-11-28
 
 ## 1.2.0 — 2026-11-28
