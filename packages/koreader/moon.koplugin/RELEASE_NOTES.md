@@ -1,3 +1,46 @@
+# v0.8.11 · 2026-12-23
+
+## 月读 v0.8.11
+
+KOReader 插件包：`book.koplugin-v0.8.11.zip`
+
+输入法词库（整库，手动 sideload）：`dictionary.sqlite3 dictionary-wubi.sqlite3 dictionary-cangjie.sqlite3 dictionary-zhuyin.sqlite3`
+
+安装：解压后将 `book.koplugin` 复制到 `koreader/plugins/`，然后重启。
+
+词库 sideload：下载对应布局的词库，直接放入 `koreader/.moon/`
+（与 `book.sqlite3` 同级）。附件已使用最终文件名，无需重命名。
+
+### 更新内容
+
+相对上一版本 `v0.8.10`：
+
+#### 新功能
+
+- **年度阅读回顾（Rewind）**：新增全屏故事流年度总结、年度热力图、记忆瞬间、AI 年度关键词与海报截图分享，支持设置项开关，并针对黑白水墨屏做了纯白无底色高对比适配。
+- **书架与缓存管理**：支持书籍置顶排在最前；账号设置页新增「清理本源全部缓存」（#210）；软删除筛选列表支持恢复已删的书源书籍（#206）。
+- **阅读与同步**：打开 TXT 时提示转为 EPUB；月读同步支持按需关闭书籍配置同步，空快照不再覆盖本地排版；段评支持点赞。
+- **插件与存储**：插件市场已安装列表显示本地版本号（#208），第三方扩展支持声明月读最低版本要求；新增 `cvm` 崩溃转储文件自动清理。
+
+#### 体验与性能优化
+
+- 大文件上传下载改走后台子进程，避免阻塞界面。
+- X-Ray 划词取字改为时间片分批并在翻页重绘后预取，减少翻页卡顿；换书后立即终止旧书任务。
+- 页内标记长句优先占位，避免实体拆碎段评；关闭本地上传不再误删本地书，删书前增加确认提示。
+- 桌面编辑模式放行斜滑截屏手势；清理缓存后立即刷新内存封面缓存，封面写入改原子替换避免损坏旧图。
+
+#### 问题修复
+
+- 修复 KOReader 2026.07 同步注解排序崩溃（#199）。
+- 修复 Komga 等非默认端口 OPDS 因 `Host` 头缺端口无法进入书库（#200）。
+- 修复远程管理进入已删除目录列表失败后无法返回上一级（#234）。
+- 修复 1px 封面或极窄排版触发 `makeLine` 宽度崩溃、划词搜索后选区手柄残留及选区已清时 X-Ray 查询崩溃。
+- 修复壁纸大图解码内存溢出、扫描版 PDF 取上下文卡顿、字体下载文件名兼容、插件自更新后市场仍提示更新、恢复备份跨挂载点失败等问题。
+
+### 完整对比
+
+https://github.com/AnkioTomas/moon/compare/v0.8.10...v0.8.11
+
 # v0.8.10 · 2026-12-05
 
 ## 月读 v0.8.10
@@ -160,40 +203,3 @@ KOReader 插件包：`book.koplugin-v0.8.7.zip`
 ### 完整对比
 
 https://github.com/AnkioTomas/moon/compare/v0.8.6...v0.8.7
-
-# v0.8.6 · 2026-12-03
-
-## 月读 v0.8.6
-
-KOReader 插件包：`book.koplugin-v0.8.6.zip`
-
-输入法词库（整库，手动 sideload）：`dictionary.sqlite3 dictionary-wubi.sqlite3 dictionary-cangjie.sqlite3 dictionary-zhuyin.sqlite3`
-
-安装：解压后将 `book.koplugin` 复制到 `koreader/plugins/`，然后重启。
-
-词库 sideload：下载对应布局的词库，直接放入 `koreader/.moon/`
-（与 `book.sqlite3` 同级）。附件已使用最终文件名，无需重命名。
-
-### 更新内容
-
-相对上一版本 `v0.8.5`：
-
-#### 新功能
-
-- :sparkles: feat(marks): X-Ray 与段评下划线支持波浪/双线样式及粗细、长度调整 (96404fcb)
-- :sparkles: feat(underline): 集成全局正文横线功能 (932f78d2)
-
-#### 修复
-
-- :bug: (fonts): 同族名的用户字体改名区分，Kindle 黑体 / 圆体 / 楷体粗不再被同名字体顶掉 (2598572f)
-- :bug: fix(wallpaper): 开着书改阅读背景立即生效 (0e1866c8)
-
-#### 性能
-
-- :zap: (fonts): 字体选择器扫描复用 FontList 缓存，用户字体优先显示中文文件名 (0febf8d8)
-- :zap: perf(marketplace): 目录刷新走 gzip、增量写库，商店版本未变时只拉首页 (02042a60)
-- :zap: perf(box): 圆角边框、滑轨和进度条改逐行 paintRect，快捷面板与菜单重绘不再逐像素走 Lua (97e405c3)
-
-### 完整对比
-
-https://github.com/AnkioTomas/moon/compare/v0.8.5...v0.8.6
