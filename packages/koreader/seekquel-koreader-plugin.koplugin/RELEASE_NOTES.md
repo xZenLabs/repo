@@ -1,3 +1,15 @@
+# v1.20.2 · 2026-12-22
+
+### What's new
+
+- Reading time is sent again when Seekquel is busy. Before, a busy moment on our side could hold your reading time back until later; now the add-on tries again on its own.
+
+### Install
+
+Already paired? The add-on updates itself: open Seekquel in KOReader's menu and accept the update when it is offered.
+
+New install: download seekquel.koplugin-v1.20.2.zip below, unzip it, and copy the seekquel.koplugin folder into KOReader's plugins folder. Restart KOReader, then open Seekquel from the menu to pair.
+
 # v1.20.1 · 2026-12-18
 
 ### What's new
@@ -47,16 +59,3 @@ New install: download seekquel.koplugin-v1.19.0.zip below, unzip it, and copy th
 Already paired? The add-on updates itself: open Seekquel in KOReader's menu and accept the update when it is offered.
 
 New install: download seekquel.koplugin-v1.18.3.zip below, unzip it, and copy the seekquel.koplugin folder into KOReader's plugins folder. Restart KOReader, then open Seekquel from the menu to pair.
-
-# v1.18.2 · 2026-11-22
-
-### What's new
-
-- Reading time is now read from every record KOReader keeps for a book. When KOReader had filed a book's reading under more than one record, the add-on only looked at the first, so some reading never reached Seekquel.
-- Your reader's hourly report now says what KOReader's statistics hold for the book you last read, so a reading-time problem can be found without you sending anything.
-
-### Install
-
-Already paired? The add-on updates itself: open Seekquel in KOReader's menu and accept the update when it is offered.
-
-New install: download seekquel.koplugin-v1.18.2.zip below, unzip it, and copy the seekquel.koplugin folder into KOReader's plugins folder. Restart KOReader, then open Seekquel from the menu to pair.
