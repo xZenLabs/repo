@@ -1,3 +1,31 @@
+# 26.12.23-beta · 2026-12-23
+
+Lighter background catalog refreshes, and an optional mirror for slow GitHub downloads.
+
+## Background catalog refresh
+One user reported KOReader closing while Storefront refreshed its catalog on a device with little memory (#5102). This beta makes those refreshes lighter and keeps them out of your way.
+
+- **Opening Storefront is gentler on memory.** The refresh it starts now waits until there is enough free memory, and can be stopped if memory runs low.
+- **Automatic refreshes fail silently.** If one can't finish, you keep browsing the catalog you already have.
+- **No repeat crashes.** If KOReader closes unexpectedly during an automatic refresh, Storefront waits 24 hours before trying another. You can still refresh manually, and any successful refresh ends the wait.
+- **Less to download.** ReaderBackdrop's list is no longer downloaded twice, and automatic refreshes leave font previews until you open the Fonts tab.
+- **Finished work is kept.** If a refresh stops partway, the catalogs it already finished are saved instead of downloaded again.
+
+## GitHub download mirror (optional)
+If downloads from GitHub are slow or blocked where you live, you can now set a mirror in **Settings → Catalog & Search → GitHub download mirror**. Thanks to @kadaliao for contributing this.
+
+- **Off by default.** Nothing changes unless you enter a mirror address, which must start with `https://`.
+- Storefront tries GitHub first and uses the mirror only if that fails. Turn on **Always use mirror** to try the mirror first.
+- The mirror is a third-party service, so Storefront checks each mirrored file against its published checksum and rejects it if they don't match. Downloads without a published checksum always come directly from GitHub.
+
+## Notes
+- I couldn't reproduce the crash in #5102, so I can't promise it's fixed. If KOReader still closes during a refresh, please attach your log to that issue. It now records memory use at each step.
+
+## New Contributors
+* @kadaliao made their first contribution in https://github.com/ultimatejimmy/storefront.koplugin/pull/5094
+
+**Full Changelog**: https://github.com/ultimatejimmy/storefront.koplugin/compare/26.12.19-beta...26.12.23-beta
+
 # 26.12.19-beta · 2026-12-18
 
 New font filters and a Traditional Chinese translation.
@@ -57,23 +85,3 @@ A small beta with one fix for phones.
 - **Screensaver tiles are no longer stretched on phones.** On tall, narrow screens, tiles were taller than their pictures and showed blank space above and below. They now match the picture's shape. Kindles and tablets are unchanged.
 
 **Full Changelog**: https://github.com/ultimatejimmy/storefront.koplugin/compare/26.12.15...26.12.16-beta
-
-# 26.12.14-beta2 · 2026-12-14
-
-A quick beta that fixes the Featured tab in Screensavers.
-
-## Featured screensavers
-- **Newly featured screensavers now show first.** They were sometimes buried far down the list even though they showed first on the website.
-- **Featured now alternates between catalogs**, like *Most Downloaded* does after the featured screensavers.
-
-## Featured collections
-- **Collections can now be featured.** A featured collection appears as a card at the front of the *Featured* tab, with its cover and number of wallpapers. Tap it to open the collection.
-- Collection cards only show in the plain *Featured* view, not while you're searching, filtering or inside a collection.
-- The *Collections* button still lists every collection.
-
-## Heads up
-- **ReaderBackdrop images are paused for now.** They've changed how apps can access their catalog, and I've asked them about restoring it. Until then, only Storefront's own screensavers are in the list.
-
-**Full Changelog**: https://github.com/ultimatejimmy/storefront.koplugin/compare/26.12.14-beta...26.12.14-beta2
-
-**Full Changelog**: https://github.com/ultimatejimmy/storefront.koplugin/compare/26.12.14-beta...26.12.14-beta2

@@ -1,3 +1,17 @@
+# v1.47.0 · 2026-12-23
+
+# [1.47.0](https://github.com/BaconDroid/rakuyomi/compare/v1.46.5...v1.47.0) (2026-12-23)
+
+
+### Bug Fixes
+
+* **e2e:** let the testing plugin load and accept large UI dumps ([#87](https://github.com/BaconDroid/rakuyomi/issues/87)) ([fafc538](https://github.com/BaconDroid/rakuyomi/commit/fafc5388b77bfbe5dbfb0b03880422a227a8593a))
+
+
+### Features
+
+* release the Phase 1 simplification ([1b29b45](https://github.com/BaconDroid/rakuyomi/commit/1b29b45f2c8655633cf0da4d7036c779468f1940)), closes [88-#90](https://github.com/88-/issues/90)
+
 # v1.46.5 · 2026-12-19
 
 ## [1.46.5](https://github.com/BaconDroid/rakuyomi/compare/v1.46.4...v1.46.5) (2026-12-19)
@@ -33,12 +47,3 @@
 ### Bug Fixes
 
 * **source:** accept a missing locale in the next parse_date import ([#81](https://github.com/BaconDroid/rakuyomi/issues/81)) ([a8788dc](https://github.com/BaconDroid/rakuyomi/commit/a8788dc038402e64180296d31f1ca2e800ba4b7e))
-
-# v1.46.1 · 2026-12-19
-
-## [1.46.1](https://github.com/BaconDroid/rakuyomi/compare/v1.46.0...v1.46.1) (2026-12-19)
-
-
-### Bug Fixes
-
-* **source:** read the next result length without over-reading ([#82](https://github.com/BaconDroid/rakuyomi/issues/82)) ([6f1cba1](https://github.com/BaconDroid/rakuyomi/commit/6f1cba1c11e191bcd10d85d5749d15135dcb2050))

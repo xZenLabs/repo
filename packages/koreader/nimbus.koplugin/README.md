@@ -16,6 +16,8 @@ Browse your library in folders, select several items at once and move them, from
 
 ### Web App (PWA)
 
+![Nimbus Web App — Home](docs/screenshots/web-home.png)
+
 ![Nimbus Web App — Cloud Library](docs/screenshots/web-library-dark.png)
 
 | Built-in EPUB/PDF Reader | Highlights & Obsidian Export |
