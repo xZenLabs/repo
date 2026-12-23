@@ -1,3 +1,24 @@
+# 26.12.23-beta · 2026-12-23
+
+**Nimbus update: faster syncing in KOReader (beta), and Calibre now checks before replacing your edits**
+
+Hey all, I have two Nimbus updates today: a beta for the KOReader plugin and a regular release for the Calibre plugin. Both work with something new in the web app: you can now edit book details and pick covers there.
+
+## KOReader plugin 26.12.23-beta
+
+- **Faster syncing.** Syncing always felt slow to me, so I went looking for why. Nimbus was making a lot of small trips to your cloud, and now it makes far fewer, especially when you close a book. Google Drive and OneDrive improve the most.
+- **Quicker to sleep.** When your device goes to sleep, Nimbus only sends your latest reading position and changes to the book. Reading stats follow at a later sync, such as when you close the book.
+- **Web app edits show up in KOReader.** Titles, authors, series and covers you change in the web app now appear in your Nimbus library.
+- **Fixed: edited books mistaken for duplicates.** Nimbus could remove a book from your cloud if its edited title or ISBN matched another one. *If you edit books in the web app, please update all your KOReader devices.*
+- **Fixed: old covers sticking around.** A cover you changed on another device now replaces the old one.
+
+If you skipped the last beta, this one also includes **X-Ray in the web reader**. If you use the X-Ray plugin, you can look up characters, places and terms in the web app, without spoilers past the page you're on.
+
+This is a beta, so I'd love to hear how syncing feels on your device, especially on Kobo, Kindle and Android.
+
+
+**Full Changelog**: https://github.com/ultimatejimmy/nimbus/compare/26.12.21-beta...26.12.23-beta
+
 # 26.12.21-beta · 2026-12-22
 
 This beta brings your **X-Ray** data to the Nimbus web reader.
@@ -86,31 +107,3 @@ This is a beta, so let me know if anything looks off.
 
 
 **Full Changelog**: https://github.com/ultimatejimmy/nimbus/compare/26.12.7-beta...26.12.7-beta2
-
-# 26.12.7-beta · 2026-12-07
-
-This beta lets you bring in books that are already sitting in your cloud storage, like a Calibre library, without uploading them again.
-
-## New
-
-- **Import books from your cloud.** Pick a folder in OneDrive, Dropbox or WebDAV and Nimbus copies its books into your library, with titles, authors, series and covers. You'll find it under **⋯ → Import from Cloud Folder...** in the library, on an empty Cloud tab, and in **Settings → Cloud Storage**.
-- **You see the cost first.** Before anything is copied, Nimbus tells you how many books it found and how much extra cloud storage they'll take.
-- **Your original folder is never touched.** Nimbus only reads it. Added more books later? Import again and the ones you already have are skipped.
-- **Big library? Use the web app.** The import screen has a QR code that opens the same import in the web app, which is much faster for hundreds of books.
-
-## Changed
-
-- **No more automatic downloads.** New cloud books stay in the cloud until you tap them.
-- **"Remote Folder" is now "Nimbus Folder".** It's where Nimbus keeps its own books and data. If you point it at a Calibre library, Nimbus offers to import those books instead.
-
-## Good to know
-
-- Not available on Google Drive, which doesn't let Nimbus see books it didn't add itself.
-- On Dropbox, put the books inside Nimbus's own folder (under *Apps*) first.
-- Books from a Calibre library land at the top of your library rather than in a folder per author. Books in a series still group together.
-- The web app has the import too, under **Import from Cloud** in the Library.
-
-This is a beta, so please let me know how the import goes, especially with a big library.
-
-
-**Full Changelog**: https://github.com/ultimatejimmy/nimbus/compare/26.12.5-beta...26.12.7-beta

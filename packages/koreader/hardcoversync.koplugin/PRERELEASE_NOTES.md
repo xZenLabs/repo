@@ -1,3 +1,58 @@
+# v2.5.3-beta.2 · 2026-12-23
+
+## 🎨 Improved
+- Show device and Hardcover books side by side when reviewing guessed links (#368)
+
+## ✨ New
+- Add a landing screen for signed-out users (#358)
+- Add importing reading history from KOReader's statistics (#363) (Shoutout to @flawnn)
+
+## 🐛 Fixes
+- Fix emu:pump firing not-yet-due timers under load (#359)
+- "Change edition" opened the book search instead of the edition list when a book has no current read. (Thanks @Alexjobs97 for finding this bug)
+-We showed the wrong progress when  the edition linked in the plugin differed from the edition selected on your hardcover profile. (Thanks @miguelmdv for finding this bug)
+
+## Other
+- Assert the panel reads a queued re-read as Currently Reading (#352)
+- Refresh open journals when a queued review is sent (#356)
+- Ask for each read's edition in the user-book lookup (#355)
+- Keep the book's rating in its snapshot so offline screens can show it (#353)
+- Keep the review baseline honest when the device has not seen the review (#354)
+- Pause progress sync when editions differ and restore the edition picker (#364)
+- Remove duplicate uppercase screenshot copies that collide case-insensitively (#367)
+- Cache editions for offline selection and sync changes on reconnect (#365)
+
+## New Contributors
+* @flawnn made their first contribution in https://github.com/CaptainCamin/HardcoverSync.koplugin/pull/363
+
+**Full changelog**: https://github.com/CaptainCamin/HardcoverSync.koplugin/compare/v2.5.3-beta.1...v2.5.3-beta.2
+
+# v2.5.3-beta.1 · 2026-12-23
+
+## ✨ New
+- Add a landing screen for signed-out users (#358)
+- Add importing reading history from KOReader's statistics (#363) (Shoutout to @flawnn)
+
+## 🐛 Fixes
+- Fix emu:pump firing not-yet-due timers under load (#359)
+- "Change edition" opened the book search instead of the edition list when a book has no current read. (Thanks @Alexjobs97 for finding this bug)
+-We showed the wrong progress when  the edition linked in the plugin differed from the edition selected on your hardcover profile. (Thanks @miguelmdv for finding this bug)
+
+## Other
+- Assert the panel reads a queued re-read as Currently Reading (#352)
+- Refresh open journals when a queued review is sent (#356)
+- Ask for each read's edition in the user-book lookup (#355)
+- Keep the book's rating in its snapshot so offline screens can show it (#353)
+- Keep the review baseline honest when the device has not seen the review (#354)
+- Pause progress sync when editions differ and restore the edition picker (#364)
+- Remove duplicate uppercase screenshot copies that collide case-insensitively (#367)
+- Cache editions for offline selection and sync changes on reconnect (#365)
+
+## New Contributors
+* @flawnn made their first contribution in https://github.com/CaptainCamin/HardcoverSync.koplugin/pull/363
+
+**Full Changelog**: https://github.com/CaptainCamin/HardcoverSync.koplugin/compare/v2.5.2...v2.5.3-beta.1
+
 # v2.4.0-beta.12 · 2026-11-08
 
 ## ✨ New
@@ -46,21 +101,3 @@ Bookshelf micromodules: the goal, goal-ring, stats and year cards now ship with 
 - Keep offline reading history ordered and safe to retry (#279)
 
 **Full changelog**: https://github.com/CaptainCamin/HardcoverSync.koplugin/compare/v2.4.0-beta.9...v2.4.0-beta.10
-
-# v2.4.0-beta.9 · 2026-11-01
-
-## 🎨 Improved
-- Show pages read offline in the Journal (#278)
-
-**Full changelog**: https://github.com/CaptainCamin/HardcoverSync.koplugin/compare/v2.4.0-beta.8...v2.4.0-beta.9
-
-# v2.4.0-beta.8 · 2026-11-01
-
-## 🐛 Fixes
-- Fix offline status ordering, date queued changes, and show waiting status changes in the Journal (#275)
-
-## Other
-- Keep the progress queue by Hardcover book instead of by file (#276)
-- Keep shelf changes in the progress queue and remove the shelf queue (#277)
-
-**Full changelog**: https://github.com/CaptainCamin/HardcoverSync.koplugin/compare/v2.4.0-beta.7...v2.4.0-beta.8

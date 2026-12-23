@@ -1,3 +1,14 @@
+# calibre-26.12.23 · 2026-12-23
+
+## Calibre plugin 26.12.23
+
+- **A warning before replacing newer changes.** If you changed a book's details or cover in Nimbus or KOReader, Calibre now asks before sending its own version. You can replace them, skip those books or cancel.
+- **The latest update wins.** When you send a book or update its details from Calibre, KOReader now follows, even if you had changed that book there before.
+- **Covers you chose in Nimbus stay** if the book has no cover in Calibre.
+
+
+**Full Changelog**: https://github.com/ultimatejimmy/nimbus/compare/26.12.21-beta...calibre-26.12.23
+
 # 26.12.16 · 2026-12-17
 
 This release brings multiple cloud accounts out of beta. If your books are spread across more than one cloud, Nimbus can now keep track of all of them.
@@ -101,19 +112,3 @@ This is a big one. It rolls up everything from the betas since 26.12.3.3: highli
 
 
 **Full Changelog**: https://github.com/ultimatejimmy/nimbus/compare/26.12.3.3...26.12.7
-
-# calibre-26.12.7 · 2026-12-05
-
-Nimbus can now tell you when there's a new version of the Calibre plugin.
-
-## New
-
-- **Update notifications.** When Calibre starts, Nimbus checks for a new plugin release and asks if you want to install it. It asks once per version, and after that you can install it from the Nimbus menu whenever you like.
-- **You can turn it off.** Untick *Check for plugin updates when Calibre starts* in the Nimbus settings.
-
-## Fixed
-
-- **Update checks keep finding Calibre releases.** A run of KOReader releases could push them out of view, making Nimbus say you were up to date when you weren't.
-
-
-**Full Changelog**: https://github.com/ultimatejimmy/nimbus/compare/calibre-26.12.6...calibre-26.12.7
