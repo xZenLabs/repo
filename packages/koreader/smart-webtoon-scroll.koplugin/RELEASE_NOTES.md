@@ -1,3 +1,8 @@
+# v0.3 · 2026-12-23
+
+Improved the search for interruptions and added a jump-to option.
+Enhanced the "back" page functionality by remembering previous positions.
+
 # v0.2.7.24 · 2026-09-30
 
 Smart Webtoon Scroll v0.2.7.24
