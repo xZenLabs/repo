@@ -1,3 +1,21 @@
+# v1.6.14 · 2026-12-24
+
+### 中文
+
+- 加快漫画列表的封面加载，翻页后优先显示当前屏的封面。
+- 打开在线漫画时，可以在获取图片列表期间取消。配合哔咔源 1.1.10，图片较多的章节能更快开始阅读。
+- 跨源搜索时可先查看已有结果，再继续搜索剩余来源。
+- 哔哩轻小说要求浏览器验证时，可点“原站二维码”用手机打开原站，也可换源搜索。手机上的验证不会同步到阅读器。
+- 改善小屏设备上的章节选择，修复部分下载失败后无法直接重试的问题。
+
+### English
+
+- Comic covers load faster, with priority given to the visible list after you turn the page.
+- You can cancel while a comic's image list loads. With the Pica source 1.1.10, long chapters can open faster.
+- View early results from a multi-source search and continue searching the remaining sources.
+- When Bilinovel requests browser verification, tap the QR code button to open the site on your phone or search other sources. Phone verification does not carry over to the reader.
+- Improved chapter selection on small screens and fixed cases where failed downloads could not be retried directly.
+
 # v1.6.13 · 2026-12-19
 
 ### 中文
@@ -61,23 +79,3 @@
 
 - Bilinovel source 1.0.7 supports guest image verification in the reader. Refreshing the image keeps the keyboard and entered text in place. Failed refreshes can be retried, and searches across sources retain results from other sources.
 - Adding or removing a favorite keeps your place in the chapter list. Refreshing or leaving the detail page releases images and cover requests sooner, and foreground requests can show a timeout promptly.
-
-# v1.6.9 · 2026-11-28
-
-### 中文
-
-- 开启 KOReader 边缘返回后，在文件浏览器从屏幕边缘向内滑动即可返回上级目录。
-- 修复源状态发生变化后，反复手动更新仍然失败的问题。
-- 当前源搜索要求浏览器验证时，可沿用关键词改搜全部源。
-- 更新失败、源被跳过和需要处理的问题会持续显示，点击后关闭。
-- 切换内容源时完整刷新主页，减少底部按钮栏缺失的情况。
-- 提高漫画锐化强度，让细线和文字边缘更清楚。
-
-### English
-
-- Swipe inward from the screen edge to open the parent folder when KOReader edge gestures are enabled.
-- Fixed repeated manual update failures after another operation changed the source settings.
-- When a source requires browser verification for search, you can retry the same query across all sources.
-- Failed updates, skipped sources, and messages that need your attention stay visible until dismissed.
-- Switching sources refreshes the entire home screen to keep the bottom controls visible.
-- Increased manga sharpening strength for clearer fine lines and text edges.
