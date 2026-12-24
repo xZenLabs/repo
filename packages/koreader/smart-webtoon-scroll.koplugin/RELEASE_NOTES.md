@@ -1,3 +1,20 @@
+# v0.3.1 · 2026-12-24
+
+Smart Webtoon Scroll v0.3.1
+Fixed
+Panels no longer lose a thin strip at the top (balloon tips, hair and other fine details were treated as blank space).
+Improved
+Previous returns to the exact screen you came from, including Fit-to-Height.
+New
+Visual debug (off by default): shows the separators found, where the next jump lands and whether Fit was applied.
+Top margin (px) setting, default 3.
+Notes
+Blank-area analysis now checks every column, so it may be slightly slower.
+Pages with noisy or speckled backgrounds may yield fewer separators.
+Install
+
+Extract the zip into KOReader's plugins folder, replace the old smartwebtoonscroll.koplugin, then restart KOReader.
+
 # v0.3 · 2026-12-23
 
 Improved the search for interruptions and added a jump-to option.
