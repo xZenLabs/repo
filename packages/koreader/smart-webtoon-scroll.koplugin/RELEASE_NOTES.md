@@ -5,6 +5,8 @@
 ### New
 - **Crop empty sides of single panels** (on by default): when one whole panel is on screen, it is enlarged by up to 18%.
 - Visual debug shows the crop box and zoom, or why no crop was applied.
+- New setting menu 
+- Added preset menu 
 
 ### Notes
 - Works on white or black backgrounds. No crop when Fit-to-Height is in use or another panel is visible.
