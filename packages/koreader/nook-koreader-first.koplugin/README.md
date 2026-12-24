@@ -198,6 +198,8 @@ After Bluetooth turns on, a remote usually reconnects only when you **press one 
 
 **Settings → Device → Nook power off after sleeping** sets how long the Nook may sleep before it powers itself off: never (the Nook's default), 1 hour, 6 hours, 1 day, 3 days or 1 week. Powering off saves battery when the Nook is not used for a while; turning it on again takes a long press of the power button and a full start-up.
 
+When the Nook powers itself off, **its screen keeps showing the sleep picture**, so it looks as if it were still asleep. Hold the power button for about 4 seconds to start it again. The Nook's own timer cannot wake a sleeping Nook, so the plugin asks the Nook's software to wake it when the time is up; this only happens if the Nook went to sleep while KOReader was open, and Android may do it a little late (usually within an hour). If the Nook went to sleep in another app, it powers off the next time you wake it instead.
+
 The first time you choose a value, the plugin asks you to allow **Nook Wi-Fi Helper** to modify system settings and opens Android's screen for it: turn the switch on, go back to KOReader, and choose again.
 
 For the screen timeout (how long until the Nook sleeps), use KOReader's own **Settings → Screen → Screen timeout**.
@@ -211,7 +213,7 @@ Two small KOReader files; the install script offers to set them up. KOReader rea
 
   The patch also fixes how KOReader drives the Nook's light:
   - **All three models (GlowLight 4, 4e and 4 Plus):** raising the brightness in KOReader turns the light back on after holding Home turned it off, and holding Home again then brings it back at KOReader's level. Dragging the brightness slider responds faster, and the light ends where you lift your finger.
-  - **GlowLight 4 and 4e** (KOReader treats them like a Tolino reader): the brightness slider now covers the whole range (before, the top 60% did nothing), and the light comes back after the Nook wakes from sleep (before, it stayed off if brightness was set above about 40%).
+  - **GlowLight 4 and 4e** (KOReader treats them like a Tolino reader): the brightness slider now covers the whole range (before, the top 60% did nothing), and the light comes back after the Nook wakes from sleep (before, it stayed off if brightness was set above about 40%). The patch also sets the Nook's own warm light to **Manual** each time KOReader starts and keeps it at KOReader's warmth. In the Nook's **Auto** mode ("color shift throughout the day"), the Nook changed the warmth at its own times, for example in the early morning, and could turn the warm light off in the middle of a page while KOReader still showed its own warmth. KOReader's own automatic warmth (Settings → Screen → Auto warmth and night mode) still works. If you switch the Nook's warm light back to Auto in its own settings, KOReader sets it to Manual again the next time it starts.
 
 To remove them, delete `event_map.lua` from `koreader/settings/` and the patch from `koreader/patches/`, then restart KOReader.
 
@@ -256,7 +258,7 @@ The [reader.dict](https://www.reader-dict.com) English dictionary, made from Wik
 - **Supported security:** open networks and WPA/WPA2 Personal. WPA2/WPA3 mixed networks join as WPA2. **Not supported:** WPA3-only, Enterprise (802.1X), WEP, and hidden networks. Use Android Wi-Fi settings for those.
 - **Changing a saved password:** the plugin cannot change the password of a network that is already saved, because the Nook's firmware does not allow it. If a saved network's password stops working, the plugin offers to open Android Wi-Fi settings: forget the network there, then join it again from **Scan for networks…**.
 - **Removing saved networks:** the plugin cannot remove networks that were saved by the Nook or in Android settings. Use Android Wi-Fi settings.
-- **Nook power off after sleeping:** this is a hidden setting of the Nook's firmware. It has been tested on the Nook GlowLight 4 Plus (firmware 8.1.7) and GlowLight 4 (firmware 8.1.6); other firmware may ignore it or refuse the change.
+- **Nook power off after sleeping:** this is a hidden setting of the Nook's firmware. It has been tested on the Nook GlowLight 4 Plus (firmware 8.1.7) and GlowLight 4 (firmware 8.1.6); other firmware may ignore it or refuse the change. On its own the firmware's timer cannot wake a sleeping Nook; the plugin wakes it through the Nook's own software (`com.nook.partner`), which a firmware update could change.
 - **Bluetooth:** tested with an 8BitDo Micro, which pairs without a PIN. A remote that needs a PIN shows Android's own pairing dialog. If pairing or forgetting does not work for your remote, use **Open Android Bluetooth settings**.
 - **After a KOReader update:** the plugin adjusts KOReader's internal Wi-Fi handling. If **Settings → Network → Wi-Fi connection** opens Android settings again after updating KOReader, the update changed that code. The **Nook Wi-Fi** menu still works; please report the problem.
 
