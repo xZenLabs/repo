@@ -57,9 +57,9 @@ It also ships with **FastDict**, an in-process StarDict engine that answers exac
 
 - **Floating card** instead of the full-screen dictionary window, in four popup styles.
 - **Cascade lookups:** tap any word inside a definition (including Word Review definitions) to open a new card, with a breadcrumb trail back through the chain.
-- **Multiple results and nearby words:** browse every matching dictionary with a `1/3` counter and previous/next arrows, follow KOReader's dictionary presets and profiles by default (or set a custom order), and step to adjacent dictionary headwords (**Previous word** / **Next word**, via FastDict).
+- **Multiple results and nearby words:** browse every matching dictionary with a `1/3` counter (tap it for a direct dictionary picker), previous/next arrows (hold to jump to first/last), or hardware page-turn buttons at definition boundaries; follow KOReader's dictionary presets and profiles by default (or set a custom order); and step to adjacent dictionary headwords (**Previous word** / **Next word**, via FastDict).
 - **FastDict:** pure LuaJIT + FFI StarDict engine (`.idx`, `.syn`, `.dict.dz`) with automatic fallback to `sdcv`.
-- **Configurable buttons & visual SVG icon picker:** show, hide, reorder, rename and re-icon buttons (Highlight, Wikipedia, Translate, Fulltext, Save for review, Edit word, Previous/Next word). Choose icons from a visual SVG picker modal or use letters, in Classic, Kobo and Kobo Compact.
+- **Configurable buttons & visual SVG icon picker:** show, hide, reorder, rename and re-icon buttons (Highlight, Wikipedia, Translate, Fulltext, Save for review, Edit word, Previous/Next word) across all four popup styles. Ships with two original 40×40 monochrome SVG families (**Editorial Line** and **Bold Duotone**), plus external/hidden folder browsing, multi-token search and page jump for large icon packs.
 - **Third-party buttons:** surface buttons from other dictionary plugins (X-Ray, AI assistants) and manage them alongside your own.
 - **Small selection menu:** up to five configurable actions when selecting text, placed automatically to avoid overlapping the dictionary card.
 - **Smart Highlight:** turn any 2+ word selection into an instant highlight (off by default).
@@ -181,9 +181,10 @@ The suite covers the FastDict modules (`dictzip`, `stardict`, `engine`), Word Re
 | ------------------------------ | ------------------------------------------------------------------------------------------------------- |
 | Long-press a word              | Opens the floating card.                                                                                |
 | Tap a word inside a definition | Opens a cascade card (also works inside Word Review definitions); use the breadcrumb to go back.        |
-| Previous / next arrows         | Move between results from different dictionaries (`1/3`).                                               |
+| Previous / next arrows         | Move between results from different dictionaries (`1/3`); hold to jump to first/last, or tap the counter/name for a dictionary picker. |
+| Page-turn buttons (`PgFwd`/`PgBack`) | Scroll long definitions; at the end/start of an entry, flow directly into the next (top) or previous (bottom) dictionary. |
 | Previous / next word buttons   | Step to adjacent headwords in the active dictionary (via FastDict; enable in button settings).          |
-| Edit word button               | Edit the looked-up word (e.g. remove accents or diacritics) and re-run the lookup (enable in button settings). |
+| Edit word button               | Edit the looked-up word, **Find in definition**, or **Search with preset** (enable in button settings). |
 | Action button                  | Highlight, Wikipedia, Translate, Fulltext search, Save for review, or third-party plugin actions.       |
 
 ### Menu paths
@@ -281,6 +282,11 @@ Word Review keeps a per-book history file named `wordreview_history.lua`.
 
 <details>
 <summary><b>Changelog</b></summary>
+
+**6.4.0**
+
+- *Added:* two original 40×40 monochrome SVG icon families (**Editorial Line** and **Bold Duotone**, 34 icons total); external and hidden (`/.***`) custom icon folder and direct file browsing via KOReader's `PathChooser`, with multi-token filename **Search**, **Go to page**, fast scanning for 6,000+ icon packs, and automatic `currentColor` SVG rendering fix; card height up to **100%** with automatic top-right **Close** button (at ≥85%, customizable icon) and bidirectional swipe-to-dismiss when filling the screen; **Kindle style** tab icons, customizable Dictionary tab and Previous/Next word icons, and adjustable top/bottom bar heights; quick dictionary navigation (hold Prev/Next for first/last result, tap the dictionary counter or name for a direct dictionary picker, and physical/Bluetooth **page-turn buttons** flowing across dictionaries at definition boundaries); **Find in definition** and **Search with preset** inside **Edit word**; opt-in **Auto-save looked-up words** toggle in **Word Review** (off by default, never duplicates into Vocabulary Builder).
+- *Fixed / Improved:* unified 1.0× icon sizing, integer-rounded button dimensions, symmetric card border margins, damped icon scaling across font sizes, and enlarged Kobo Compact header icons without truncating headwords; top status bar clearance for near-fullscreen popups; optical alignment for Kindle icon tabs and Close button with active tab underline anchored to the label across bar heights; relative plugin `self.path` handling on Kindle and Kobo when saving and resolving custom icons; nearby-word stepping now preserves all other dictionaries; dynamic card height no longer shrinks short entries into scrollable boxes; small selection menu avoids overlapping both the dictionary card and the selected word; Kindle-only options appear only when Kindle style is active; improved external plugin compatibility (Anki, WordReference, and others) with full popup parity, delayed highlight clearing (`DELAY_CLEAR_HIGHLIGHT_S`), and highlight preservation across replacement loading windows; hardened FastDict, `dictzip`, and Word Review I/O/error handling and removed deprecated `name` field from `_meta.lua`.
 
 **6.3.0**
 

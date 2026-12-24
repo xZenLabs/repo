@@ -1,3 +1,16 @@
+# v2.7.1 · 2026-12-24
+
+# Whereabouts v2.7.1
+
+**Coordinates**
+- Fixed: if a book's scan was deleted on one device, and something was then added to its map there before it had synced, the new map could replace the book's full map on your other devices without asking. Now you are asked which map to keep.
+
+**Please know**
+- If you use Coordinates, please update on every device. Nothing changes if you don't use it.
+- The fix was tested in KOReader's code on a computer with a stand-in sync server. It has not been tried on an e-reader yet.
+- There is no new map to download.
+- To update, replace the whole `whereabouts.koplugin` folder. Your map, API key and scanned books are kept.
+
 # v2.7.0 · 2026-12-23
 
 # Whereabouts v2.7.0
@@ -50,22 +63,6 @@
 - Books you opened before are not scanned by themselves.
 - Without Wi-Fi it waits. If you close the book before the end, it goes on the next time you open it. If you stop the scan, or it fails, it does not start again by itself.
 - With Coordinates, it first checks whether another of your devices has scanned the book.
-
-**Please know**
-- This version was tested in KOReader on a computer. It has not been tried on a Kobo or an Android device, so reports are very welcome.
-- There is no new map to download.
-- To update, replace the whole `whereabouts.koplugin` folder. Your map, API key and scanned books are kept.
-
-# v2.6.2 · 2026-12-21
-
-# Whereabouts v2.6.2
-
-**My Atlas**
-- New page **Settings → Atlas Settings**, under Map Sleep Screen.
-- **Places to Show**: choose which of towns, cities, capitals and countries My Atlas shows.
-- **Finished Books Only**: leaves out the books you are still reading. A book counts as finished when you reach its last chapter, or mark it as finished in KOReader.
-- **Keep Deleted Books in My Atlas** is now on this page too.
-- These also apply to My Atlas as a sleep screen. Nothing is deleted: what you leave out comes back when you turn it on again.
 
 **Please know**
 - This version was tested in KOReader on a computer. It has not been tried on a Kobo or an Android device, so reports are very welcome.

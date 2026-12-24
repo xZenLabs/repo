@@ -1,3 +1,39 @@
+# v6.4.0 · 2026-12-24
+
+## What's New in v6.4.0
+
+With Christmas here, v6.4.0 is a small holiday gift to DisastrousPatience83 (creator of the original Floating Dictionary) and to everyone in the community who shared feedback, screenshots, ideas, and bug reports. Every release carries that same hope: to keep the light on and help readers meet new words and keep reading.
+
+### Added
+- **Original icon families (34 SVGs total):** Editorial Line and Bold Duotone (17 pairs, 40x40 monochrome, NanoSVG-safe, 26px base size).
+- **Custom icon packs & visual picker upgrades:** browse external and hidden (`/.***`) folders or pick a single SVG/PNG file directly via `PathChooser`, multi-token **Search**, **Go to page**, fast 6,000+ icon pack scanning, and automatic crisp black `currentColor` SVG rendering (`u/Ramo_Rami`).
+- **Kindle style customization:** top tab icons, customizable Dictionary tab and Previous/Next word icons, and adjustable top/bottom bar heights (`u/de4dgrl`).
+- **Full-screen card height (up to 100%):** resize popups up to 100% for long learner dictionaries while short entries stay compact; automatic top-right **Close** button at >=85% (customizable via **Appearance > Close button icon**), top status bar clearance, and vertical swipe dismiss (`u/andy10019andy`).
+- **Quick dictionary navigation & page-turn buttons:** hold Prev/Next for first/last dictionary, tap counter (e.g. `1/3`) or dictionary name for direct picker (`u/uanitasuanitatum`), and physical/Bluetooth page-turn buttons flowing across dictionaries at definition boundaries (`ericexisting`, PR #19).
+- **Edit word upgrades:** **Find in definition** and **Search with preset** inside **Edit word** (`u/uanitasuanitatum`).
+- **Word Review auto-save:** opt-in toggle (off by default) that saves looked-up words to Word Review without duplicating into Vocabulary Builder (`u/Longjumping_Ad_1177`).
+
+### Fixed & Improved
+- Unified 1.0x icon sizing, integer-rounded button dimensions, symmetric inner padding and card border margins across all four styles, damped icon scaling across font sizes, and enlarged Kobo Compact header icons without truncating headwords (`u/Ramo_Rami`).
+- **Kindle top bar polish:** optical alignment of icon tabs with text tabs (FreeType baseline/x-height), Close button X aligned to exact tab vertical axis, active tab underline tightly anchored to label at constant scaled gap regardless of Top bar height, and full Top bar height clickable on every tab (text, icons, X).
+- Relative plugin `self.path` handling on Kindle/Kobo via `realpath` when saving/resolving custom icons.
+- Nearby-word stepping preserves all other dictionaries; dynamic height no longer shrinks short entries into cramped scroll boxes (`u/uanitasuanitatum`).
+- Small selection menu avoids overlapping both dictionary card and selected word.
+- External plugin compatibility (Anki, WordReference, etc.): `fake_popup` parity (`handleEvent`, `onCloseWidget`, `is_wiki_fullpage`, table link URIs, top-level dirtying on search, highlight preservation across replaced loading popups, `DELAY_CLEAR_HIGHLIGHT_S`) (`u/uanitasuanitatum`).
+- Kindle-only options shown only when Kindle style is active; compact bottom bar heights honored cleanly.
+
+### Reliability, Safety & Maintenance
+- **Full-disk write safety:** checked write and close before atomic rename in `wordreview.lua` (`saveHistory`, `saveHistoryToPath`) and `stardict.lua` (`_build_cache`), removing temp files on failure.
+- **File descriptor and memory safety:** closed dictionary handles on `ensure_index()` errors and before quarantine in `engine.lua`; decoupled `rawSdcv` closure from per-document `FloatingDictionary` instance (prevents `ReaderUI` retention); guarded `rd.data_dir` and `words` before FastDict lookups; wrapped `buildFastDictCaches()` in `pcall`.
+- **Corrupt file and archive hardening:** bounds checks on dictzip RA subfield/chunk table, rejected `chlen==0`, checked truncated chunk reads and `f:seek()`, idempotent `DictZip:close()`, validated non-negative `wordcount`/`synwordcount`/`expected_count`, guarded `.idx`/`.syn` NUL/length, cleaned empty `.fdx` probe files, guarded non-table entries in `collectSavedWordRows`, rejected absolute archive paths in `updater.lua`.
+- **Lifecycle and performance:** restored `addToDictButtons`, `highlight.onHoldRelease`, and `highlight._resetHoldTimer` in `destroy()`; nil guard on `UIManager._repaint` upvalues in `animation.lua`; cached `masteredCount()` in Flashcards.
+- **Cleanup and tests:** removed deprecated `name` in `_meta.lua`, unused `outer_w` in `button_widgets.lua`, duplicate branch in `l10n.lua`; wrapped `test_nearby_results` in `T.case` and added regression tests for dictzip, engine, Kindle tab alignment/underline, and Close button.
+
+### Updating
+- Open **Floating Dictionary > Check for updates** inside KOReader.
+- Update via [Storefront](https://github.com/ultimatejimmy/storefront.koplugin) if you have it installed.
+- Or download `FloatDict.koplugin.zip` below and extract it into your KOReader `plugins/` directory.
+
 # v6.3.0 · 2026-12-22
 
 ## What's New in v6.3.0
