@@ -1,3 +1,15 @@
+# v1.7.1 · 2026-12-24
+
+A small release: Grid View titles are no longer cut off, and Calibre-Web's Kobo EPUBs have their own name. Update from within KOReader: **OPDS Plus Catalog → Settings → Updates → Check for updates**.
+
+### Changed
+
+- **KEPUB downloads**: Calibre-Web lists a Kobo EPUB (KEPUB) next to the plain EPUB, with the same type and no title, so both showed as **EPUB**. The book's details and the download choices now call the Kobo one **KEPUB**; it is still saved and opened as an EPUB. Thanks to @xma.
+
+### Fixed
+
+- **Titles in Grid View**: Titles and authors use the whole width of their cell instead of the width of the cover, so they are no longer cut off when the covers are narrow, such as in landscape. A long title gets its second line on high-density screens, where only one was drawn. On high-density screens a page holds fewer rows, because each row now has the room its text needs. Thanks to @sj62.
+
 # v1.7.0 · 2026-12-06
 
 **Kindle, Kobo and other e-readers where KOReader runs from its own folder: install this release by hand once.** Up to 1.6.0, **Check for updates** fails there (#142); from 1.7.0 on, updates from within KOReader work. Elsewhere: **OPDS Plus Catalog → Settings → Updates → Check for updates**.
@@ -119,25 +131,3 @@ OPDS Plus can now update itself: check for a new release, read what changed, and
 - **Search Without a Usable Description**: A catalog whose OpenSearch description can't be fetched or read no longer offers a search that only reloads the catalog.
 - **Odd Feeds and Servers**: A character reference that is not a number, such as `&#xZZ;`, no longer fails the whole feed, and neither does a title that is an empty XHTML `<div/>`. A redirect without a `Location` header, from a faulty server or proxy, is reported like any other failed request instead of causing an error while opening a catalog or downloading a book. With "Use server filenames", a file name taken from a redirect no longer keeps the query string or the percent-escapes of the address, and a redirect to an address with no file name no longer gives a file called `.epub`. Downloading to a folder that can't be written to fails at once, with the reason, instead of after asking the server for the book.
 - **Kavita Page Streaming**: When Kavita's reply to the progress request has no page number in it, page streaming starts from the first page instead of failing after the viewer has opened.
-
-# v1.3.1 · 2026-11-09
-
-# OPDS Plus v1.3.1
-
-A bug-fix release: you can now reach the rest of a long feed after jumping to the last page, downloads get a proper file extension and a sensible default folder, and each catalog page takes one request instead of two.
-
-### Changed
-- **One Request per Catalog Page**: Opening a catalog page used to ask the server for its headers and then for the page, so a server that builds the whole feed both times, like Calibre-Web, did the work twice. Each page is now a single request. A server that tags or dates its feeds answers "not modified" when the copy on the device is still current.
-
-### Fixed
-- **Rest of a Long Feed Unreachable**: Jumping to the last page with the end chevron or the page number dialog left the next page button greyed out, so the rest of a long feed, such as a Calibre-Web shelf, could only be reached by swiping. The next part of the feed is now fetched when you land there (Issue #100).
-- **Downloads Without a File Extension**: A book whose download address had no extension, such as `/download/7`, or one KOReader can't open, such as `get.php`, was saved under that name and could not be opened. The extension of the chosen format is now added.
-- **Download Folder When None Is Set**: Without a download folder chosen, books were saved to the last folder opened in the file browser, which on a first start is KOReader's hidden help folder. They now go to the home folder, as in KOReader's own OPDS browser.
-- **Where to Set the Sync Folder**: Syncing without a sync folder now tells you where to set one: the menu at the top left of the list of catalogs, under **Set sync folder**.
-- **Duplicate PDF Download Buttons**: A PDF link was sometimes added to a book twice, so the format list read "EPUB, PDF, PDF" and a book with a single PDF asked which format to download. This happened with arXiv's feeds.
-
-### Notes
-- If you never chose a download folder, new downloads now go to your home folder instead of the last folder you browsed. Tap **Choose folder** in the download dialog to pick another.
-
-Full changelog:
-https://github.com/greywolf1499/opds_plus.koplugin/blob/main/CHANGELOG.md
