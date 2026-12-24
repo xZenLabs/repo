@@ -4,10 +4,10 @@
   <img src="assets/kosyncthing-plus-logo.svg" alt="KOSyncthing+" width="440">
 </p>
 
-[![Release](https://img.shields.io/badge/release-v1.2.6-blue)](https://github.com/d0nizam/kosyncthing_plus.koplugin/releases)
+[![Release](https://img.shields.io/badge/release-v1.2.7-blue)](https://github.com/d0nizam/kosyncthing_plus.koplugin/releases)
 [![License](https://img.shields.io/badge/license-AGPL--3.0-blue)](LICENSE)
 ![Platform](https://img.shields.io/badge/platform-Kindle%20%7C%20Kobo%20%7C%20Android-lightgrey)
-![Tests](https://img.shields.io/badge/tests-440%20passing-brightgreen)
+![Tests](https://img.shields.io/badge/tests-454%20passing-brightgreen)
 [![Stars on GitHub](https://img.shields.io/badge/Stars_on_GitHub-181717?logo=github&logoColor=white)](https://github.com/d0nizam/kosyncthing_plus.koplugin/stargazers)
 
 **Peer-to-peer file synchronisation integrated into KOReader.**
@@ -360,7 +360,7 @@ that offers only the items above.
 ### Install
 
 1. Download the latest **kosyncthing_plus.koplugin.zip** from [Releases](../../releases).
-2. Extract the `kosyncthing_plus.koplugin/` folder into your KOReader plugins directory:
+2. In your KOReader plugins directory, create a folder named `kosyncthing_plus.koplugin` and extract the archive into it:
 
    | Device | Plugins directory |
    |--------|-------------------|

@@ -1,3 +1,38 @@
+# v1.2.7 · 2026-12-24
+
+## [v1.2.7] — 2026-12-24
+
+### Fixed
+- **Quick Sync no longer fails with "Could not request a folder scan" on large
+  folders** (#13). Syncthing answers `POST /rest/db/scan` only after the scan has
+  finished, and right after start-up it first waits for its own initial scan.
+  When that took longer than the 1.5 s request timeout (a new index or many
+  changed files), Quick Sync and Periodic sync counted every scan as failed and
+  stopped Syncthing mid-scan. When a scan request fails, the plugin now checks
+  the folder state: if Syncthing is busy with the folder, the scan counts as
+  started. "Rescan folder" no longer reports such scans as failed either.
+- **Android: the menu no longer freezes on folders with thousands of files**
+  (#15). The conflict check looked at every file in every folder each time the
+  menu was shown: about 1 s for 10,000 files on a phone. A folder with more than
+  1,000 files is now checked again only after Syncthing has recorded a change in
+  it.
+- **Android: "Rescan all folders" no longer blocks for 4 s and then reports a
+  failure while Syncthing is scanning** (#15). It now waits about 1 s; if the
+  Syncthing app is still responding, the rescan counts as started. Auto-merge
+  after a rescan, which was skipped in this case, now runs.
+
+
+
+## What's Changed
+* Add Pocketbook InkPad 3 Pro to device list by @LenzGr in https://github.com/d0nizam/kosyncthing_plus.koplugin/pull/12
+* Fix slow scans reported as failures and Android freezes on large folders by @d0nizam in https://github.com/d0nizam/kosyncthing_plus.koplugin/pull/16
+* Release from a button, tests on every pull request by @d0nizam in https://github.com/d0nizam/kosyncthing_plus.koplugin/pull/17
+
+## New Contributors
+* @LenzGr made their first contribution in https://github.com/d0nizam/kosyncthing_plus.koplugin/pull/12
+
+**Full Changelog**: https://github.com/d0nizam/kosyncthing_plus.koplugin/compare/v1.2.6...v1.2.7
+
 # v1.2.6 · 2026-11-13
 
 ## [v1.2.6] — 2026-11-13
@@ -59,13 +94,3 @@
 
 
 **Full Changelog**: https://github.com/d0nizam/kosyncthing_plus.koplugin/compare/v1.2.2...v1.2.3
-
-# v1.2.2 · 2026-07-31
-
-## What's Changed
-* fix: use POSIX arithmetic in start-syncthing by @Philantrop in https://github.com/d0nizam/kosyncthing_plus.koplugin/pull/8
-
-## New Contributors
-* @Philantrop made their first contribution in https://github.com/d0nizam/kosyncthing_plus.koplugin/pull/8
-
-**Full Changelog**: https://github.com/d0nizam/kosyncthing_plus.koplugin/compare/v1.2.1...v1.2.2
