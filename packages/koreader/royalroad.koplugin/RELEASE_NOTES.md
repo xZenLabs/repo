@@ -1,3 +1,23 @@
+# v0.23.1 · 2026-12-24
+
+## 🐛 Bug Fixes
+- fix(repair): keep the cover image when rebuilding an EPUB
+- fix: catch async callback errors, read sidecars once, add updater and downloader tests (#17)
+
+## 🧰 Maintenance
+- test(download): make the ETA format assertion depend on the setting key
+- test(download): assert the ETA uses the duration format setting
+- refactor(html): write the HTML export with util.writeToFile
+- refactor(ui): format story dates with datetime.secondsToDate
+- refactor(download): format the ETA with datetime.secondsToClockDuration
+- refactor(sort): drop the last-read cache the caller already provides
+- refactor: share the EPUB-exists guard and image type detection
+- refactor(ui): build every progress dialog with one widget helper
+- refactor: fetch and parse a chapter in one shared helper
+- refactor(updater): run every update check through one guarded helper
+- refactor(covers): keep list covers in KOReader's Cache
+- refactor: use util.trim, util.fileExists and util.writeToFile
+
 # v0.23.0 · 2026-12-23
 
 ## 🚀 Features
@@ -52,8 +72,3 @@
 
 ## 🧰 Maintenance
 - docs(readme): add Coded with AI badge
-
-# v0.21.2 · 2026-10-28
-
-## 🐛 Bug Fixes
-- fix(http): solve Royal Road's Anubis bot check

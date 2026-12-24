@@ -189,7 +189,7 @@ Tap a line to see it done.
 **While you read**
 
 - **[The highlight menu](https://github.com/zeeyado/koassistant.koplugin/wiki/Contexts-and-Chat)**: translate, explain, define, summarize, analyze or connect what you marked, or ask your own question. Short answers land in a small popup beside your selection, longer ones in a [window](https://github.com/zeeyado/koassistant.koplugin/wiki/Chat-Windows) where you can reply. The same menu works on words you select inside an answer, a footnote or a dictionary entry.
-- **[Select from Page](https://github.com/zeeyado/koassistant.koplugin/wiki/Select-from-Page)**: a diagram, a table, a formula or a scanned page: mark it on the page, then ask about it or have it read out, with any model that reads pictures.
+- **[Select from Page](https://github.com/zeeyado/koassistant.koplugin/wiki/Select-from-Page)**: a diagram, a table, a formula, or a word or a passage of a scanned page: tap or mark it, then look it up, translate it, ask about it or have it read out, with any model that reads pictures.
 - **[Dictionary and translation](https://github.com/zeeyado/koassistant.koplugin/wiki/Dictionary-and-Translation)**: a compact AI dictionary, KOReader's own dictionaries in the small popup, a held word or sentence straight to its meaning with no menu in between, and Google Translate in place of an AI model when you want a plain translation with no key.
 - **[Spoiler protection](https://github.com/zeeyado/koassistant.koplugin/wiki/Spoiler-Protection)**: on from the start: the AI stays behind the page you are on. Switch it for one book or for one chat.
 - **[Pictures](https://github.com/zeeyado/koassistant.koplugin/wiki/Image-Generation)**: a passage, someone from the book or your own words, drawn by an image model of yours and kept in a gallery on the device.
@@ -298,12 +298,12 @@ The full model, the double-gating of book text, what each action accesses, and t
 
 ## Supported providers
 
-KOAssistant has **33 built-in providers**: a **curated set** the maintainer tests with real keys and automated probes, and a **community set** (marked `*` in the plugin, *Docs-based* below) implemented from provider documentation; plus any number of custom OpenAI-compatible providers you add yourself. OpenAI is listed twice: once for API keys, once for the ChatGPT-subscription login.
+KOAssistant has **34 built-in providers**: a **curated set** the maintainer tests with real keys and automated probes, and a **community set** (marked `*` in the plugin, *Docs-based* below) implemented from provider documentation; plus any number of custom OpenAI-compatible providers you add yourself. OpenAI is listed twice: once for API keys, once for the ChatGPT-subscription login.
 
 **Free:** Groq, Gemini, Ollama, OpenRouter's `:free` models, Z.AI, NVIDIA, a free ChatGPT account through OpenAI Subscription, and the API credits of Claude Max and Team plans.
 
 <details>
-<summary><b>All 33 providers, with where to get a key</b> (Anthropic, OpenAI with a key or a ChatGPT plan, Gemini, DeepSeek, Ollama, Groq, OpenRouter and 26 more)</summary>
+<summary><b>All 34 providers, with where to get a key</b> (Anthropic, OpenAI with a key or a ChatGPT plan, Gemini, DeepSeek, Ollama, Groq, OpenRouter and 27 more)</summary>
 
 | Provider | Description | Status | Get API key |
 |----------|-------------|--------|-------------|
@@ -338,6 +338,7 @@ KOAssistant has **33 built-in providers**: a **curated set** the maintainer test
 | **Chutes** | Decentralized GPU marketplace | Docs-based* | [chutes.ai](https://chutes.ai/) |
 | **Featherless** | Huge open-model catalog | Docs-based* | [featherless.ai](https://featherless.ai/) |
 | **Vercel AI Gateway** | 200+ models behind one key | Docs-based* | [vercel.com](https://vercel.com/) |
+| **NanoGPT** | 500+ models behind one key; prepaid credit or a monthly plan | Docs-based* | [nano-gpt.com](https://nano-gpt.com/) |
 | **OpenCode Zen** | Pay-as-you-go credit; open-weight models (GLM, DeepSeek, Kimi, MiniMax, Qwen) | Tested | [opencode.ai/auth](https://opencode.ai/auth) |
 | **OpenCode Go** | The monthly subscription with its own model list; the same account key, entered under `opencode_go` | Tested | [opencode.ai/docs/go](https://opencode.ai/docs/go/) |
 | **A2Agent** | Gateway to Chinese models (DeepSeek, GLM, Kimi, Qwen, MiniMax) behind one key | Tested | [a2agent.me](https://a2agent.me/) |
