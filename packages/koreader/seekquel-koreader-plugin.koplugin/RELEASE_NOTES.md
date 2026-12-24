@@ -1,3 +1,18 @@
+# v1.22.0 · 2026-12-24
+
+### What's new
+
+- A book you mark finished in Seekquel now reaches KOReader when you tap Sync now. Before, it waited until you opened the book.
+- A book you finish without Wi-Fi is marked as finished in Seekquel once you're back online.
+- Highlights are sent with their exact place in the file. The ones already in Seekquel are sent once more to add it, without making copies.
+- For beta testers: highlights from your other devices can show up in KOReader, and status and rating changes made in Seekquel can come back to it. Each has its own switch in the add-on's settings, off until you turn it on.
+
+### Install
+
+Already paired? The add-on updates itself: open Seekquel in KOReader's menu and accept the update when it is offered.
+
+New install: download seekquel.koplugin-v1.22.0.zip below, unzip it, and copy the seekquel.koplugin folder into KOReader's plugins folder. Restart KOReader, then open Seekquel from the menu to pair.
+
 # v1.20.2 · 2026-12-22
 
 ### What's new
@@ -47,15 +62,3 @@ New install: download seekquel.koplugin-v1.20.0.zip below, unzip it, and copy th
 Already paired? The add-on updates itself: open Seekquel in KOReader's menu and accept the update when it is offered.
 
 New install: download seekquel.koplugin-v1.19.0.zip below, unzip it, and copy the seekquel.koplugin folder into KOReader's plugins folder. Restart KOReader, then open Seekquel from the menu to pair.
-
-# v1.18.3 · 2026-12-02
-
-### What's new
-
-- The add-on no longer waits on an open-ended connection check before syncing. On a network where that check stalled, the screen could stall with it. It now only checks that wifi is connected, so opening a book never waits on it.
-
-### Install
-
-Already paired? The add-on updates itself: open Seekquel in KOReader's menu and accept the update when it is offered.
-
-New install: download seekquel.koplugin-v1.18.3.zip below, unzip it, and copy the seekquel.koplugin folder into KOReader's plugins folder. Restart KOReader, then open Seekquel from the menu to pair.
