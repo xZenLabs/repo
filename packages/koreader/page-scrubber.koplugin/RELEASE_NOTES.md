@@ -1,3 +1,45 @@
+# v9.2.3 · 2026-12-24
+
+**Take Your Pick** brings two new pickers: filter dictionaries or jump between matching words straight from the dictionary popup, and choose your highlight style and color right inside the notes menu. It also fixes the Highlight prompt crash and unresponsive buttons like Copy and Translate.
+
+## Dictionary
+
+### Pick your dictionary.
+- **Dictionary menu:** tap the dictionary name pill to filter results by dictionary, or open a paginated list of all matching words and jump to any of them.
+
+### Changed
+- **Simpler text size setting:** *Dictionary text size* now has two options:
+  - **Follow screen DPI** (default for new users)
+  - **Follow book text size**
+- The setting now affects only the definition and the looked-up word. Buttons, icons and the pill keep a consistent size.
+- If you used *Very small*, *Small*, *Large* or *Very large*, you'll be moved to **Follow screen DPI** (they were removed since they used a code that made the menu too big).
+
+### Improved
+- Definitions are now justified and use more of the available width.
+- Lighter gray background behind definitions.
+
+## Notes menu: 
+
+### Style and color pickers
+- Added two pills at the top right to choose the highlight **style** and **color**.
+- Moved the **Paste** button to the bottom, next to **Confirm**.
+- Taller text area that uses more of the screen.
+
+## Table of contents
+- New Kindle-style dithered background (also in Review).
+- Thin white border below the top panel.
+
+## Fixes
+- Fixed a crash when using KOReader's **Highlight prompt** option (*Settings → Taps and gestures → Long-press on text*): tapping the note button showed an unexpected color picker, and choosing a color could crash. Notes now open correctly with the prompt options enabled.
+- Fixed some buttons in the selection menu that didn't work, such as **Copy** and **Translate**.
+
+## Installation
+1. Download the zip named `page_scrubber.koplugin-<version>.zip` from the **Assets** section below (not "Source code").
+2. Unzip it and copy the `page_scrubber.koplugin` folder into `koreader/plugins/`.
+3. Restart KOReader.
+
+To update, replace the folder. To uninstall, delete it (and `koreader/patches/2--page-scrubber-font.lua` if you used the system font).
+
 # v9.2.2 · 2026-12-17
 
 ## 9.2.2 Update 
@@ -150,35 +192,6 @@ To update, replace the folder. To uninstall, delete it (and `koreader/patches/2-
 
 ## Translations
 - Portuguese (pt, pt_BR)  and Spanish updated. 
-
-## Installation
-1. Download the zip named `page_scrubber.koplugin-<version>.zip` from the **Assets** section below (not "Source code").
-2. Unzip it and copy the `page_scrubber.koplugin` folder into `koreader/plugins/`.
-3. Restart KOReader.
-
-To update, replace the folder. To uninstall, delete it (and `koreader/patches/2--page-scrubber-font.lua` if you used the system font).
-
-# v9.0.1 · 2026-11-26
-
-## Translations & dates
-
-This update is all about language support. Thanks to @danieldcastro  for the Portuguese translations (#11 ) and the detailed i18n review that led to most of the fixes below!
-
-### Added
-- **Portuguese (pt / pt_BR) is now complete.** Every string in the plugin is translated.
-- **Dates follow each language's own order.** The date format is now translatable, so Spanish shows "26 de mayo de 2026" and Portuguese shows "26 de maio de 2026". Other languages are unchanged.
-- **"May" is translated correctly.** The full and abbreviated month now have separate translations ("mayo" / "may", "maio" / "mai").
-
-### Improved
-- **One shared translation loader.** Every module now reads the same files, so region files like `pt_BR.po` and `zh_CN.po` are used across the whole UI, not just in the main menu.
-- **Grid and table of contents landscape views are now translated** (they were always shown in English before).
-- **Quick menu, updater and dictionary use the plugin's own translations**, and fall back to KOReader's when a string is missing.
-- **Spanish:** about 80 missing strings added, including the render option descriptions in the quick menu and all the update messages. Duplicate entries removed and a few wordings corrected ("Añadido el", "Menú de selección del Scrubber").
-- **Portuguese:** 16 extra strings added (highlight colors, "Delete note", "Paste", "Searching…") on top of the contributed translations.
-
-### Fixed
-- A table of contents fallback title was written in Spanish in the code, so it showed "Capítulo" in every language. It's now translated properly.
-- The back button that appears when you zoom into an image had a very thick outline on Kindle. It now has a thinner outline in both the normal and expanded panel.
 
 ## Installation
 1. Download the zip named `page_scrubber.koplugin-<version>.zip` from the **Assets** section below (not "Source code").
