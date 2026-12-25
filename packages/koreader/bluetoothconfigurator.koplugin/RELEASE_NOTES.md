@@ -1,3 +1,19 @@
+# v2.2.7 · 2026-12-25
+
+Three fixes for remotes and controllers with a lot of buttons, reported in #5.
+
+### Fixed
+
+- **The mute button can now be bound.** You could set it up, but pressing it never ran your action. If you haven't bound it, mute works as it did before. Volume buttons had the same problem when KOReader was set to ignore volume keys, and that is fixed too.
+- **No more 16-button limit.** Reader bindings past the 16th were saved and listed but did nothing. Every binding you add now works.
+- **Long binding lists scroll.** Once the list was taller than the screen, you couldn't swipe to the rest of it. It now scrolls, and the delete icons stay fully visible beside the scrollbar.
+
+### Upgrading
+
+Your existing bindings are kept. Any past the 16th start working without setting them up again.
+
+Thanks to @qwerty12 for the report and for tracking down the causes.
+
 # v2.2.6 · 2026-12-03
 
 ## Bindings now know which device they belong to
@@ -39,13 +55,3 @@ Adds controller input diagnostics. Fixes the in-plugin updater on current KORead
 # v2.2.2 · 2026-07-07
 
 Maintenance rebuild: fixes the in-plugin updater on current KOReader versions by using ffi/archiver instead of the removed Device:unpackArchive API. Plugin behavior remains v2.2.2.
-
-# v2.2.1 · 2026-07-06
-
-Changes in this release:
-
-- Simplifies the settings dialog title to "Bluetooth Configurator" while keeping Reader/File Manager context in the bindings section.
-- Updates the key capture prompt to refer to a Bluetooth device instead of only a page turner.
-- Adds a general dispatcher action, "Open Bluetooth Configurator", for reader and file manager contexts.
-- Corrects the in-app version display to v2.2.1.
-- Refreshes README usage wording for reader and file manager bindings.
