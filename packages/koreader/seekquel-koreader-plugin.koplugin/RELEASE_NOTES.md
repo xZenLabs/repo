@@ -1,3 +1,15 @@
+# v1.23.1 · 2026-12-25
+
+### What's fixed
+
+- KOnnotation's pink arrives as pink (beta). A pink highlight made with KOnnotation showed green in Seekquel. It is pink now, and one already synced turns pink the next time it syncs, unless you changed its color in Seekquel.
+
+### Install
+
+Already paired? The add-on updates itself: open Seekquel in KOReader's menu and accept the update when it is offered.
+
+New install: download seekquel.koplugin-v1.23.1.zip below, unzip it, and copy the seekquel.koplugin folder into KOReader's plugins folder. Restart KOReader, then open Seekquel from the menu to pair.
+
 # v1.23.0 · 2026-12-25
 
 ### What's new
@@ -48,15 +60,3 @@ New install: download seekquel.koplugin-v1.20.2.zip below, unzip it, and copy th
 Already paired? The add-on updates itself: open Seekquel in KOReader's menu and accept the update when it is offered.
 
 New install: download seekquel.koplugin-v1.20.1.zip below, unzip it, and copy the seekquel.koplugin folder into KOReader's plugins folder. Restart KOReader, then open Seekquel from the menu to pair.
-
-# v1.20.0 · 2026-12-16
-
-### What's new
-
-- Send my book list. A new menu item sends the title, author, file type and ISBN of every book in your home folder, so Seekquel can offer to add them all to your library in one step. Nothing is added until you say so, and covers are never sent. It is not open on every account yet.
-
-### Install
-
-Already paired? The add-on updates itself: open Seekquel in KOReader's menu and accept the update when it is offered.
-
-New install: download seekquel.koplugin-v1.20.0.zip below, unzip it, and copy the seekquel.koplugin folder into KOReader's plugins folder. Restart KOReader, then open Seekquel from the menu to pair.
