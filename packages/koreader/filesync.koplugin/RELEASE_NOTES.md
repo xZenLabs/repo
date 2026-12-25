@@ -1,3 +1,7 @@
+# v1.11.3 · 2026-12-25
+
+- Security fix: reading book metadata no longer runs KOReader sidecar files as code. Updating is recommended.
+
 # v1.11.2 · 2026-12-17
 
 - Bug Fixes and support for SimpleUI customization
@@ -21,8 +25,3 @@ Thanks to @imsudip for the contribution (#43, closes #42).
 # v1.10.0 · 2026-09-19
 
 - Fixes issue stopping server freezes Kobo devices
-
-# v1.9.1 · 2026-09-17
-
-- Installs from before v1.7.0 that still saved port 8080 now move to port 80, so http://filesync.local works with no ":8080" suffix. A port you set by hand is left alone. (#51)
-- On devices that cannot use port 80, the "needs root access" message now appears once per port instead of on every start. (#51)
