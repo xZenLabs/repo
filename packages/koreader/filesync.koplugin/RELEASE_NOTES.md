@@ -1,3 +1,7 @@
+# v1.11.4 · 2026-12-25
+
+- Safe mode now also covers uploads and renames: only books, documents and images are accepted. To upload other files, such as a plugin's folder, turn safe mode off. - Thanks to Ugur Celik (@ucsurf) for privately reporting the metadata vulnerability fixed in v1.11.3.
+
 # v1.11.3 · 2026-12-25
 
 - Security fix: reading book metadata no longer runs KOReader sidecar files as code. Updating is recommended.
@@ -21,7 +25,3 @@
 - Editor UI strings are machine-translated for the 10 supported languages. Corrections welcome.
 
 Thanks to @imsudip for the contribution (#43, closes #42).
-
-# v1.10.0 · 2026-09-19
-
-- Fixes issue stopping server freezes Kobo devices
