@@ -1,3 +1,15 @@
+# v1.23.0 · 2026-12-25
+
+### What's new
+
+- Names from KOnnotation come with your highlights (beta). If you use KOnnotation 0.10.0 or newer, a highlight it names arrives in Seekquel with a highlighter of the same name. Highlights that only carry a color's name arrive with the color alone. Highlighters are in beta, so you see them in Seekquel if you are a beta tester.
+
+### Install
+
+Already paired? The add-on updates itself: open Seekquel in KOReader's menu and accept the update when it is offered.
+
+New install: download seekquel.koplugin-v1.23.0.zip below, unzip it, and copy the seekquel.koplugin folder into KOReader's plugins folder. Restart KOReader, then open Seekquel from the menu to pair.
+
 # v1.22.0 · 2026-12-24
 
 ### What's new
@@ -48,17 +60,3 @@ New install: download seekquel.koplugin-v1.20.1.zip below, unzip it, and copy th
 Already paired? The add-on updates itself: open Seekquel in KOReader's menu and accept the update when it is offered.
 
 New install: download seekquel.koplugin-v1.20.0.zip below, unzip it, and copy the seekquel.koplugin folder into KOReader's plugins folder. Restart KOReader, then open Seekquel from the menu to pair.
-
-# v1.19.0 · 2026-12-11
-
-### What's new
-
-- Post an update from your e-reader. Write what you thought, add how it felt, and mark spoilers. It shows in Seekquel with your chapter and place. A book you read quietly, or your own book, saves it as a private note instead.
-- Say how a book felt in one tap, from the menu or a gesture. Anything written without wifi is kept on the e-reader and sent later.
-- If you read with KOReader's stable page numbers, Seekquel now counts your book in the same pages. A length you type in Seekquel yourself still wins.
-
-### Install
-
-Already paired? The add-on updates itself: open Seekquel in KOReader's menu and accept the update when it is offered.
-
-New install: download seekquel.koplugin-v1.19.0.zip below, unzip it, and copy the seekquel.koplugin folder into KOReader's plugins folder. Restart KOReader, then open Seekquel from the menu to pair.
