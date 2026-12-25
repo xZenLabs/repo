@@ -26,6 +26,8 @@ AO3 works are identified from metadata inside their EPUBs, including works downl
 
 ## Install
 
+AO3Lib requires **KOReader v2026.07** or later.
+
 The preferred method is to install **AO3Lib** through [Storefront](https://github.com/ultimatejimmy/storefront.koplugin) directly in KOReader.
 
 For manual installation:
