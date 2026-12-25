@@ -1,3 +1,21 @@
+# v3.5.0-beta.2 · 2026-12-25
+
+## Added
+- **KOnnotation sticker export support (follow-up to #73):** Tomedown now reads KOnnotation sticker packs straight from disk (`figurinhas/`, including bundled packs, user overrides, and loose user images under `minhas`), with no `require("konnotation/*")` dependency and no emoji mapping.
+- **New `KOnnotation stickers` setting (global and per book):** visible in the menus only when KOnnotation is installed on the device. Choose one of 3 modes:
+  - **Image (default):** copies only the stickers actually referenced in exported notes into `stickers/<pack>/<file>` (configurable in `Settings -> Export -> File names & folders`). Renders compactly as `<img src="<rel_path>" width="48" alt="<name>">` in Obsidian and Standard Markdown, and as `![<name>](<rel_path>)` in CommonMark. Mixed notes keep your text alongside the sticker; sticker-only notes skip empty text blocks. Missing sticker files fall back to Hide.
+  - **Hide:** removes `[sticker: ...]` and `[figurinha: ...]` tokens cleanly using KOnnotation's line-removal rules. If no note text remains, the note block is omitted.
+  - **Raw text:** keeps `[sticker: ...]` and `[figurinha: ...]` tags untouched.
+- **Plain text and Reading Digest:** `.txt` exports and the Reading Digest always strip sticker tokens cleanly so raw tags do not leak into plain text views.
+- **Cloud upload and folder migration:** exported stickers are queued for cloud upload (and included in "Upload all files again"). Renaming the stickers folder migrates existing `<pack>/<file>` subfolders and updates pending upload paths.
+- **Translations:** added the new menu strings across all 5 language catalogs (`de`, `es`, `fr`, `it`, `pt_BR`).
+
+## Changed
+- Bumped export hash format to `fmt:11` so changing sticker mode, folder, or available sticker files triggers automatic re-export.
+
+## Checksum (SHA-256)
+`a62b4c1b7f90672268b134d286b94f5a2943107de0c70251732fc2f82ad402f1  tomedown.koplugin-v3.5.0-beta.2.zip`
+
 # v3.5.0-beta.1 · 2026-12-25
 
 ### Added
@@ -76,28 +94,3 @@ First public beta of **Ink Away Board & Obsidian Canvas** export (since `v3.3.0`
 
 SHA256 (`tomedown.koplugin-v3.4.0-beta.1.zip`):
 `2326fdc0134222569f3ec7cd2275ae11adff88359170c67fc0bac9721e41d5f4`
-
-# v3.3.0-beta.6 · 2026-12-08
-
-### What's new in `v3.3.0-beta.6` (since `beta.5`)
-
-- **Faster incremental cloud exports (zero redundant re-uploads)**:
-  - Tracks uploaded binary assets (`covers/*.jpg`, `drawings/*`, `snapshots/*.png`) and created remote subfolders in `cloud_base` (scoped to the active server and folder).
-  - Auto-exports on book close/suspend and `Export changed books` no longer re-extract or re-upload unchanged covers, drawings, and snapshots across your library, and skip redundant `MKCOL` calls (with automatic self-healing if a remote subfolder is ever deleted).
-  - Manual `Export this book` and `Export all books again` still force full asset regeneration when needed.
-- **Hardened WebDAV / cloud reliability**:
-  - Recognizes real KOReader `UIManager._task_queue` callbacks in `isScheduledAlive` and guards `provider.run` when offline so `NetworkMgr` never spawns a duplicate parallel upload on reconnect.
-  - Fixes `fetchRemote` so LuaSocket/TLS string errors (`timeout`, `wantread`, `Network is unreachable`) are treated as transient failures (holding the file safely in `pending_uploads`) rather than `404` absent files.
-  - Extends HTTP `423 Locked` and `429 Too Many Requests` retry backoff to 5 attempts (`2s, 4s, 8s, 16s`, 30s total) to outlast WebDAV server lock windows after timed-out connections.
-  - Saves and restores singleton `provider.base` around synchronous cloud calls so concurrent KOReader `Cloud:sync` tasks never conflict.
-
-### All `v3.3.0` Beta Features
-
-- **Zotero-style `Capture area snapshot` tool**: draw, move, and resize a selection rectangle directly on the page (`Capture` or `Capture + Note`) for PDF, DjVu, CBZ (up to 4× DPI PNG) and EPUB/reflowable books.
-- **Per-highlight `Snapshot` toggle**: mark or unmark any highlight on paged documents directly from the selection menu or quick edit popup.
-- **3-mode `Area snapshots` selector**: `Manual only` (default), `Auto (areas & equations)` (with hardened compiled-PDF math detection), and `All PDF highlights` (global & per-book).
-- **Book summary & jump accuracy**: PDF/EPUB area snapshots (`[Area snapshot]`) and native area highlights (`[Area highlight]`) appear in Current book -> Book summary and jump accurately across page mode, scroll mode, and cropped PDFs.
-- **Gesture action**: `Tomedown: Capture area snapshot` under Gesture manager -> Reader.
-
-SHA256 (`tomedown.koplugin-v3.3.0-beta.6.zip`):
-`1e37df414188db62977dd66aa746646e35ed2ed6d012a93f5af36343be8c2e14`
