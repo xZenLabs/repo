@@ -1,3 +1,227 @@
+# v4.8.0 · 2026-12-25
+
+Every annotation of a book in one place (the annotations browser), your page live on a computer with video and timelapse, writing on the book while its notes are beside it, another document beside the book, Bluetooth page turners, sync to your own WebDAV server or a git repository, larger pages and dashed lines, and fixes for books whose annotations wouldn't load, ink too big on another reader, Dropbox on Android, a freeze on Kobo and the Scribe's eraser.
+
+### Added
+
+- Annotations: everything written, drawn and stuck on a book's pages, as cards
+  that show the ink itself, grouped by chapter. Strokes close together are one
+  annotation (a circled word and its note, a Post-it with the writing on it).
+  Find them by kind (handwriting, highlighter, Post-its, stickers, pictures,
+  text), by pen colour, or by searching the book's words they sit on; tap one to
+  go there, where it is outlined for a moment, or hold it to delete it. Outside
+  a book it opens on Books: every annotated book with its cover, title and
+  count, each opening its own annotations; All annotations shows every card on
+  the reader. Covers come from KOReader's cover browser when it has them, else
+  one small copy is kept, taken while the book is open.
+  Open it from "This book's annotations" in the reader's Ink Away menu, a
+  gesture, a long press on a book in the file browser, or Book annotations in
+  the library's menu. Previews are ink only by default; "Ink over the book"
+  shows the page under each one, for a small picture saved with it. The list
+  reads a small index kept beside the book's ink, so it opens at once; ink from
+  older versions is listed the first time its book is opened. Asked for on
+  Reddit.
+  A Highlights tab lists KOReader's highlights from every book as their
+  passages, in their colours, with Copy for a whole passage; tap one to go
+  there. The browser is also in Ink Away's quick menu, in a book and in the
+  file browser.
+- Live on a computer (#123): show the page you are drawing on a computer on
+  the same Wi-Fi, for a video call, a class or a recording. Open it from File
+  or Export and scan the code or type the address into the computer's
+  browser. Each stroke shows once the pen lifts, so drawing stays as quick as
+  ever; turn on "Show strokes as you draw" to see a stroke grow as you draw it.
+  The computer follows page turns, larger pages and the screen turning between
+  portrait and landscape. Its page can download the page as a PNG, record the
+  drawing as a video (with pause) and save a timelapse of the whole session.
+  A dot on the File button shows while it is on. It stops when Ink Away
+  closes, when the reader sleeps, when Wi-Fi goes off, or after 15 minutes
+  with nobody watching. Notebooks and drawings only for now. Asked for by
+  THEbROCKoli.
+- Write and highlight on the book itself while its notes are beside it in split
+  screen. The new pen-on-page button in the notes' toolbar opens annotation mode
+  on the book's part only, with the notes still showing. Its toolbar takes the
+  notes' toolbar's place while you write, and its notes button brings theirs back. Only one side takes the pen at a time, so palm rejection is the
+  same as anywhere else, and a hand on the notes meanwhile does nothing.
+  Asked for on Reddit.
+- Another document beside the book in split screen, like a second reader: any
+  file KOReader opens (EPUB, PDF, DjVu, CBZ, FB2, TXT, HTML and more), or
+  another place in the book you are reading. Choose Document or Both under
+  "Next to the book" in the split screen settings, or pick "Split screen: a
+  document beside the book" in KOReader's Ink Away menu.
+  Both shows the document and your notes together, a quarter of the screen
+  each. The document turns on its own (tap its right side or swipe, or use the
+  arrows on its strip), and its menu goes to a page, fits a page whole or by
+  width, changes the letter size, or opens another document. Split screen opens
+  again as you left it, at the same place in the document. Asked for on Reddit.
+- With a document and notes beside the book, the toolbar can run along the
+  divider across the whole screen (Split screen settings, Toolbar position:
+  Across the screen).
+  Writing on the book then puts the book's toolbar in its place, so there is
+  still only one toolbar.
+- Page turners (#132): a Bluetooth page turner, a keyboard or a camera remote turns
+  Ink Away's pages on any reader, also one connected after Ink Away opens. The page
+  keys, arrow keys and volume keys turn pages, and so does KOReader's "Turn pages"
+  action, which Bluetooth plugins for Kobo and the Hotkeys plugin use. They do what
+  the page turn buttons do in Gestures and pen buttons, where the arrow keys and
+  volume keys can be turned off and volume up made the next page. Requested by
+  Justine-May.
+- Cloud sync to your own WebDAV server: Nextcloud, ownCloud, a NAS or any
+  WebDAV server (#113). Connect with the server's address, a user name and a
+  password (an app password where the server has them), typed on the reader or
+  on your phone through a page the reader shows as a QR code. Notebooks go into
+  an "Ink Away" folder there.
+- Cloud sync to a git repository on GitHub, Codeberg or another Gitea or
+  Forgejo server (#110). Connect with the repository's address and an access
+  token. Each notebook sent is a commit, so the repository's history keeps
+  every version, and "Earlier versions" brings one back.
+- Notebook pages larger than the screen: 1, 1.5, 2 or 3 times as wide and as
+  tall, for a drawing that needs more room than one screen. Set it for the
+  whole notebook in Settings > Page, or for one page with Size in the page
+  menu, as paper is. A larger page is shown whole and zoomed into; thumbnails
+  and exported pages take each page's own size. Not for a notebook on an
+  imported PDF nor a deck of cards. Drawings can be larger too, in the same
+  rows of Settings > Page, layers and all. A page is at most six screens
+  (3 × 2 or 2 × 3), so 3 × 3 is not offered once the other side is 3.
+- Dashed, dotted and dash-dot outlines for shapes: lines, arrows, curves and
+  the outlines of closed shapes. Pick one in the Shapes sheet from samples
+  drawn as the shape will have them, or with Outline in the selection's menu
+  for shapes already drawn.
+- On to the next page from a notebook's last page (a two-finger swipe or a page
+  turn button) adds a new page on the same paper, as on a Kindle Scribe. A blank
+  last page adds none, so a repeated swipe leaves no trail of empty pages. Add a
+  page is also an action in Gestures and pen buttons (#117).
+- Highlighting goes forward and back as a Kobo's pen selects (#114): a
+  highlight runs from the word the stroke began on to the word the pen is on
+  now, so going back over words takes them off again, over a page turn too.
+  Highlighting with the pen's button now shows the underline while you draw.
+- Moving a highlight's start or end turns its sheet into a narrow bar on the
+  other half of the screen, so the words it takes or leaves stay in sight
+  (#114).
+- The highlighter keeps the last colour picked for a highlight (#114): the
+  next highlight is in it, with the pen's button too.
+- Underline the words while highlighting, a setting in the annotation mode's
+  settings, Ink Away's settings and KOReader's Ink Away menu. Turned off, a
+  highlight simply appears when the pen lifts, as before 4.6.
+- Make a card straight from a copied part of the screen. The sheet that confirms
+  the selection now has "Make card" and "Cover-up card" beside "Copy", so a
+  diagram or a passage goes into a deck without copying it, opening a notebook,
+  pasting it there and choosing what to make of it.
+- Groups of hidden parts on a cover card. Hold a part to put it in a group:
+  parts that share a group are hidden and shown together and count as one
+  question, so a diagram whose parts belong together is asked as a whole. The
+  parts of a group are numbered alike, and "Join into 1 question" puts every
+  part in one group in a tap. A part moved to another group follows what that
+  group knows. Parts drawn before this keep a question each, and a card made
+  then keeps the progress it had.
+- Write first on cover-up cards too: the picture moves to the top half and
+  the pad takes the bottom, and what you wrote stays under the picture after
+  Show answer.
+- To back, in the selection's menu beside To front: what is selected goes under
+  everything else on its layer, in its own order. It stops above an eraser or
+  smudge stroke that crosses it, which would otherwise rub part of it out.
+- Edit and Format in the selection's menu for a text box picked alone with the
+  lasso: Edit opens it to type in, Format opens it with all of it selected and
+  the format menu up. The lasso comes back when the box is closed.
+- Stickers in the notes' toolbar beside the book.
+
+### Changed
+
+- Tapping a highlight now opens a small bar away from it instead of a large
+  sheet over the page: its colour (tap for all colours, the wheel and labels),
+  Handwritten note, Remove highlight, and its start and end a word at a time.
+- The split screen settings say plainly what each choice does: what is next
+  to the book, where the book is (top, left or right), where the toolbar is,
+  and the notes' notebook, page orientation and zoom buttons.
+- A book shown two pages side by side (Ink Away's two pages or the MuPDF two
+  pages plugin) shows one page while something is beside it in split screen,
+  and two again after. Its choice is kept, also if the book is closed while the
+  screen is split. Asked for on Reddit.
+- Split screen comes back after the screen is turned.
+- The Zoom and Pan buttons get smaller in a small area, as they already did
+  in split screen's notes.
+- Close in the library leaves Ink Away, and Flashcards opened from a book
+  closes back to the book.
+- A deck of flashcards opens at once and its card pictures fill in after,
+  and writing on a card's pad redraws only where the pen moved, so it keeps
+  up on larger screens.
+- An icon pack can now change Ink Away's icon in KOReader's top menu bar. Ink
+  Away wrote its own icon back on every start; a pack's `ink_away.svg` (or
+  `ink_away.png`) in KOReader's icons folder is now used instead, and Ink Away's
+  own icon stays the fallback.
+
+### Fixed
+
+- A book with a great deal of ink and room made in its text could be saved as a
+  file that would not load, and then opened with no annotations (#129). Books
+  this happened to get their annotations back when opened: the files set aside
+  as `inkaway.lua.unreadable` are repaired and read, and kept as
+  `inkaway.lua.recovered`.
+- Annotations that cannot be read are no longer dropped quietly: a message says
+  where the copy of the file is, and the book's pictures are kept.
+- Ink on a book keeps its size against the text on another reader (#133). Ink
+  written on a big screen, such as a Kindle Scribe's, came out up to three times
+  too big on a smaller one, such as a Kindle 10's, and covered the lines around
+  it. Ink now keeps the size of the screen it was written on and is scaled to the
+  text of the reader showing it. Ink written before this keeps its old size.
+  Reported by treespringace.
+- Cloud sync on Android (#131): a sync that had to wait and try again, or that
+  renewed its sign-in, could end with IA-S503, "the sync process ended without a
+  word". It now waits and saves the sign-in without starting another program,
+  which Android does not survive in a background process. If that process still
+  ends early, a sync you started is done in KOReader itself, and the sync log
+  says how far it had come. Reported by thomas-selig.
+- KOReader froze opening Ink Away's quick menu on a Kobo Libra Colour, and on
+  any screen where a button's icon was drawn under 16 pixels (#122). A swipe
+  down from the top opens KOReader's menu again, in the right edge's corner
+  too. Reported by gytwo.
+- The eraser on a Kindle Scribe fell far behind the pen in notebooks and
+  flashcards, and often took several passes to erase: over the ruling each
+  point asked for a grey screen update, and the panel waited on every one.
+  It now erases with the fast update, as on the pen Kobos, and the lines show
+  again as the pen lifts. A blank drawing was never affected. The same goes
+  for every reader with a pen and a grey screen, the reMarkable too.
+- A slow highlighter stroke broke into pieces, with gaps between words and the
+  same word highlighted twice: a pen moved slowly and lightly can leave the
+  glass for a frame or two, and each piece became a highlight of its own. A
+  highlighter stroke now goes on when the pen comes back near where it left,
+  in the annotation mode and with the pen's button. The highlight at the lift
+  also reuses the words the underline already found, so it shows sooner.
+- Highlighting over a page turn with the pen's button held (#109): the same
+  touch now goes on over the new page and the highlight ends where the pen
+  lifts, as it already did in the annotation mode.
+- With "Underline the words while highlighting" off, a highlight made with
+  the pen's button showed only in pieces until the page was drawn again (#109).
+- Ink moved with the lasso onto a place erased earlier came out erased there
+  too (#115). Moved ink now keeps what showed and stays whole where it lands.
+- A stroke is no longer doubled when two copies of a book's annotations are
+  combined (cloud sync, a moved book).
+- A loop drawn round something inside a larger shape (a label in a box) picked
+  the shape too, and a tap on a text box over a shape picked the shape when it
+  was the one below. The loop now takes what it goes round, and a tap the one
+  on top.
+- A cover-up card's box was lost when a quick pen drag was taken for a swipe.
+  The box is now finished where the drag last was.
+- "Add to a card" opened an empty sheet with no way on when every card had
+  both sides, and a card whose missing side had been filled was still
+  offered.
+- A crash tapping the back arrow in a library grid right after going back to the
+  top folder: the arrow was gone but still answered taps until the next paint.
+  Reported by gytwo.
+- KOReader could close when a text box being moved or resized was closed by
+  another touch before the finger lifted.
+- On KOReader 2026.07 and older releases, a tapped highlight's colour sheet had
+  no colour wheel, and a colour of your own could not be put on a highlight.
+  Your own colours now work there too.
+- Opening Updates checked online even with "Check once a day" turned off. With
+  it off, Ink Away now goes online only when you tap Check now (#111).
+- The annotations browser opened on a book with older ink held KOReader for a
+  minute or more while it found the book's annotations, so taps (Close too)
+  waited: it grouped every page at once. It now does a page at a time and
+  answers taps in between.
+- Icons in the notes' toolbar turned to noise after annotation mode was closed
+  over them: closing one Ink Away view freed the coloured icons another still
+  showed.
+
 # v4.7.0 · 2026-12-05
 
 
@@ -192,10 +416,3 @@ A fix for big notebooks that would no longer open, plus night mode, Kobo and Sim
 **Install:** download `ink-away.koplugin-v4.5.3.zip` below, unzip it, and copy the `ink-away.koplugin` folder into KOReader's `plugins` folder, replacing the old one. Or update from inside Ink Away: Settings, Updates. Guide: https://ink-away-docs.vercel.app
 
 **Full changelog:** https://github.com/EmirErtorer/ink-away.koplugin/compare/v4.5.2...v4.5.3
-
-# v4.5.2 · 2026-11-16
-
-
-### Added
-
-- **Your notebooks and drawings on SolarUI's shelf.** Ink Away now keeps the pictures of your notebooks and drawings for any home screen that asks for them, not only Bookshelf, so SolarUI's notebook shelf shows them in its own covers and opens each one on the page you left. Bookshelf keeps working as before.
