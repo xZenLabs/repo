@@ -1,3 +1,14 @@
+# v1.6.1 · 2026-12-25
+
+KOReader's text editor works again, search windows take taps with the keyboard open, and search results are clean.
+
+### Fixed
+
+- **The keyboard did nothing in KOReader's text editor**, HIDE included: the editor lay over it and took every tap.
+- **Save and Reset stayed grey in the text editor** after an edit, and the line number button was blank.
+- **Windows with check boxes ignored taps while the keyboard was open**, such as the search in a book or the editor's Find.
+- **Search results showed boxes** at the start of each line and around the found word. The found word is bold now.
+
 # v1.6.0 · 2026-12-15
 
 Fairer gigs for short pages, Rakuyomi's covers, and fixes from your reports.
@@ -51,10 +62,3 @@ A twin: CyberUI and SolarUI, the new Art Nouveau garden home, switch with one ta
 # v1.3.2 · 2026-11-12
 
 Hotfix: fixes KOReader crashing on start, or when opening Data shard, with Chinese, Japanese and other multi-byte highlights; windows such as the OPDS Add catalog form now open in front of lists; colour-screen popup refresh. Devices stuck restarting recover by updating. See CHANGELOG.md.
-
-# v1.3.1 · 2026-11-09
-
-
-### Fixed
-
-- The reader's bottom settings panel: the step bars (line spacing and the other bars made of steps) did not react to taps. They now call KOReader's own control directly, so every step, the fine-tune and the "more" buttons work.
