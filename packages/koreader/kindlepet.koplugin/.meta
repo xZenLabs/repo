@@ -3,7 +3,7 @@
 # zenpm:auto-scraped
 id=kindlepet
 name=Kindlepet
-version=1.5.1
+version=1.5.2
 description=A little Pet for the Kindle
 author=Leonin04
 category=utility
@@ -11,13 +11,13 @@ platforms=koreader
 dependencies=
 source=https://github.com/Leonin04/KindlePet
 stars=12
-updated_at=2026-12-26T21:01:12Z
-published_at=2026-12-26T21:00:55Z
+updated_at=2026-12-26T22:01:12Z
+published_at=2026-12-26T21:07:44Z
 readme_url=packages/koreader/kindlepet.koplugin/README.md
 readme_hash=b4fc6e3c5bb1efdd2827e5ca588c8cb89ca641e3
 release_notes_url=packages/koreader/kindlepet.koplugin/RELEASE_NOTES.md
-release_notes_hash=81dd081a410e0bfc89bf09c93f3f6eae204bbb91a5bb8cc85bf251773ce70b93
-releases=[{"tag_name":"v1.5.1","assets":[{"name":"kindlepet.koplugin.zip","url":"https://github.com/Leonin04/KindlePet/releases/download/v1.5.1/kindlepet.koplugin.zip","size":1348980,"digest":"sha256:82e654c6c01c7571331ac5006fd2ffeaddd43ebd5f50b8990a9f46921ba051c9"}],"name":"v1.5.1"},{"tag_name":"v1.5.0","assets":[{"name":"kindlepet.koplugin.zip","url":"https://github.com/Leonin04/KindlePet/releases/download/v1.5.0/kindlepet.koplugin.zip","size":1347234,"digest":"sha256:c013eee68dcfd854c95fdbe9db2d3fdba424c5fe3ad5b2f2ab223431d0a71cba"}],"name":"v1.5.0"},{"tag_name":"v1.4.1","assets":[{"name":"kindlepet.koplugin.zip","url":"https://github.com/Leonin04/KindlePet/releases/download/v1.4.1/kindlepet.koplugin.zip","size":1076548,"digest":"sha256:0659c3ee2b5fe4f8fe7fa2b9478cd31d1dbd522ff7dcb327cd2b5dbc546a88ae"}],"name":"v1.4.1"},{"tag_name":"v1.4.0","assets":[{"name":"kindlepet.koplugin.zip","url":"https://github.com/Leonin04/KindlePet/releases/download/v1.4.0/kindlepet.koplugin.zip","size":1083789,"digest":"sha256:3e0f35af11738b66df272a6c37504a05357a846639a4ed40d50f6129cfe26ff6"}],"name":"v1.4.0"},{"tag_name":"v1.3.0","assets":[{"name":"kindlepet.koplugin.zip","url":"https://github.com/Leonin04/KindlePet/releases/download/v1.3.0/kindlepet.koplugin.zip","size":895306,"digest":"sha256:f5bf25d492b1bf844863e783ab14368f3d69680b4c3eceaae3ee301c932fdbbc"}],"name":"v1.3.0"},{"tag_name":"v1.2.0","assets":[{"name":"kindlepet.koplugin.zip","url":"https://github.com/Leonin04/KindlePet/releases/download/v1.2.0/kindlepet.koplugin.zip","size":733861,"digest":"sha256:cae9f43ef3dfde3ad01fca07e17faf7818bcc3a1134e0d8514036d73aa26d03e"}],"name":"v1.2.0"},{"tag_name":"v1.1.0","assets":[{"name":"kindlepet.koplugin.zip","url":"https://github.com/Leonin04/KindlePet/releases/download/v1.1.0/kindlepet.koplugin.zip","size":270245,"digest":"sha256:e05a87a1001d3723e518b672dbd77fefd5ceb924fa620c6b5f53e3ea4dbd6de1"}],"name":"v1.1.0"},{"tag_name":"v1.0.0","assets":[{"name":"kindlepet.koplugin.zip","url":"https://github.com/Leonin04/KindlePet/releases/download/v1.0.0/kindlepet.koplugin.zip","size":120199,"digest":"sha256:1ba42249ef3ca6bc77d241ffee7127c177bb05df3c065d0188c68fa5816014eb"}],"name":"v1.0.0"}]
+release_notes_hash=c1069f802e07d930d9b07387c37466cbbc3b7e2899939ee82cfeb2abb90c0197
+releases=[{"tag_name":"v1.5.2","assets":[{"name":"kindlepet.koplugin.zip","url":"https://github.com/Leonin04/KindlePet/releases/download/v1.5.2/kindlepet.koplugin.zip","size":1349331,"digest":"sha256:15f2aa43c514eaf6d683dab9ec13e71f637417c9cc4424eab8c55545bac2a6be"}],"name":"v1.5.2"},{"tag_name":"v1.5.1","assets":[{"name":"kindlepet.koplugin.zip","url":"https://github.com/Leonin04/KindlePet/releases/download/v1.5.1/kindlepet.koplugin.zip","size":1348980,"digest":"sha256:82e654c6c01c7571331ac5006fd2ffeaddd43ebd5f50b8990a9f46921ba051c9"}],"name":"v1.5.1"},{"tag_name":"v1.5.0","assets":[{"name":"kindlepet.koplugin.zip","url":"https://github.com/Leonin04/KindlePet/releases/download/v1.5.0/kindlepet.koplugin.zip","size":1347234,"digest":"sha256:c013eee68dcfd854c95fdbe9db2d3fdba424c5fe3ad5b2f2ab223431d0a71cba"}],"name":"v1.5.0"},{"tag_name":"v1.4.1","assets":[{"name":"kindlepet.koplugin.zip","url":"https://github.com/Leonin04/KindlePet/releases/download/v1.4.1/kindlepet.koplugin.zip","size":1076548,"digest":"sha256:0659c3ee2b5fe4f8fe7fa2b9478cd31d1dbd522ff7dcb327cd2b5dbc546a88ae"}],"name":"v1.4.1"},{"tag_name":"v1.4.0","assets":[{"name":"kindlepet.koplugin.zip","url":"https://github.com/Leonin04/KindlePet/releases/download/v1.4.0/kindlepet.koplugin.zip","size":1083789,"digest":"sha256:3e0f35af11738b66df272a6c37504a05357a846639a4ed40d50f6129cfe26ff6"}],"name":"v1.4.0"},{"tag_name":"v1.3.0","assets":[{"name":"kindlepet.koplugin.zip","url":"https://github.com/Leonin04/KindlePet/releases/download/v1.3.0/kindlepet.koplugin.zip","size":895306,"digest":"sha256:f5bf25d492b1bf844863e783ab14368f3d69680b4c3eceaae3ee301c932fdbbc"}],"name":"v1.3.0"},{"tag_name":"v1.2.0","assets":[{"name":"kindlepet.koplugin.zip","url":"https://github.com/Leonin04/KindlePet/releases/download/v1.2.0/kindlepet.koplugin.zip","size":733861,"digest":"sha256:cae9f43ef3dfde3ad01fca07e17faf7818bcc3a1134e0d8514036d73aa26d03e"}],"name":"v1.2.0"},{"tag_name":"v1.1.0","assets":[{"name":"kindlepet.koplugin.zip","url":"https://github.com/Leonin04/KindlePet/releases/download/v1.1.0/kindlepet.koplugin.zip","size":270245,"digest":"sha256:e05a87a1001d3723e518b672dbd77fefd5ceb924fa620c6b5f53e3ea4dbd6de1"}],"name":"v1.1.0"},{"tag_name":"v1.0.0","assets":[{"name":"kindlepet.koplugin.zip","url":"https://github.com/Leonin04/KindlePet/releases/download/v1.0.0/kindlepet.koplugin.zip","size":120199,"digest":"sha256:1ba42249ef3ca6bc77d241ffee7127c177bb05df3c065d0188c68fa5816014eb"}],"name":"v1.0.0"}]
 source_type=release
 source_asset=kindlepet.koplugin.zip
-size=1348980
+size=1349331
