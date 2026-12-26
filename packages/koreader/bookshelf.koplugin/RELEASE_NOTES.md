@@ -1,3 +1,13 @@
+# v7.0.2 · 2026-12-26
+
+- On Android, downloading the Bookshelf guide no longer crashes KOReader, and theme packs install from a phone or computer (#661, reported by @jsartti)
+
+# v7.0.1 · 2026-12-26
+
+- **Nested series** can split names at a colon as well as a dot, so "Discworld: Witches" and "Discworld: Unseen University" gather under one Discworld without renaming them. It's a choice of three in **Settings** > **Library & search**; if you had it on, it stays on dots
+- The first start after an install or update is quicker: about 11.5 seconds instead of 13 to 18 on a Paperwhite 5 with a lot of plugins
+- Leaving KOReader for USB storage soon after starting it no longer counts as a failed start, which could make later starts slower
+
 # v7.0.0 · 2026-12-26
 
 ## New
@@ -100,50 +110,3 @@
 - Counts in Russian, Ukrainian and Slovak use the right word form for every number (2 to 4 books, for example)
 - Selecting a face-out cover on a Spines shelf no longer turns the wallpaper above it paler on colour screens such as the Kobo Libra Colour
 - In Arrange, a tap beside a stack of flat books picks the book drawn there, a tap on a page's first book no longer opens an ornament from the next page, and **Add ornament…** on a stacked book puts the ornament after the stack
-
-# v6.7.0 · 2026-12-04
-
-## MangaDex
-
-- **MangaDex shelves**: browse MangaDex from a shelf (Popular, Popular this month, Latest updates, Top rated, Seasonal, Staff picks, Featured by supporters, by tag, search, your follows and reading list when signed in). Volumes or chapters download as CBZ into a MangaDex folder in home, and Japanese manga read right to left. Reading syncs back to your MangaDex account. Turn it on under Settings > MangaDex. Content is Safe only until you change it, and a parent can lock the content level in `settings/bookshelf/mangadex.txt`
-- A new MangaDex shelf stands every book face out at one height, with each title as a series box
-- Books that aren't on your device yet show a cloud, which changes while one downloads. Download and open shows its progress, and tapping it lets you stop or carry on in the background
-- Long-press a MangaDex book for Bookshelf's own book popup, with its description, tags, reading status and download buttons. Downloaded books keep a MangaDex tab beside Edit
-- A title's dialog has its related titles, More like this and its authors
-- Download ahead fetches the next volumes or chapters while you read
-- Five MangaDex modules: **Continue reading**, **New chapters**, **Downloads**, **Reading list** and **Discover**
-- The search button on a MangaDex shelf searches MangaDex, and tapping a tag on a MangaDex book opens MangaDex's list for it
-
-## New
-
-- Comics (CBZ, CBR, CB7) with a **ComicInfo.xml** show their own title, writers, series and number, summary and genres instead of the file name (#482)
-- Manga are mirrored: comics and EPUBs marked as reading right to left stand as paperbacks with the spine on the right, face out the other way and open from the right, and so do their series boxes. Settings > Advanced > Detect manga turns it off
-- Books can **lie flat** on Spines: on a hand-ordered shelf, choose Lay flat from a book's hold menu, and neighbouring flat books pile into a stack you can pick books from.
-- A series box can keep its own **box style and colours** on every shelf, set from its hold menu
-- Colour settings that go together (a background and its text) are now one row with a single picker and a preview (#386)
-- The shelf menu can wrap onto **several rows** instead of turning pages, with optional rounded corners. "Edit shelves" is now "Edit shelf menu" (#514)
-- New Settings > Advanced > Performance tweaks > **Anti-ghosting**: Off, Auto (follows KOReader's full refresh rate, as "Use E-ink refresh rate for shelf pages" did) or Ghostbusters, which flashes away ghosting on page turns, shelf switches, closing menus and changing theme
-- Face out can pick books **at random** (about 1 in 4, 8, 12 or 20). The same books stay facing out from page to page until you tap Shuffle (#626)
-- With %quote in the top panel, tapping a quote too long to show whole opens the whole highlight, with its chapter and page and a View in book button (#599)
-- The shelf name dialog has a **Default** button that puts back the name the shelf would give itself
-- Marks on face-out covers (bookmark, heart, rating stars) are the same size on every cover, wide ones included, and rating stars wrap onto a second row rather than overlapping
-
-## Fixes
-
-- Books copied over USB (from calibre, for example) show up on their own a few seconds after the shelf opens or you unplug, without a refresh or re-index
-- The shelf no longer comes up over a lock screen such as screenlockpin's, or over any other dialog that should stay on top (#635)
-- A book with no cover no longer shows a placeholder cover in its book popup, leaving the title and details the full width (#601)
-- On Android, Extract page counts works again, where every book came back as "Could not be paginated" (#633)
-- On shelves of Kindle Virtual Library books (or another plugin's library), a series box opened again after reading or a restart keeps all its books, not just those in your main library, including Kindle books converted since (#634)
-
-# v6.6.2 · 2026-12-01
-
-- A Folder shelf on Spines shows books in folders the library scan skips, such as KOReader's own clipboard folder (#632)
-- KOReader's "Go to page" action opens the shelf's page dialog when the shelf is showing (#631)
-- With "Use E-ink refresh rate for shelf pages" on, a flashing page turn no longer flashes the edge of the shelf menu or top panel
-- The Reading stats card counts reading time and pages the way KOReader's statistics do, and books you've since deleted still count as read
-- Long series names in the top panel's pills are cut short but keep their number, and very long titles stop at three lines
-- Long names in the breadcrumb are cut short to fit
-- Swiping on the shelf editor turns its page instead of moving the window
-- Opening Bookshelf from a gesture or another plugin's quick action brings the shelf forward when it was left under the file browser
-- A rating or review added from the shelf or another plugin just after leaving a book is no longer lost when the book closes in the background
