@@ -1,0 +1,23 @@
+# Skoob plugin for KOReader
+# https://github.com/PedroMachado1/skoob.koplugin
+# zenpm:auto-scraped
+id=skoob
+name=Skoob
+version=3.0.0
+description=KOReader plugin to sync reading progress, bookshelf, ratings, stats/streaks, and annual reading goal with Skoob (with offline queue support).
+author=PedroMachado1
+category=theme
+platforms=koreader
+dependencies=
+source=https://github.com/PedroMachado1/skoob.koplugin
+stars=5
+updated_at=2026-12-26T14:01:09Z
+published_at=2026-12-25T23:56:11Z
+readme_url=packages/koreader/skoob.koplugin/README.md
+readme_hash=bc51bcf79dae875d975a64cbe99b3256a772b171
+release_notes_url=packages/koreader/skoob.koplugin/RELEASE_NOTES.md
+release_notes_hash=dfd98b8f0c2659d05ae6a233a83d899465d9086d9041852fd57a68a7250e86fc
+releases=[{"tag_name":"v3.0.0","assets":[{"name":"skoob.koplugin.zip","url":"https://github.com/PedroMachado1/skoob.koplugin/releases/download/v3.0.0/skoob.koplugin.zip","size":122946,"digest":"sha256:cbe55a46e464226accb53ff2b3e5cfef82fe3d74bad7c543c1392becca51b9a9"}],"name":"v3.0.0"},{"tag_name":"v2.9.0","assets":[{"name":"skoob.koplugin.zip","url":"https://github.com/PedroMachado1/skoob.koplugin/releases/download/v2.9.0/skoob.koplugin.zip","size":115043,"digest":"sha256:0869feeefe92f2a588406bfc4017a666871c09c0f6f9e02d01c50b6caaad9a7d"}],"name":"v2.9.0"},{"tag_name":"v2.8.0","assets":[{"name":"skoob.koplugin.zip","url":"https://github.com/PedroMachado1/skoob.koplugin/releases/download/v2.8.0/skoob.koplugin.zip","size":103856,"digest":"sha256:c42243c738c6e9278b870eef08937253877486374449219e62cb491587c4918f"}],"name":"v2.8.0"},{"tag_name":"v2.7.0","assets":[{"name":"skoob.koplugin.zip","url":"https://github.com/PedroMachado1/skoob.koplugin/releases/download/v2.7.0/skoob.koplugin.zip","size":90439,"digest":"sha256:f438e9c2db9758f80afda2c8ac383beeeee56f14e301206907fa9114785a0f55"}],"name":"v2.7.0"},{"tag_name":"v2.6.0","assets":[{"name":"skoob.koplugin.zip","url":"https://github.com/PedroMachado1/skoob.koplugin/releases/download/v2.6.0/skoob.koplugin.zip","size":88740,"digest":"sha256:0537308f99882e18055f65c75291df19f822f9cac240412462083de6e18e9187"}],"name":"v2.6.0"},{"tag_name":"v2.5.0","assets":[{"name":"skoob.koplugin.zip","url":"https://github.com/PedroMachado1/skoob.koplugin/releases/download/v2.5.0/skoob.koplugin.zip","size":80213,"digest":"sha256:794b8219d98dcda2761752bd6cca9446339351fd1972b3b858e25d3e6a04ad4a"}],"name":"v2.5.0"},{"tag_name":"v2.1.2","assets":[{"name":"skoob.koplugin.zip","url":"https://github.com/PedroMachado1/skoob.koplugin/releases/download/v2.1.2/skoob.koplugin.zip","size":72837,"digest":"sha256:242a706c8351a033163df1a7823cfe2e3dc2db3e690cac1f67675e3317a37f9f"}],"name":"v2.1.2"},{"tag_name":"v2.1.1","assets":[{"name":"skoob.koplugin.zip","url":"https://github.com/PedroMachado1/skoob.koplugin/releases/download/v2.1.1/skoob.koplugin.zip","size":72259,"digest":"sha256:92da9584798976f20779301bda01c62c9e890d3be3344e7a9cd30ef8f837f871"}],"name":"v2.1.1"},{"tag_name":"v2.1.0","assets":[{"name":"skoob.koplugin.zip","url":"https://github.com/PedroMachado1/skoob.koplugin/releases/download/v2.1.0/skoob.koplugin.zip","size":71780,"digest":"sha256:60a7736778df984959f4df71d6f7b3da2c7ac18ca5abf5731b82b308e19d3664"}],"name":"v2.1.0"},{"tag_name":"v2.0.0","assets":[{"name":"skoob.koplugin.zip","url":"https://github.com/PedroMachado1/skoob.koplugin/releases/download/v2.0.0/skoob.koplugin.zip","size":66716,"digest":"sha256:90a28b5eafaa0eecc34e89f1c900bfa50f69165ae47420114c62c3b19b4e9c0d"}],"name":"v2.0.0"}]
+source_type=release
+source_asset=skoob.koplugin.zip
+size=122946
