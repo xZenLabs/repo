@@ -2,13 +2,13 @@
 
 See where the places in your book are, on an offline world map, or on the maps printed in the book itself. Scan a book once, then glance at the map while you read.
 
-**Version:** 2.7.2  
+**Version:** 2.8.0  
 **Works with:** EPUB books. Looking up a single name also works in PDFs.  
 **Needs:** a one-time 62 MB map download, and your own Google Gemini API key to scan books.
 
 | A book set in the real world | A place and its line |
 |---|---|
-| <img src="images/world-map.png" width="300" alt="World map with the places in Around the World in Eighty Days"> | <img src="images/place-card.png" width="300" alt="Card for Allahabad with the line it comes from"> |
+| <img src="images/world-map.png" width="300" alt="World map with the places in Around the World in Eighty Days"> | <img src="images/place-card.png" width="300" alt="Card for Calcutta with the sentence it comes from and the chapter"> |
 | **The places in one chapter, with a scale** | **A page without places: the last one mentioned** |
 | <img src="images/chapter-map.png" width="300" alt="Map of India with the places in one chapter and a scale in kilometres and miles"> | <img src="images/last-place.png" width="300" alt="Map of India with Bombay pinned and a card saying it is the last place mentioned"> |
 | **Places switched off: the map and its countries** | **Fade Map: the book's places stand out** |
@@ -30,11 +30,11 @@ See where the places in your book are, on an offline world map, or on the maps p
 
 ## What it does
 
-- **Open Map** shows the places on your page, in the chapter or in the whole book. Tap a pin to see where it is and the line it comes from.
+- **Open Map** shows the places on your page, in the chapter or in the whole book. Tap a pin to see where it is, the sentence of the book it comes from, and the chapter it first comes up in.
 - **List of Mentions**, on a place's card, lists every time the place comes up in the book, with chapter, page and the words around it. Tap one to go to that page.
 - **List of Places** shows every place from A to Z or by kind, with how often it is mentioned. Filter it to this page, this chapter or this book.
 - **Scan Book for Places** finds the places for you, once per book. You can keep reading, stop, and carry on later. Tap it while it runs to see how far it is. The menu shows how much is done, and says **Not Complete** until everything is.
-- **More Scans** has **Scan Chapter**, for the chapter you are in, and **Scan Book Offline** and **Scan Chapter Offline**, which need no internet and no API key. The offline scans look for names from the map's own place list. They are quick, but they miss places and make more mistakes. **Auto Scan** scans each new book by itself when you first open it. It is off until you turn it on; without Wi-Fi it waits, and if you close the book it goes on the next time.
+- **More Scans** has **Scan Chapter**, for the chapter you are in, and **Scan Offline**, for the whole book or this chapter, which needs no internet and no API key. The offline scan looks for names from the map's own place list. It is quick, but it misses places and makes more mistakes. **Auto Scan** scans each new book by itself when you first open it. It is off until you turn it on; without Wi-Fi it waits, and if you close the book it goes on the next time.
 - **Show on Map** looks up a name you select in the text and opens the map on it, with the book's other places around it. It needs no scan and no internet.
 - **Edit** a pin to correct it, or hold your finger on the map to add a place. A place shown as Other can be given another symbol with **Change Symbol**. Your changes are kept if you scan again.
 - **Hide from Map**, under Edit, keeps a place off the map, the sleep screen and My Atlas. It stays in the List of Places, marked (Hidden), and **Show on Map Again** brings it back.
@@ -94,9 +94,9 @@ Each map is named by the title printed on it, such as "The South", which Gemini 
 
 ## Install
 
-1. Install **Whereabouts** from the Storefront plugin, or do it by hand: download `Whereabouts_v2.7.2_Manual_Install.zip` from [Releases](https://github.com/kar1walsh/whereabouts.koplugin/releases), unzip it, and copy the `whereabouts.koplugin` folder into `koreader/plugins/`.
+1. Install **Whereabouts** from the Storefront plugin, or do it by hand: download `Whereabouts_v2.8.0_Manual_Install.zip` from [Releases](https://github.com/kar1walsh/whereabouts.koplugin/releases), unzip it, and copy the `whereabouts.koplugin` folder into `koreader/plugins/`.
 2. Restart KOReader and open a book.
-3. Open **Tools → Whereabouts → Open Map**. The first time, it offers to download the world map. You can keep reading while it downloads, and carry on later if the Wi-Fi drops.
+3. Open **Tools → Whereabouts → Open Map**. The first time, it takes you through three steps: the world map download, your API key (see **Scan a book** below) and a first scan. Tap **Not Now** at any step to leave it for later. You can keep reading while the map downloads, and carry on later if the Wi-Fi drops.
 
 If the download does not work on your device, get the zip from [whereabouts-map](https://github.com/kar1walsh/whereabouts-map/releases) and unzip it into the `koreader` folder, so that `koreader/whereabouts_pack/pack.lua` exists.
 
@@ -112,7 +112,7 @@ To update, replace the whole `whereabouts.koplugin` folder. Your map, API key an
 
 ## What is sent to Google
 
-- **Book text is sent only when you start a scan, or if you turn on Auto Scan.** Otherwise opening a book, turning a page or opening the map sends nothing. The first time you open the map for a book, it offers to scan it; nothing is sent unless you say yes. The offline scans never send anything.
+- **Book text is sent only when you start a scan, or if you turn on Auto Scan.** Otherwise opening a book, turning a page or opening the map sends nothing. The first time you open the map for a book, it offers to scan it; nothing is sent unless you say yes. The offline scan never sends anything.
 - **Auto Scan** (under More Scans, off until you turn it on) sends each new book's text the first time you open it, without asking, and uses your requests.
 - A scan sends the text of the chapters being scanned, with the book's title and author, to Google's Gemini API, using your own key.
 - **A book's own maps are sent only if you have added them** under Book's Maps. Each map picture goes to Gemini with the names of the book's places, 1 request per map, at the end of a scan or when you add a map to a scanned book.

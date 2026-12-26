@@ -1,3 +1,37 @@
+# v2.8.0 · 2026-12-26
+
+**New**
+- **Guided first setup**: if you have no API key yet, Whereabouts takes you through the world map, the key and a first scan, one step after the other. **Not Now** leaves it.
+- **Place cards** show the whole sentence a place comes from, read from your own book, and a short chapter name such as "Chapter X". Books you have already scanned get this too, with no new scan. With Spoiler Guard on, a sentence that runs past your page stays short.
+
+**Fixed: scanning**
+- A new scan of a finished book that failed at once showed it as 0% done.
+- A scan stopped when the device went to sleep. It now carries on after it wakes and has Wi-Fi.
+- An Auto Scan that failed once was never tried again. It now gets up to 3 tries.
+- With no API key, you were only told where to add one. There is now an **Enter Key** button.
+
+**Fixed: saving and syncing**
+- A damaged book file left nothing able to be saved. The last good copy is now used.
+- Choosing a place for a name could be lost if another device's map arrived meanwhile.
+- A connection dropping just after a map was sent could wrongly ask which map to keep.
+- A half-scanned long chapter sent its quotes, encrypted, when syncing. Quotes stay on the device.
+- A map too large to sync said to check Wi-Fi. It now says what is wrong.
+
+**Fixed: map and sleep screen**
+- On a KOReader too old to unpack the world map, it was downloaded and then deleted as damaged. You are now told to update KOReader first.
+- A slow drag of the map was ignored.
+- The map sleep screen showed finished or on-hold books that KOReader is set to hide.
+- With **Show My Atlas** as the sleep screen, deleting the last book gave the ordinary sleep screen.
+
+**Menus**
+- The two offline scans are now one, **Scan Offline**.
+- The My Atlas sleep screen settings show only while My Atlas is the sleep screen.
+
+**Please know**
+- These changes were tested in KOReader on a computer, with stand-in Gemini answers, a pretend map download and a pretend sleep. They have not been tried on an e-reader or with real Gemini answers yet.
+- There is no new map to download.
+- To update, replace the whole `whereabouts.koplugin` folder. Your map, API key and scanned books are kept.
+
 # v2.7.2 · 2026-12-26
 
 # Whereabouts v2.7.2
@@ -53,18 +87,6 @@
 - A new **shuffle** button (two crossing arrows) goes to a random place from your books, close up, with a card like the sleep screen's: the place, a quote and the book it is in. A place with no quote comes with its name and book.
 - Every place comes up once before any comes again. It picks from the places that Atlas Settings show.
 - Tap the card, or the button again, for another place. Drag the map, or tap beside the card, to put it away.
-
-**Please know**
-- This version was tested in KOReader on a computer. It has not been tried on a Kobo or an Android device, so reports are very welcome.
-- There is no new map to download.
-- To update, replace the whole `whereabouts.koplugin` folder. Your map, API key and scanned books are kept.
-
-# v2.6.4 · 2026-12-22
-
-**World map**
-- **+** and **−** zoom in smaller steps: three taps now cover what one did. Pinching with two fingers still moves as far as before.
-- You can zoom in 4 times closer, which pulls apart places that are near each other, such as parts of a city. The closest zooms enlarge the most detailed map there is, so they show no more detail, and the map's own lettering gets large.
-- The first tap of **+** moves towards the book's places in a small step too, instead of jumping to them.
 
 **Please know**
 - This version was tested in KOReader on a computer. It has not been tried on a Kobo or an Android device, so reports are very welcome.
