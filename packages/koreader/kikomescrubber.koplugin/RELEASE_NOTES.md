@@ -1,3 +1,43 @@
+# v3.1.0 · 2026-12-25
+
+# What's new
+
+## Settings
+- **Custom layouts:** choose rows and columns for Grid and List, or leave them automatic. A live preview shows the result before you confirm. Landscape stays automatic.
+
+- **New option (double tap to open a book)– tap to select:** when enabled, one tap selects a book and a second tap opens it.
+
+- **New search:** tap the magnifier next to the **X**, at the top of any Settings page, to find KiKome or KOReader settings. Each result shows where it is, and tapping it takes you there.
+- **Search filters:** tap **Filter** on the results screen to show only KiKome, KOReader or one KOReader tab. **New search** is at the top right of that menu.
+
+- **+ button:** at the top right of pages with an "add" row, such as collections or actions, so you don't have to scroll down.
+
+- **KOReader Settings first:** it's the first row when you open Settings from the Action center.
+
+- **Cleaner look:** a thin line separates sections, and rows turn black when pressed.
+
+## Action center
+- **Hide menu** now removes all KOReader tabs. **Show** brings them back, and your choice is remembered.
+- **With the menu hidden:**
+  - Battery and your custom clock at the top left.
+  - Page selector at the top right.
+  - A wider close chevron at the bottom center.
+- **Better spacing and alignment**, with the menu shown or hidden.
+
+## Library
+- **Better covers:** Grid and List layouts fit the screen better.
+- **Cleaner buttons:** the folder back button and **Add collection** no longer have a gray background.
+
+## Menus
+- Rows in the **More** and gesture menus turn gray when pressed, so you can see your tap registered.
+
+## Installation
+1. Download `KiKomeScrubber.koplugin.zip` from the **Assets** section below (not "Source code").
+2. Unzip it and copy the `KiKomeScrubber.koplugin` folder into `koreader/plugins/`.
+3. Restart KOReader.
+
+To update, use **Check for updates** in KiKome's Settings, or replace the folder. To uninstall, delete it.
+
 # v3.0.0 · 2026-12-13
 
 # KiKome 3.0: What's New.
@@ -179,63 +219,3 @@ Active filters show as pills in Library, there is a new Type filter (books, docu
 ## Translations
 
 - Spanish and Brazilian Portuguese translations are included for the new strings.
-
-# v2.4.0 · 2026-11-21
-
-## What's new
-
-## Action center
-A new first tab in KOReader's menu, available on Home and inside books. It is off by default: turn it on in **Settings > Actions > Action center**.
-
-- **The book you're reading**: cover, title, author, progress and pages, with a pill showing the minutes left in the chapter. A round button next to it opens that book's Book details.
-- **Your actions as round buttons**: icon-only circles in one row, next to the Library button (at the start on Home). If they don't all fit, a chevron appears and you can swipe the row, like the chips of Home.
-- **Recent books**: swipe on the bottom part to get a second page with your recent books (without the one you're reading). Tap one to open it.
-- **Hide / Show**: a button next to the book card hides KOReader's other menu tabs and brings them back when you tap it again. It works without restarting KOReader, and turning the Action center off brings the tabs back too.
-
-### Manage your actions from Settings
-**Settings > Actions** is now the one place where actions live. Make a new action (a KOReader action or a plugin, plus a name and an icon) and rename it, change its icon, change what it runs or delete it later. Each action can then be used in:
-- **Home (Chip)**: the Actions chip of Home.
-- **Action center**: the new first tab of KOReader's menu.
-
-You can toggle any action on or off in each of the two places independently. In the Action center you can also choose where each action shows: **Show in Home** and **Show in documents** (inside the reader).
-
-## New "Statistics" tab in Book details
-A third tab next to Synopsis and Details, with the reading numbers of that one book:
-- **Time read, Pages read and Reading days**, plus an estimated **Time left** when it can be worked out.
-- **Last 7 days**: soft bars with today in black. Tap a day to see its minutes, tap again to go back to the week.
-- Under the bars: **Daily average** and **Per page** (time per page).
-- **First read** and **Last read** on one line, when there is room.
-- Books with no statistics yet show a short message instead.
-
-### Multiple "Top of Home" views
-In **Settings > Home > Top of Home** you can now turn on more than one view (Recent books, Current book, Literary clock) and put them in the order you want. The first one is the default. On Home, swipe left or right over the top area to move between them. In Recent books, the swipe scrolls the covers first and then moves on to the next view.
-
-## Fixes
-
-### Plugin actions now show their on/off state
-- FileBrowser, FileBrowser Plus, ZenFM and Tailscale actions now turn black when they are on, in the Actions chip, the Action center and the menu tab. Before, only Wi-Fi, night mode, the frontlight and the G-sensor did.
-
-### "Minutes left in chapter"
-in action center and top of home (current book), should always be correct.
-
-## Performance and memory fixes for low-RAM devices
-Fixes KiKome getting slower and slower on devices with little RAM (reported on a basic Kindle). Big books could take 20 to 40 seconds to open after a few books had been opened, and quitting KOReader took longer than usual.
-
-- **Adaptive memory (new `kobold/data/memory.lua`).** KiKome reads the free RAM and sizes its cover cache accordingly, using less when memory is short.
-- **When a book is about to open**, the cover cache is cut down and Lua's garbage is collected, so the book finds as much free memory as possible.
-- **Shortly after the book is open**, if memory is still short, the KiKome screen parked under the book is released. It is rebuilt when the book is closed.
-- **When you leave a book**, the cover cache gets its normal budget back.
-- **Instant exit from books** (hot parking) is skipped automatically when memory is critical, so the book is fully closed and the next one starts with free memory.
-- **Warm-up of other screens** is skipped when memory is short.
-- **Home clock** no longer wakes up every minute while a book is open. It resumes when Home is painted again.
-
-
-feedbacks are welcomed 
-
-
-## Installation
-1. Download `KiKomeScrubber.koplugin.zip` from the **Assets** section below (not "Source code").
-2. Unzip it and copy the `KiKomeScrubber.koplugin` folder into `koreader/plugins/`.
-3. Restart KOReader.
-
-To update, use **Check for updates** in KiKome's Settings, or replace the folder. To uninstall, delete it.
