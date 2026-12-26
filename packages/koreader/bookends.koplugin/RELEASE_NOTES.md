@@ -23,7 +23,7 @@
 
 ## Fixes
 
-- Conditions such as `[if:chap_time_left_h>0]` and `[if:pages_left<10]` agree with the numbers on the page when KOReader's stable page numbers are on (#134)
+- With KOReader's stable page numbers on, conditions now use the same numbers as the page: `[if:page_num<10]`, `page_count`, `pages_left` and time left ones such as `[if:chap_time_left_h>0]` (#134)
 - Presets from the gallery that use an older way of storing bar colours show their colours instead of plain grey
 - Moving a line to another position keeps its odd or even pages setting and its bar markers
 - A top or bottom background colour is no longer drawn behind a row with nothing to show

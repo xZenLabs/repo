@@ -1,3 +1,19 @@
+# v2.7.2 · 2026-12-26
+
+# Whereabouts v2.7.2
+
+**Scanning**
+- Fixed: Hell, Heaven and other names of the afterlife were pinned to real towns, such as Hell in Michigan. Now they are left off the map, unless the book clearly means a town ("Hell, Michigan"). **Scan Book Offline** never pins them; to add such a town yourself, select its name and choose **Show on Map**.
+- Fixed: a book whose last pages list the publisher's addresses could get stuck at 90%, because the final check's answer was turned down. New scans also skip pages called "About the Publisher".
+- Fixed: when the final check found a pin in the wrong spot, the passages went off the map with it. Now they move to the right pin, if the book clearly has one.
+
+**Please know**
+- Maps you already have stay as they are. To take a wrong afterlife pin off an older map, scan its chapter again, or hide the place from the map.
+- A book stuck at 90% needs one more request: open it and choose **Scan Book for Places**.
+- The fixes were tested in KOReader's code on a computer, with real books and stand-in Gemini answers. They have not been tried on an e-reader or with real Gemini answers yet.
+- There is no new map to download.
+- To update, replace the whole `whereabouts.koplugin` folder. Your map, API key and scanned books are kept.
+
 # v2.7.1 · 2026-12-24
 
 # Whereabouts v2.7.1
@@ -49,20 +65,6 @@
 - **+** and **−** zoom in smaller steps: three taps now cover what one did. Pinching with two fingers still moves as far as before.
 - You can zoom in 4 times closer, which pulls apart places that are near each other, such as parts of a city. The closest zooms enlarge the most detailed map there is, so they show no more detail, and the map's own lettering gets large.
 - The first tap of **+** moves towards the book's places in a small step too, instead of jumping to them.
-
-**Please know**
-- This version was tested in KOReader on a computer. It has not been tried on a Kobo or an Android device, so reports are very welcome.
-- There is no new map to download.
-- To update, replace the whole `whereabouts.koplugin` folder. Your map, API key and scanned books are kept.
-
-# v2.6.3 · 2026-12-22
-
-**Scanning**
-- **Auto Scan**, under **More Scans**, scans each new book by itself the first time you open it, in the background while you read. It is off until you turn it on.
-- It sends the book's text to Google with your own API key, without asking first, and uses your requests.
-- Books you opened before are not scanned by themselves.
-- Without Wi-Fi it waits. If you close the book before the end, it goes on the next time you open it. If you stop the scan, or it fails, it does not start again by itself.
-- With Coordinates, it first checks whether another of your devices has scanned the book.
 
 **Please know**
 - This version was tested in KOReader on a computer. It has not been tried on a Kobo or an Android device, so reports are very welcome.
