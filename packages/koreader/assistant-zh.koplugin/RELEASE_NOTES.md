@@ -1,3 +1,11 @@
+# v1.14.1-zh · 2026-12-26
+
+## v1.14.1-zh（2026-12-26）
+
+- 修复流式 POST 请求缺少 Content-Length 导致 DeepSeek 返回 HTTP 400 的问题，恢复 Term X-Ray 等流式功能。
+- 感谢 @nevergow 提交修复（#1）。
+- 安装包不包含 configuration.lua，OTA 更新沿用现有配置。
+
 # v1.14-zh · 2026-08-13
 
 KOReader AI 助手中文适配版
