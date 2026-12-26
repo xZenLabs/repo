@@ -1,3 +1,23 @@
+# v2.5.0 · 2026-12-26
+
+### User interface
+- Contextual Subscribe/Unsubscribe, Mute/Unmute and bookmark actions based on the current account state.
+- Active filter summaries in the search overview.
+- More consistent menu labels, navigation indicators and confirmation dialogs.
+- Failed account actions can now be retried without reopening the dialog.
+
+### Performance
+- Significantly reduced redundant AO3 requests when managing subscriptions, bookmarks, muted users, favorite tags, comments, kudos and reading lists.
+- Faster HTML parsing for work listings, account forms and bookmark controls.
+- Lazy loading of AO3 client components to reduce unnecessary memory usage.
+
+### Fixes and improvements
+- Fixed unnecessary login checks when AO3 rotates session cookies.
+- Improved handling of unknown account states and irregular AO3 markup.
+- Various internal refactoring and reliability improvements.
+
+**Full Changelog**: https://github.com/GallowsDove/AO3Lib.koplugin/compare/v2.4.0...v2.5.0
+
 # v2.4.0 · 2026-12-26
 
 ### New Bookshelf widgets
@@ -70,10 +90,3 @@ Four new customizable widgets, all working offline with your downloaded library.
 - Tiny release to fix some more inconsistent wording across the UI
 
 **Full Changelog**: https://github.com/GallowsDove/AO3Lib.koplugin/compare/v2.1.0...v2.1.1
-
-# v2.1.0 · 2026-12-11
-
-- Add option to completly hide muted author's works in search
-- Remove unnecessary AO3 request
-
-**Full Changelog**: https://github.com/GallowsDove/AO3Lib.koplugin/compare/v2.0.3...v2.1.0
