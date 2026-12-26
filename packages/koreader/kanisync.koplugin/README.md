@@ -13,7 +13,7 @@ A KOReader plugin to sync your reading progress with [AniList](https://anilist.c
 ## About The Project
 
 > [!WARNING]
-> This plugin is a WIP and is currently in a highly unstable state. Use at your own risk. I will assume no liability for any damage or data loss caused by the use of this plugin.
+> This plugin is a WIP. Use at your own risk. I will assume no liability for any damage or data loss caused by the use of this plugin.
 
 ## Getting Started
 

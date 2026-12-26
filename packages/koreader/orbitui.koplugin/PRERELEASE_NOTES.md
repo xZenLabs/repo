@@ -1,3 +1,16 @@
+# v1.6.0-beta.13 · 2026-12-26
+
+**Group related series on your shelves.** Bookshelf 7.0.2 adds **Nested series**. Turn it on to group names like `Saga.Prequel` and `Saga.Sequels` under `Saga`. Choose **Split at a dot or colon** to include names like `Saga: Side Stories` too. This option is off by default. Open a group to see each series in its own box. Back returns you to the shelf page you left.
+
+- **Shelves** can keep separate spine colors and cover sizes. Library and Manga retain their own settings. The library reuses saved counts and folder scans to reduce work when opening large collections.
+- **Home and Bento** gain optional library charts and separate book previews for different screens. Enable recent folders to return to the last two available folders. Turning the option off clears the folder history.
+- **D-pad navigation** now reaches dashboard actions. You can move back into the dock even when another widget closes the menu. Closing Quick Settings in the reader also closes the lower menu so it no longer takes the next keypress.
+- **Status bar** extensions can add items and refresh them without taking over the existing event handler. New shelf and navigation options include Swedish translations.
+
+This is a preview. Physical e-ink key mapping, refresh behavior and performance on large libraries still need device testing. Back up your KOReader settings before updating.
+
+Enable preview releases in OrbitUI and check for updates, or install the attached `orbitui.koplugin.zip` manually. The stable channel remains on 1.5.0.
+
 # v1.6.0-beta.12 · 2026-12-15
 
 **Set up separate reading goals on Home.** Add Reading Goals more than once to keep your annual goal in a compact row and show pages per day and reading days per week as rings. Both new goals start hidden. Turn them on in the module settings and use **Show pace** to see how you’re doing.
@@ -36,16 +49,5 @@ Three new tools for readers who follow a series. All three are optional and work
 - **Smart manga shelf** groups series by reading status. Go to **Libraries & shelves → your library → Add shelf → Smart manga shelf**. Long-press the shelf tab to switch between **Still to read**, **In progress**, **Next volume available**, **Paused series**, **Caught up** and **Not started**.
 
 Reading one edition counts for that volume in both new views. You can still open every edition in the series box. Existing layouts and reading records stay as they are.
-
-To update in KOReader, enable preview releases in OrbitUI’s update settings and check for updates. For a manual installation, download the attached `orbitui.koplugin.zip`.
-
-# v1.6.0-beta.8 · 2026-12-12
-
-- **Open a large Manga shelf sooner.** OrbitUI prioritizes the page you can see, reuses saved layouts after a restart and updates affected series when metadata changes. While Home is idle, it can prepare your last shelf in small batches when battery and memory allow.
-- **Open BookOrbit from the dock.** When KOReader loads the BookOrbit plugin, OrbitUI offers to add its catalog as a shortcut. You can also add it later under **Dock & interface → Edit dock → Add shortcut**. Enable **Show dock in BookOrbit** if you want to keep the dock visible inside the catalog.
-- **Give each shelf its own look.** Turn on **Untidy shelf** for leaning books and angled stacks. Library and Manga remember your choices separately. If you use MangaDex, you can now search it from any shelf.
-- **Customize Home.** Add a Cover Stack, adjust the wallpaper overlay for better contrast and choose which highlight styles appear in the quote module.
-
-This beta includes Bookshelf 6.9.0 and SimpleUI 3.2.0 with subsequent fixes. It also improves navigation after rotation, reduces flashing during background downloads and fixes Back navigation when a layout change moves a book to another page.
 
 To update in KOReader, enable preview releases in OrbitUI’s update settings and check for updates. For a manual installation, download the attached `orbitui.koplugin.zip`.
