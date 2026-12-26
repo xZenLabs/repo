@@ -18,15 +18,16 @@
 
 ### Features at a glance
 
-- **Reading rewards food & extra challenges:** Set a daily reading goal (default: **30 min/day**). When you reach it while reading, a small smiling pet popup appears gently at the bottom-left and grants **1–3 random foods** (plus bonus treats on **3-day streaks**) and unlocks a **daily bonus challenge** (15, 20, or 25 extra minutes) right below the main bar!
-- **15-minute egg incubation mission:** Instead of hatching instantly, read for **15 minutes** to incubate your egg! Once the reading mission completes, opening KindlePet lets you name your companion and watch it hatch.
-- **12 adoptable animals:** Discover a **Dog, Cat, Chicken, Frog, Axolotl, Squirrel, Dragon, Owl, Snake, Hamster, Shrimp, or Lobster** — each with 3 growth stages (**Baby → Young → Adult**) and gentle e-ink animations.
-- **Adoption Tickets:** Earn an **Adoption Ticket** guaranteed on every **7-day reading streak** (and a **2% chance** on daily goals), complete with a dedicated popup explaining your reward. When an egg hatches, spend 1 ticket to pick any of the 12 species from a visual 4×3 grid instead of hatching at random.
-- **Visual evolution & 2-day Vacation Mode:** Tap the top-left evolution arrow icon to view a silhouette preview of the next stage with progress bars for days and reading minutes. Going away from your e-reader? Tap the **island & umbrella** header icon to enable **48-hour Vacation Mode** and freeze hunger, hygiene, and mood.
+- **Reading rewards food & extra challenges:** Choose your daily reading goal when your egg hatches (default: **30 min/day**, locked for that pet's lifetime until the next egg). When you reach it while reading, a small smiling pet popup appears gently at the bottom-left and grants **1–3 random foods** (plus bonus treats on **3-day streaks**) and unlocks a **daily bonus challenge** (15, 20, or 25 extra minutes) right below the main bar!
+- **15-minute egg incubation mission:** Instead of hatching instantly, read for **15 minutes** to incubate your egg! Once the reading mission completes, opening KindlePet lets you name your companion, set its daily reading goal, and watch it hatch.
+- **15 adoptable animals:** Discover a **Dog, Cat, Chicken, Frog, Axolotl, Squirrel, Dragon, Owl, Snake, Hamster, Shrimp, Lobster, Pony, Rabbit, or Lion** — each with 3 growth stages (**Baby → Young → Adult**) and gentle e-ink animations.
+- **Adoption Tickets:** Earn an **Adoption Ticket** guaranteed on every **7-day reading streak**, by completing a full life with **Perfect Care** (never getting sick), or via a **2% chance** on daily goals — complete with a dedicated popup explaining your reward. When an egg hatches, spend 1 ticket to pick any of the 15 species from a paginated visual selector (`▲`/`▼`) instead of hatching at random.
+- **Visual evolution & 2-day Vacation Mode:** Tap the top-left evolution arrow icon to view a silhouette preview of the next stage with progress bars for days and reading minutes. Going away from your e-reader? Tap the **island & umbrella** header icon to enable **48-hour Vacation Mode** and freeze hunger, hygiene, mood, and **natural aging**.
 - **Automatic Color & B/W modes:** Looks razor-sharp on monochrome e-ink displays and automatically switches to soft pastel color sprites on color e-readers (Kobo Clara Colour, Kindle Colorsoft, etc.), with manual override in **General settings**.
 - **Clean, touch-first e-ink interface:** Big circular meters with **exact percentages** sit below your hatched pet and double as quick actions — tap the **pet** to pet them (with time-of-day & absence greetings), **fork & knife** to open the **paginated Food Pantry**, **soap** to clean up, and **smiley face** for the visual play menu.
 - **Visual Food Pantry (8 items):** Monochrome or color PNG icons for **Apple, Onigiri, Burger, Ramen, Ice Cream, Cake, Green Tea**, and the rare **Golden Candy** (restores a lost reading streak without altering stats), displayed across crisp paginated 2×2 pages with out-of-stock foods dimmed.
-- **Pets Album & Action History:** Tap the **book** header icon for a paginated list of every pet you have raised (open any entry to see its full visual **Profile Card** with days lived, reading minutes together, and status), and tap the **clock** header icon to browse your recent actions.
+- **Pets Album & Action History:** Tap the **book** header icon for a paginated list of every pet you have raised (open any entry to see its full visual **Profile Card** with days lived, reading minutes together, status, and a **Crown seal (`★`)** for pets who completed their full natural life), and tap the **clock** header icon to browse your recent actions.
+- **Natural lifespan & Farewell rewards:** Each adult pet peacefully completes its natural life between **21 and 24 active days** (paused during **Vacation Mode**), showing a **Farewell popup**, awarding a **Crown seal (`★`)** in your Pets Album, a **3-item Pantry Bonus** for the next egg, and a **Perfect Care** reward (**+1 Adoption Ticket** if they never got sick).
 - **2 Minigames + Cooldowns:** Tap the **Smiley** circle for a sprite-based menu with **Find Your Pet** (3 cups, 1h cooldown), **Rock, Paper, Scissors** (icon buttons, 1h cooldown), and **Pet** (30-min cooldown). Actions on cooldown turn gray with remaining minutes shown. (Manual living-pet resets also have a 24h cooldown.)
 - **5 Languages:** Full **English, Spanish, French, Italian, and Portuguese** localization (auto-detected from KOReader or selectable in icon-based General settings).
 - **Bookshelf & SimpleUI integration:** Works natively with [`AndyHazz/bookshelf.koplugin`](https://github.com/AndyHazz/bookshelf.koplugin) and registers a home screen widget card for [`simpleui.koplugin`](https://github.com/doctorhetfield-cmd/simpleui.koplugin) — tap either widget to launch KindlePet.
@@ -52,7 +53,7 @@
 
 | Adoptable Animals & Bookshelf/SimpleUI Widgets |
 | :---: |
-| <img src="docs/screenshots/animals_and_bookshelf.png" alt="12 animals and Bookshelf/SimpleUI integration" width="580" /> |
+| <img src="docs/screenshots/animals_and_bookshelf.png" alt="15 animals and Bookshelf/SimpleUI integration" width="580" /> |
 
 | Evolution Silhouette, Pets Album, Vacation Mode & Adoption Tickets |
 | :---: |
@@ -98,16 +99,16 @@ Future updates will show up right inside **App Store → Updates** without losin
 
 | Action | How | Effect |
 | :--- | :--- | :--- |
-| **Incubate egg** | Read for **15 minutes** | Completes the egg mission so you can name your pet and hatch 1 of 12 animals (or use an Adoption Ticket to choose) |
+| **Incubate egg** | Read for **15 minutes** | Completes the egg mission so you can name your pet, set its daily reading goal, and hatch 1 of 15 animals (or use an Adoption Ticket to choose) |
 | **Pet** | Tap your pet directly | Boosts mood (30-min cooldown) |
 | **Feed** | Tap the **Fork & Knife** circle | Opens the paginated pantry; feeds your pet snacks earned by reading |
 | **Clean** | Tap the **Soap** circle | Cleans floor messes and restores hygiene |
 | **Play & Care** | Tap the **Smiley** circle | Opens sprite menu for *Shell Game* (1h), *Rock, Paper, Scissors* (1h), and *Pet* (30 min) |
 | **Evolution** | Tap the **top-left arrow icon** | Shows next-stage silhouette plus days and reading minutes needed |
-| **Vacation Mode** | Tap the **island & umbrella** header icon | Freezes hunger, hygiene, and mood for 48 hours |
+| **Vacation Mode** | Tap the **island & umbrella** header icon | Freezes hunger, hygiene, mood, and aging for 48 hours |
 | **Pets Album & Log** | Tap the **book** or **clock** header icon | Browse your raised pets' profile cards or recent activity log |
 
-- **Daily reader pace:** 1–2 quick check-ins a day keep your companion happy and growing (or use **48-hour Vacation Mode** when taking a break). Neglecting them for **~2–3 days** makes them sick/sad; after **~5–6 days** with zero care, they pass on and remain remembered in your **Pets Album**, keeping your pantry and tickets for a fresh egg.
+- **Daily reader pace:** 1–2 quick check-ins a day keep your companion happy and growing (or use **48-hour Vacation Mode** when taking a break). Neglecting them for **~2–3 days** makes them sick/sad; after **~5–6 days** with zero care, they pass on and remain remembered in your **Pets Album**. Well-cared companions peacefully complete their natural life at **21–24 active days** with a **Farewell popup**, a **Crown seal (`★`)**, a **3-item Pantry Bonus**, and **+1 Adoption Ticket** for **Perfect Care** (never getting sick), always keeping your pantry and tickets for a fresh egg.
 
 ---
 
