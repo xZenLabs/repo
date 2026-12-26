@@ -1,3 +1,17 @@
+# v3.5.0-beta.3 · 2026-12-26
+
+## Changed
+- **KOnnotation sticker placement (follow-up to #73):** stickers are now rendered separately from the note text so exported highlights follow a consistent order: **highlighted text, sticker, context, note**.
+  - **Default layout:** the sticker sits on its own clean line right below the highlight (no bullet dot and no empty `Note:` label on sticker-only highlights).
+  - **List-item highlights:** the sticker sits inside the quote block right before `Context:` and `Note:` (keeping the Obsidian block ID attached to the highlight).
+  - **Editorial layout:** the sticker sits right after the attribution line and before `Context:` and `Note:`.
+  - **Footnote and Callout note styles:** the sticker stays visible right below the highlight, above `Context:`, while the text note moves to the footnote or callout.
+  - Plain text (`.txt`) and Reading Digest exports continue to strip sticker tokens cleanly.
+- Bumped export hash format to `fmt:12` so existing books with highlights re-export automatically with the new layout.
+
+## Checksum (SHA-256)
+`5458f3dffe1390911e5c3640dcb3eb2583f6e623bf6c83b27eb0137f7612e0ba  tomedown.koplugin-v3.5.0-beta.3.zip`
+
 # v3.5.0-beta.2 · 2026-12-25
 
 ## Added
@@ -67,30 +81,3 @@ Includes everything from [`v3.4.0-beta.1`](https://github.com/imanubdesigner/tom
 
 SHA256 (`tomedown.koplugin-v3.4.0-beta.2.zip`):
 `a36bb3c04e3b70479db2d5158b689d27ebfe58d27e2300b5b7d9da576bafcaf7`
-
-# v3.4.0-beta.1 · 2026-12-13
-
-## v3.4.0-beta.1 (Pre-release)
-
-First public beta of **Ink Away Board & Obsidian Canvas** export (since `v3.3.0`).
-
-### Added
-- **Ink Away `# 📌 Board` Markdown section (default):** exports board items grouped by passages (with `[[#^hl-...]]` block links when block IDs are enabled), titles, sticky notes, images (labeled by file name), card handwriting SVGs, loose ink sketches, and structured ties with deterministic ownership and deduplication. Also supports `Inline with highlights` mode and plain `.txt` board export.
-- **Optional Obsidian JSON Canvas 1.0 (`.canvas`) export:** preserves Ink Away board coordinates (`board.u` normalization, configurable scale from `0.5x` to `2x`), RGB colors (`#ffec80` notes, `#c82630` default strings), facing-side or top-pin edge anchors, and vault-relative file paths (auto-detected from `.obsidian` or configured via `Folder inside the vault`).
-- **3-way Canvas preserve and backup protection:** keeps manual Obsidian edits (positions, sizes, colors, sticky/title text, custom nodes/edges, and deletions) across re-exports and WebDAV/cloud sync (`reconcilePending`). Turning `Keep my notes` off parks the preserved `.canvas` in `.canvas.bak` and restores it when turned back on; hand-edited plain copies and invalid JSON are saved in `.canvas.bak.1` without overwriting parked backups.
-- **Unified `Board in note` menu (global and per-book):** single submenu under `Notes & highlights` with `Follow global setting`, `Global`/`Custom` status indicator, conditional `Off (Canvas only)` mode while `.canvas` export is enabled, scale, connections, and vault folder settings. Works independently of the `Handwritten notes` toggle.
-- **Portable Ink Away path resolution and localization:** resolves moved/cross-device Ink Away library paths and ships updated translations across all 5 languages (`de`, `es`, `fr`, `it`, `pt_BR`).
-
-### Fixed
-- **KOReader LuaJSON 1.3.5 compatibility:** `decodeCanvas` and `reconcilePending` accept callable-table `json.decode`, strip UTF-8 BOMs and `json.util.null` sentinels, and preserve empty JSON array metatables.
-- **Obsidian live Canvas switching (`file` <-> `text`):** quote and image cards use distinct `-t` node IDs in text mode (with twin-ID matching and edge remapping in `mergeCanvas`), preventing Obsidian from creating corrupt hybrid `file`+`text` nodes when a highlight is removed while keeping the card on the board.
-- **Preserved card drawings and dead block IDs:** defers drawing pruning until after `.canvas` write and protects files referenced by `.canvas` and `.canvas.bak` so kept `⚠` cards never lose their SVGs; converts removed passage file nodes whose highlight was deleted into `⚠` text cards instead of broken `#^hl-...` embeds.
-- **Unreachable boards, book renames, and emptied notes:** leaves `.canvas` and drawings untouched when a linked board is temporarily unreachable; moves `.canvas` and backup slots on folder/template rename; backs up hand-edited `.md` notes before emptying (including `Board off + Canvas` mode).
-
-### Beta Testing Focus
-- Physical e-ink device testing (`TouchMenu` navigation, performance, and I/O).
-- Real multi-device WebDAV/cloud sync with `.canvas` edits in Obsidian.
-- Complex Ink Away boards (mixed passages, card ink, images, ties, and `Keep my notes` on/off/on cycles).
-
-SHA256 (`tomedown.koplugin-v3.4.0-beta.1.zip`):
-`2326fdc0134222569f3ec7cd2275ae11adff88359170c67fc0bac9721e41d5f4`

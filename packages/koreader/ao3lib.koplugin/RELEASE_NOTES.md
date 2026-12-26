@@ -1,3 +1,38 @@
+# v2.4.0 · 2026-12-26
+
+### New Bookshelf widgets
+
+Four new customizable widgets, all working offline with your downloaded library.
+
+- **Random AO3 work** – Discover something to read using configurable filters.
+- **AO3 symbol distribution** – Visualize ratings, categories, warnings and completion status.
+- **AO3 rankings** – Explore your most common fandoms, relationships, characters, authors, tags and languages.
+- **AO3 library overview** – Display customizable library statistics.
+
+### Performance improvements
+
+- Faster startup, AO3 browsing and Bookshelf searches.
+- Reduced memory usage and unnecessary library rescans.
+- Faster reading history and EPUB metadata loading.
+- Session caching to reduce redundant AO3 requests.
+
+### Improved rate limiting
+
+- Visible cooldown duration and expected retry time.
+- Automatic request blocking during cooldowns, even across restarts.
+
+### Other improvements
+
+- Optional periodic library scans with configurable intervals.
+- Independent AO3 tag search settings for Bookshelf.
+- New performance statistics and configurable logging levels.
+- Improved EPUB update reliability and reading progress recovery.
+- Numerous fixes involving authentication, bookmarks, pagination and metadata parsing.
+
+---
+
+**Full Changelog**: https://github.com/GallowsDove/AO3Lib.koplugin/compare/v2.3.0...v2.4.0
+
 # v2.3.0 · 2026-12-21
 
 ### Improvements
@@ -42,9 +77,3 @@
 - Remove unnecessary AO3 request
 
 **Full Changelog**: https://github.com/GallowsDove/AO3Lib.koplugin/compare/v2.0.3...v2.1.0
-
-# v2.0.3 · 2026-11-27
-
-- Fix a bug where, while being logged in, and setting timezone in AO3 settings to something different than UTC, updates could be triggered for unchanged works 
-
-**Full Changelog**: https://github.com/GallowsDove/AO3Lib.koplugin/compare/v2.0.2...v2.0.3
