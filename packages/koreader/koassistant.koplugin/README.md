@@ -19,7 +19,7 @@
     <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="screenshots/readme/tour_phone_still.webp">
     <source media="(prefers-reduced-motion: reduce)" srcset="screenshots/readme/trio_still.webp">
     <source media="(max-width: 600px)" srcset="screenshots/readme/tour_phone.webp">
-    <img src="screenshots/readme/trio.webp" alt="Three e-readers: a selected passage is explained in a small popup under it; an underlined name is tapped and its card opens; an Arabic sentence is translated in place">
+    <img src="screenshots/readme/trio.webp" alt="Three e-readers: a selected passage is explained in a small popup under it; an underlined name is tapped, its card opens, then its full entry, the list of characters and the page again; an Arabic sentence is translated in place">
   </picture>
 </p>
 
@@ -194,7 +194,7 @@ Tap a line to see it in action.
     <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="screenshots/readme/how-who-is-this_phone_still.webp">
     <source media="(prefers-reduced-motion: reduce)" srcset="screenshots/readme/how-who-is-this_still.webp">
     <source media="(max-width: 600px)" srcset="screenshots/readme/how-who-is-this_phone.webp">
-    <img src="screenshots/readme/how-who-is-this.webp" alt="An underlined name is tapped: its card opens, then its full entry, then the people it is connected to">
+    <img src="screenshots/readme/how-who-is-this.webp" alt="An underlined name is tapped: its card opens, then its full entry; the way back leads through the list of characters and the X-Ray's menu to the page">
   </picture>
   <br>
   <sub>In the wiki: <a href="https://github.com/zeeyado/koassistant.koplugin/wiki/Using-X-Ray">Using X-Ray</a> · <a href="https://github.com/zeeyado/koassistant.koplugin/wiki/Using-X-Ray#marks-and-cards-while-you-read">Marks and cards while reading</a></sub>
@@ -260,14 +260,14 @@ Tap a line to see it in action.
 - **[Select from Page](wiki/Select-from-Page.md)**: pick a chart, a table, a formula or a word on a scanned page, to look up, translate or ask about. For AI models that read pictures.
 - **[Dictionary and translation](https://github.com/zeeyado/koassistant.koplugin/wiki/Dictionary-and-Translation)**: an AI dictionary that takes the sentence into account, KOReader's own dictionaries in the same small popup, translation by an AI model or by Google Translate (no key needed), and lookups that open directly, without a menu.
 - **[Spoiler protection](https://github.com/zeeyado/koassistant.koplugin/wiki/Spoiler-Protection)**: on by default. Answers stay within the pages read so far; adjustable for all books, for one book or for one chat.
-- **[Image generation](https://github.com/zeeyado/koassistant.koplugin/wiki/Image-Generation)**: an image of a passage, of a character or from a description, with a gallery on the device.
+- **[Image generation](https://github.com/zeeyado/koassistant.koplugin/wiki/Image-Generation)**: an image of a passage, of a character or from a description, which can then be changed by saying what should be different, with a gallery on the device.
 
 **Books and series**
 
 - **[X-Ray](https://github.com/zeeyado/koassistant.koplugin/wiki/Using-X-Ray)**: a guide to the characters, places, ideas and terms up to the current page, updated while reading, with names underlined in the text.
 - **[Recaps, summaries and quizzes](https://github.com/zeeyado/koassistant.koplugin/wiki/Reading-Analysis-Actions)**: the story so far, a summary or an analysis of the document, an overview before reading, discussion questions, a quiz at the end of a chapter, suggestions for what to read next.
 - **[Book Groups](https://github.com/zeeyado/koassistant.koplugin/wiki/Book-Groups-and-Series)**: a series or a project with a page and settings of its own, made by hand or kept in sync with a folder or a collection. The X-Rays in it share what they know, and one page shows everybody in all of its books.
-- **[Research Mode](https://github.com/zeeyado/koassistant.koplugin/wiki/Research-Mode)**: academic prompts and an academic X-Ray, turned on automatically for papers with a DOI.
+- **[Types of Text](https://github.com/zeeyado/koassistant.koplugin/wiki/Research-Mode)**: a paper, an article, a manual, a textbook or a word of one's own, set for one text, a group, a folder or everything. The AI is told what it is, and papers have prompts and an X-Ray of their own.
 - **[Book Hub](https://github.com/zeeyado/koassistant.koplugin/wiki/Book-Settings-and-Book-Hub)**: one page per book with its saved results, chats, notebook, group and settings. A folder can have settings too, for every book in it.
 
 **Chat**
@@ -428,7 +428,7 @@ KOAssistant's menu is at **Tools → KOAssistant**, the first row of KOReader's 
 - Answer the question the first time an action wants your data, or set a kind to Allow or Never for all books under **Settings → Privacy & Data**. [Privacy and Data](https://github.com/zeeyado/koassistant.koplugin/wiki/Privacy-and-Data)
 - Try the highlight menu: Translate, Explain, Quick Explain, Summarize, Quick Define and Dictionary are there by default. [Actions and Menus](https://github.com/zeeyado/koassistant.koplugin/wiki/Actions-and-Menus)
 - Try the bypass modes: a single word straight to the AI dictionary, a longer selection straight to a translation. [Dictionary and Translation](https://github.com/zeeyado/koassistant.koplugin/wiki/Dictionary-and-Translation)
-- Long-press any action button for its description, one-time run options (Quick answer, another model, no reasoning, web search) and its placements.
+- Long-press any action button for its description, one-time run options (Quick answer, another model, no reasoning, web search), its settings and its menus.
 - Open a book's X-Ray from Quick Actions and let checkpoints keep it current. [Using X-Ray](https://github.com/zeeyado/koassistant.koplugin/wiki/Using-X-Ray)
 - Quick Settings and Quick Actions are two panels that hold most of what you need; the wizard gives each its gesture. [Setup, Gestures and Panels](https://github.com/zeeyado/koassistant.koplugin/wiki/Setup-Gestures-and-Panels)
 
@@ -532,7 +532,7 @@ The whole list, with fonts for Arabic and other scripts, settings reset and debu
 The [Wiki](https://github.com/zeeyado/koassistant.koplugin/wiki) holds the reference, one page per feature:
 
 - **Getting started:** [Getting Started](https://github.com/zeeyado/koassistant.koplugin/wiki/Getting-Started) · [Setup, Gestures and Panels](https://github.com/zeeyado/koassistant.koplugin/wiki/Setup-Gestures-and-Panels) · [Privacy and Data](https://github.com/zeeyado/koassistant.koplugin/wiki/Privacy-and-Data)
-- **Using KOAssistant:** [Contexts and Chat](https://github.com/zeeyado/koassistant.koplugin/wiki/Contexts-and-Chat) · [Chat Windows](https://github.com/zeeyado/koassistant.koplugin/wiki/Chat-Windows) · [Select from Page](wiki/Select-from-Page.md) · [Using X-Ray](https://github.com/zeeyado/koassistant.koplugin/wiki/Using-X-Ray) · [Book Groups and Series](https://github.com/zeeyado/koassistant.koplugin/wiki/Book-Groups-and-Series) · [Reading Analysis Actions](https://github.com/zeeyado/koassistant.koplugin/wiki/Reading-Analysis-Actions) · [Research Mode](https://github.com/zeeyado/koassistant.koplugin/wiki/Research-Mode) · [Spoiler Protection](https://github.com/zeeyado/koassistant.koplugin/wiki/Spoiler-Protection) · [Dictionary and Translation](https://github.com/zeeyado/koassistant.koplugin/wiki/Dictionary-and-Translation) · [Book Settings and Book Hub](https://github.com/zeeyado/koassistant.koplugin/wiki/Book-Settings-and-Book-Hub) · [Conversations, Notebooks and Export](https://github.com/zeeyado/koassistant.koplugin/wiki/Conversations-Notebooks-and-Export) · [Artifacts and Caching](https://github.com/zeeyado/koassistant.koplugin/wiki/Artifacts-and-Caching) · [Image Generation](https://github.com/zeeyado/koassistant.koplugin/wiki/Image-Generation)
+- **Using KOAssistant:** [Contexts and Chat](https://github.com/zeeyado/koassistant.koplugin/wiki/Contexts-and-Chat) · [Chat Windows](https://github.com/zeeyado/koassistant.koplugin/wiki/Chat-Windows) · [Select from Page](wiki/Select-from-Page.md) · [Using X-Ray](https://github.com/zeeyado/koassistant.koplugin/wiki/Using-X-Ray) · [Book Groups and Series](https://github.com/zeeyado/koassistant.koplugin/wiki/Book-Groups-and-Series) · [Reading Analysis Actions](https://github.com/zeeyado/koassistant.koplugin/wiki/Reading-Analysis-Actions) · [Types of Text](https://github.com/zeeyado/koassistant.koplugin/wiki/Research-Mode) · [Spoiler Protection](https://github.com/zeeyado/koassistant.koplugin/wiki/Spoiler-Protection) · [Dictionary and Translation](https://github.com/zeeyado/koassistant.koplugin/wiki/Dictionary-and-Translation) · [Book Settings and Book Hub](https://github.com/zeeyado/koassistant.koplugin/wiki/Book-Settings-and-Book-Hub) · [Conversations, Notebooks and Export](https://github.com/zeeyado/koassistant.koplugin/wiki/Conversations-Notebooks-and-Export) · [Artifacts and Caching](https://github.com/zeeyado/koassistant.koplugin/wiki/Artifacts-and-Caching) · [Image Generation](https://github.com/zeeyado/koassistant.koplugin/wiki/Image-Generation)
 - **Customization:** [Actions and Menus](https://github.com/zeeyado/koassistant.koplugin/wiki/Actions-and-Menus) · [Template Variables](https://github.com/zeeyado/koassistant.koplugin/wiki/Template-Variables) · [Prompts, Behaviors and Domains](https://github.com/zeeyado/koassistant.koplugin/wiki/Prompts-Behaviors-and-Domains) · [Languages](https://github.com/zeeyado/koassistant.koplugin/wiki/Languages)
 - **Providers and models:** [Providers and Models](https://github.com/zeeyado/koassistant.koplugin/wiki/Providers-and-Models) · [Reasoning, Web Search and Text Search](https://github.com/zeeyado/koassistant.koplugin/wiki/Reasoning-Web-Search-and-Book-Tools)
 - **Reference and support:** [Settings Reference](https://github.com/zeeyado/koassistant.koplugin/wiki/Settings-Reference) · [Backups and Updates](https://github.com/zeeyado/koassistant.koplugin/wiki/Backups-and-Updates) · [Advanced Configuration and Development](https://github.com/zeeyado/koassistant.koplugin/wiki/Advanced-Configuration-and-Development) · [Troubleshooting](https://github.com/zeeyado/koassistant.koplugin/wiki/Troubleshooting) · [Contributing](https://github.com/zeeyado/koassistant.koplugin/wiki/Contributing)

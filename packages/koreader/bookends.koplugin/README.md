@@ -84,6 +84,17 @@ Six positions: **Top-left**, **Top-center**, **Top-right**, **Bottom-left**, **B
 
 ---
 
+### Page backgrounds
+
+Show an image behind the text of the page: a paper texture, fine dots or a decorative border. Go to **Bookends settings** → **Page background** → **Image**.
+
+- Images live in `koreader/settings/bookends_backgrounds/`. Eight are included to start you off, each with a night version; add your own PNG or JPEG files beside them. Small images repeat as tiles and larger ones stretch to the screen, or choose under **Scaling**.
+- **Night mode**: `paper.dark.png` is used at night in place of `paper.png`. Without one the image is inverted, or left as it is if you prefer.
+- **Brightness** and **Contrast** apply to the whole image or only behind the text, with a soft or hard edge.
+- Borders need room: widen the book's margins so the text clears them.
+
+Works with EPUB and other reflowable books, not PDF, DjVu or comics. Text does not reflow, and the choice is separate from presets.
+
 ## Reference
 
 Everything below is the full feature reference. Expand any section you need.
@@ -112,6 +123,8 @@ Tokens are placeholders that expand to live values. Type `%` followed by a name,
 | `%chap_title_name` | The chapter title with its leading number stripped | *The Valley* |
 | `%chap_num` | Current chapter number | *3* |
 | `%chap_count` | Total chapter count | *24* |
+| `%chap_num_1`…`%chap_num_9` | Chapter number counting only the entries at TOC depth N, through the whole book. Blank where no entry at that depth is open, such as on a part's title page (menu shows 1–2) | `%chap_num_1` → *2*, `%chap_num_2` → *14* |
+| `%chap_count_1`…`%chap_count_9` | Number of TOC entries at depth N in the book | `%chap_count_2` → *32* |
 | `%filename` | File name (no path/extension) | *The_Great_Gatsby* |
 | `%file_num` | This file's position among the documents in its folder | *5* |
 | `%file_count` | Documents in this file's folder | *10* |
@@ -125,6 +138,7 @@ Tokens are placeholders that expand to live values. Type `%` followed by a name,
 | `%size` | File size | *2 KB* |
 | `%added` | Date added, from the file's own date | *2024-03-09* |
 | `%opened` | Date the book was last opened | *2024-07-03* |
+| `%published` | Publication year from the book file. A calibre date takes priority, and so does a date set in Bookshelf if you use it | *1965* |
 | `%favourite` | A star when the book is in Favourites, empty otherwise | *★* |
 | `%quote` | A highlight from this book, in quotation marks | *"The spice must flow."* |
 | `%quote_source` | Title and author, to caption `%quote` | *Dune, Frank Herbert* |
@@ -287,6 +301,8 @@ Comparison operators: `=` (equals), `!=` (not equals), `<` (less than), `>` (gre
 | `chap_pct_left` | 0–100 | Chapter percentage remaining (matches `%chap_pct_left`) |
 | `chap_num` | 1–N | Current chapter number (matches `%chap_num`) |
 | `chap_count` | count | Total chapter count, 0 for chapterless books (matches `%chap_count`) |
+| `chap_num_1`…`chap_num_3` | 1–N | Chapter number at that TOC depth, 0 when none is open (matches `%chap_num_1`) |
+| `chap_count_1`…`chap_count_3` | count | TOC entries at that depth in the book (matches `%chap_count_1`) |
 | `chap_read` | count | Pages read in current chapter (matches `%chap_read`) |
 | `chap_pages` | count | Total pages in current chapter (matches `%chap_pages`) |
 | `chap_pages_left` | count | Pages left in current chapter (matches `%chap_pages_left`) |
@@ -329,6 +345,7 @@ Comparison operators: `=` (equals), `!=` (not equals), `<` (less than), `>` (gre
 | `series_name` | string | Series name without index (matches `%series_name`) |
 | `series_num` | string | Series index, e.g. `"2"` (matches `%series_num`) |
 | `lang` | string | Document language code, e.g. `"en"` (matches `%lang`) |
+| `published` | string | Publication year (matches `%published`); `[if:not published]` means none was found |
 | `genre` | string | First genre (matches `%genre`) |
 | `genres` | string | All genres, comma-separated (matches `%genres`). `[if:not genres]` means "no genres set" |
 | `filename` | string | File name without extension (matches `%filename`) |
@@ -462,9 +479,11 @@ The Bookends menu separates **global** settings (apply everywhere, never saved w
 | Setting | Default | Description |
 |---------|---------|-------------|
 | Enable bookends | Off | Master on/off |
+| Auto-hide overlay after inactivity | Off | Hides the overlay after N seconds without screen input. "Show again on" picks what brings it back: a page turn (the default, so it shows briefly on each new page), a tap, or only the visibility toggle gesture |
 | Disable stock status bar | Off | Hides KOReader's built-in status bar (recommended — see below) |
 | Default font | Status bar font | Base font for all overlays; pick a font family slot for portable presets |
-| Bottom-center tap gesture | Toggle bookends | Action when you tap the centre of the status bar area |
+| Bottom center tap gesture | Off | Action when you tap the bottom centre of the screen: toggle Bookends, cycle starred presets or open the preset library |
+| Bottom center long-press gesture | Skim document | Action when you long-press below the text, or on a progress bar at the bottom. Choices as above, plus KOReader's skim dialog |
 | Include current page in pages-left tokens | Off | Affects `%pages_left` and `%chap_pages_left` |
 | Notify on wake when update available | Off | Show a notification when a new release is published on GitHub |
 | Check for updates | — | Manual one-tap install from GitHub |

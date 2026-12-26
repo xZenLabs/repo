@@ -1,3 +1,35 @@
+# v6.0.0 · 2026-12-26
+
+## New
+
+- **Page backgrounds**: an image behind the text of the page. Eight are included (pressed ferns, a star chart, old paper and more), each with a dark version for night mode, or use a picture of your own. Find it in **Bookends settings** > **Page background**. For EPUB and other books whose text reflows, not PDF or comics
+- **Build on a phone or computer**: edit the preset you're using, or start a new one, in your phone's browser. Changes show on your e-reader's page as you make them, over Wi-Fi, and Send saves them. **Preset** > **Build on a phone or computer…** shows a QR code to scan
+- **Auto-hide**: Bookends can clear itself off the page after a few seconds. Choose what shows it again: a page turn, a tap, or only the visibility gesture. Off by default, in **Bookends settings** > **Auto-hide overlay after inactivity** (thanks @ferorborja)
+- **Presets fit your screen**: a preset now records the screen it was made on, and its margins, bars and nudges are scaled to match yours when you open it. Presets you already have aren't rescaled
+- **Scale spacing…** in the **Preset** menu changes all of a preset's margins, bar sizes and nudges at once, handy for older gallery presets that look cramped or too loose
+- New windows throughout: sliders and steppers for sizes and margins, a new colour picker, and one page of settings for a line's progress bar
+- Swipe to turn the pages of the preset, token and icon libraries
+- KOReader's own gestures, such as the swipe for the menu or brightness, keep working while a Bookends window is open
+- Arrow keys and page-turn buttons work in every Bookends window
+- `%published` shows the book's year of publication
+- `%chap_num_1`, `%chap_count_1` and so on number the chapters at one level of the contents, so a book in parts can show "Part 2, chapter 14"
+- **Bottom center long-press gesture** in **Bookends settings** replaces the long-press to skim switch: open the skim dialog, toggle Bookends, cycle presets, open the preset library, or do nothing. It works below the text without needing a progress bar (#137). Progress bars along the top and sides no longer respond to a long-press
+- There's now a [user guide](https://andyhazz.github.io/bookends-docs/), with the preset gallery and a preset builder you can use in any browser
+
+## Fixes
+
+- Conditions such as `[if:chap_time_left_h>0]` and `[if:pages_left<10]` agree with the numbers on the page when KOReader's stable page numbers are on (#134)
+- Presets from the gallery that use an older way of storing bar colours show their colours instead of plain grey
+- Moving a line to another position keeps its odd or even pages setting and its bar markers
+- A top or bottom background colour is no longer drawn behind a row with nothing to show
+- A long-press gesture set for a corner of the screen works where a progress bar runs through that corner, instead of opening the skim dialog
+- `%chap_title_4` to `%chap_title_9` work on their own and in conditions
+- `%chap_time_left_1_eta` works without a format in braces
+- `%chap_pages_left` shows in a book's last chapter when it's the only page token on the line
+- Without a touch screen, the font picker can be used and closed
+- On Android, finishing an update offers to close KOReader instead of trying to restart it
+- Fewer full-screen flashes when opening windows and typing in the line editor
+
 # v5.31.0 · 2026-10-18
 
 **New**
@@ -30,9 +62,3 @@ Submitting a preset to the gallery now always asks who to credit and for its des
 **New**
 
 - The preset gallery has two new sorts, *This week* and *This month*, showing which presets people have been installing lately. *Popular* still ranks by installs of all time.
-
-# v5.28.0 · 2026-09-27
-
-**New**
-
-- Full-width progress bars can now be placed relative to the lines of text at the top or bottom, instead of at a fixed distance from the edge of the screen. Turn on *Position relative to line text* in a bar's settings and it keeps its place beside the text, even on a screen where the text comes out bigger or smaller. The new *Inverted header* preset in the gallery uses it to look the same on any device.
