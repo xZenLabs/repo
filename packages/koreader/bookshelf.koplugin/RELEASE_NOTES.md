@@ -1,3 +1,51 @@
+# v7.0.0 · 2026-12-26
+
+## New
+
+- **Spine colors**: a Spines shelf's spines can take their colour from the cover as before, or be **Rainbow** along each row, **Ombre** (one colour from light to dark), **Random** (a colour for each book, the same wherever it stands) or **One color**. It's on a new **Book looks** page in the shelf's Spines settings, with Thickness, Book sizes, Untidy shelf and the other options for how books look
+- **Series boxes** > **Lay flat** on a Spines shelf lays each series' books in loose stacks under its name, side by side when one stack would be too tall. Each book can be tapped or held on its own, and the name opens the series
+- **Arrange** opens with a long-press on a book on any Spines shelf, not just collections. A new **Size** setting (70% to 130%) makes a book stand taller or shorter than the ones around it; tap the value to put it back to 100%. The book menu a long-press used to open there is now **Book details…** in Arrange
+- **Online tools** in Bookshelf's menu gathers Hardcover, MangaDex, Find author images online, theme packs and the search sources in one place
+- **Install theme packs and sleep screens from your phone or computer**: **Online tools** > **Browse and install theme packs** shows an address and a QR code. Open it on a phone or computer on the same Wi-Fi to browse the shop and send a pack you've downloaded straight to your e-reader
+- **Bookshelf guide**: download the user guide and read it on your device with no connection (**Online tools** > **Bookshelf guide**). It's in English
+- **Find a description online**: a book's **Description** tab has **Search online**, as the Cover tab does, asking Apple Books, Google Books and Open Library. **Use this** saves the one you pick as the book's description. **Online tools** > **Cover search sources** and **Description search sources** choose where it looks (#623, thanks @frafenaroli)
+- **Nested series**: series named the way Calibre nests them ("Realm of the Elderlings.Farseer") gather under the parent series, with a box for each series inside it. Off by default, in **Settings** > **Library & search** (#638)
+- Books facing out on a Spines shelf can show their series number: **Show series #** > **Show on books facing out** (#653)
+- The count on series boxes ("2/8") can be hidden: **Settings** > **Cover display** > **Show count on series boxes**
+- A shelf inside a shelf of shelves can show a picture of its own on its tile: **Tile image** in its editor (#564)
+- Inside a shelf of shelves, the search button sits at the end of the breadcrumb (#643)
+- **Quote of the day** can leave out highlight styles (Underline, Strikethrough and so on), as it already could colours (#556)
+- `%books_unread` shows how many books in your library are unread, for the top panel and anywhere else tokens work (#652, thanks @shamirandres)
+- Buttons that act straight away (steppers, nudges, choices) are plain outlines with clearer + and - signs, and flash as you tap them; grey cards are kept for buttons that open something
+- Faster on large libraries: Spines shelves with thousands of books no longer lay out every book after an edit (#658), the **Reading streak** module no longer reads through all your statistics each time the start menu opens, and Bookshelf's settings file no longer grows with your library
+
+## Fixes
+
+- On Calibre and Calibre-Web OPDS shelves, authors and categories show as folders instead of mixed in with books (#650)
+- New books show without a refresh when your home folder has a lot of loose books in it, such as a Kindle's documents folder (#648)
+- A book added to a Spines shelf you'd used in the last 30 seconds now shows straight away
+- On Spines shelves, opening a group or switching shelf from partway through a big group no longer starts partway in, and coming back out returns to the page you left
+- Series boxes on Kindle library shelves keep KFX, AZW3 and MOBI books under a Format filter after being reopened (#634)
+- With a shelf showing a folder outside your library (or a flattened folder), Bookshelf no longer walks your whole library again each time KOReader starts
+- On devices short of memory, such as the Kobo Clara Colour, the pages Bookshelf keeps for quick page turns give memory back when it runs low
+- Shelf menu rounded corners show correctly on Android in night mode
+- In the folder, stack and cover image pickers, a tap picks the image instead of needing a long press
+- Tapping a sub-shelf's label on a shelf of shelves opens it again
+- On a shelf of shelves, a shelf's covers and count update when its source brings in new books (#659, thanks @GallowsDove)
+- A full-height stack of flat books no longer reaches into the shelf above on plank designs with a deep front
+- Ornaments are no longer placed right beside each other at the start of a row
+- The footer's page buttons no longer take taps meant for the shelf above
+- On Kindles with a hardware page-turn sweep (Paperwhite 5 and similar), the page number turns with the page instead of flashing afterwards
+- A timed-out update check no longer freezes KOReader on Android (#646, thanks @moopoint-dev)
+- Without a touch screen, the keys now reach the font picker's fonts, the options in **Extract page counts** and a book's highlights. The cursor shows on series boxes and is easier to see on grey cards, and holding works on a series tile
+- Page-turn buttons pressed in a Bookshelf window turn that window's pages, or the shelf's while arranging, instead of the hidden file browser's
+- In right-to-left languages, the Left and Right keys move the way they point
+- Full-screen modules no longer draw their close button, pencil and page dots at the top of the screen after a cover loads behind them
+- Closing Bookshelf also closes any of its menus and windows left open, instead of leaving them over the file browser (#654, reported by @shuvashish76, thanks @shamirandres for the start menu and full-screen modules part)
+- Linking to Hardcover and the online cover search now find a book's ISBN when it's written as `urn:isbn:…`, as many EPUBs have it
+- Some plugins added to the start menu did nothing when tapped; they open now
+- On devices without reading statistics, Bookshelf no longer creates an empty statistics file
+
 # v6.9.0 · 2026-12-11
 
 ## New
@@ -99,11 +147,3 @@
 - Swiping on the shelf editor turns its page instead of moving the window
 - Opening Bookshelf from a gesture or another plugin's quick action brings the shelf forward when it was left under the file browser
 - A rating or review added from the shelf or another plugin just after leaving a book is no longer lost when the book closes in the background
-
-# v6.6.1 · 2026-11-25
-
-## Fixes
-
-- Fix potential crash using KOReader menu search when accented or non-Latin characters are truncated (#629, thanks @tku137)
-- Search ignores capitals in accented and non-Latin text (#627, thanks @pgrekovich)
-- A book that never finishes rendering no longer holds up the page-count scan

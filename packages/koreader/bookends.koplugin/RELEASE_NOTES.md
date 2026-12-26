@@ -1,3 +1,8 @@
+# v6.0.1 · 2026-12-26
+
+- Page background changes made in the phone or computer builder show on your e-reader as you make them, and Send saves them with the preset
+- If pairing times out, the page no longer keeps showing changes you hadn't sent
+
 # v6.0.0 · 2026-12-26
 
 ## New
@@ -56,9 +61,3 @@
 # v5.29.1 · 2026-09-29
 
 Submitting a preset to the gallery now always asks who to credit and for its description, pre-filled so you can check them. Before, a preset installed from the gallery and then changed could go out under the original author's name without asking.
-
-# v5.29.0 · 2026-09-28
-
-**New**
-
-- The preset gallery has two new sorts, *This week* and *This month*, showing which presets people have been installing lately. *Popular* still ranks by installs of all time.
