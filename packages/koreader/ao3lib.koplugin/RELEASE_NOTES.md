@@ -1,3 +1,24 @@
+# v2.5.1 · 2026-12-26
+
+### User interface
+
+- Reorganized settings into more intuitive categories.
+- Chapter selection in the comment reader.
+- Simplified comment toolbar with direct access to chapter selection and refresh.
+- Removed redundant comment actions while retaining inline replies.
+
+### Performance
+
+- Reduced unnecessary library redraws when navigating downloaded works.
+- Reduced redundant AO3 requests when browsing subscriptions.
+
+### Fixes and improvements
+
+- Fixed the keyboard blocking chapter selection when writing comments.
+- Improved preservation of reading position and comment drafts.
+
+**Full Changelog**: https://github.com/GallowsDove/AO3Lib.koplugin/compare/v2.5.0...v2.5.1
+
 # v2.5.0 · 2026-12-26
 
 ### User interface
@@ -84,9 +105,3 @@ Four new customizable widgets, all working offline with your downloaded library.
 - Added MIT license.
 
 **Full Changelog**: https://github.com/GallowsDove/AO3Lib.koplugin/compare/v2.1.1...v2.2.0
-
-# v2.1.1 · 2026-12-11
-
-- Tiny release to fix some more inconsistent wording across the UI
-
-**Full Changelog**: https://github.com/GallowsDove/AO3Lib.koplugin/compare/v2.1.0...v2.1.1
