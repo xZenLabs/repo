@@ -1,3 +1,7 @@
+# v4.1.101 · 2026-12-27
+
+Built from the published Calibre-Web NextGen v4.1.101 source tag.
+
 # v4.1.98 · 2026-12-26
 
 - **Import your highlights and notes from a Kindle.** On your account page, choose "Import highlights and notes" and then the file My Clippings.txt from the Kindle. Each highlight goes to its book and its place in the text, with the note you wrote to it, in any language the Kindle was set to. If a book isn't recognised, you can choose it yourself. The same file from KOReader or an Xteink reader works too. ([#883](https://github.com/new-usemame/Calibre-Web-NextGen/issues/883), asked for by iroQuai)
@@ -47,16 +51,3 @@ From [Calibre-Web NextGen v4.1.93](https://github.com/new-usemame/Calibre-Web-Ne
 - **KOReader can now share the exact page with Kobo and the web reader when you match books by filename.** With the updated plugin, you can pick up where you left off if your EPUB matches the library copy. ([#324](https://github.com/new-usemame/Calibre-Web-NextGen/issues/324))
 
 From [Calibre-Web NextGen v4.1.90](https://github.com/new-usemame/Calibre-Web-NextGen/releases/tag/v4.1.90).
-
-# v4.1.89 · 2026-12-21
-
-- **Download a whole shelf, series or author to KOReader in one tap.** In the
-  CWNG library on your reader, open a list (Recent, a shelf, an author, a series
-  or a search), tap the menu at the top left and choose **Download N books from
-  this list**. Every book in it that isn't on the reader yet downloads, one
-  after another, and if one fails the rest still come. To pick books yourself,
-  use **Browse files**, select them with **+** > **Select files**, then tap
-  **+** again and choose **Download N books** (KOReader 2025.10 or later).
-  Requested by magdalar. ([#2530](https://github.com/new-usemame/Calibre-Web-NextGen/issues/2530))
-
-From [Calibre-Web NextGen v4.1.89](https://github.com/new-usemame/Calibre-Web-NextGen/releases/tag/v4.1.89).

@@ -1,3 +1,21 @@
+# v0.22.0 · 2026-12-27
+
+- **Your games, kept with the book**: every game you play and every position you set up is saved by itself. The new button with the books, left of undo, lists them all, each with its first moves, how many it has and the page where it was started. Tap one to go back to it as you left it; its three dots rename or delete it. Sort them by the last one opened or by the page of the book.
+- **The board is where you left it**: open the book again and the board comes back open, minimized or closed, on the same game and position.
+- **Load a diagram from the book**: in books whose diagrams or moves link to lichess, tap one and then "Load on the board" to set up its position, or the game up to that move.
+- **Lines selected in the book play in more cases**: a variation by itself, comments in between, and more ways of writing the moves.
+- **Position editor**: hide, move or minimize the floating board while you set up a position, to see the diagram you are copying. Its buttons and pieces are bigger.
+- **Bigger buttons under the three dots**, in a new order, closer to that of the split screen.
+- **New game**: a square with a plus takes the place of the trash can. It does not ask anything, as the game you were playing stays in the list.
+- **Dark mode** is now in the settings (the gear).
+- **Split screen**: undo is now next to the fork button, and close at the top right of the buttons behind the three dots.
+- **Fixed**: moving the floating window left marks on the page.
+- After updating, the board shows once what is new in the version.
+
+Install: copy the `chessboard.koplugin` folder to `koreader/plugins/` and restart KOReader, or update it from Storefront or AppStore.
+
+If you enjoy the project, a star on GitHub is much appreciated. Please report bugs at https://github.com/yayoikusama314/chessboard.koplugin/issues
+
 # v0.21.0 · 2026-12-14
 
 - **Minimize** (#2): a new button in the main row of the floating window, next to move, takes the board down to a small tile with a knight in the bottom right corner, so the whole page is free to read. Tap the tile and the board comes back where it was and as big. The tile keeps above KOReader's status bar (and the bottom edge set in the settings), and you can drag it anywhere on the screen.
@@ -32,21 +50,6 @@ If you enjoy the project, a star on GitHub is much appreciated. Please report bu
 - **Play a line from the book**: select the moves of a line in the text and tap "Play on the board" in the selection's menu; they are played from the position on the board, and the board shows the position after them. It works in EPUB books, and in PDF or DjVu books with a text layer. If one move cannot be played, none is, and a message names it. The first time the board is opened, a tip shows how.
 - **Undo**: the curved arrow, right of the move button, takes back the last move of the line. Flip moved under the three dots.
 - **Editor**: the check mark starts the game from the position set up (lighter while the position cannot be played); back leaves the game as it was, after asking if the position was changed. A tap on a piece like the one chosen takes it away. The eraser is drawn as big as the pieces.
-
-Install: copy the `chessboard.koplugin` folder to `koreader/plugins/` and restart KOReader, or update it from Storefront or AppStore.
-
-If you enjoy the project, a star on GitHub is much appreciated. Please report bugs at https://github.com/FelipeMarelli/chessboard.koplugin/issues
-
-# v0.18.0 · 2026-11-29
-
-- **Variations**: go back and play another move and it becomes a variation; the line played before is kept, and every variation is saved with the book.
-- **Chips at a fork**: reaching a position with more than one continuation, its moves show as chips; tap one to follow it. The fork button, left of the arrows, goes back to the last fork.
-- **Delete a variation**: the scissors, under the three dots, delete the variation you are in, after asking. Starting over asks too when there are moves.
-- **The tree of moves**: in the split screen the moves beside the board are written as in a book, each variation indented on lines of its own with a bar on its left; the floating strip marks the moves that have alternatives.
-- **Split screen buttons**: big buttons in a grid beside the board; when the board grows they get smaller and keep their grid, and those that do not fit wait in a drawer behind three dots. The moves and the buttons line up, with a margin from the edge of the screen.
-- The editor's palette always shows White's pieces; the color button sets the color placed and the side to move.
-- In the split screen the moves go on a box, white in the light look and dark in the dark one.
-- The close button moved under the three dots.
 
 Install: copy the `chessboard.koplugin` folder to `koreader/plugins/` and restart KOReader, or update it from Storefront or AppStore.
 
