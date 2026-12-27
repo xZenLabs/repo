@@ -1,3 +1,14 @@
+# v0.9.5 · 2026-12-27
+
+Fixes for Simple UI
+
+- MoodyShelf is now your Simple UI home screen by default. If a Simple UI update or reset takes it away, it comes back the next time you start KOReader.
+- If you had it turned off, it'll ask you once if you want it back. You can change it anytime in Tools > MoodyShelf > Theme > "MoodyShelf is Simple UI's home screen".
+- No more blank home screen when it's turned off.
+- Everything stays nice and big, even if you hide Simple UI's bottom bar.
+
+To update: download moodyshelf.koplugin.zip below, unzip it, and replace the moodyshelf.koplugin folder in koreader/plugins (on a Kobo, that's .adds/koreader/plugins). Then restart KOReader. Your settings and reading history stay.
+
 # v0.9.4 · 2026-12-27
 
 New: Your Year in Books! See your whole reading year in every theme, with all your covers on one page to share. You can also hide the arrow at the top now, and your finished book stays on Home until you start the next one.

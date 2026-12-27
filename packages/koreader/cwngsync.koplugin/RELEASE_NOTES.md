@@ -1,3 +1,13 @@
+# v4.1.106 · 2026-12-27
+
+- **The KOReader plugin speaks Dutch, French, German, Italian and Spanish.** Most of it was in English there. Reported by iroQuai. (cwngsync.koplugin#4)
+
+- **With ZenOS, series labels sit on their own covers.** In the KOReader plugin's library they were all drawn at the left edge of the screen. Reported by iroQuai. (cwngsync.koplugin#4)
+
+- **The KOReader plugin's own releases say what changed.** Each one lists the entries about KOReader since the plugin's release before it, so you can read them in a plugin store before you update. Thanks iroQuai. (cwngsync.koplugin#8)
+
+From [Calibre-Web NextGen v4.1.106](https://github.com/new-usemame/Calibre-Web-NextGen/releases/tag/v4.1.106).
+
 # v4.1.101 · 2026-12-27
 
 - **See the series and volume when you pick a book in KOReader.** In the plugin's library, covers carry a small label such as "Dune #2"; inside a series it is only the number. The plain list and a book's menu show it too. Asked for by uschi1. ([#3261](https://github.com/new-usemame/Calibre-Web-NextGen/issues/3261))
@@ -43,13 +53,3 @@ From [Calibre-Web NextGen v4.1.95](https://github.com/new-usemame/Calibre-Web-Ne
 - **Books downloaded in KOReader show their description outside the CWNG library too.** When a book's file has no description, the plugin now keeps your library's description beside it, so **Book description** works in KOReader's file browser, inside the book and offline. The book file isn't changed, a description you wrote in KOReader is kept, and books already on the device get theirs the next time you open their description in the CWNG library. ([#3232](https://github.com/new-usemame/Calibre-Web-NextGen/issues/3232))
 
 From [Calibre-Web NextGen v4.1.93](https://github.com/new-usemame/Calibre-Web-NextGen/releases/tag/v4.1.93).
-
-# v4.1.90 · 2026-12-21
-
-- **KOReader shows your library’s book descriptions before and after download.** Long-press a book in the CWNG library and choose Book description or Book information. Offline, KOReader uses the description in the file when available. ([#3232](https://github.com/new-usemame/Calibre-Web-NextGen/issues/3232))
-
-- **KOReader, Kobo and the web reader can now share your exact page after a title or cover change.** This also works when an OPDS or web download adds book details to the EPUB. Copies you downloaded that way before this update need downloading again. ([#324](https://github.com/new-usemame/Calibre-Web-NextGen/issues/324))
-
-- **KOReader can now share the exact page with Kobo and the web reader when you match books by filename.** With the updated plugin, you can pick up where you left off if your EPUB matches the library copy. ([#324](https://github.com/new-usemame/Calibre-Web-NextGen/issues/324))
-
-From [Calibre-Web NextGen v4.1.90](https://github.com/new-usemame/Calibre-Web-NextGen/releases/tag/v4.1.90).
