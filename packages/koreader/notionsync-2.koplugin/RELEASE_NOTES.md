@@ -1,3 +1,31 @@
+# v1.3.0 · 2026-12-27
+
+Syncing is more reliable, your reader stays usable while it runs, and the settings finally show what is configured.
+
+## Fixed
+- **Duplicate rows** when Notion answered slowly, when a sync was started twice or interrupted, or after reopening a book.
+- **Rows removed by mistake:** two books with the same title deleted each other's highlights. Moved or renamed books now keep their rows.
+- **Wi-Fi:** the plugin gave up before the device had connected.
+- **Lost connection:** a sync could block the reader for minutes. It now stops and continues next time.
+- **Missed edits** after a clock or time zone change. Notes deleted in KOReader are now also deleted in Notion.
+- Books with several authors, a renamed title column, or deleted columns in the annotations table no longer break the sync.
+
+## New
+- Tap the progress popup to stop a sync. The next one continues from there.
+- The settings screen shows the current values and the installed version.
+- Error messages stay on screen and say what went wrong, including Notion's block limit for free workspaces.
+- Secure connections are verified if your KOReader version supports it.
+
+## Updating
+- **From 1.1.0 or later:** open **Tools > NotionSync > Check for Updates**, choose **Update**, and restart KOReader.
+- **Otherwise:** download the zip below, extract it, and copy the `notionsync.koplugin` folder over the existing one (Kobo: `/.adds/koreader/plugins`, Kindle: `/koreader/plugins`, Android: `koreader/plugins`).
+
+Your token, database and sync state are kept.
+
+**Old duplicates in Notion?** Use **Reset Sync State** and sync the book again. Exact copies are moved to Notion's trash.
+
+See the [changelog](https://github.com/Erik262/notionsync.koplugin/blob/v1.3.0/CHANGELOG.md) for details.
+
 # v1.2.0 · 2026-09-23
 
 A reliability and performance release. Highlights look the same in Notion, but syncing on a flaky connection is now safe, **Sync All** is much faster, and several crashes are fixed.
