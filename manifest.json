@@ -5659,12 +5659,12 @@
       "source_asset": "koassistant.koplugin.zip",
       "source_type": "release",
       "stars": "326",
-      "updated_at": "2026-12-27T07:01:13Z",
+      "updated_at": "2026-12-27T19:01:14Z",
       "published_at": "2026-12-22T22:48:34Z",
       "prerelease_version": ".0.8.1-beta",
       "prerelease_published_at": "2026-01-07T17:04:48Z",
       "readme_url": "packages/koreader/koassistant.koplugin/README.md",
-      "readme_hash": "70db52e9378dade43d1c59f82625c3619ac3ce28",
+      "readme_hash": "38fe223df42bf365a4d019eb73db4ffe3dc3830a",
       "release_notes_url": "packages/koreader/koassistant.koplugin/RELEASE_NOTES.md",
       "release_notes_hash": "5754ac1533b065c4641b700b875f4124e1f78879d24257d29a9d2d4535fde11f",
       "prerelease_notes_url": "packages/koreader/koassistant.koplugin/PRERELEASE_NOTES.md",
@@ -6133,7 +6133,7 @@
     {
       "id": "kopencil",
       "name": "Kopencil",
-      "version": "1.02",
+      "version": "1.03",
       "description": "koreader koreader-plugin kobo kindle android e-ink epub pdf stylus annotation handwriting lua",
       "author": "yanllsama",
       "category": "productivity",
@@ -6142,25 +6142,25 @@
       "source": "https://github.com/yanllsama/kopencil.koplugin",
       "source_type": "release",
       "stars": "9",
-      "updated_at": "2026-12-26T01:01:11Z",
+      "updated_at": "2026-12-27T19:01:14Z",
       "published_at": "2026-12-22T20:36:19Z",
       "readme_url": "packages/koreader/kopencil.koplugin/README.md",
-      "readme_hash": "cc79051000fc5ac311aea572b86b4bf05cc0eb73",
+      "readme_hash": "19520061fbff38d272179f74930c5152f4cc39c8",
       "release_notes_url": "packages/koreader/kopencil.koplugin/RELEASE_NOTES.md",
-      "release_notes_hash": "0a3f9f9cefeebaa84475eb0dc6c93957bfb72bf512e5fc207c5534e14ac2dcc7",
+      "release_notes_hash": "0ee14d0bbafb7b5ea243cc4566ac9559b73fab8c488a55fe92aade4a74038f1c",
       "versions_url": "packages/koreader/kopencil.koplugin/versions.json",
       "assets": [
         {
           "arch": "any",
           "asset": "kopencil-android.koplugin.zip",
-          "url": "https://github.com/yanllsama/kopencil.koplugin/releases/download/v1.02/kopencil-android.koplugin.zip",
-          "size": "178137"
+          "url": "https://github.com/yanllsama/kopencil.koplugin/releases/download/v1.03/kopencil-android.koplugin.zip",
+          "size": "157118"
         },
         {
           "arch": "any",
           "asset": "kopencil.koplugin.zip",
-          "url": "https://github.com/yanllsama/kopencil.koplugin/releases/download/v1.02/kopencil.koplugin.zip",
-          "size": "174301"
+          "url": "https://github.com/yanllsama/kopencil.koplugin/releases/download/v1.03/kopencil.koplugin.zip",
+          "size": "155540"
         }
       ]
     },
@@ -11957,8 +11957,8 @@
       "dependencies": [],
       "source": "https://github.com/readest/readest",
       "source_type": "release",
-      "stars": "27836",
-      "updated_at": "2026-12-27T18:01:17Z",
+      "stars": "27839",
+      "updated_at": "2026-12-27T19:01:14Z",
       "published_at": "2026-11-26T18:33:38Z",
       "prerelease_version": "0.11.16",
       "prerelease_published_at": "2026-06-28T18:51:29Z",
@@ -12620,7 +12620,7 @@
     {
       "id": "shelfsync",
       "name": "Shelfsync",
-      "version": "1.8.6",
+      "version": "1.9.0",
       "description": "Synchronize KOReader reading progress to StoryGraph, Hardcover, Goodreads, Fable, and/or Pagebound",
       "author": "Lyfts",
       "category": "productivity",
@@ -12629,25 +12629,25 @@
       "source": "https://github.com/Lyfts/ShelfSync",
       "source_type": "release",
       "stars": "81",
-      "updated_at": "2026-12-27T18:01:17Z",
-      "published_at": "2026-12-26T22:41:35Z",
+      "updated_at": "2026-12-27T19:01:14Z",
+      "published_at": "2026-12-27T18:18:26Z",
       "readme_url": "packages/koreader/shelfsync.koplugin/README.md",
       "readme_hash": "9f5d4a324a8ef7af0248c7572b1491bd20ae5941",
       "release_notes_url": "packages/koreader/shelfsync.koplugin/RELEASE_NOTES.md",
-      "release_notes_hash": "71880f733f6ce32b87b5e5188d7a77887dbf88228c5a125b7bcab6bbf6f99762",
+      "release_notes_hash": "6a1357f1f8ccf51a65befdbbebc759d146e835070562385adf9dff5749bda6f7",
       "versions_url": "packages/koreader/shelfsync.koplugin/versions.json",
       "assets": [
         {
           "arch": "any",
           "asset": "shelfsync-fetch-cookies.zip",
-          "url": "https://github.com/Lyfts/ShelfSync/releases/download/1.8.6/shelfsync-fetch-cookies.zip",
+          "url": "https://github.com/Lyfts/ShelfSync/releases/download/1.9.0/shelfsync-fetch-cookies.zip",
           "size": "6039"
         },
         {
           "arch": "any",
           "asset": "shelfsync.koplugin.zip",
-          "url": "https://github.com/Lyfts/ShelfSync/releases/download/1.8.6/shelfsync.koplugin.zip",
-          "size": "232373"
+          "url": "https://github.com/Lyfts/ShelfSync/releases/download/1.9.0/shelfsync.koplugin.zip",
+          "size": "247421"
         }
       ]
     },
@@ -14413,8 +14413,8 @@
       "source": "https://github.com/ultimatejimmy/xray.koplugin",
       "source_asset": "xray.koplugin.zip",
       "source_type": "release",
-      "stars": "275",
-      "updated_at": "2026-12-24T11:01:11Z",
+      "stars": "276",
+      "updated_at": "2026-12-27T19:01:14Z",
       "published_at": "2026-12-17T03:13:08Z",
       "prerelease_version": "26.12.21-beta2",
       "prerelease_published_at": "2026-12-21T23:18:52Z",
@@ -14707,8 +14707,8 @@
       "source": "https://github.com/firilisinof/zotero.koplugin",
       "source_asset": "zotero.koplugin.zip",
       "source_type": "release",
-      "stars": "30",
-      "updated_at": "2026-12-20T03:40:48Z",
+      "stars": "31",
+      "updated_at": "2026-12-27T19:01:14Z",
       "published_at": "2026-11-15T13:34:02Z",
       "prerelease_version": "pr26-test-d1cc67c",
       "prerelease_published_at": "2026-10-24T12:01:41Z",
