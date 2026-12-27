@@ -10,6 +10,7 @@ A cozy, customizable reading dashboard for [KOReader](https://github.com/koreade
 - **Home:** a picture drawn from your own reading: your current book, today's minutes and daily goal, and a next read picked from the unread books on your device.
 - **Today:** a weekly tracker, rewards, badges and streaks.
 - **Month:** a calendar filled with the covers you read, plus books finished, pages and time.
+- **Your year in books:** open it from the Month tab. Books, pages, hours, your best month, longest streak, top genres and authors, and every cover from the year on one page to screenshot and share. Each theme tells it its own way, and you can look back at past years.
 - **About you:** a reader profile that changes with your taste, goals, genres, authors and favorites. Tap Most-read genres to see the books behind each one.
 - **Bookshelf:** spines, covers or a mix, with TBR, favorites, did not finish and star ratings.
 - **Eleven themes:** Medieval Dragon, Coquette, Night Owl, Academic, Cottagecore, Dark Romance, Antique Rose, Plain Paper, The Receipt, Case File and The Brigand's Map. The last four are black and white, made with grayscale screens in mind. Each is its own world on all five tabs, with its own artwork, page layout, fonts, day marks, badges and shelves.
@@ -32,6 +33,8 @@ A cozy, customizable reading dashboard for [KOReader](https://github.com/koreade
 ![Today and Month in four themes](screenshots/tabs-1.png)
 ![About you and Bookshelf in four themes](screenshots/tabs-2.png)
 
+![Your year in books](screenshots/year.png)
+
 ## Make it yours
 Choose and arrange the widgets on each tab, swap fonts and wallpaper, and change the color of nearly everything. You can save your look as a theme and share it. Prefer plain cards on every page? Choose Theme > Pages look like > Simple cards.
 
@@ -48,7 +51,7 @@ KOReader's Reading statistics plugin must also be on for time, pages and streaks
 
 **To update,** replace the `moodyshelf.koplugin` folder and restart. Your settings are kept in `.adds/koreader/moodyshelf/`.
 
-MoodyShelf was made for the Kobo Libra Colour. Other KOReader devices are untested.
+MoodyShelf was made for the Kobo Libra Colour. A reader says it also works very well on a Kindle Paperwhite. Other KOReader devices are untested.
 
 ## Using it
 - Tabs: Home, Today, Month, About you, Bookshelf.

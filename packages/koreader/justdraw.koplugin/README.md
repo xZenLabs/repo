@@ -56,6 +56,11 @@ restart KOReader. The final path should be:
 koreader/plugins/justdraw.koplugin/main.lua
 ```
 
+Keep one installed copy. If you use KOReader's `extra_plugin_paths`, check
+that a second directory does not contain another version of JustDraw.
+When both copies include the duplicate check, the first one loaded takes
+precedence. Mixing versions can still cause conflicts.
+
 Back up KOReader's settings before using or upgrading. There is no sync:
 notebooks and notes stay on the device that made them.
 
@@ -75,15 +80,22 @@ fire them.
 
 ## Drawing over a document
 
-1. Open a book, then **Tools → JustDraw → Start drawing**. (**Show toolbar**
-   brings up the toolbar without starting.) Or select some text: KOReader's
-   selection menu has a **JustDraw** button that brings up the toolbar. Nothing
-   of JustDraw is on screen until you ask for it this way.
-2. A small toolbar appears at the side of the screen: **Draw**, then icons for
-   **Pen · Eraser · Undo · More · Hide** (the ✕). While you are drawing, **Draw**
-   reads **Stop**. The selected tool is underlined; hold any icon to see its
-   name, and hold the pen to see which style and width it has.
-3. Write. Touch is ignored while the stylus is on the glass.
+Open a book and choose **Tools → JustDraw → Start drawing**, or select a
+passage. KOReader decides whether to show the selection menu. A single word
+can open the dictionary, and an automatic highlight can skip the menu.
+When the menu appears, JustDraw adds one action. Opening a book leaves the
+drawing tools hidden.
+
+- **Draw on a sheet** in an EPUB opens a sheet ready for writing. Use **Stop**
+  to pause drawing or ✕ to close the sheet.
+- **Show drawing toolbar** in a PDF opens the side toolbar. Tap **Draw** to
+  write, **Stop** to read, and ✕ to hide the toolbar. The other buttons are
+  **Pen · Eraser · Undo · More**. Hold an icon for its name or the pen for
+  its current style and width.
+
+Use the text above the sheet or beside the toolbar as usual. A selection that
+starts there still ends in KOReader if you lift your finger over the tools.
+Opening JustDraw leaves your existing highlights intact.
 
 **In a PDF or other fixed-layout document,** your ink goes on the current page
 and stays with it: turn the page and you get that page's own layer. Manage them
@@ -96,10 +108,28 @@ the sheet without asking; **Settings → Open drawing sheets without asking** tu
 this off again. **JustDraw → Drawing sheet** also works in a PDF, with sheets
 hung on the page you are on.
 
-**In an EPUB,** you draw on a sheet: **Start drawing**, the selection menu's
-**JustDraw** button, or **JustDraw → Drawing sheet → Open sheet here** opens one
-at the page you are reading. The sheet is anchored to that passage. Its controls sit
-across its top, above the paper, so neither hand rests on them:
+**In an EPUB,** a new sheet opened from a selection follows the start of
+that passage when you change the font. Select the same start to return to
+the note. For another passage on the same page, choose **New sheet at
+selection** or pick an existing note. A new sheet stays a draft until you
+save ink or explicitly keep it. Closing an untouched draft leaves no note.
+**Start drawing** and **Open sheet here** still use your reading position.
+
+In an EPUB, a bar in the margin marks a drawing sheet. A split bar means
+several markers overlap, possibly across facing pages. Open **Tools →
+JustDraw → Document notes** to choose the one you want.
+
+If KOReader is recalculating pages, choose **Return to reading** and let
+the book reload. Use **Tools → JustDraw → Retry selection** or select the
+passage again. Close an open sheet or the notes browser to allow the reload.
+
+If saving the first edit fails, use **Retry saving** on the sheet. When the
+book has to close with an unsaved draft, JustDraw keeps a temporary recovery
+file beside its database. Reopen the book and choose **Tools → JustDraw →
+Recover drawing** to restore it as a separate sheet. If storage itself is
+unavailable, recover the drawing before quitting KOReader.
+
+The controls sit across the top of the paper. The first row contains
 **Draw** and a ✕ that puts the sheet away, with the current pen between them,
 then icons for **Pen · Eraser · Edit · Undo · Redo · More**. **More** starts
 with *Document notes* and *Sheet height* (**40 % · 70 % · 100 %**); tap or drag
@@ -119,11 +149,13 @@ instead**.
 
 The settings live one level down, in **JustDraw → Settings**: **Pen style**,
 **Pen width**, **Toolbar side** (left or right, for the reader's toolbar; a
-sheet keeps its controls on top), **Show JustDraw when text is selected**,
+sheet keeps its controls on top), **Add JustDraw to the selection menu**,
 **Input mode** (*Automatic*, *Stylus* or *Finger*), **Drawing refresh**, **Fast
-refresh while drawing** and **Stylus diagnostics**. In a reflowable book, **Start drawing** — like the
-selection menu's **JustDraw** button — opens a drawing sheet at the page you
-are reading and starts drawing on it.
+refresh while drawing** and **Stylus diagnostics**. **Automatic** uses a
+supported pen digitizer when available and otherwise takes finger input.
+In **Stylus** mode only the pen draws. You can still use your finger to
+read in the space above the sheet. To change input mode from the drawing
+toolbar, press **Stop** first. The notebook editor has its own input menu.
 
 ## Notebooks
 
@@ -140,56 +172,91 @@ are reading and starts drawing on it.
 3. The editor fills the screen. A line across the top shows the notebook's
    title, **Page N of M** and the current pen; under it one row of nine icons
    holds **Exit notebook · Pen · Eraser · Edit · Undo · Redo · Previous page ·
-   Next page · More**. On the last page, **Next page** adds a new one. Hold an
-   icon to see its name. The page takes the rest of the screen, so no control
-   sits under a resting hand. On a device with page keys, the keys turn pages
-   too; a key never adds one.
+   Next page · More**. On the last writable page, a plus lets you add a page.
+   If JustDraw cannot tell which page comes next, tap **Retry page lookup**.
+   The first tap checks the list. Tap again to turn the page or use the plus.
+   Hold an icon to see its name. Physical page keys only turn pages.
 4. **More** offers *Go to page…*, *Add page at end*, *Add page after this
    one*, *Paper style* (for this page), *Paper style for all pages*, *Export…*, *Send…* (with LocalSend, see below), *Rename*, *Fast
    refresh while drawing* (the same switch as in the reader menu), *Delete
-   page*, *Delete notebook* and the shared pen and refresh settings.
+   page*, *Delete notebook* and the shared pen and refresh settings. The
+   checkmark in *Paper style* shows the open page's setting. Choosing a style
+   in *Paper style for all pages* applies it to the whole notebook.
+
+If a page fails to load, you can retry, go back to the page you came from
+or leave the notebook when your work is safe. A failed load cancels any
+pending page deletion. Deleting the page then requires a fresh confirmation.
+If a page was created but failed to open, **Retry loading** opens that same
+page. When saving fails, retry before leaving the notebook.
 
 ### The library
 
 - **Folders** are one level deep. **New folder** makes one; tap a folder to open
   it, and the first card inside is **Back**. Deleting a folder puts its
   notebooks back in the library — it never deletes them.
-- **Search** filters the gallery by title across every folder; the header
-  shows what you searched, and Back (or an empty search) shows everything
-  again.
+- **Search** looks for titles across all folders. To return to the previous
+  folder, press Back or tap **Clear search** on an empty result. If you create
+  a notebook during a search, the form shows where it will go. When you
+  return, you can keep the filter or clear it to see that folder.
 - **Sort** orders notebooks by *Recently changed*, *Oldest first*, *Title A–Z*
   or *Title Z–A*, and remembers your choice.
 - **Hold a card** for its actions: *Rename*, *Move…*, *Duplicate*, *Export…*,
   *Delete* (and *Retry preview* if its picture could not be made).
 - **Select** turns taps into choices. Then **Move**, **Duplicate**, **Export**,
   **Delete** (and **Send**) act on everything chosen; actions that do not fit
-  the screen are under **More**. A confirmation lists exactly what will be
-  deleted, and the result says what worked and what did not, by name.
+  the screen are under **More**. Before deletion, check the full titles,
+  folders, page counts and identifiers. The identifiers also appear in the
+  actions menu so you can distinguish notebooks with the same name.
 - A **duplicate** is copied in the background, in small steps, and appears when
   it is complete. Closing its progress box cancels it.
 - Pictures are made one at a time, only for the cards on screen, and kept as
-  files under KOReader's cache; a changed page gets a new picture.
+  files under KOReader's cache. Returning to the library updates the picture
+  to the last saved page. Turning a page leaves the sort order unchanged.
 
 ## Editing ink
 
-In a notebook or on a drawing sheet, **Edit** offers three tools. The lasso
-and a shape stay selected until you pick another tool; paste places once and
-goes back to the tool it interrupted. Undo and redo cover every edit, one step
-each.
+In a notebook or on a drawing sheet, go to **Edit → Shapes…**. Choose a
+line, arrow, square, rectangle, circle, ellipse or triangle. Small, Medium
+and Large measure 15, 30 and 60 mm on screen along the shaft or the longest
+side. Choose a direction for a line or arrow. **Cancel** leaves your previous
+tool and settings alone.
 
-- **Lasso.** Draw a loop around ink. A stroke with at least half its length
-  inside is selected, and a dashed frame shows the selection. Drag the selection with the pen to move it; the
-  small menu beside it offers **Copy**, **Cut** and **Delete**, and ✕ lets go.
-- **Shapes…** Pick a *Line*, *Arrow*, *Square*, *Rectangle*, *Circle*,
-  *Ellipse* or *Triangle*, a size (*Small*, *Medium*, *Large*) and, for
-  shapes that have one, an angle. Then touch the page: the shape follows the
-  pen and is drawn, in the current pen, where you lift it. Shapes are placed,
-  never recognised from a scribble.
-- **Paste.** After *Copy* or *Cut*, touch the page to place a copy; it follows
-  the pen and is written where you lift it. Paste works across notebooks and
-  sheets.
+- **Place** opens a single adjustment. Tap for the chosen size or drag
+  between two corners or endpoints to draw. A sheet that is too short for
+  the preset expands for this session. If you shrink it again, enlarge it
+  before placing a shape that would be clipped.
+- **Repeat** places a copy each time you lift the pen. Drag to position
+  the stamp. Each copy has its own undo step. **Edit → Adjust last shape**
+  switches to Lasso with the latest stamp ready to adjust.
+- **Lasso** lets you change existing drawings. Tap the outline of a new
+  shape to pick it out of handwriting, or draw a loop around ink. Strokes
+  with at least half their length inside the loop are selected. When
+  several outlines meet, tap **1/2** (or the displayed count) to cycle
+  through them. Drag to
+  move, choose **Copy**, **Cut** or **Delete**, release with ✕, or tap
+  **⤢** to transform the selection.
+- **Paste** follows the pen and places one copy when you lift it, then
+  returns to the previous tool. You can paste across notebooks and sheets.
 
-The stylus's eraser end always erases, and ends any selection first.
+### Adjusting a shape or selection
+
+Drag the body to move, a corner to resize or the round handle to rotate.
+Drag either end of a line or arrow to change its length and direction.
+Tap the measurements to enter a length, width, height, angle, scaling
+percentage or stroke width. Use ±90° or ±10% for quick changes. Proportions
+start locked. Unlock them to stretch a circle into an ellipse or a square
+into a rectangle. **Reset** restores the starting geometry.
+
+Tap **✓** to apply the adjustment in one undo step or **✕** to discard it.
+Finish the adjustment before switching tools or pages. Suspension, screen
+rotation and switching to the stylus eraser cancel a pending preview.
+The eraser end also clears the selection.
+
+Shapes saved with this version retain their handles when reopened.
+Older drawings and freehand ink can be transformed using a lasso loop.
+Stretching a group unequally along its axes converts its shapes to ordinary
+ink. A partial erasure also leaves ordinary ink fragments. Undo restores
+the original shapes.
 
 ## Document notes
 
@@ -227,12 +294,71 @@ the **Eraser** size on the same panel: **Small**, **Medium** or **Large**.
 
 Open **More → Pen settings** to change style and width together, or tap the
 **Pen** button when it is already selected. Tapping **Pen** while the eraser is
-active switches back to the pen.
+active switches back to the pen. On narrow sheets the toolbar shortens the
+style name to keep the width legible. Hold **Pen** to see the full label.
+
+The tool, width and eraser size stay fixed until you lift the pen. If you
+select another tool while drawing, the new choice applies to your next
+stroke. Dragging onto the sheet header ends the stroke. Lift before drawing
+again. A hardware eraser works temporarily and preserves the selected tool.
 
 The eraser removes ink where you drag it. Crossing the middle of a stroke cuts
 it in two, and the surviving pieces stay exactly where they were. In notebooks
 and on drawing sheets **Undo** and **Redo** step back and forth through strokes,
 erasing and edits; on page notes over a PDF, **Undo** removes your last stroke.
+
+On a very dense page the eraser may reach the limit of the save queue.
+JustDraw keeps the completed cuts and tells you when some ink remains.
+Wait for saving to finish, then erase the remaining strokes.
+
+## Recovering unsaved edits
+
+If saving fails, retry before closing. For a previously saved sheet, PDF
+page ink or a notebook page, JustDraw also tries to keep the pending edits
+beside the database in a folder ending in `.sqlite3.pending`. This includes
+cuts and complete erasures. Reopen the book or enter **Notebooks** from
+the reader or file manager and choose **Recover drawing**. **Later** keeps
+the affected page or sheet read-only until the next opening. The first edit
+of a new selection draft has its own recovery command described above.
+
+Recovery checks the original drawing and its revision. If the drawing has
+changed or verification fails, JustDraw keeps the copy. Keep that folder
+with the matching database when making backups. If the device also refuses
+the recovery file, free space and retry before quitting KOReader. A copy
+held only in memory cannot survive process termination.
+
+Before exporting or duplicating, recover the pending edits for the pages
+you want to include. If JustDraw cannot read the recovery folder, check
+permissions and free space before trying again. A damaged selection draft
+can be **kept separately**. This moves the original file to a name ending
+in `.draft.damaged-N` beside the database and lets you start a new sheet.
+Older drafts need explicit confirmation because they have no checksum.
+
+The document database upgrades to schema 7 and notebooks to schema 5.
+JustDraw verifies a backup of the previous database before migrating.
+Allow space for a full temporary copy. Newly written stroke chunks have
+checksums. Existing chunks keep their original bytes and are checked
+against the stroke bounds. Keep each database and its recovery files
+together. Older versions that check the schema open the upgraded
+database read-only.
+
+### Backing up and moving your drawings
+
+1. Save your work, resolve any recovery prompts you can, and quit KOReader
+   completely before copying files. Keep the original installation intact.
+2. In KOReader's data directory, copy the JustDraw files in `settings/`.
+   Keep `justdraw.sqlite3` (book notes) and `justdraw-notebooks.sqlite3`
+   (notebooks), including any files or directories starting with those
+   names, such as `.pending`, drafts and SQLite journals. Older installations
+   may use `fingerink.sqlite3` and `fingerink-notebooks.sqlite3`. Preserve
+   the names in use. Copy the original books and their KOReader metadata
+   too, including any `.sdr` directories. Legacy ink lives in those settings.
+3. With KOReader closed on the destination, restore the files to the matching
+   locations in a fresh profile. Avoid merging databases or replacing another
+   collection of drawings. Use a compatible plugin version.
+4. Reopen a book and its notes, check the order of several notebook pages
+   and confirm that an edit survives reopening. Keep the original backup
+   until you have verified the restored copy.
 
 ## Export
 

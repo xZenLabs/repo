@@ -1,3 +1,7 @@
+# v0.9.4 · 2026-12-27
+
+New: Your Year in Books! See your whole reading year in every theme, with all your covers on one page to share. You can also hide the arrow at the top now, and your finished book stays on Home until you start the next one.
+
 # v0.9.3 · 2026-12-26
 
 3 new black and white themes: The Receipt, Case File and The Brigand's Map!
