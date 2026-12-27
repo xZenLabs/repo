@@ -1,6 +1,8 @@
 # v4.1.101 · 2026-12-27
 
-Built from the published Calibre-Web NextGen v4.1.101 source tag.
+- **See the series and volume when you pick a book in KOReader.** In the plugin's library, covers carry a small label such as "Dune #2"; inside a series it is only the number. The plain list and a book's menu show it too. Asked for by uschi1. ([#3261](https://github.com/new-usemame/Calibre-Web-NextGen/issues/3261))
+
+From [Calibre-Web NextGen v4.1.101](https://github.com/new-usemame/Calibre-Web-NextGen/releases/tag/v4.1.101).
 
 # v4.1.98 · 2026-12-26
 
