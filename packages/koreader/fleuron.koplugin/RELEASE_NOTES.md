@@ -1,3 +1,15 @@
+# v1.2.0 · 2026-12-27
+
+## What's Changed:
+- **Frame:** put a frame around every page. 44 frames to choose from, with adjustable size and spacing.
+- **Corners:** 245 ornaments for the corners of the page. Each corner can have a different one.
+- **Your own corners:** put your PNG or JPG images in koreader/settings/fleuron/corners/ and pick them in the Corners window.
+- **Profiles window:** presets and your own profiles are now in Fleuron → Profiles, each shown as a small page. You can also duplicate a profile.
+- **38 new ornaments**, 211 in total.
+- **Categories:** browse ornaments, frames and corners by type (floral, geometric, animals and more), and swipe to change pages.
+- **Gestures:** open the Ornaments, Frame, Corners or Profiles window with a gesture.
+- **New look:** cleaner windows with a page preview.
+
 # v1.1.0 · 2026-12-17
 
 ## What's Changed:
