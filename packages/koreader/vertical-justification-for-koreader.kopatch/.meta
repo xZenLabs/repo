@@ -1,0 +1,25 @@
+# Vertical Justification For Koreader patch for KOReader
+# https://github.com/jopidovba-a11y/Vertical-justification-for-Koreader
+# zenpm:auto-scraped
+id=vertical-justification-for-koreader
+name=Vertical Justification For Koreader
+version=1.0
+description=Vertical text alignment
+author=jopidovba-a11y
+category=patches
+platforms=koreader
+dependencies=
+source=https://github.com/jopidovba-a11y/Vertical-justification-for-Koreader
+stars=5
+updated_at=2026-12-27T10:08:04Z
+published_at=2026-12-24T20:58:24Z
+readme_url=packages/koreader/vertical-justification-for-koreader.kopatch/README.md
+readme_hash=d7b8f525a8193e9519e825f8bdb57fff4f06c8fb
+release_notes_url=packages/koreader/vertical-justification-for-koreader.kopatch/RELEASE_NOTES.md
+release_notes_hash=55746d9c4039150fe7639745b203088729f67eacc2643bc42a2e5a5667c0f8aa
+releases=[{"tag_name":"v1.0","assets":[{"name":"2-0-vertical-justify.zip","url":"https://github.com/jopidovba-a11y/Vertical-justification-for-Koreader/releases/download/v1.0/2-0-vertical-justify.zip","size":5419,"digest":"sha256:3e4cc2fa8086c3c486ac0bc875b960832242b238f0cf25160ee053d1878af6af"}],"name":"v1.0"}]
+source_type=source
+assets.0.arch=any
+assets.0.asset=2-0-vertical-justify.lua
+assets.0.url=https://raw.githubusercontent.com/jopidovba-a11y/Vertical-justification-for-Koreader/main/2-0-vertical-justify.lua
+assets.0.size=20174
