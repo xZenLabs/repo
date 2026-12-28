@@ -1,3 +1,39 @@
+# v3.5.0-beta.4 · 2026-12-28
+
+## Tomedown v3.5.0-beta.4 (pre-release)
+
+Beta release focused on KOnnotation live sticker transforms (flip and rotation via FFI/RGBA PNG export), menu visibility gating, and export hardening.
+
+### Added
+
+- **KOnnotation sticker transforms (live + disk)**: reads `flip` and `rot` metadata live from `KOnnotation._memory` in RAM on `ReaderUI`/`ui` (so changes export immediately while the book stays open), with sandboxed fallback to `<DataDir>/konnotation/memoria.lua` validated by `mtime` and `size`.
+  - Matches highlights primarily by normalized XPointer endpoints (`sticker.pos0`/`pos1`, collapsing optional `[1]` indices), using `dt` only as tie-breaker or fallback.
+  - Writes unique derived RGBA `.png` files (`name-fh.png`, `name-r90.png`, `name-fh-r180.png`, etc.) via `ffi/png` `Png.encodeToFile(..., 4)` with `bb:writePNG` / `bb:writeToFile` fallback and soft-rotation normalization, leaving untransformed stickers untouched.
+  - Includes flip and rotation transforms in `a.sticker_hash` so orienting an already-exported sticker invalidates `book.hash` and updates the Markdown link.
+- **Documentation**: added KOnnotation setup, preset label resolution, sticker modes (`Image`, `Hide`, `Raw text`), and `Stickers folder` documentation across `README.md`, `OBSIDIAN.md`, `TUTORIAL.md`, and `docs/`.
+
+### Changed
+
+- **Conditional KOnnotation menus**: `Konnotation.isAvailable()` now verifies that `konnotation.koplugin` (`_meta.lua` or `main.lua`) is installed and not listed in `plugins_disabled`, hiding `KOnnotation stickers` and `Stickers folder` when absent or disabled. Cached per session and cleared on `setExportSession(false)`.
+- **URL and path encoding**: `encodeRelPath` now percent-encodes spaces, reserved CommonMark/HTML characters (`%`, `#`, `?`, `(`, `)`, `&`, `"`), and non-ASCII UTF-8 bytes without double-encoding `%XX`.
+
+### Fixed
+
+- Deferred `a.sticker_hash` calculation until after Ink Away note merging so sticker tokens from merged notes invalidate export cache.
+- Read live `open.doc_settings` (when it exposes `readSetting`) in `buildBook` so KOnnotation preset changes on an open book apply immediately on export.
+- Added fallback mapping in `Konnotation.resolveLabel` for raw preset color keys (`brown` to `kn_brown`, `grey` to `gray`, `lilac` to `purple`, `turquoise` to `cyan`, without conflating native `pink`).
+- Normalized ISO-8601 `konnotation_installed_at` timestamps before comparing against KOReader space-separated `item.datetime`.
+- Wrapped `runExport` and `exportDigest` in `xpcall` cleanup so `Handwritten.setExportSession(false)` and `Konnotation.setExportSession(false)` always run (and any open progress dialog closes) on error.
+- Rejected 0-byte derived sticker PNGs during freshness checks and post-encode validation.
+- Fixed the broken `#install` anchor link in `TUTORIAL.md` to target `README.md#installation`.
+
+### Verification & Checksum
+
+- Verified in plain Lua 5.5.1 and LuaJIT 2.1 (all 13 suites green, `luac5.1 -p` OK, `luacheck` 0 warnings / 0 errors in 82 files).
+- **Asset**: `tomedown.koplugin-v3.5.0-beta.4.zip` (26 files)
+- **SHA-256**: `7a7000e5150e2470e901a76dedbcb0993f7a248dfbdb5d74faa10a84d4016c36`
+- **Full changelog since v3.5.0-beta.3**: https://github.com/imanubdesigner/tomedown.koplugin/compare/v3.5.0-beta.3...v3.5.0-beta.4
+
 # v3.5.0-beta.3 · 2026-12-26
 
 ## Changed
@@ -65,19 +101,3 @@ Includes everything from [`v3.4.0-beta.2`](https://github.com/imanubdesigner/tom
 
 SHA256 (`tomedown.koplugin-v3.4.0-beta.3.zip`):
 `95bb5e12c5c2523755ac17e15dedd14d5dcde7c4ba687d3da9a40ce45886de4c`
-
-# v3.4.0-beta.2 · 2026-12-13
-
-## v3.4.0-beta.2 (Pre-release)
-
-Second beta of **Ink Away Board & Obsidian Canvas** export (changes since `v3.4.0-beta.1`).
-
-### Changed
-- **Block ID links for handwritten note connections:** in `# 📌 Board` (Obsidian Markdown with block IDs enabled), connections pointing to handwritten or textless sticky notes now link directly to each rendered note's block ID (`[[#^hl-...|Handwritten note]]`), making it easy to hover or jump to the right note when a board has multiple handwritten notes. Falls back to plain labels when block IDs are off, in Standard Markdown, or when `Handwritten notes` is off and the target note is not rendered.
-- **`Sketch` label for loose board ink:** loose ink drawings on the board are now labeled `Sketch` instead of `Handwritten note` in `# 📌 Board` alt text and inline/digest/plain-text modes, with translations updated across all 5 languages (`de`, `es`, `fr`, `it`, `pt_BR`).
-- **Board export fingerprint:** includes connection target IDs so rewiring an unlabeled connection between handwritten notes triggers an incremental re-export.
-
-Includes everything from [`v3.4.0-beta.1`](https://github.com/imanubdesigner/tomedown.koplugin/releases/tag/v3.4.0-beta.1).
-
-SHA256 (`tomedown.koplugin-v3.4.0-beta.2.zip`):
-`a36bb3c04e3b70479db2d5158b689d27ebfe58d27e2300b5b7d9da576bafcaf7`

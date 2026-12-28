@@ -72,16 +72,16 @@ Tap a line to see it in action.
 </details>
 
 <details name="how">
-<summary><b>Select from Page</b>: charts, tables, formulas and scanned pages</summary>
+<summary><b>Select from Page Image</b>: charts, tables, formulas and scanned pages</summary>
 <p align="center">
   <picture>
     <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="screenshots/readme/how-select_phone_still.webp">
     <source media="(prefers-reduced-motion: reduce)" srcset="screenshots/readme/how-select_still.webp">
     <source media="(max-width: 600px)" srcset="screenshots/readme/how-select_phone.webp">
-    <img src="screenshots/readme/how-select.webp" alt="Select from Page is picked in the Quick Actions panel, a chart is tapped, Explain Figure picked, and the answer arrives">
+    <img src="screenshots/readme/how-select.webp" alt="Select from Page Image is picked in the Quick Actions panel, a chart is tapped, Explain Figure picked, and the answer arrives">
   </picture>
   <br>
-  <sub>In the wiki: <a href="wiki/Select-from-Page.md">Select from Page</a></sub>
+  <sub>In the wiki: <a href="wiki/Select-from-Page-Image.md">Select from Page Image</a></sub>
 </p>
 </details>
 
@@ -257,7 +257,7 @@ Tap a line to see it in action.
 **While reading**
 
 - **[Highlight menu](https://github.com/zeeyado/koassistant.koplugin/wiki/Contexts-and-Chat)**: translate, explain, define, summarize, analyze or connect the selected text, or ask a question about it. Short answers open in a small popup beside the selection, longer ones in a [chat window](https://github.com/zeeyado/koassistant.koplugin/wiki/Chat-Windows) with replies. The same menu works on text selected inside an answer, a footnote or a dictionary entry.
-- **[Select from Page](wiki/Select-from-Page.md)**: pick a chart, a table, a formula or a word on a scanned page, to look up, translate or ask about. For AI models that read pictures.
+- **[Select from Page Image](wiki/Select-from-Page-Image.md)**: pick a chart, a table, a formula or a word on a scanned page, to look up, translate, copy or ask about. For AI models that read images.
 - **[Dictionary and translation](https://github.com/zeeyado/koassistant.koplugin/wiki/Dictionary-and-Translation)**: an AI dictionary that takes the sentence into account, KOReader's own dictionaries in the same small popup, translation by an AI model or by Google Translate (no key needed), and lookups that open directly, without a menu.
 - **[Spoiler protection](https://github.com/zeeyado/koassistant.koplugin/wiki/Spoiler-Protection)**: on by default. Answers stay within the pages read so far; adjustable for all books, for one book or for one chat.
 - **[Image generation](https://github.com/zeeyado/koassistant.koplugin/wiki/Image-Generation)**: an image of a passage, of a character or from a description, which can then be changed by saying what should be different, with a gallery on the device.
@@ -280,7 +280,7 @@ Tap a line to see it in action.
 **Customization and data**
 
 - **[Custom actions](https://github.com/zeeyado/koassistant.koplugin/wiki/Actions-and-Menus)**: new actions with a prompt and a model of their own, changes to the built-in ones, and a choice of what stands in every menu. [Prompts, behaviors and domains](https://github.com/zeeyado/koassistant.koplugin/wiki/Prompts-Behaviors-and-Domains) set how the AI answers.
-- **[34 AI providers](#supported-providers)** with an API key, a ChatGPT plan or a model on a computer at home.
+- **[35 AI providers](#supported-providers)** with an API key, a ChatGPT plan or a model on a computer at home.
 - **[Privacy controls](https://github.com/zeeyado/koassistant.koplugin/wiki/Privacy-and-Data)**: highlights, notes, the notebook, the book's text, the library and reading habits are sent only with permission, given once, for a book or for all books.
 - **[Sync between devices](wiki/Sync-Between-Devices.md)**: the same chats, X-Rays and other saved results on every device, through a folder in the reader's own cloud (WebDAV, Dropbox or FTP).
 - **[Updates and backups](https://github.com/zeeyado/koassistant.koplugin/wiki/Backups-and-Updates)**: updates with one tap, backup and restore.
@@ -319,7 +319,7 @@ Tap a line to see it in action.
     <img src="screenshots/readme/more-pictures.webp" alt="The menu on a chart selected on a page, the options for an image of a passage, and a box for an image in one's own words">
   </picture>
   <br>
-  <sub>In the wiki: <a href="wiki/Select-from-Page.md">Select from Page</a> · <a href="https://github.com/zeeyado/koassistant.koplugin/wiki/Image-Generation">Image Generation</a></sub>
+  <sub>In the wiki: <a href="wiki/Select-from-Page-Image.md">Select from Page Image</a> · <a href="https://github.com/zeeyado/koassistant.koplugin/wiki/Image-Generation">Image Generation</a></sub>
 </p>
 </details>
 
@@ -420,9 +420,9 @@ KOAssistant's menu is at **Tools → KOAssistant**, the first row of KOReader's 
 
 ### 3. Add an API key
 
-- **In the plugin:** **Tools → KOAssistant → API Keys & Auth**, tap a provider and type or paste its key, or tap **From a file…** and pick a text file with the key in it, copied over from a computer. Keys are shown masked afterwards; several per provider are kept.
+- **In the plugin:** **Tools → KOAssistant → Model & Keys → Providers & Keys**, tap your provider (it is under **Add Provider…** when the list does not have it yet) and type or paste its key, or tap **From a file…** and pick a text file with the key in it, copied over from a computer. Keys are shown masked afterwards; several per provider are kept.
 - **In a file:** copy `apikeys.lua.sample` to `apikeys.lua`, fill it in and restart KOReader; keys entered in the plugin take priority over it.
-- **A ChatGPT plan, no key:** **Settings → Model & Keys → API Keys & Auth → OpenAI Subscription → Connect** shows a URL and a one-time code; open the URL on another device, enter the code, tap **Check authorization**.
+- **A ChatGPT plan, no key:** **Settings → Model & Keys → Providers & Keys → Add Provider… → Makers of Models → OpenAI Subscription**, then **Connect**, shows a URL and a one-time code; open the URL on another device, enter the code, tap **Check authorization**.
 
 ## First steps
 
@@ -454,12 +454,12 @@ The full model, the double-gating of book text, what each action accesses, and t
 
 ## Supported providers
 
-KOAssistant has **34 built-in providers**: a **curated set** the maintainer tests with real keys and automated probes, and a **community set** (marked `*` in the plugin, *Docs-based* below) implemented from provider documentation; plus any number of custom OpenAI-compatible providers you add yourself. OpenAI is listed twice: once for API keys, once for the ChatGPT-subscription login.
+KOAssistant has **35 built-in providers**: a **curated set** the maintainer tests with real keys and automated probes, and a **community set** (marked `*` in the plugin, *Docs-based* below) implemented from provider documentation; plus any number of custom OpenAI-compatible providers you add yourself. OpenAI is listed twice: once for API keys, once for the ChatGPT-subscription login.
 
 **Free:** Groq, Gemini, Ollama, OpenRouter's `:free` models, Z.AI, NVIDIA, a free ChatGPT account through OpenAI Subscription, and the API credits of Claude Max and Team plans.
 
 <details>
-<summary><b>All 34 providers, with where to get a key</b> (Anthropic, OpenAI with a key or a ChatGPT plan, Gemini, DeepSeek, Ollama, Groq, OpenRouter and 27 more)</summary>
+<summary><b>All 35 providers, with where to get a key</b> (Anthropic, OpenAI with a key or a ChatGPT plan, Gemini, DeepSeek, Ollama, Groq, OpenRouter and 28 more)</summary>
 
 | Provider | Description | Status | Get API key |
 |----------|-------------|--------|-------------|
@@ -494,12 +494,13 @@ KOAssistant has **34 built-in providers**: a **curated set** the maintainer test
 | **Chutes** | Decentralized GPU marketplace | Docs-based* | [chutes.ai](https://chutes.ai/) |
 | **Featherless** | Huge open-model catalog | Docs-based* | [featherless.ai](https://featherless.ai/) |
 | **Vercel AI Gateway** | 200+ models behind one key | Docs-based* | [vercel.com](https://vercel.com/) |
+| **TrustedRouter** | Gateway to many makers' models behind one key | Docs-based* | [trustedrouter.com](https://trustedrouter.com/console/api-keys) |
 | **NanoGPT** | 500+ models behind one key; prepaid credit or a monthly plan | Tested | [nano-gpt.com](https://nano-gpt.com/) |
 | **OpenCode Zen** | Pay-as-you-go credit; open-weight models (GLM, DeepSeek, Kimi, MiniMax, Qwen) | Tested | [opencode.ai/auth](https://opencode.ai/auth) |
 | **OpenCode Go** | The monthly subscription with its own model list; the same account key, entered under `opencode_go` | Tested | [opencode.ai/docs/go](https://opencode.ai/docs/go/) |
 | **A2Agent** | Gateway to Chinese models (DeepSeek, GLM, Kimi, Qwen, MiniMax) behind one key | Tested | [a2agent.me](https://a2agent.me/) |
 
-\* *Tested* providers are covered by the maintainer's own keys and probe tooling. *Docs-based* providers are implemented from their documentation and user reports; they should work the same way, but regressions can go unnoticed until someone reports them. You can promote one: run **Test provider...** in its model menu and open an issue with the report, or donate a limited-spend, revocable key to the contact email on the maintainer's GitHub profile.
+\* *Tested* providers are covered by the maintainer's own keys and probe tooling. *Docs-based* providers are implemented from their documentation and user reports; they should work the same way, but regressions can go unnoticed until someone reports them. You can promote one: long-press one of its models, run **Test Model** and open an issue with the report, or donate a limited-spend, revocable key to the contact email on the maintainer's GitHub profile.
 
 </details>
 
@@ -519,7 +520,7 @@ Manual updates, what is safe during an update, update checking, backups, restore
 
 **Quick checks when something does not work:**
 - **An action ignores your highlights, notes or the book's text.** Each kind is asked for the first time an action wants it, and "Not for this book" sets the book's value to Never: check Book Settings → Privacy & Data for the book and **Settings → Privacy & Data** for all books. With spoiler protection on, highlights and notes from pages after the one you are on are left out too.
-- **"No API key found".** Add the key for the selected provider in **Settings → Model & Keys → API Keys & Auth** or in `apikeys.lua`; a sample placeholder such as "your-key-here" counts as no key.
+- **"No API key found".** Add the key for the selected provider in **Settings → Model & Keys → Providers & Keys** or in `apikeys.lua`; a sample placeholder such as "your-key-here" counts as no key.
 - **No response or a timeout.** Check the connection and read the error: it names the provider and model and adds one tip.
 - **Menu icons show as boxes.** KOReader ships no emoji font; **Settings → Menus & Buttons → Emoji & Icons → Emoji Font** installs the bundled one (a restart follows), and the rows below it turn the icons off.
 - **Highlight menu or bypass actions do not appear.** In a book: KOReader's gear menu → Taps and gestures → Long-press on text; the action must be "Ask with popup dialog" for the highlight menu to open. A bypass that is on runs whatever is chosen there, except under "Do nothing", where it says so and offers to change it.
@@ -533,7 +534,7 @@ The whole list, with fonts for Arabic and other scripts, settings reset and debu
 The [Wiki](https://github.com/zeeyado/koassistant.koplugin/wiki) holds the reference, one page per feature:
 
 - **Getting started:** [Getting Started](https://github.com/zeeyado/koassistant.koplugin/wiki/Getting-Started) · [Setup, Gestures and Panels](https://github.com/zeeyado/koassistant.koplugin/wiki/Setup-Gestures-and-Panels) · [Privacy and Data](https://github.com/zeeyado/koassistant.koplugin/wiki/Privacy-and-Data)
-- **Using KOAssistant:** [Contexts and Chat](https://github.com/zeeyado/koassistant.koplugin/wiki/Contexts-and-Chat) · [Chat Windows](https://github.com/zeeyado/koassistant.koplugin/wiki/Chat-Windows) · [Select from Page](wiki/Select-from-Page.md) · [Using X-Ray](https://github.com/zeeyado/koassistant.koplugin/wiki/Using-X-Ray) · [Book Groups and Series](https://github.com/zeeyado/koassistant.koplugin/wiki/Book-Groups-and-Series) · [Reading Analysis Actions](https://github.com/zeeyado/koassistant.koplugin/wiki/Reading-Analysis-Actions) · [Types of Text](https://github.com/zeeyado/koassistant.koplugin/wiki/Research-Mode) · [Spoiler Protection](https://github.com/zeeyado/koassistant.koplugin/wiki/Spoiler-Protection) · [Dictionary and Translation](https://github.com/zeeyado/koassistant.koplugin/wiki/Dictionary-and-Translation) · [Book Settings and Book Hub](https://github.com/zeeyado/koassistant.koplugin/wiki/Book-Settings-and-Book-Hub) · [Conversations, Notebooks and Export](https://github.com/zeeyado/koassistant.koplugin/wiki/Conversations-Notebooks-and-Export) · [Artifacts and Caching](https://github.com/zeeyado/koassistant.koplugin/wiki/Artifacts-and-Caching) · [Image Generation](https://github.com/zeeyado/koassistant.koplugin/wiki/Image-Generation)
+- **Using KOAssistant:** [Contexts and Chat](https://github.com/zeeyado/koassistant.koplugin/wiki/Contexts-and-Chat) · [Chat Windows](https://github.com/zeeyado/koassistant.koplugin/wiki/Chat-Windows) · [Select from Page Image](wiki/Select-from-Page-Image.md) · [Using X-Ray](https://github.com/zeeyado/koassistant.koplugin/wiki/Using-X-Ray) · [Book Groups and Series](https://github.com/zeeyado/koassistant.koplugin/wiki/Book-Groups-and-Series) · [Reading Analysis Actions](https://github.com/zeeyado/koassistant.koplugin/wiki/Reading-Analysis-Actions) · [Types of Text](https://github.com/zeeyado/koassistant.koplugin/wiki/Research-Mode) · [Spoiler Protection](https://github.com/zeeyado/koassistant.koplugin/wiki/Spoiler-Protection) · [Dictionary and Translation](https://github.com/zeeyado/koassistant.koplugin/wiki/Dictionary-and-Translation) · [Book Settings and Book Hub](https://github.com/zeeyado/koassistant.koplugin/wiki/Book-Settings-and-Book-Hub) · [Conversations, Notebooks and Export](https://github.com/zeeyado/koassistant.koplugin/wiki/Conversations-Notebooks-and-Export) · [Artifacts and Caching](https://github.com/zeeyado/koassistant.koplugin/wiki/Artifacts-and-Caching) · [Image Generation](https://github.com/zeeyado/koassistant.koplugin/wiki/Image-Generation)
 - **Customization:** [Actions and Menus](https://github.com/zeeyado/koassistant.koplugin/wiki/Actions-and-Menus) · [Template Variables](https://github.com/zeeyado/koassistant.koplugin/wiki/Template-Variables) · [Prompts, Behaviors and Domains](https://github.com/zeeyado/koassistant.koplugin/wiki/Prompts-Behaviors-and-Domains) · [Languages](https://github.com/zeeyado/koassistant.koplugin/wiki/Languages)
 - **Providers and models:** [Providers and Models](https://github.com/zeeyado/koassistant.koplugin/wiki/Providers-and-Models) · [Reasoning, Web Search and Text Search](https://github.com/zeeyado/koassistant.koplugin/wiki/Reasoning-Web-Search-and-Book-Tools)
 - **Reference and support:** [Settings Reference](https://github.com/zeeyado/koassistant.koplugin/wiki/Settings-Reference) · [Sync Between Devices](wiki/Sync-Between-Devices.md) · [Backups and Updates](https://github.com/zeeyado/koassistant.koplugin/wiki/Backups-and-Updates) · [Advanced Configuration and Development](https://github.com/zeeyado/koassistant.koplugin/wiki/Advanced-Configuration-and-Development) · [Troubleshooting](https://github.com/zeeyado/koassistant.koplugin/wiki/Troubleshooting) · [Contributing](https://github.com/zeeyado/koassistant.koplugin/wiki/Contributing)
