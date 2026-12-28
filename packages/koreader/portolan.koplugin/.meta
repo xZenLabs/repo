@@ -1,0 +1,23 @@
+# Portolan plugin for KOReader
+# https://github.com/wesleysmyth/portolan.koplugin
+# zenpm:auto-scraped
+id=portolan
+name=Portolan
+version=0.4.0
+description=The books you have read, drawn as an old sea chart. A KOReader plugin, also for the sleep screen, and a web page that reads your Kobo, Kindle history, Libby, Goodreads or StoryGraph.
+author=wesleysmyth
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/wesleysmyth/portolan.koplugin
+stars=5
+updated_at=2026-12-28T12:01:15Z
+published_at=2026-12-28T07:00:47Z
+readme_url=packages/koreader/portolan.koplugin/README.md
+readme_hash=a6092a44d54f503c854e344bed5d005ad2e3df86
+release_notes_url=packages/koreader/portolan.koplugin/RELEASE_NOTES.md
+release_notes_hash=9d8841aec61f7638bc42e0d070c42c84e4872216bb8fb74d55893dee534dd2d3
+releases=[{"tag_name":"v0.4.0","assets":[{"name":"portolan.koplugin.zip","url":"https://github.com/wesleysmyth/portolan.koplugin/releases/download/v0.4.0/portolan.koplugin.zip","size":58527,"digest":"sha256:bea56e71947885f1252fd889f5536c25118223bb0b4124331703eb82d4aeb2cb"}],"name":"v0.4.0"},{"tag_name":"v0.3.1","assets":[{"name":"portolan.koplugin.zip","url":"https://github.com/wesleysmyth/portolan.koplugin/releases/download/v0.3.1/portolan.koplugin.zip","size":43127,"digest":"sha256:a334e3e24f40ff951e2a5e5ad1c91de136ad76dd83e26fd040543b7da5b1c616"}],"name":"v0.3.1"},{"tag_name":"v0.3.0","assets":[{"name":"portolan.koplugin.zip","url":"https://github.com/wesleysmyth/portolan.koplugin/releases/download/v0.3.0/portolan.koplugin.zip","size":40918,"digest":"sha256:d6c38cd62c30b343d2dfe1cfc7ef73e8f077ffd907c434dd6e042772324950e7"}],"name":"v0.3.0"},{"tag_name":"v0.2.0","assets":[{"name":"portolan.koplugin.zip","url":"https://github.com/wesleysmyth/portolan.koplugin/releases/download/v0.2.0/portolan.koplugin.zip","size":39698,"digest":"sha256:129bad566b918bfd6a8ff085edec5bb5e5ac96f9e36c2524d12dbdb857484585"}],"name":"v0.2.0"},{"tag_name":"v0.1.0","assets":[{"name":"portolan.koplugin.zip","url":"https://github.com/wesleysmyth/portolan.koplugin/releases/download/v0.1.0/portolan.koplugin.zip","size":38608,"digest":"sha256:926edf5471ad328aa67fb86e5070dfafc51128b4f962df85fd73cff0b5bed37a"}],"name":"v0.1.0"}]
+source_type=release
+source_asset=portolan.koplugin.zip
+size=58527

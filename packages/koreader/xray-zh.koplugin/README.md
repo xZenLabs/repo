@@ -266,7 +266,7 @@ A：插件会把每次请求的详细信息（书名、提供商、模型、端�
 
 ## 📄 许可证
 
-MIT License — 与原版一致。详见 [LICENSE](LICENSE)。
+上游代码继续遵循 MIT License，详见 [LICENSE](LICENSE)。本仓库维护者独立拥有版权的原创贡献采用 [MIT + No Capture（MITNC-1.1）](LICENSE-MITNC)（源码可用许可，非 OSI 开源许可证）。这不会重新授权上游或其他贡献者的代码。
 
 ---
 
@@ -276,3 +276,6 @@ MIT License — 与原版一致。详见 [LICENSE](LICENSE)。
 - 觉得好用欢迎 ⭐ Star
 
 **免责声明**：本项目为个人学习交流用途，与 DeepSeek / Google / OpenAI 等公司无任何关联。使用 AI 服务产生的费用由用户自行承担。
+
+
+原有版本及第三方材料继续适用原许可证。参见 [Anthropic 使用声明](ANTHROPIC-NOTICE.md)。

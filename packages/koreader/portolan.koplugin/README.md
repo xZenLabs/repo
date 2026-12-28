@@ -1,0 +1,79 @@
+# Portolan
+
+**The books you have read, drawn as an old sea chart.** A plugin for [KOReader](https://koreader.rocks).
+
+![A year of classics as a sea chart: fifteen islands with mountains, forests and dotted routes, a wreck, a sea serpent and a compass rose](docs/chart.png)
+
+Every book is an island. The more pages, the more land. You sail in, cross it day by day, and put up a cross when you are done. Look at the chart any time, or let your e-reader show it while it sleeps.
+
+A portolan is a sea chart of the Middle Ages, drawn by hand from what sailors had seen themselves.
+
+**No KOReader? [Draw your chart in the browser](https://wesleysmyth.github.io/portolan.koplugin/)** from the export of Goodreads, StoryGraph, Libby, Hardcover, BookWyrm, LibraryThing or Openreads, or type your books. A Kobo works as it is, and Amazon sends you the reading history of your Kindle if you ask for it. Then the chart has your real reading days. There are guides for [Goodreads](https://wesleysmyth.github.io/portolan.koplugin/goodreads/), [StoryGraph](https://wesleysmyth.github.io/portolan.koplugin/storygraph/), [Kindle](https://wesleysmyth.github.io/portolan.koplugin/kindle/), [Kobo](https://wesleysmyth.github.io/portolan.koplugin/kobo/) and [Libby](https://wesleysmyth.github.io/portolan.koplugin/libby/). For an Xteink X4 or X3 with CrossPoint it makes [a sleep screen](https://wesleysmyth.github.io/portolan.koplugin/xteink/). A book gets the same island there and here.
+
+**Want to see your own chart before you install anything?** Open `koreader/settings/statistics.sqlite3` from your e-reader on the same page. It is read in your browser and not sent anywhere.
+
+## How to read it
+
+| On the chart | In your reading |
+|---|---|
+| Island | A book. Its shape comes from title and author and never changes, so you will know it again next year |
+| Dotted line | Your way through the book |
+| Small tent, large tent | A day of reading, a week of reading, as many as fit on the line |
+| Cross | Finished |
+| Flag | This is how far you got |
+| Dashed coast | Not read yet |
+| Ship | The book you are reading now |
+| Wreck | A book you put on hold |
+| Small symbol near a name | The genre, if you switch that on |
+| Mountains, forest, dunes, ... | Books by the same author share a landscape |
+
+There is one chart for each year, and a second sheet when a year has many books. Swipe to change the sheet, tap an island to see its book, tap the sea to save the picture and for everything else. A new year comes to the front with its third book.
+
+The islands lie in the order in which you read the books. If you'd rather see them by author, switch on **Keep an author's books together** in the menu: then books by the same author are neighbours, and among them the books of a series. The book you read last still comes last.
+
+**Draw the route from book to book** adds a dotted line over the sea from each book to the next, in the order of reading. Such a chart takes longer to draw.
+
+**Draw a symbol for each book's genre** puts one of these beside or below the name. Tap an island to read what its symbol means.
+
+![Twenty small ink drawings with their genres: a stiletto for crime, a planet for science fiction, a tower for fantasy, a bat for horror, a heart for romance, an anchor for adventure, an hourglass for history, crossed sabres for war, a balloon for travel, a horseshoe for westerns, a kite for children's books, a jester's cap for humour, a lyre for poetry, a quill for lives, a palette for art, a leaf for nature, a flask for science, a cogwheel for technology, a candle for philosophy and scales for society](docs/genres.png)
+
+The genre comes from the keywords in the book's file, in English, German, French, Spanish or Italian. There is no symbol if no keyword fits, if the book is no longer on the device or in KOReader's history, or if there is no room near its name. If a symbol is wrong or missing, tell KOReader: hold the book in the file browser, choose *Book information*, hold the line *Keywords*, tap *Set custom*, replace the text with the genre, for example *Fantasy*, and tap *Save*.
+
+## Install
+
+**From inside KOReader:** open [App Store](https://github.com/omer-faruq/appstore.koplugin) or [Storefront](https://github.com/ultimatejimmy/storefront.koplugin), look for *portolan*, install it and restart KOReader.
+
+**By hand:** download `portolan.koplugin.zip` from the [latest release](https://github.com/wesleysmyth/portolan.koplugin/releases/latest), unpack it, copy the folder `portolan.koplugin` into `koreader/plugins/` on your device and restart KOReader.
+
+Then open the menu with the tools (the crossed screwdriver and wrench) and choose **Portolan: chart of the books read**. You can also put it on a gesture: the action is under *General*.
+
+No books yet? **Show a sample chart** draws the picture above.
+
+## Sleep screen
+
+Switch on **Use as sleep screen** in the same menu. The chart is drawn ahead of time, in the background, after you close a book and once a day. Falling asleep takes no longer than with any other picture. KOReader's sleep screen message would cover the chart, so it is switched off meanwhile. When you switch the chart off, the sleep screen you had before comes back, with its message.
+
+This works where KOReader has a sleep screen of its own: Kobo, Kindle (without advertisements), reMarkable, Cervantes and Sony PRS-T. On PocketBook and Android the device looks after that itself, so the menu doesn't offer it there. You can still look at the chart and save it as a picture.
+
+## Good to know
+
+- The chart is made from KOReader's own reading statistics, so those have to be switched on. Portolan only reads them, and nothing leaves your device.
+- A book gets its island after ten minutes of reading.
+- A saved picture has a small line in its lower frame with the address of the web page, so whoever sees it can find out what it is. It is only on saved pictures, never on the chart in KOReader or on the sleep screen. Switch it off with **Web address on saved pictures** in the menu.
+- A book counts as finished when you mark it as finished in KOReader, or when you have reached its end. If KOReader no longer knows its file, nine tenths of the pages are enough.
+
+## Compatibility
+
+**The first report from a real e-reader:** a reader on [r/koreader](https://www.reddit.com/r/koreader/comments/1yuw9bq/) says it works great so far on a Kobo Clara BW. I haven't tried it on a device myself. It is tested in the official KOReader v2026.07.1 for Linux, at the screen sizes of 6 and 7 inch readers. It is plain Lua and needs no network, so it should run wherever KOReader does. If you use it on a Kobo, Kindle, PocketBook or Android device, please [tell me](https://github.com/wesleysmyth/portolan.koplugin/issues/new?template=device.yml) how long the drawing takes and how it looks. A photo would help most, I don't have one of a real screen yet.
+
+## For developers
+
+The drawing is plain LuaJIT without any KOReader code, so it can be tested alone:
+
+```
+luajit test/run.lua
+```
+
+`test/koreader/run.sh` installs the plugin in a real KOReader on a virtual screen and uses it like a reader would: it reads a book, taps islands, saves pictures, goes to sleep and compares the sleeping screen with the chart, point by point.
+
+Licence: [MIT](LICENSE)
