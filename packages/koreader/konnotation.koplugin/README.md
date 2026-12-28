@@ -83,7 +83,7 @@ Some passages don't need words. A sticker says it with an expression, right on t
 1. **Tap the sticker button**, in the panel or on the card.
 2. **Choose one.** Each tab is a pack, and the star keeps your recent and most used ones. It shows up on the page right away, next to the passage.
 3. **Put it where you want:** in the margin, between lines or over the text. Tap the spot, drag it, or use the arrows to get it just right. While you drag, the card gets out of the way.
-4. **Adjust it on the same card.** S, M and L are one, two and three lines of text. The − and + buttons fine-tune the size, and the curved arrows rotate it. *Transparency* lets the text show through: hold the lock to use it.
+4. **Adjust it on the same card.** S, M and L are one, two and three lines of text. The − and + buttons fine-tune the size, the curved arrows rotate it, and the triangles flip it sideways or upside down. *Transparency* lets the text show through: hold the lock to use it.
 5. **Tap Done.** Nothing is saved before that, and Cancel undoes everything. The sticker holds on to the nearest word, so it stays in the right place when you change the font.
 6. **Doesn't fit in the margin?** The plugin asks once per book what to do on each side. You can also answer for all your books.
 7. **It is part of the note:** open the highlight and it's there.
@@ -97,7 +97,7 @@ Every book has a different margin, and a sticker that looks great in one could c
 
 <img src="docs/readme/auto.webp" width="900" alt="The same sticker in a narrow, a medium and a wide margin. Auto shrinks it in the first two">
 
-The sticker above is always set to **L**. In the narrow margin it shrinks so it doesn't cover the text, and **Auto** lights up. As the margin grows, so does the sticker, until it fits at full size and Auto turns off. If not even the smallest size fits, the size you chose is used.
+The sticker above is always set to **L**. In the narrow margin it shrinks so it doesn't cover the text, and **Auto** lights up. As the margin grows, so does the sticker, until it fits at full size and Auto turns off. However narrow the margin is, it keeps shrinking until it fits.
 
 **When Auto lights up:** all three have to be true.
 
@@ -105,7 +105,7 @@ The sticker above is always set to **L**. In the narrow margin it shrinks so it 
 2. The option for that side is *Make the sticker smaller*.
 3. The size you chose doesn't fit there.
 
-Auto is a sign, not a switch: tap it to see what it means. It never changes the book's margins. To pick another option for either side: plugin menu › *Stickers* › *Sticker wider than the margin*.
+Auto is a sign, not a switch: tap it to see what it means. It never changes the book's margins. To pick another option for either side: plugin menu › *Book margin* › *For stickers*.
 
 #### The margin grows to fit the stickers
 
@@ -115,9 +115,9 @@ Auto is a sign, not a switch: tap it to see what it means. It never changes the 
 2. **You choose for each side:** *Make room in the margin*, *Make the sticker smaller* or *Leave it as it is*. Tick *Use this answer for all books* and it won't ask again.
 3. **The margin opens just enough** for that sticker, and only on the side where you placed it. The text rearranges itself and your highlight stays in place.
 
-**If you delete all the stickers on a side**, its margin stays open, so your page doesn't change by surprise. Prefer it back as it was? Choose *Put it back* in the same question, or turn it on later in the menu.
+**If you delete all the stickers on a side**, its margin stays open, so your page doesn't change by surprise. Prefer it back as it was? Choose *Put it back* in the same question, or turn it on later in the menu. The margin then goes back the next time you open the book, so the text never moves while you read. A notice reminds you, and lets you keep the margin open instead. Can't wait? Use *Restore the original margin*.
 
-Just opening a book never changes anything. To change your answer: plugin menu › *Stickers* › *Sticker wider than the margin*, for this book or for all of them.
+To change your answer: plugin menu › *Book margin* › *For stickers*, for this book or for all of them.
 
 **More stickers:** the [sticker library](https://dd-bug.github.io/#/biblioteca) has 14 free packs. Pick one, download the `.zip` and copy it to `koreader/konnotation/figurinhas/`.
 
@@ -191,18 +191,19 @@ A **mask** is how a category looks in the text: an underline, a wavy line, a fra
 |---|---|
 | **Preset for this book** | The preset of the open book, or *Follow the default*. Also here: the default for new books, *Use a file of mine…*, *Save as my preset* and *Back to the original* |
 | **Categories and labels** | The preset's name, the categories, the labels and the short text that explains each one |
-| **Masks and symbols** | For each category: its mask, and what goes in the margin (one of the 24 symbols, your own icon, a tag of up to 3 characters, or nothing), in black or in the label's color. You can also turn off a category you don't use. *Height of band masks*, for the ones that cover the text (highlight, invert, stripes and patterns): *Thick* (the whole line), *Medium* (you can see the space between the lines) or *Slim*. *Room for symbols* (automatic, always or never) |
+| **Masks and symbols** | For each category: its mask, and what goes in the margin (one of the 24 symbols, your own icon, a tag of up to 3 characters, or nothing), in black or in the label's color. You can also turn off a category you don't use. *Height of band masks*, for the ones that cover the text (highlight, invert, stripes and patterns): *Thick* (the whole line), *Medium* (you can see the space between the lines) or *Slim*. *Show symbols in the margin* turns them all on or off |
+| **Book margin** | *For symbols*: *Keep the margin* (the symbols shrink to fit) or *Widen the margin* (they get bigger). *For stickers*: what to do when one doesn't fit, on each side, in this book or in all. *Restore the original margin* brings the book's own margin back. These are the same margins you see in KOReader's own menu, so want an exact value? Set it there, and everything adjusts to it |
 | **Reorganize highlights** | Changed your preset, or your mind? Switch the category and label of this book's highlights, in groups or one by one. There is an undo |
 | **Colors and accessibility** | *Color themes*, *Color symbols*, and *Adjust colors for readability* (on by default: colors you picked in ZenOS or with a patch only change where they would make reading harder) |
 | **When you highlight** | *When you select text* (show the menu, open the panel, or *Smart Highlight*, which marks at once) · *“More” always open* (in the panel, on the card or both) · *Buttons in “More”* (their order, and which ones stay out of Others) · *Undo notice when deleting* |
 | **Dictionary and plugins** | *Save words with their meaning* · *Export with category and label* · *Labels in Annotations Viewer* · *Show the tab in Zen mode*, if you use ZenOS · the FloatDict options, if you use it |
-| **Stickers** | *Sticker wider than the margin* (for each side, in this book or in all), how to add a pack, and which packs show up. Hold a pack's name to see or edit its credit |
+| **Stickers** | How to add a pack, and which packs show up. Hold a pack's name to see or edit its credit |
 | **Font and notes** | The plugin's font · the notes on the card (font, size, alignment and how many lines show) · the emoji font |
 | **Setup and help** | *Quick setup* (the first screens again) · *What’s new* (a short guide) · the language · *Check for update* · *Check Annotations Viewer and Zen* (if labels don't show in the lists) · *Start over* |
 
 Not sure what something does? Hold any menu item and it explains itself. In the panel, hold a category or a label to read its text.
 
-The panel and the card also let you adjust where the passage starts and ends. Tap the arrows next to *Start* and *End* to move one word at a time: the card shows the passage as it changes, *Done* keeps it and *Cancel* takes it back. For a long passage, open *More › Extend passage* and hold the word it should reach, even on another page. If you delete a highlight, a small notice lets you undo it; you can turn that off in *When you highlight*. With ZenOS, you can pin the page too.
+The panel and the card also let you adjust where the passage starts and ends. Tap the arrows next to *Start* and *End* to move one word at a time, with its punctuation: the card shows the passage as it changes, *Done* keeps it and *Cancel* takes it back. For a long passage, open *More › Extend passage* and hold the word it should reach, even on another page. If you delete a highlight, a small notice lets you undo it; you can turn that off in *When you highlight*. With ZenOS, you can pin the page too.
 
 Prefer a gesture? In KOReader's gesture manager, *KOnnotation Suite: categories and labels* opens your preset at a glance, and *KOnnotation Suite: color symbols* turns the symbols on and off.
 
@@ -286,7 +287,7 @@ KOReader already saves a style and a color with each highlight. KOnnotation Suit
 - There are up to 4 categories because KOReader has 4 highlight styles.
 - A sticker is a short line at the end of the note, such as `[sticker: reactions/enchanted]`, so other apps see text. Its position is saved with the highlight.
 - Brown is a color added by the plugin.
-- Books that already had highlights open as **Legacy**: they stay as KOReader shows them until you choose a preset. To go back, choose **Legacy** again in **Preset for this book**.
+- Books that already had highlights open as **Legacy**: they stay as KOReader shows them until you choose a preset. A notice, once per book, takes you to the list. To go back, choose **Legacy** again in **Preset for this book**.
 
 </details>
 
@@ -295,7 +296,7 @@ KOReader already saves a style and a color with each highlight. KOnnotation Suit
 1. Go to the [latest release](../../releases/latest) and download `konnotation.koplugin.zip`.
 2. Unzip it and copy the whole `konnotation.koplugin` folder to `koreader/plugins/`.
    **Watch out for a folder inside a folder:** some unzip programs create an extra one. If you open `konnotation.koplugin` and find another `konnotation.koplugin` inside, copy only the inner one, or KOReader won't find the plugin.
-3. Restart KOReader and open a book. The quick setup appears once.
+3. Restart KOReader. The quick setup appears once, right after it opens.
 
 | To… | Do this |
 |---|---|
@@ -314,14 +315,20 @@ These are the versions tested together with KOnnotation Suite. With FloatDict, t
 | [KOReader](https://github.com/koreader/koreader) | 2026.07 | Everything in this page |
 | [ZenOS](https://github.com/xZenLabs/zen-os) | 4.4.2 | Uses Zen's icons, selection bar and annotation list |
 | [Annotations Viewer](https://github.com/xblain/annotationsviewer.koplugin) | 0.6 | Category › label, masks, stickers and search |
-| [FloatDict](https://github.com/imanubdesigner/FloatDict.koplugin) | 6.4.0 | Its Highlight and Save buttons work with the panel and the saved words |
-| [Bookends](https://github.com/AndyHazz/bookends.koplugin) | 5.31.0 | Side by side, no conflict |
+| [FloatDict](https://github.com/imanubdesigner/FloatDict.koplugin) | 6.4.1 | Its Highlight and Save buttons work with the panel and the saved words |
+| [Bookends](https://github.com/AndyHazz/bookends.koplugin) | 6.0.1 | Side by side, no conflict |
 | [Book Nook Charms](https://github.com/KitanaCode/booknookcharms.koplugin) | 1.1.0 | Side by side, no conflict |
 | [BookOrbit](https://github.com/bookorbit/bookorbit) | December 2026 | Stickers come back in the three cases above. Tested with its plugin's own code, not yet with a real server |
+| [Pencil](https://github.com/mysticknits/pencil.koplugin) | December 14, 2026 | A passage highlighted with the pen gets the right category and label. The eraser deletes the highlight along with its sticker |
+| [Ink Away](https://github.com/EmirErtorer/ink-away.koplugin) | 4.8.0 | A passage highlighted with the pen gets the right category and label. The handwritten note is on the card, in *More › Handwritten note* |
+| [Tomedown](https://github.com/imanubdesigner/tomedown.koplugin) | 3.5.0-beta.3 | The exported file includes category, label, note and sticker. For the name to be included, keep Tomedown’s color option on |
+| [Aleph](https://github.com/lara-2-ko/aleph.koplugin) | 1.5.18 | Its Highlight button opens the panel, and its color dots highlight right away |
+| [Appearance](https://github.com/Euphoriyy/appearance.koplugin) | 1.10.0 | Colors match in both, even when you change them in one |
+| [Seekquel](https://github.com/sabristratos/seekquel-koreader-plugin) | December 25, 2026 | The label’s name goes along. The category doesn’t yet, and the sticker shows as text. Tested without a connected account |
 
-**No conflict found** with 13 more plugins: [AirPlaneMode](https://github.com/kodermike/airplanemode.koplugin) 2.0.1 · [Bookshelf](https://github.com/AndyHazz/bookshelf.koplugin) 6.9.0 · [Incognito](https://github.com/Craftwork2720/incognito.koplugin) 1.3 · [KOPencil](https://github.com/yanllsama/kopencil.koplugin) 1.01 · [Ligature](https://github.com/Pixxel123/ligature.koplugin) 1.0.3 · [Meguru](https://github.com/Craftwork2720/meguru) 1.10.1 · [Murdoku](https://github.com/ratherDashing/murdoku.koplugin) 1.3.0 · [OrbitShelf](https://github.com/BrownTigerz/orbitshelf.koplugin) 2.2.17 · [Reading Log](https://github.com/stevenzamora1/reading-log) 1.5.3 · [Reading style](https://github.com/omer-faruq/readingstyle.koplugin) 1.2.0 · [Vocábulo](https://github.com/beater-studios/vocabulo_game.koplugin) 1.3.0 · [ZenFM](https://github.com/xZenLabs/zen-fm) 1.2.2 · [ZenPM](https://github.com/xZenLabs/zen-pm) 1.7.5.
+**No conflict found** with 14 more plugins: [AirPlaneMode](https://github.com/kodermike/airplanemode.koplugin) 2.0.1 · [Bookshelf](https://github.com/AndyHazz/bookshelf.koplugin) 7.0.2 · [Incognito](https://github.com/Craftwork2720/incognito.koplugin) 1.3 · [KOPencil](https://github.com/yanllsama/kopencil.koplugin) 1.03 · [Ligature](https://github.com/Pixxel123/ligature.koplugin) 1.0.3 · [Meguru](https://github.com/Craftwork2720/meguru) 1.10.1 · [Murdoku](https://github.com/ratherDashing/murdoku.koplugin) 1.3.0 · [OrbitShelf](https://github.com/BrownTigerz/orbitshelf.koplugin) 2.2.17 · [Reading Log](https://github.com/stevenzamora1/reading-log) 1.5.3 · [Reading style](https://github.com/omer-faruq/readingstyle.koplugin) 1.2.0 · [SimpleUI](https://github.com/doctorhetfield-cmd/simpleui.koplugin) 3.2.1 · [Vocábulo](https://github.com/beater-studios/vocabulo_game.koplugin) 1.3.0 · [ZenFM](https://github.com/xZenLabs/zen-fm) 1.2.2 · [ZenPM](https://github.com/xZenLabs/zen-pm) 1.8.0.
 
-Each one was tested alone with KOnnotation Suite in ZenOS, and then all of them together, in plain KOReader and in ZenOS. The test marks a passage, picks a category and a label, types a note, places a sticker, changes the font size, goes to the library and opens the book again. It covers what KOnnotation Suite does, not every feature of the other plugins.
+Tested with version 0.11.0, in the KOReader emulator. Pencil and Ink Away were tested without a real pen. The plugins without conflict were tested one at a time, and then together, in groups. The test marks a passage, picks a category and a label, types a note, places a sticker, changes the font size, goes to the library and opens the book again. It covers what KOnnotation Suite does, not every feature of the other plugins.
 
 The screens come from the KOReader emulator, at the size of a Kindle Paperwhite and in color. On a black-and-white device the colors become grays: masks and symbols are what tell categories apart. If a new version of Annotations Viewer or ZenOS changes too much, the extras turn themselves off and the rest keeps working.
 

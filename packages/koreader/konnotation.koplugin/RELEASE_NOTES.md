@@ -1,3 +1,61 @@
+# v0.11.0 · 2026-12-28
+
+**Minor update**
+
+Your highlights, notes, stickers and presets stay just as you left them. This update is smaller, and most of it came from your comments and issues.
+
+- The book margin only changes if you want it to.
+- Stickers can flip, sideways or upside down.
+- Swipe to turn the pages of stickers and emoji.
+- Tap outside a note, and it saves by itself.
+
+Here is everything that changed:
+
+## Book margin
+
+- The plugin no longer widens the margin to fit the symbols. The symbols shrink instead. Like them bigger? You can still widen the margin.
+- It works together with KOReader: change the margin there, and the plugin follows. Before, the plugin put its own margin back.
+- Everything is in one place: plugin menu › **Book margin**, including a way to restore your original margin.
+- If a sticker doesn't fit, the plugin still asks what to do. The choices you already made still count.
+- If you asked for the margin to go back when there are no stickers left, it now happens the next time you open the book. That way, the text doesn't move while you read.
+
+## Stickers and emoji
+
+- Two new buttons on the sticker's card flip it sideways or upside down.
+- Swipe left or right to change pages in the sticker and emoji windows.
+- Dragging a sticker near the edge of the page no longer lags.
+
+## Notes and highlights
+
+- Tapping outside a note saves it. If you tap **Cancel** after changing something, it still asks.
+- When you adjust a highlight with the arrows, commas, periods and quotation marks come along with the word.
+
+## Fixed
+
+- The notice about choosing a preset shows up only once per book, and only if you had already highlighted something there.
+- The small line near the progress bar is gone.
+- The panel leaves fewer marks on the screen when it closes.
+
+## Issues solved in this version
+
+- The page shifted to the right after 0.10.0 (#6)
+- Color symbols made the margin wider (#9)
+- Flip stickers (#7)
+- Clean the screen after the panel closes (#10). It's on by default, and you can turn it off in the plugin menu.
+- The arrows include punctuation (#4)
+- The small line near the progress bar (#11)
+
+Thank you to everyone who opened them! If something still doesn't look right, tell me in the issue.
+
+## Help
+
+The [wiki](https://dd-bug.github.io/wiki/) is more complete, and the [website](https://dd-bug.github.io/) has a new home page and a search. If you make plugins or tools, there is now a [page for developers](https://github.com/dd-bug/konnotation.koplugin/blob/main/docs/for-developers.md).
+
+Something looks odd, or have an idea? [Open an issue](https://github.com/dd-bug/konnotation.koplugin/issues). Thank you to everyone who wrote!
+
+
+**Install:** download `konnotation.koplugin.zip` below, unzip it, copy the `konnotation.koplugin` folder to `koreader/plugins/` and restart KOReader.
+
 # v0.10.0 · 2026-12-25
 
 **Minor update**
