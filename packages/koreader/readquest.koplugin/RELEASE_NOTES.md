@@ -1,3 +1,10 @@
+# v4.0.1 · 2026-12-28
+
+- Added a new menu UI inside the reader view.
+- Added automatic manga text-size detection with fully automatic font-size scaling.
+- Added a statistics widget to the Home screen.
+- Added battery management.
+
 # v4.0.0 · 2026-12-23
 
 ReadQuest-4.0.0
@@ -21,8 +28,3 @@ Fix Custom layout sleep screen
 2. [ ] Quick Controls: Page bookmark markers (excluding highlights/notes) on scrubber; tap to jump to exact XPointer.
 3. [ ] Weekly challenges: No in-reading toasts; recap queued on Home after completion; new week adds prior pass/progress line.
 4. [ ] Left-edge brightness: Swipe in 0–100% steps (10% increments).
-
-# v3.9.5 · 2026-12-17
-
-1. Fixes swiping down ppw6, Oasis.
-2. New Custom Sleep
