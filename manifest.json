@@ -4145,6 +4145,40 @@
       "versions_url": "packages/koreader/githubbrowser.koplugin/versions.json"
     },
     {
+      "id": "githubsync",
+      "name": "Githubsync",
+      "version": "0.4.1",
+      "description": "GitHub-based sync for KOReader: your repo is the library. EPUBs go to your e-reader; highlights, notes, progress and stats come back.",
+      "author": "nhoelterhoff",
+      "category": "media",
+      "platforms": ["koreader"],
+      "dependencies": [],
+      "source": "https://github.com/nhoelterhoff/githubsync.koplugin",
+      "source_type": "release",
+      "stars": "5",
+      "updated_at": "2026-12-28T13:01:08Z",
+      "published_at": "2026-12-26T21:00:04Z",
+      "readme_url": "packages/koreader/githubsync.koplugin/README.md",
+      "readme_hash": "cfa4a5464b31f5076e7c32101bd6694f3cb5e6db",
+      "release_notes_url": "packages/koreader/githubsync.koplugin/RELEASE_NOTES.md",
+      "release_notes_hash": "959e4f30807ac53fd90aca501b7639a4b4efdda9a24b04a950f1c5f6fddd2437",
+      "versions_url": "packages/koreader/githubsync.koplugin/versions.json",
+      "assets": [
+        {
+          "arch": "any",
+          "asset": "githubsync.koplugin-v0.4.1.zip",
+          "url": "https://github.com/nhoelterhoff/githubsync.koplugin/releases/download/v0.4.1/githubsync.koplugin-v0.4.1.zip",
+          "size": "57398"
+        },
+        {
+          "arch": "any",
+          "asset": "githubsync.koplugin.zip",
+          "url": "https://github.com/nhoelterhoff/githubsync.koplugin/releases/download/v0.4.1/githubsync.koplugin.zip",
+          "size": "57398"
+        }
+      ]
+    },
+    {
       "id": "glimpse",
       "name": "Glimpse",
       "version": "1.6.0",
@@ -12047,8 +12081,8 @@
       "dependencies": [],
       "source": "https://github.com/readest/readest",
       "source_type": "release",
-      "stars": "27872",
-      "updated_at": "2026-12-28T12:01:15Z",
+      "stars": "27875",
+      "updated_at": "2026-12-28T13:01:08Z",
       "published_at": "2026-11-26T18:33:38Z",
       "prerelease_version": "0.11.16",
       "prerelease_published_at": "2026-06-28T18:51:29Z",
@@ -12862,12 +12896,12 @@
       "source_asset": "simpleui.koplugin.zip",
       "source_type": "release",
       "stars": "2342",
-      "updated_at": "2026-12-28T10:01:15Z",
+      "updated_at": "2026-12-28T13:01:08Z",
       "published_at": "2026-12-27T12:04:30Z",
       "prerelease_version": "1.1.2-beta.3",
       "prerelease_published_at": "2026-03-18T20:49:42Z",
       "readme_url": "packages/koreader/simpleui.koplugin/README.md",
-      "readme_hash": "e84470ed91a4329d0a54798f203d9475105da731",
+      "readme_hash": "4b8b86db7351169471240f49a3102087889feb07",
       "release_notes_url": "packages/koreader/simpleui.koplugin/RELEASE_NOTES.md",
       "release_notes_hash": "5f787ddb21e8358ea0f9cb8aaefa2586e8dca16b7677ba20bee2caab21533571",
       "prerelease_notes_url": "packages/koreader/simpleui.koplugin/PRERELEASE_NOTES.md",
