@@ -76,6 +76,27 @@ For detailed installation and usage instructions, please check out the [Installa
 
 Builds are published on this repository's [releases](https://github.com/BaconDroid/rakuyomi/releases), and the plugin's update check reads them: installing a build from here is what moves an existing install onto this fork.
 
+## Source lists
+
+Rakuyomi comes **without any source lists**: after installing, it has no sources yet. Add the lists you want yourself:
+
+1. In the Rakuyomi library, open the menu and choose **Source lists**.
+2. Add the URL of a source list and pick its kind (Aidoku, LNReader, MangaYomi or Keiyoushi for Tachiyomi/Mihon).
+3. Under **Manage sources**, tap **+** and install the sources you want.
+
+When several lists publish the same source, pick the available-source entry from the repository you want to use.
+
+Supported kinds of source lists:
+
+| Kind | What the URL points to |
+|---|---|
+| Aidoku | an `index.json` or `index.min.json` of an Aidoku source repository |
+| Keiyoushi (Tachiyomi/Mihon) | an `index.min.json` or `index.pb` of an extension repository |
+| MangaYomi | an `index.json` (manga) or `novel_index.json` (novels) of a Mangayomi extension repository |
+| LNReader | a plugins repository on GitHub (`https://github.com/<owner>/<repo>`) |
+
+Source lists are stored in your settings on your device and are kept across updates. Existing settings and their source lists are untouched by an update.
+
 ## Cookie Sync Bot
 
 Rakuyomi works with a Telegram bot for syncing Cloudflare cookies from your Android browser to your e-reader. The plugin ships the Cookie Sync UI; the bot itself is a separate service.
