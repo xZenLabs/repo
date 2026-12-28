@@ -91,6 +91,18 @@ npx skills add nhoelterhoff/githubsync.koplugin --skill install-githubsync
 - **Sync with one tap:** in **Taps and gestures → Gesture manager**, pick a gesture, then **General → GitHub Sync: Sync now**.
 - **[Project: Title](https://github.com/joshuacant/ProjectTitle)** shows your library as covers. **[KOAssistant](https://github.com/zeeyado/koassistant.koplugin)** answers questions about highlighted text.
 
+## Continue reading on another device
+
+Reading progress sync is on by default. To turn it off on a device, uncheck **Tools → GitHub Sync → Settings → Sync reading progress across devices**. Use the same repository, branch and metadata folder. Download the same EPUB through GitHub Sync on each reader. Set each device's clock correctly.
+
+1. Read a few pages. With **Auto-sync** enabled, close the book online to upload your position. If you are offline, the plugin queues the change for reconnect. You can also use **Sync now** with the book open.
+2. Open the book on a second device while online. Choose **Resume** to accept the newer position or **Keep current position** to dismiss it. The latest timestamp wins, even if you moved back in the book.
+3. With **Auto-sync** disabled, use **Sync now** on both readers. Manual sync lets you revisit another device's position even if it is older or you dismissed it earlier.
+
+Each installation owns a small JSON file at `metadata/progress/<EPUB Git blob SHA>/<device-id>.json`. Identical EPUB bytes share progress even under different filenames. Replacing the EPUB starts a separate history. KOReader sends an XPointer and a fraction. It uses a valid XPointer when possible and falls back to approximate percentage. A compatible iPhone reader can send a short passage for matching. A unique match takes precedence over percentage. The plugin never executes remote position data or replaces local sidecars with it.
+
+Progress sync is independent of highlight backups and KOReader's built-in sync service. Git history retains previously uploaded positions. The local queue and installation ID live in `settings/githubsync_progress.json`. Keep that file local to one device.
+
 ## Reference
 
 <details>
@@ -141,6 +153,7 @@ Loaded from the settings folder first, then the plugin folder. See [`config.exam
 | `archive_on_read` | `true` | Move finished books to `archive/` |
 | `archive_percent_threshold` | `0.95` | Progress that counts as finished |
 | `mirror_delete` | `true` | Drop local copies removed from `epubs/` |
+| `sync_progress` | `true` | Share reading positions across devices |
 | `sync_highlights` | `true` | Upload highlights and metadata |
 | `sync_notes` | `true` | Keep `notes_path` up to date |
 | `auto_sync_notes` | `true` | Push a book's notes right after a highlight or note is saved |
