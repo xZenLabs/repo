@@ -1,3 +1,15 @@
+# v2026.12 · 2026-12-28
+
+A big update with many user requests being handled.
+
+We now handle selected gestures (unlock, frontlight, suspend) in accordance with the UI app behind the lock screen. Make sure to set up your unlock gesture for both the file manager and the reader to avoid confusion. The public API now exposes some hooks in form of plugins to customize the lock screen for specific needs.
+
+An example script to automatically unlock when connected to WiFi (as per user request) can be found in the repository.
+
+Lastly, most PINs will now be stored obfuscated. Not hashed (for performance reasons), but just mathematically obscured to hide it from readers of the settings file. No action required. The obfuscation is only performed with PINs that don't cause number overflows (up to 9 digit PINs in tests).
+
+Cheers and get well into 2027 🥂🎇
+
 # v2026.10 · 2026-10-01
 
 This update comes with some temporary lock screen bypass options. A new dispatcher action makes it convenient to just bypass the very next lock screen, in case you're the planning type. It can now be assigned in the Gesture Manager. Secondly, a configurable time-based threshold allows to delay locking the device during sleep to bypass the lock on short sleep durations (disabled by default).
@@ -36,11 +48,3 @@ I resolved a small issue with the Change PIN Dialog and made it keep the menu op
 Also, an upcoming "delete plugin settings" hook for KOReader (nightly) is now provided. This will allow you to clean any plugin settings remnants upon disabling the plugin. The disabling of the plugin will still always erase the configured PIN.
 
 ⛱️☀️
-
-# v2026.02 · 2026-02-08
-
-Minor update with a fix for transparent wallpaper support. Also, I've added an option to disable the button feedback (flash on tap) for a slight input performance gain. This way it doesn't need to be disabled system-wide.
-
-All essential features for myself are complete now, and based on the lack of reported issues, I'd say we reached a stable state. Thus, the update releases will probably continue to slow down 🤞
-
-Enjoy 📚
