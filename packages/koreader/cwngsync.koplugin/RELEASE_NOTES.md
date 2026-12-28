@@ -1,3 +1,9 @@
+# v4.1.109 · 2026-12-28
+
+- **Series labels in the KOReader plugin's library all sit at the foot of the cover.** On a book that wasn't downloaded yet the label was higher than on the others. Reported by iroQuai. (cwngsync.koplugin#4)
+
+From [Calibre-Web NextGen v4.1.109](https://github.com/new-usemame/Calibre-Web-NextGen/releases/tag/v4.1.109).
+
 # v4.1.106 · 2026-12-27
 
 - **The KOReader plugin speaks Dutch, French, German, Italian and Spanish.** Most of it was in English there. Reported by iroQuai. (cwngsync.koplugin#4)
@@ -47,9 +53,3 @@ From [Calibre-Web NextGen v4.1.98](https://github.com/new-usemame/Calibre-Web-Ne
 - **A Kobo opens at the right chapter when KOReader stops at a chapter's title image.** At a chapter that starts with an image, a line or a hidden anchor, the Kobo got the new percentage but opened at the old page. It now opens at that chapter's first words, and a Kobo's title image reaches KOReader the same way. ([#324](https://github.com/new-usemame/Calibre-Web-NextGen/issues/324))
 
 From [Calibre-Web NextGen v4.1.95](https://github.com/new-usemame/Calibre-Web-NextGen/releases/tag/v4.1.95).
-
-# v4.1.93 · 2026-12-23
-
-- **Books downloaded in KOReader show their description outside the CWNG library too.** When a book's file has no description, the plugin now keeps your library's description beside it, so **Book description** works in KOReader's file browser, inside the book and offline. The book file isn't changed, a description you wrote in KOReader is kept, and books already on the device get theirs the next time you open their description in the CWNG library. ([#3232](https://github.com/new-usemame/Calibre-Web-NextGen/issues/3232))
-
-From [Calibre-Web NextGen v4.1.93](https://github.com/new-usemame/Calibre-Web-NextGen/releases/tag/v4.1.93).
