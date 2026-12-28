@@ -60,6 +60,7 @@ This works where KOReader has a sleep screen of its own: Kobo, Kindle (without a
 - The chart is made from KOReader's own reading statistics, so those have to be switched on. Portolan only reads them, and nothing leaves your device.
 - A book gets its island after ten minutes of reading.
 - A saved picture has a small line in its lower frame with the address of the web page, so whoever sees it can find out what it is. It is only on saved pictures, never on the chart in KOReader or on the sleep screen. Switch it off with **Web address on saved pictures** in the menu.
+- **About Portolan** in the menu shows the version and the address of this page, also as a QR code for your phone.
 - A book counts as finished when you mark it as finished in KOReader, or when you have reached its end. If KOReader no longer knows its file, nine tenths of the pages are enough.
 
 ## Compatibility

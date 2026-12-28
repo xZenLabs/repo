@@ -1,3 +1,13 @@
+# v0.4.1 · 2026-12-28
+
+One small addition: **About Portolan** in the Portolan menu. It shows which version you have, the address of this project and the address of the [web page](https://wesleysmyth.github.io/portolan.koplugin/) that draws the chart in a browser. Tap **Show a QR code** and scan it, and your phone opens Portolan's page on GitHub without any typing.
+
+That should help when something goes wrong, or when you'd like to show how the chart looks on your screen. [Reports and photos from real e-readers](https://github.com/wesleysmyth/portolan.koplugin/issues/new?template=device.yml) are very welcome.
+
+Nothing else has changed since 0.4.0.
+
+**Install or update:** with the App Store or Storefront plugin in KOReader (look for *portolan*), or unpack `portolan.koplugin.zip` into `koreader/plugins/`. Then restart KOReader.
+
 # v0.4.0 · 2026-12-28
 
 Two new things for your chart. Both are switches in the Portolan menu and off at first, so your chart stays as it is until you want them.
@@ -53,18 +63,5 @@ Pictures you save now say where they come from: one small line with the address 
 Nothing else has changed. Your islands look the same as before.
 
 **Install or update:** from App Store or Storefront inside KOReader (look for *portolan*), or unpack `portolan.koplugin.zip` into `koreader/plugins/` and restart KOReader.
-
-Tested in the official KOReader v2026.07.1 for Linux, not yet on a real e-reader. If you try it on yours, please [tell me](https://github.com/wesleysmyth/portolan.koplugin/issues) how long the drawing takes and how it looks.
-
-# v0.1.0 · 2026-12-26
-
-The first version. It draws the books you have read as an old sea chart, from KOReader's own reading statistics.
-
-- One chart for each year, with a second sheet when a year has many books
-- Each book is an island that keeps its shape: size = pages, dotted line = your way through it, small tents = days of reading, cross = finished, wreck = on hold
-- Can be the sleep screen on Kobo, Kindle (without advertisements), reMarkable, Cervantes and Sony PRS-T
-- Saves charts as pictures
-
-**Install:** from App Store or Storefront inside KOReader (look for *portolan*), or unpack `portolan.koplugin.zip` into `koreader/plugins/` and restart KOReader.
 
 Tested in the official KOReader v2026.07.1 for Linux, not yet on a real e-reader. If you try it on yours, please [tell me](https://github.com/wesleysmyth/portolan.koplugin/issues) how long the drawing takes and how it looks.
