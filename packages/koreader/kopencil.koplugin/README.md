@@ -13,7 +13,7 @@
       <img src="https://flat.badgen.net/github/last-commit/yanllsama/kopencil.koplugin?label=Updated&color=0EA5E9&labelColor=18191B" alt="Updated">
     </a>
     <a href="LICENSE">
-      <img src="https://flat.badgen.net/github/license/yanllsama/kopencil.koplugin?label=License&color=0EA5E9&labelColor=18191B" alt="MIT License">
+      <img src="https://flat.badgen.net/github/license/yanllsama/kopencil.koplugin?label=License&color=0EA5E9&labelColor=18191B" alt="AGPLv3 License">
     </a>
   </p>
   <p>
@@ -35,7 +35,7 @@
 
 | Version | Author | Compatibility | Languages | License |
 | :---: | :---: | :---: | :---: | :---: |
-| **`v1.03`** | [`yanllsama`](https://github.com/yanllsama) | KOReader (`2026.07+` native · older via runtime bridge) | 10 (`en` `tr` `de` `fr` `es` `it` `pt` `ru` `ar` `ja`) | MIT |
+| **`v1.03`** | [`yanllsama`](https://github.com/yanllsama) | KOReader (`2026.07+` native · older via runtime bridge) | 10 (`en` `tr` `de` `fr` `es` `it` `pt` `ru` `ar` `ja`) | AGPLv3 |
 
 **KOPencil** is a fast, minimal stylus annotation, drawing, and highlighting plugin for **KOReader** on e-readers (Kobo, Kindle, Android, and more).
 
@@ -176,4 +176,4 @@ KOPencil is under active development, and because I only test directly on a **Ko
 
 ## License
 
-MIT (see [`LICENSE`](LICENSE)). Developed by [`yanllsama`](https://github.com/yanllsama).
+GNU AGPLv3 (see [`LICENSE`](LICENSE)) — the same license as KOReader. Developed by [`yanllsama`](https://github.com/yanllsama).

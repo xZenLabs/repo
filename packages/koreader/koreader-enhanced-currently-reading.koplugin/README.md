@@ -13,7 +13,7 @@
       <img src="https://flat.badgen.net/github/last-commit/yanllsama/koreader-enhanced-currently-reading?label=Updated&color=0EA5E9&labelColor=18191B" alt="Updated">
     </a>
     <a href="LICENSE">
-      <img src="https://flat.badgen.net/github/license/yanllsama/koreader-enhanced-currently-reading?label=License&color=0EA5E9&labelColor=18191B" alt="MIT License">
+      <img src="https://flat.badgen.net/github/license/yanllsama/koreader-enhanced-currently-reading?label=License&color=0EA5E9&labelColor=18191B" alt="AGPLv3 License">
     </a>
   </p>
   <p>
@@ -37,7 +37,7 @@
 
 | Version | Author | Compatibility | Languages | License |
 | :---: | :---: | :---: | :---: | :---: |
-| **`v3.02`** | [`yanllsama`](https://github.com/yanllsama) | KOReader + SimpleUI (`simpleui.koplugin`) | 9 (`en` `tr` `de` `es` `fr` `it` `nl` `pl` `pt`) | MIT |
+| **`v3.02`** | [`yanllsama`](https://github.com/yanllsama) | KOReader + SimpleUI (`simpleui.koplugin`) | 9 (`en` `tr` `de` `es` `fr` `it` `nl` `pl` `pt`) | AGPLv3 |
 
 **SimpleUI Plus** (`simpleui_plus.koplugin`) is the next-generation evolution of Enhanced Currently Reading — transformed from a standalone `module_currently_yanllsama.lua` file into a full, independent KOReader plugin for **SimpleUI**.
 
@@ -117,4 +117,4 @@ Bug reports, feature suggestions, translations, and pull requests are always wel
 
 ## License
 
-MIT (see [`LICENSE`](LICENSE)). Developed by [`yanllsama`](https://github.com/yanllsama) for the KOReader and SimpleUI community.
+GNU AGPLv3 (see [`LICENSE`](LICENSE)) — the same license as KOReader. Developed by [`yanllsama`](https://github.com/yanllsama) for the KOReader and SimpleUI community.

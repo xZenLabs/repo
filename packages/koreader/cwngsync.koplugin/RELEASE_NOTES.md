@@ -1,3 +1,21 @@
+# v4.1.115 · 2026-12-29
+
+- **A book you change in CWNG is brought up to date on your KOReader device too.** Change a title, series, tags or cover, and the next library sync puts the new file over the copy on the device. Your place, highlights and notes stay where they were, even if the battery runs out halfway. Automatic syncs update up to three books at a time, none larger than 10 MB, and only while no book is open; **Sync now** updates them all.
+  - These stay as they are: a copy you changed on the device yourself, and a book you've started when the new file has other text or chapters.
+  - On KOReader 2025.04 and older, and when KOReader keeps its book settings in the hash folder, only books you haven't opened are updated. ([#2571](https://github.com/new-usemame/Calibre-Web-NextGen/issues/2571))
+
+- **The classic KOReader page is short and in your language.** It now gives the same setup steps as the new interface. The introductions of the classic EPUB Fixer and Convert Library pages are shorter too. ([#3386](https://github.com/new-usemame/Calibre-Web-NextGen/issues/3386))
+
+- **The rest of the classic interface's help text can be translated.** The KOReader sync page, the introductions of the EPUB Fixer and Convert Library pages, and the book labels on the duplicates page were always shown in English. Reported by iroQuai, fixed by drdixit. ([#3386](https://github.com/new-usemame/Calibre-Web-NextGen/issues/3386))
+
+- **OPDS and KOReader sync no longer accept a reverse proxy's sign-in header by itself.** Many proxies let these addresses through unchecked, because e-readers can't use a sign-in page. Anyone who could reach them could then send the header and be let in as any user. They now ask for the account's password or an app password. This only concerns servers with "Allow Reverse Proxy Authentication" on. If your proxy does check who is calling there, switch on "Accept the header for OPDS and KOReader too" in the classic Basic Configuration. With Cloudflare Access set up there, nothing changes.
+
+- **Highlights from KOReader, Kindle files and other apps show in the web reader after the book's file was replaced.** They are found again by their words, as Kobo highlights already were. Different line breaks and spacing no longer get in the way.
+
+- **An update of the KOReader plugin always carries its new version number.** The first plugin file of v4.1.109 still called itself 4.1.106, so KOReader went on offering the update. That file has been replaced.
+
+From [Calibre-Web NextGen v4.1.115](https://github.com/new-usemame/Calibre-Web-NextGen/releases/tag/v4.1.115).
+
 # v4.1.109 · 2026-12-28
 
 - **Series labels in the KOReader plugin's library all sit at the foot of the cover.** On a book that wasn't downloaded yet the label was higher than on the others. Reported by iroQuai. (cwngsync.koplugin#4)
@@ -45,11 +63,3 @@ From [Calibre-Web NextGen v4.1.101](https://github.com/new-usemame/Calibre-Web-N
 - **Lists by series in KOReader show your whole library.** KOReader only learned a book's series and authors once its cover had been on screen, so its own series view, or that of plugins such as Bookshelf, missed most books until you had paged through the library. They are now read in the background after a sync. (cwngsync.koplugin#4, reported by cpp-10)
 
 From [Calibre-Web NextGen v4.1.98](https://github.com/new-usemame/Calibre-Web-NextGen/releases/tag/v4.1.98).
-
-# v4.1.95 · 2026-12-24
-
-- **You can share highlights between your own devices.** Tick "Share my highlights" under Account → Devices on each KOReader device and Kobo you want to include, and on the web reader. Those devices then show each other's highlights and notes, and changing or deleting one changes it on all of them. It's off for every device until you tick it. Update the NextGen Sync plugin on each KOReader device first. A Kobo shows the others' highlights when you open a book or sync, once you've made a highlight on that Kobo. Asked for by nioc in [#3310](https://github.com/new-usemame/Calibre-Web-NextGen/issues/3310).
-
-- **A Kobo opens at the right chapter when KOReader stops at a chapter's title image.** At a chapter that starts with an image, a line or a hidden anchor, the Kobo got the new percentage but opened at the old page. It now opens at that chapter's first words, and a Kobo's title image reaches KOReader the same way. ([#324](https://github.com/new-usemame/Calibre-Web-NextGen/issues/324))
-
-From [Calibre-Web NextGen v4.1.95](https://github.com/new-usemame/Calibre-Web-NextGen/releases/tag/v4.1.95).
