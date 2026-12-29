@@ -1,3 +1,5 @@
+# v4.0 · 2026-12-29
+
 # v3.2 · 2026-09-26
 
 New configuration options:
@@ -27,7 +29,3 @@ Also try to solve the Andriod problem, but do not know if it is the solution.
 # v2.1 · 2026-09-19
 
 Add the profiles and reset factory values.
-
-# v2.0 · 2026-09-18
-
-Basically, there are two new settings for diagonals from either side. It measures the angle between the center of the screen and the nearest corner, calculating anything from 45° at the bottom to 89° in the center. You can also add a dead zone in the middle so you don't have to be super precise to get a horizontal line. Sorry for the long explanation; it is just hard for me to keep things brief.
