@@ -6,6 +6,7 @@ Fixes for Simple UI
 - If you had it turned off, it'll ask you once if you want it back. You can change it anytime in Tools > MoodyShelf > Theme > "MoodyShelf is Simple UI's home screen".
 - No more blank home screen when it's turned off.
 - Everything stays nice and big, even if you hide Simple UI's bottom bar.
+- You can also see all your folders at once, with how many books are in each.
 
 To update: download moodyshelf.koplugin.zip below, unzip it, and replace the moodyshelf.koplugin folder in koreader/plugins (on a Kobo, that's .adds/koreader/plugins). Then restart KOReader. Your settings and reading history stay.
 
