@@ -2,7 +2,7 @@
 
 See where the places in your book are, on an offline world map, or on the maps printed in the book itself. Scan a book once, then glance at the map while you read.
 
-**Version:** 2.8.0  
+**Version:** 2.8.1  
 **Works with:** EPUB books. Looking up a single name also works in PDFs.  
 **Needs:** a one-time 62 MB map download, and your own Google Gemini API key to scan books.
 
@@ -50,8 +50,9 @@ After a scan, the map and the list work without internet.
 - The **Places** switch at the left end of the line under the map hides the places, so the map's own names show. Switch it on again to bring them back.
 - The **Fade Map** switch beside it makes the world map paler, so the book's places stand out. Countries with one of the places shown keep their names in black. If you don't use it, turn off **Settings → Fade Map Switch**.
 - On a page or in a chapter that names no places, the map shows the last place mentioned before it, even in an earlier chapter, and says so for a moment. If you turn off **Settings → Last Place Mentioned**, it opens on the chapter instead, and **Page** shows the map without places.
+- When a page names more than one place, **Page** opens on the first, with a card at the bottom of the map. Tap its arrows or swipe across it to go from one place to the next, and tap the name for its details.
 - **Settings → Map Opens On** chooses the view the map opens on: **Default** (the page, or the chapter or book when there is nothing to show), **Page**, **Chapter** or **Book**.
-- **Page**, **Chapter** and **Book** switch what is shown, and the map stays where it is. **List of Places**, opened from the map, starts on the same view.
+- **Page**, **Chapter** and **Book** switch what is shown, and the map stays where it is, unless **Page** has several places to go through. **List of Places**, opened from the map, starts on the same view.
 - **+** and **−** zoom in small steps. On the world map, pinching with two fingers moves three steps at once. The closest zooms enlarge the most detailed map there is, so they pull places apart but show no more detail, and the map's own lettering gets large.
 - A book's own map always opens showing the whole map, edge to edge across the screen.
 - **Settings → Bold Place Names** makes all the book's places bold, which can be easier to read on some screens.
@@ -94,7 +95,7 @@ Each map is named by the title printed on it, such as "The South", which Gemini 
 
 ## Install
 
-1. Install **Whereabouts** from the Storefront plugin, or do it by hand: download `Whereabouts_v2.8.0_Manual_Install.zip` from [Releases](https://github.com/kar1walsh/whereabouts.koplugin/releases), unzip it, and copy the `whereabouts.koplugin` folder into `koreader/plugins/`.
+1. Install **Whereabouts** from the Storefront plugin, or do it by hand: download `Whereabouts_v2.8.1_Manual_Install.zip` from [Releases](https://github.com/kar1walsh/whereabouts.koplugin/releases), unzip it, and copy the `whereabouts.koplugin` folder into `koreader/plugins/`.
 2. Restart KOReader and open a book.
 3. Open **Tools → Whereabouts → Open Map**. The first time, it takes you through three steps: the world map download, your API key (see **Scan a book** below) and a first scan. Tap **Not Now** at any step to leave it for later. You can keep reading while the map downloads, and carry on later if the Wi-Fi drops.
 
@@ -135,7 +136,7 @@ Nothing, until you choose **Get Coordinates** or **Enter Coordinates**.
 - **Some places will be wrong.** Gemini can mistake a ship or a person for a place, or pick the wrong town of the same name. History books with many small places are the hardest. You can edit or remove any pin.
 - **Scale**: the bottom left corner of the world map shows kilometres and miles, for the middle of the screen. It changes as you zoom. Turn it off under **Settings → Map Scale**. A book's own map has none.
 - **A dashed ring around a symbol means its spot is approximate**: Gemini's estimate, or a fictional place.
-- **Google is sometimes busy.** The scan shows Google's own message and tries again after 15, 30 and 60 seconds, then stops. Finished chapters are kept: choose **Scan Again**, or Scan Book for Places later, to carry on.
+- **Google is sometimes busy.** The scan tries again by itself after 15, 30 and 60 seconds, then stops and shows Google's own message. Finished chapters are kept: choose **Scan Again**, or Scan Book for Places later, to carry on.
 - **The map shows today's borders.**
 - **Other languages:** tested only with short sample texts so far. In scripts such as Russian, Greek and Japanese, places are shown as approximate.
 - **Show on Map missing from the dictionary popup?** Turn it on in Search → Settings → Dictionary settings → Customize buttons.

@@ -1,3 +1,18 @@
+# v2.8.1 · 2026-12-28
+
+**New**
+- **Several places on a page**: the map's **Page** view now opens on the first place the page names, with a card at the bottom ("1 of 3 on this page"). Tap its arrows or swipe across it for the next place, and tap the name for its details.
+- **Fewer messages while you read**: a scan runs in the background without opening a progress screen or saying that it is trying again. One message comes up at the end: that it has finished, or why it could not be completed. To see how a scan is going, tap **Scan Book for Places** while it runs.
+
+**Fixed**
+- A place could be missing in one chapter although Gemini had placed it, when nothing in that chapter's text, such as "in" or "to" before the name, showed that it was a place. If another chapter shows it, it now counts in both. Books you have already scanned are put right when you open their map, with no new scan.
+- With Spoiler Guard on, a place named on your page could be left out when the sentence the scan saved for it came later. It is now shown, without that sentence.
+
+**Please know**
+- These changes were tested in KOReader on a computer, with stand-in Gemini answers. They have not been tried on an e-reader or with real Gemini answers yet.
+- There is no new map to download.
+- To update, replace the whole `whereabouts.koplugin` folder. Your map, API key and scanned books are kept.
+
 # v2.8.0 · 2026-12-26
 
 **New**
@@ -78,17 +93,5 @@
 **Please know**
 - Sync All Books was tested between two Kindles, and in KOReader on a computer. It has not been tried on a Kobo or an Android device, so reports are very welcome.
 - Install this version on each device you want to use Sync All Books on. Coordinates you already have keep working.
-- There is no new map to download.
-- To update, replace the whole `whereabouts.koplugin` folder. Your map, API key and scanned books are kept.
-
-# v2.6.5 · 2026-12-22
-
-**My Atlas**
-- A new **shuffle** button (two crossing arrows) goes to a random place from your books, close up, with a card like the sleep screen's: the place, a quote and the book it is in. A place with no quote comes with its name and book.
-- Every place comes up once before any comes again. It picks from the places that Atlas Settings show.
-- Tap the card, or the button again, for another place. Drag the map, or tap beside the card, to put it away.
-
-**Please know**
-- This version was tested in KOReader on a computer. It has not been tried on a Kobo or an Android device, so reports are very welcome.
 - There is no new map to download.
 - To update, replace the whole `whereabouts.koplugin` folder. Your map, API key and scanned books are kept.
