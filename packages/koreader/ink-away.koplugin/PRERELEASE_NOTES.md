@@ -1,3 +1,16 @@
+# v4.8.1 · 2026-12-29
+
+Test build on top of 4.8.0:
+
+- Handwritten notes on highlights open in a small window right beside the words, with the page still in sight. Tap outside to close it and tap the highlight to open it again. "Write a note after highlighting" (off by default) opens it under every new highlight (#135).
+- The annotations browser shows handwritten notes in their own ink under the passage, with a "With a note" filter (#136).
+- Erasing in a notebook could fall behind the pen on a large screen like the Kindle Scribe's. The page is no longer scaled again at every lift of the eraser.
+- With SimpleUI or ZenOS showing a wallpaper, the active tool's button was a blank white square. It shows its icon.
+
+Good to know: once you write a small note in a book, 4.8.0 and older open that book's ink as read-only, so stay on 4.8.1 or newer for that book.
+
+Feedback is very welcome before this goes into the next stable release.
+
 # v4.7.2 · 2026-12-13
 
 Fixes on top of 4.7.1:
@@ -50,11 +63,3 @@ Everything in 4.4.2, plus:
 - On a reader with a D-pad, tapping a text field in a sheet no longer fails.
 
 Tested in the desktop emulator; on-device testing is still going on. If something misbehaves on your reader, please open an issue.
-
-# v4.4.2 · 2026-11-07
-
-**This is a prerelease.** To get it from inside Ink Away, turn on Settings, Updates, "Tell me about prereleases", then install it from there. Or download `ink-away.koplugin-v4.4.2.zip` below and put the `ink-away.koplugin` folder in KOReader's plugins folder. You can go back to the latest release from Settings, Updates at any time.
-
-Everything in 4.4.1, plus two Make room fixes:
-- A sticker given the book's first room stays in one piece (its parts came apart when the book loaded again).
-- "Rooms in this book" lists a room across the page as a band, not as space on the right.

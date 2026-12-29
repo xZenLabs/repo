@@ -796,8 +796,8 @@
       "source": "https://github.com/omer-faruq/assistant.koplugin",
       "source_asset": "assistant.koplugin-v1.22.2.zip",
       "source_type": "release",
-      "stars": "700",
-      "updated_at": "2026-12-28T00:01:08Z",
+      "stars": "701",
+      "updated_at": "2026-12-29T18:01:06Z",
       "published_at": "2026-12-19T17:49:45Z",
       "readme_url": "packages/koreader/assistant.koplugin/README.md",
       "readme_hash": "bf5e69e9e2ded983d566b9104c41d6483684dd7c",
@@ -4842,16 +4842,16 @@
       "source_asset": "ink-away.koplugin-v4.8.0.zip",
       "source_type": "release",
       "stars": "229",
-      "updated_at": "2026-12-29T15:01:27Z",
+      "updated_at": "2026-12-29T18:01:06Z",
       "published_at": "2026-12-25T02:21:18Z",
-      "prerelease_version": "4.7.2",
-      "prerelease_published_at": "2026-12-13T12:54:06Z",
+      "prerelease_version": "4.8.1",
+      "prerelease_published_at": "2026-12-29T17:20:35Z",
       "readme_url": "packages/koreader/ink-away.koplugin/README.md",
       "readme_hash": "9698a35f13aff3827af7ddc5ddaf473cfa912a03",
       "release_notes_url": "packages/koreader/ink-away.koplugin/RELEASE_NOTES.md",
       "release_notes_hash": "2a3c557453d9be5ecd83464e5d716fcb168c990a8426c378f1f3aae525184e33",
       "prerelease_notes_url": "packages/koreader/ink-away.koplugin/PRERELEASE_NOTES.md",
-      "prerelease_notes_hash": "c457ec6e3cd1aa390cd0ac530a485bd086fe1639804d09c986e16c0973fbf16f",
+      "prerelease_notes_hash": "5f0a9b74e5a65b7f27cdcea27a02897a4100588f88b87256d886c3787be364ff",
       "versions_url": "packages/koreader/ink-away.koplugin/versions.json"
     },
     {
@@ -6266,7 +6266,7 @@
       "source": "https://github.com/yanllsama/kopencil.koplugin",
       "source_type": "release",
       "stars": "10",
-      "updated_at": "2026-12-29T17:01:27Z",
+      "updated_at": "2026-12-29T18:01:06Z",
       "published_at": "2026-12-29T16:11:31Z",
       "readme_url": "packages/koreader/kopencil.koplugin/README.md",
       "readme_hash": "cc8a52de444c8674136c5987c34cc9731b57dba4",
@@ -6278,13 +6278,13 @@
           "arch": "any",
           "asset": "kopencil-android.koplugin.zip",
           "url": "https://github.com/yanllsama/kopencil.koplugin/releases/download/v1.10/kopencil-android.koplugin.zip",
-          "size": "196892"
+          "size": "197017"
         },
         {
           "arch": "any",
           "asset": "kopencil.koplugin.zip",
           "url": "https://github.com/yanllsama/kopencil.koplugin/releases/download/v1.10/kopencil.koplugin.zip",
-          "size": "195944"
+          "size": "196069"
         }
       ]
     },
@@ -10390,8 +10390,8 @@
       "source": "https://github.com/brinal1/MoodyShelf",
       "source_asset": "moodyshelf.koplugin.zip",
       "source_type": "release",
-      "stars": "5",
-      "updated_at": "2026-12-29T06:01:10Z",
+      "stars": "6",
+      "updated_at": "2026-12-29T18:01:06Z",
       "published_at": "2026-12-27T21:25:11Z",
       "prerelease_version": "0.9.6-beta",
       "prerelease_published_at": "2026-12-28T23:14:21Z",
@@ -11929,7 +11929,7 @@
     {
       "id": "rakuyomi-2",
       "name": "Rakuyomi",
-      "version": "1.49.0",
+      "version": "1.50.0",
       "description": "A manga reader plugin for KOReader. (This fork adds new features and backward compatibility)",
       "author": "BaconDroid",
       "category": "media",
@@ -11938,49 +11938,49 @@
       "source": "https://github.com/BaconDroid/rakuyomi",
       "source_type": "release",
       "stars": "23",
-      "updated_at": "2026-12-29T16:01:11Z",
-      "published_at": "2026-12-29T16:03:44Z",
+      "updated_at": "2026-12-29T18:01:06Z",
+      "published_at": "2026-12-29T17:07:58Z",
       "readme_url": "packages/koreader/rakuyomi-2.koplugin/README.md",
       "readme_hash": "81aa8b76b4d8536aa4ead8f6c35bfa739e94454b",
       "release_notes_url": "packages/koreader/rakuyomi-2.koplugin/RELEASE_NOTES.md",
-      "release_notes_hash": "78ef4f405ad30f58c7d9e34cc731596a2d6b52f8eeb5ccbfb71363e037ce4b9f",
+      "release_notes_hash": "0390ca63b033cea97f11afdfeb50a488cac0e4f2cddf4549d0044765390651f8",
       "versions_url": "packages/koreader/rakuyomi-2.koplugin/versions.json",
       "assets": [
         {
           "arch": "arm64",
           "asset": "rakuyomi-aarch64.zip",
-          "url": "https://github.com/BaconDroid/rakuyomi/releases/download/v1.49.0/rakuyomi-aarch64.zip",
-          "size": "13053948"
+          "url": "https://github.com/BaconDroid/rakuyomi/releases/download/v1.50.0/rakuyomi-aarch64.zip",
+          "size": "13057613"
         },
         {
           "arch": "any",
           "asset": "rakuyomi-android.zip",
-          "url": "https://github.com/BaconDroid/rakuyomi/releases/download/v1.49.0/rakuyomi-android.zip",
-          "size": "641933"
+          "url": "https://github.com/BaconDroid/rakuyomi/releases/download/v1.50.0/rakuyomi-android.zip",
+          "size": "643586"
         },
         {
           "arch": "any",
           "asset": "rakuyomi-desktop.zip",
-          "url": "https://github.com/BaconDroid/rakuyomi/releases/download/v1.49.0/rakuyomi-desktop.zip",
-          "size": "14220179"
+          "url": "https://github.com/BaconDroid/rakuyomi/releases/download/v1.50.0/rakuyomi-desktop.zip",
+          "size": "14220442"
         },
         {
           "arch": "kindle",
           "asset": "rakuyomi-kindle.zip",
-          "url": "https://github.com/BaconDroid/rakuyomi/releases/download/v1.49.0/rakuyomi-kindle.zip",
-          "size": "13151102"
+          "url": "https://github.com/BaconDroid/rakuyomi/releases/download/v1.50.0/rakuyomi-kindle.zip",
+          "size": "13153395"
         },
         {
           "arch": "kindle",
           "asset": "rakuyomi-kindlea9.zip",
-          "url": "https://github.com/BaconDroid/rakuyomi/releases/download/v1.49.0/rakuyomi-kindlea9.zip",
-          "size": "13162904"
+          "url": "https://github.com/BaconDroid/rakuyomi/releases/download/v1.50.0/rakuyomi-kindlea9.zip",
+          "size": "13164840"
         },
         {
           "arch": "kindle",
           "asset": "rakuyomi-kindlehf.zip",
-          "url": "https://github.com/BaconDroid/rakuyomi/releases/download/v1.49.0/rakuyomi-kindlehf.zip",
-          "size": "13175208"
+          "url": "https://github.com/BaconDroid/rakuyomi/releases/download/v1.50.0/rakuyomi-kindlehf.zip",
+          "size": "13176553"
         }
       ]
     },
@@ -12921,8 +12921,8 @@
       "source": "https://github.com/doctorhetfield-cmd/simpleui.koplugin",
       "source_asset": "simpleui.koplugin.zip",
       "source_type": "release",
-      "stars": "2355",
-      "updated_at": "2026-12-29T17:01:27Z",
+      "stars": "2354",
+      "updated_at": "2026-12-29T18:01:06Z",
       "published_at": "2026-12-27T12:04:30Z",
       "prerelease_version": "1.1.2-beta.3",
       "prerelease_published_at": "2026-03-18T20:49:42Z",
@@ -14391,8 +14391,8 @@
       "source": "https://github.com/asxelot/wifiindicator.koplugin",
       "source_asset": "wifiindicator.koplugin.zip",
       "source_type": "release",
-      "stars": "25",
-      "updated_at": "2026-12-20T03:40:48Z",
+      "stars": "26",
+      "updated_at": "2026-12-29T18:01:06Z",
       "published_at": "2026-07-23T08:27:44Z",
       "readme_url": "packages/koreader/wifiindicator.koplugin/README.md",
       "readme_hash": "760fc6340b480c6eaae490726924ccaed7a29e8b",
@@ -14519,8 +14519,8 @@
       "source": "https://github.com/asxelot/wordwise.koplugin",
       "source_asset": "wordwise.koplugin.zip",
       "source_type": "release",
-      "stars": "61",
-      "updated_at": "2026-12-27T08:01:09Z",
+      "stars": "62",
+      "updated_at": "2026-12-29T18:01:06Z",
       "published_at": "2026-07-23T08:27:43Z",
       "readme_url": "packages/koreader/wordwise.koplugin/README.md",
       "readme_hash": "3a2a03dbeb2f3309fb4212330e8177d4fd3b3289",
@@ -14597,8 +14597,8 @@
       "plugin_module": "zenos",
       "plugin_module_aliases": ["zen_ui"],
       "source_type": "release",
-      "stars": "1124",
-      "updated_at": "2026-12-29T16:01:11Z",
+      "stars": "1125",
+      "updated_at": "2026-12-29T18:01:06Z",
       "published_at": "2026-12-13T21:04:52Z",
       "prerelease_version": "4.5.0-beta1",
       "prerelease_published_at": "2026-12-18T06:25:35Z",
