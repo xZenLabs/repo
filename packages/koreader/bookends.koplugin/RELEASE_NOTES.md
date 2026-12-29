@@ -1,3 +1,15 @@
+# v6.1.0 · 2026-12-29
+
+**New**
+
+- **An image for one book**: the image browser now has **All books** and **This book** at the top. Choose **This book** to give the open book its own page background, or none at all
+- **Image quality**: set it to **High** in **Bookends settings** > **Page background** for cleaner images, mainly on colour screens. Page turns are a little slower, so **Fast** is the default. Only shown on e-readers where it makes a difference (thanks @mikachu06)
+- KOReader's own page numbers in the margin now let the background image show through, instead of sitting in white boxes. If they're hard to read on a dark or busy image, set **Page numbers in the margin** to **Solid**
+
+**Fixed**
+
+- Page background images no longer flash on every page turn. Only the parts of the page that change are redrawn. KOReader's own full refreshes still happen as often as you've set them
+
 # v6.0.1 · 2026-12-26
 
 - Page background changes made in the phone or computer builder show on your e-reader as you make them, and Send saves them with the preset
@@ -57,7 +69,3 @@
 **New**
 
 - Calibre metadata is now also looked for in the folder above your home folder. Calibre puts `metadata.calibre` in the root of the device, so it's now found when home is a Books folder inside that root.
-
-# v5.29.1 · 2026-09-29
-
-Submitting a preset to the gallery now always asks who to credit and for its description, pre-filled so you can check them. Before, a preset installed from the gallery and then changed could go out under the original author's name without asking.

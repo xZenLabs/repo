@@ -25,12 +25,12 @@ The guide covers this [step by step](https://andyhazz.github.io/bookends-docs/ge
 1. Download the [latest release zip](https://github.com/AndyHazz/bookends.koplugin/releases/latest) and extract `bookends.koplugin/` to your KOReader plugins directory ([paths](#installation))
 2. Open a book → **typeset/document menu** (style icon) → **Bookends** → **Bookends settings** → tick **Enable bookends**
 3. Tap a position (e.g., Bottom-center) → **Add line**
-4. Type a format string or use the **Tokens** and **Symbols** buttons to insert placeholders
+4. Type a format string or use the **Tokens** and **Icons** buttons to insert placeholders
 5. Tap **Save** — your overlay appears immediately
 
 ### Recipes
 
-A few examples to show how format strings work. Type these in the line editor, or use the **Tokens** and **Symbols** buttons to build them visually.
+A few examples to show how format strings work. Type these in the line editor, or use the **Tokens** and **Icons** buttons to build them visually.
 
 | You type | You get |
 |----------|---------|
@@ -96,8 +96,11 @@ Six positions: **Top-left**, **Top-center**, **Top-right**, **Bottom-left**, **B
 Show an image behind the text of the page: a paper texture, fine dots or a decorative border. Go to **Bookends settings** → **Page background** → **Image**.
 
 - Images live in `koreader/settings/bookends_backgrounds/`. Eight are included to start you off, each with a night version; add your own PNG or JPEG files beside them. Small images repeat as tiles and larger ones stretch to the screen, or choose under **Scaling**.
+- **One book**: tap **This book** at the top of the image window to give the open book its own image, or none. **All books** goes back to the shared one.
 - **Night mode**: `paper.dark.png` is used at night in place of `paper.png`. Without one the image is inverted, or left as it is if you prefer.
 - **Brightness** and **Contrast** apply to the whole image or only behind the text, with a soft or hard edge.
+- **Image quality**: **High** gives a cleaner image, mainly on colour screens, with slower page turns. Only listed where the screen can use it.
+- KOReader's own page numbers in the margin let the image show through, or set **Page numbers in the margin** to **Solid** for a plain box behind each.
 - Borders need room: widen the book's margins so the text clears them.
 
 Works with EPUB and other reflowable books, not PDF, DjVu or comics. Text does not reflow, and the choice is separate from presets.
@@ -392,9 +395,9 @@ Progress on EPUB documents updates smoothly per screen turn using pixel-level po
 </details>
 
 <details>
-<summary><strong>Symbols</strong> — Nerd Fonts glyph picker</summary>
+<summary><strong>Icons</strong> — Nerd Fonts glyph picker</summary>
 
-The **Symbols** button in the line editor opens a picker with categorised glyphs from the Nerd Fonts set (bundled with KOReader). Categories include:
+The **Icons** button in the line editor opens a picker with categorised glyphs from the Nerd Fonts set (bundled with KOReader). Categories include:
 
 - **Dynamic** — Battery and Wi-Fi icons that change with device state
 - **Device** — Lightbulb, sun, moon, power, Wi-Fi, cloud, memory chip
