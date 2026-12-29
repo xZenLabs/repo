@@ -1,3 +1,17 @@
+# v0.5.0 · 2026-12-29
+
+<!-- Release notes generated using configuration in .github/release.yml at v0.5.0 -->
+
+## What's Changed
+### Other Changes
+* Align README intro and social preview with repository description by @nhoelterhoff in https://github.com/nhoelterhoff/githubsync.koplugin/pull/26
+* Harden daily edition pipeline and release workflow by @nhoelterhoff in https://github.com/nhoelterhoff/githubsync.koplugin/pull/27
+* Sync EPUB reading progress across devices by @nhoelterhoff in https://github.com/nhoelterhoff/githubsync.koplugin/pull/28
+* Release v0.5.0: sync reading progress across devices by @nhoelterhoff in https://github.com/nhoelterhoff/githubsync.koplugin/pull/29
+
+
+**Full Changelog**: https://github.com/nhoelterhoff/githubsync.koplugin/compare/v0.4.1...v0.5.0
+
 # v0.4.1 · 2026-12-26
 
 ## Security update: please update
@@ -59,12 +73,3 @@ Versions up to 0.4.0 did not verify HTTPS certificates. Someone on the same netw
 
 
 **Full Changelog**: https://github.com/nhoelterhoff/githubsync.koplugin/compare/v0.3.1...v0.3.2
-
-# v0.3.1 · 2026-12-25
-
-## What's Changed
-* feat: Send-to-Kindle email, RSS feeds, and a daily routine guide for both skills by @nhoelterhoff in https://github.com/nhoelterhoff/githubsync.koplugin/pull/9
-* feat: version-only update UI, e-ink progress bar, streamlined menu, and hash.lua fix (v0.3.1) by @nhoelterhoff in https://github.com/nhoelterhoff/githubsync.koplugin/pull/10
-
-
-**Full Changelog**: https://github.com/nhoelterhoff/githubsync.koplugin/compare/v0.3.0...v0.3.1
