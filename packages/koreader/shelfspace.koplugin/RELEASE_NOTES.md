@@ -1,3 +1,12 @@
+# v0.16.0 · 2026-12-29
+
+## [0.16.0](https://github.com/ghepting/shelfspace.koplugin/compare/v0.15.1...v0.16.0) (2026-12-29)
+
+
+### Features
+
+* Overview and Plugins tabs, with the size of each plugin ([#115](https://github.com/ghepting/shelfspace.koplugin/issues/115)) ([c35fecb](https://github.com/ghepting/shelfspace.koplugin/commit/c35fecbfae39c76596f403e0110ccde910e298d2))
+
 # v0.15.1 · 2026-11-26
 
 ## [0.15.1](https://github.com/ghepting/shelfspace.koplugin/compare/v0.15.0...v0.15.1) (2026-11-26)
@@ -41,12 +50,3 @@
 ### Features
 
 * add ShelfSpace storage and ornament modules for Bookshelf ([#96](https://github.com/ghepting/shelfspace.koplugin/issues/96)) ([a88998c](https://github.com/ghepting/shelfspace.koplugin/commit/a88998cca6e861e9a6f8b5ebf6d9ad762f1822f1))
-
-# v0.12.1 · 2026-11-02
-
-## [0.12.1](https://github.com/ghepting/shelfspace.koplugin/compare/v0.12.0...v0.12.1) (2026-11-02)
-
-
-### Bug Fixes
-
-* never offer an empty file as the copy to keep, and match the landscape set heading to portrait ([#94](https://github.com/ghepting/shelfspace.koplugin/issues/94)) ([d2ed72a](https://github.com/ghepting/shelfspace.koplugin/commit/d2ed72a82d1d74fa8a1ace055715439413480dc7))

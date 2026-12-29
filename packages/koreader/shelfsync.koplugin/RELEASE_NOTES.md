@@ -1,3 +1,14 @@
+# 1.9.1 · 2026-12-29
+
+- (fix) Include the device's time zone when checking Fable reading progress, fixing rejected requests.
+- (fix) On Kobo, send session-end reading progress before the device sleeps and turns Wi-Fi off. Sleep continues after the sync finishes or after 30 seconds.
+- (fix) Pagebound: keep the original finish date and reading-goal year when a book finished offline is synced later.
+
+
+---
+
+Full changelog: [CHANGELOG.md](https://github.com/Lyfts/ShelfSync/blob/main/CHANGELOG.md#191)
+
 # 1.9.0 · 2026-12-27
 
 - (feat) Record Fable reading streaks when reading a linked book, including when another device is further ahead. If the device's time zone cannot be detected, use UTC. Same-day failures can be retried while the book is open; earlier days cannot be backdated.
@@ -59,12 +70,3 @@ Full changelog: [CHANGELOG.md](https://github.com/Lyfts/ShelfSync/blob/main/CHAN
 ---
 
 Full changelog: [CHANGELOG.md](https://github.com/Lyfts/ShelfSync/blob/main/CHANGELOG.md#184)
-
-# 1.8.3 · 2026-11-11
-
-- (fix) Stop retrying a book's status lookup when the reader sleeps, Wi-Fi drops (with "Enable wifi on demand" off) or the provider is turned off. The retries kept going, so sleeping and waking while the lookup failed added more each time, and a provider that had been turned off could still look the book up and mark it as Currently Reading.
-
-
----
-
-Full changelog: [CHANGELOG.md](https://github.com/Lyfts/ShelfSync/blob/main/CHANGELOG.md#183)

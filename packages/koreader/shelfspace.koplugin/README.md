@@ -18,16 +18,17 @@
 </p>
 
 <p align="center">
-  <img src="assets/library.png" width="260" alt="The Library tab: a chart of where the storage went, and the files, largest first">
+  <img src="assets/overview.png" width="260" alt="The Overview tab: a chart of where the storage went, and what each part takes">
   <img src="assets/select.png" width="260" alt="Selecting files, with a Delete bar floating over the list">
   <img src="assets/duplicates-compare.png" width="260" alt="Comparing the copies of a book to choose which to keep">
 </p>
 
 ShelfSpace answers "where did my space go?" and lets you do something about it, from inside KOReader:
 
-- **See it.** A chart of books, KOReader's own data, other files and free space, with your library under it, largest first.
+- **See it.** A chart of books, plugins, KOReader's own data, other files and free space.
 - **Find the big things.** Search, filter by file type or by what you have (or have not) read, and sort by size, name, date or last opened.
 - **Clear it safely.** Select what you want gone and delete it in one go. Every delete asks first, and only books and pictures KOReader can open can be deleted.
+- **Size up your plugins.** Every KOReader plugin and the space it takes, to search, filter and sort.
 - **Clean KOReader up.** Its rendering cache, update downloads, crash logs, old screenshots and the reading progress of books that are gone.
 - **Find duplicates.** The same book in two formats or twice over, shown side by side so you choose which copy stays.
 
@@ -43,15 +44,15 @@ To update later, you can do it from inside ShelfSpace when you choose to: see [A
 
 ## Using it
 
-Three tabs: **Library**, **KOReader**, and **Duplicates**, which only appears when you have some. Held upright, each tab has its chart or summary over its list; held sideways (on a tablet, or a reader you rotate), the summary moves into a column on the left and the list gets the full height beside it.
+Five tabs: **Overview**, **Library**, **Plugins**, **KOReader**, and **Duplicates**, which only appears when you have some. Held sideways (on a tablet, or a reader you rotate), the Overview's chart sits beside its legend, and the headings of the KOReader and Duplicates tabs move into a column on the left, so their lists get the full height.
 
-To give the list the whole page, tap the round chevron at the end of the tabs: it hides the chart or summary on every tab, and tapping it again brings them back. It points the way they go, up when they are over the list and left when they are in a column, and ShelfSpace remembers your choice the next time you open it. A set of duplicates keeps its heading, since that is where **‹ Back** is.
+### Overview
+
+Where the space went: a chart, and a row for each of books, plugins, KOReader's data, other files and free space. Tap **Books**, **Plugins** or **KOReader** (the row or its slice) to go to its tab. The info icon after **Other** explains what that space is and why it is left alone.
 
 ### Library
 
-At the top, the chart and its legend: books, KOReader's data, other files and free space. They only show where the space went. The info icon after **Other** explains what that space is and why it is left alone.
-
-Under it, your files, largest first. Each row has a tile for its type, a colour for its kind, how far through a book you are, its size, and a checkbox.
+Your files, largest first. Each row has a tile for its type, a colour for its kind, how far through a book you are, its size, and a checkbox.
 
 At the top of the library, two badges point at what frees the most space: **Finished · 2.1 GB** (the books you have finished, and how much they take) and **3 over 100 MB** (the files of 100 MB or more). Tap one for that list from the whole library, biggest first, ready to select and delete. A badge only appears when it has something in it.
 
@@ -66,9 +67,24 @@ Every row has a checkbox on the right. Select the ones you want, or use the **Se
 
 You always get a confirmation first, naming what goes and how many books lose their reading progress. A large delete shows a progress bar while it runs. Rows that cannot be deleted are greyed out with a padlock instead of a checkbox, and tapping it tells you why. If a file or folder is locked only because ShelfSpace does not recognise it, its card (press and hold the row) says so and points to KOReader's file manager, which can delete it after asking once its **Show unsupported files** setting is on. With that on, the card has **Show in file manager**, which takes you to the file there. ShelfSpace never changes that setting for you.
 
+### Plugins
+
+Every plugin KOReader has and the space it takes, largest first, with their total over the list, to help you decide which you could do without. It works like the Library, without the checkboxes. Each row has a tile that says whether it is a user plugin, one you added (**USER**), or a built-in one that comes with KOReader (**KO**), its name, **Off** if you turned it off (it still takes its space), and its size.
+
+Two badges point at the ones to look at first: **User plugins · 32.4 MB** and **Turned off · 921.8 kB**. Tap one for just those. A badge only appears when it has something in it.
+
+- **Search** (the magnifier) looks through the plugins' names and their folders' names.
+- **Filter** by user or built-in plugins, by the ones that are turned off, or both.
+- **Sort** by size, name or date (when a file in the plugin last changed); the arrow beside it flips the direction.
+- **Tap a plugin** for its card: what it does, how many files it has, where it is and when it changed.
+
+ShelfSpace never deletes a plugin; KOReader's own plugin management does. **Open plugin management** on a plugin's card takes you there, to the page that lists it (it is also in KOReader's menu, under **Tools › More tools**). There you can turn any plugin off, and in recent versions of KOReader pressing and holding one you added offers to delete it. When you close it you are back in ShelfSpace, with the list up to date.
+
+The size is the plugin's own folder, not data it keeps elsewhere. A plugin that is a link to a folder kept somewhere else says **Link** and counts as 0 B, since its files take no space here; its card says where it leads.
+
 ### KOReader
 
-What KOReader can rebuild or no longer needs: the rendering cache, update downloads, crash logs, screenshots, and the reading progress of books that are gone. It works like the Library: select rows, use **Select all**, and the same bar offers **Clear**. The list pages like the Library's, so it fits any screen size. With nothing selected, a bar at the bottom offers **Clear all** for everything listed. When there is nothing to clear the tab says **ALL CLEAR**, and there is nothing to select. Either way you are asked first, with a warning that screenshots and reading progress cannot be recovered.
+What KOReader can rebuild or no longer needs: the rendering cache, update downloads, crash logs, screenshots, and the reading progress of books that are gone. The total at the top is KOReader's data folder without its plugins, which have their own tab. It works like the Library: select rows, use **Select all**, and the same bar offers **Clear**. The list pages like the Library's, so it fits any screen size. With nothing selected, a bar at the bottom offers **Clear all** for everything listed. When there is nothing to clear the tab says **ALL CLEAR**, and there is nothing to select. Either way you are asked first, with a warning that screenshots and reading progress cannot be recovered.
 
 ### Duplicates
 
@@ -143,9 +159,13 @@ Anything else is untested. If you try it on another device, please [tell us how 
 <details>
 <summary>All screens</summary>
 
-| Library | Books, biggest first | Filters |
+| Overview | Library | Plugins |
 | --- | --- | --- |
-| <img src="assets/library.png" width="260"> | <img src="assets/books.png" width="260"> | <img src="assets/filter.png" width="260"> |
+| <img src="assets/overview.png" width="260"> | <img src="assets/library.png" width="260"> | <img src="assets/plugins.png" width="260"> |
+
+| Plugin details | Plugin filters | KOReader's plugin management |
+| --- | --- | --- |
+| <img src="assets/plugin-card.png" width="260"> | <img src="assets/plugins-filter.png" width="260"> | <img src="assets/plugin-management.png" width="260"> |
 
 | Search | Select several | File details |
 | --- | --- | --- |
@@ -159,9 +179,9 @@ Anything else is untested. If you try it on another device, please [tell us how 
 | --- | --- | --- |
 | <img src="assets/formats.png" width="260"> | <img src="assets/menu.png" width="260"> | <img src="assets/locked-rows.png" width="260"> |
 
-| Why it is locked | Chart hidden | Large files |
+| Why it is locked | Filters | Large files |
 | --- | --- | --- |
-| <img src="assets/locked-card.png" width="260"> | <img src="assets/hidden.png" width="260"> | <img src="assets/large.png" width="260"> |
+| <img src="assets/locked-card.png" width="260"> | <img src="assets/filter.png" width="260"> | <img src="assets/large.png" width="260"> |
 
 | Sets of copies | Compare and choose | Confirm |
 | --- | --- | --- |
@@ -170,6 +190,10 @@ Anything else is untested. If you try it on another device, please [tell us how 
 | Kept on purpose | Changelog | About |
 | --- | --- | --- |
 | <img src="assets/duplicates-kept.png" width="260"> | <img src="assets/changelog.png" width="260"> | <img src="assets/about.png" width="260"> |
+
+| Books, biggest first |
+| --- |
+| <img src="assets/books.png" width="260"> |
 
 </details>
 
@@ -185,13 +209,13 @@ You need a KOReader to run it in: the [desktop emulator](https://github.com/kore
 
     ./dev.sh /path/to/koreader/plugins
 
-The logic runs under plain `luajit`, without KOReader. It covers what may be deleted and why, every file type in any case, how a selection collapses, search, sort and the filters, the duplicate finder and what it keeps, reading progress, the themes, the chart's geometry, the icons, KOReader's data tab, the release check and installer, the changelog, and the gestures ShelfSpace shares with KOReader:
+The logic runs under plain `luajit`, without KOReader. It covers what may be deleted and why, every file type in any case, how a selection collapses, search, sort and the filters, the duplicate finder and what it keeps, reading progress, the way to KOReader's plugin management, the themes, the chart's geometry, the icons, the plugins' sizes, filters and order, KOReader's data tab, the release check and installer, the changelog, and the gestures ShelfSpace shares with KOReader:
 
     tests/run.sh
 
 Screenshots are taken by `tools/screenshots/run.sh /path/to/KOReader.app`. It builds a sample library and a made-up 8 GB device, drives ShelfSpace through every screen in the desktop emulator, checks it as it goes (what may be deleted, every file type, duplicates, the filters), and washes the colour screenshots with `tools/kaleido-wash.sh`. Add `--readme` to put the washed ones in `assets/`. Every screenshot in this repository goes through that wash; run `tools/kaleido-wash.sh shot.png` on any other colour capture, once.
 
-`tools/screenshots/sizes.sh /path/to/KOReader.app` opens ShelfSpace at the screen sizes of common e-readers (from 600 × 800 up to 1440 × 1920, 167 to 300 dpi, upright and sideways) and checks that every tab fits, with a screenshot of each.
+`tools/screenshots/sizes.sh /path/to/KOReader.app` opens ShelfSpace at the screen sizes of common e-readers (from 600 × 800 up to 1440 × 1920, 167 to 300 dpi, upright and sideways, some in colour and some in black and white) and checks that every tab fits, with a screenshot of each.
 
 `tools/perf/run.sh /path/to/KOReader.app [books]` times ShelfSpace on a large made-up library (5,000 books unless you say otherwise): opening it, the filters, selecting, turning pages, deleting every finished book at once, and the other tabs. The times are the computer's; an e-reader is many times slower, so read them for what grows with the library.
 
