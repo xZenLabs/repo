@@ -1,0 +1,23 @@
+# Charactertracker plugin for KOReader
+# https://github.com/phobo3s/charactertracker.koplugin
+# zenpm:auto-scraped
+id=charactertracker-3
+name=Charactertracker
+version=1.2.1
+description=KOReader character tracker for tracking reading progress and stats.
+author=phobo3s
+category=productivity
+platforms=koreader
+dependencies=
+source=https://github.com/phobo3s/charactertracker.koplugin
+stars=5
+updated_at=2026-12-29T04:35:46Z
+published_at=2026-11-27T11:52:13Z
+readme_url=packages/koreader/charactertracker-3.koplugin/README.md
+readme_hash=fdeff85915402975f4c5284689a959d45e652d34
+release_notes_url=packages/koreader/charactertracker-3.koplugin/RELEASE_NOTES.md
+release_notes_hash=acb7ee82035e54713f214c1d972a21bb21acec6ee4bcc7523b850d290568d690
+releases=[{"tag_name":"v1.2.1","assets":[{"name":"charactertracker.koplugin.zip","url":"https://github.com/phobo3s/charactertracker.koplugin/releases/download/v1.2.1/charactertracker.koplugin.zip","size":31949,"digest":"sha256:be77af20121da9f1e3944fdb4411e23f4b7da272fc6d6d927400d0d39df7e4a8"}],"name":"1.2.1"},{"tag_name":"v1.2.0","assets":[{"name":"charactertracker.koplugin.zip","url":"https://github.com/phobo3s/charactertracker.koplugin/releases/download/v1.2.0/charactertracker.koplugin.zip","size":31161,"digest":"sha256:07dceb0e44afc74a0a0735d6b7e7caa4dd4e305488fa1b1c0baedef0a724b9d0"}],"name":"1.2.0"},{"tag_name":"v1.1.2","assets":[{"name":"charactertracker.koplugin.zip","url":"https://github.com/phobo3s/charactertracker.koplugin/releases/download/v1.1.2/charactertracker.koplugin.zip","size":24755,"digest":"sha256:63b6bda4e56919968967d2d515f8c4cf467cdf9a5a3e1d9adf2245d756f18a17"}],"name":"1.1.2"},{"tag_name":"v1.1.1","assets":[{"name":"charactertracker.koplugin.zip","url":"https://github.com/phobo3s/charactertracker.koplugin/releases/download/v1.1.1/charactertracker.koplugin.zip","size":24578,"digest":"sha256:dd3929bf76f0a287d33c8d06d2e93e93bd7712563809f383ed1c0e0a58262179"}],"name":"1.1.1"},{"tag_name":"v1.1.0","assets":[{"name":"charactertracker.koplugin.zip","url":"https://github.com/phobo3s/charactertracker.koplugin/releases/download/v1.1.0/charactertracker.koplugin.zip","size":23989,"digest":"sha256:09a9c3f5388f60d5b2703bb0d68f00f8d1b692b83adfddd4dc85e51e58f9f9f1"}],"name":"1.1.0"}]
+source_type=release
+source_asset=charactertracker.koplugin.zip
+size=31949
