@@ -10,7 +10,7 @@
   <a href="https://github.com/beater-studios/ink_knight.koplugin/releases/latest"><img src="https://img.shields.io/github/v/release/beater-studios/ink_knight.koplugin?style=flat-square&color=111111&label=release" alt="Latest release"></a>
   <a href="https://github.com/beater-studios/ink_knight.koplugin/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/beater-studios/ink_knight.koplugin/ci.yml?branch=main&style=flat-square&label=tests" alt="Tests"></a>
   <a href="https://koreader.rocks"><img src="https://img.shields.io/badge/KOReader-2026.07-111111?style=flat-square" alt="Built for KOReader 2026.07"></a>
-  <img src="https://img.shields.io/badge/languages-EN%20%C2%B7%20PT%20%C2%B7%20ES-111111?style=flat-square" alt="English, Portuguese and Spanish">
+  <img src="https://img.shields.io/badge/languages-EN%20%C2%B7%20PT%20%C2%B7%20ES%20%C2%B7%20ZH-111111?style=flat-square" alt="English, Portuguese, Spanish and Chinese">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-GPL--3.0-111111?style=flat-square" alt="License: GPL-3.0"></a>
 </p>
 
@@ -64,7 +64,7 @@
 
 The release has two more packages with the same plugin and more puzzles to solve offline: `ink_knight-20000-puzzles.koplugin.zip` (about 1.2 MB) and `ink_knight-50000-puzzles.koplugin.zip` (about 2.5 MB), against 5000 puzzles in the usual one. To change, extract another over the installed folder; your progress is kept.
 
-The language follows KOReader's: English, Portuguese or Spanish. In any other language, it uses English.
+The language follows KOReader's: English, Portuguese, Spanish or Chinese (traditional characters, as in Taiwan, for any Chinese setting). In any other language, it uses English. The practice lessons are in English in Chinese.
 
 Your options, the games without internet and the saved puzzles are in `koreader/settings/ink_knight.lua`, and the token in `koreader/settings/ink_knight_token` or, on a Kindle, in `/var/local/ink_knight`. To uninstall, remove the plugin folder and these files, and revoke the token on Lichess.
 
@@ -116,7 +116,7 @@ The full list is in [docs/design.md](docs/design.md).
 
 ## Development
 
-With [LuaJIT](https://luajit.org) and `zip` installed, from the repository root, this runs the tests, checks the texts of the three languages and builds the package:
+With [LuaJIT](https://luajit.org) and `zip` installed, from the repository root, this runs the tests, checks the texts of the four languages and builds the package:
 
 ```sh
 sh tools/check.sh

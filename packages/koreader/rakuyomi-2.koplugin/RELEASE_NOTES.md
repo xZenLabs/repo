@@ -1,3 +1,26 @@
+# v1.49.0 · 2026-12-29
+
+# [1.49.0](https://github.com/BaconDroid/rakuyomi/compare/v1.48.0...v1.49.0) (2026-12-29)
+
+
+### Bug Fixes
+
+* **build:** compile translations in Nix package and clean CI/docs ([5370846](https://github.com/BaconDroid/rakuyomi/commit/5370846af1a245339078df2d37017fede534d2bf))
+* **frontend:** show source list examples again ([#103](https://github.com/BaconDroid/rakuyomi/issues/103)) ([ca8af13](https://github.com/BaconDroid/rakuyomi/commit/ca8af1301e1a12042851b0214db94c647a96fefe))
+* **tests:** drop leftover doc comment and tidy stripped test files ([9dbee0d](https://github.com/BaconDroid/rakuyomi/commit/9dbee0d9e492cf996409e81b22fd0ec20f4f260d))
+
+
+### Features
+
+* **frontend:** add ISO 639-3 fallback for language names ([607663b](https://github.com/BaconDroid/rakuyomi/commit/607663ba7eb5600da937f8fffcd74ba944cfa8a7))
+* **frontend:** normalize source languages and show display names ([4173dbb](https://github.com/BaconDroid/rakuyomi/commit/4173dbb601147a5f7aeff60045e5c045a2e094f7))
+
+
+### Performance Improvements
+
+* **backend:** share clients, cache indexes and coalesce sync ([dc4267a](https://github.com/BaconDroid/rakuyomi/commit/dc4267a1ae1ead4a630f3285319915f6bece73fb))
+* **backend:** trim payloads, reuse canvas pixels and bound runtime threads ([be78b8a](https://github.com/BaconDroid/rakuyomi/commit/be78b8acf13f415d63b7cc5cf370f93fbdfc7a23))
+
 # v1.48.0 · 2026-12-28
 
 # [1.48.0](https://github.com/BaconDroid/rakuyomi/compare/v1.47.1...v1.48.0) (2026-12-28)
@@ -49,12 +72,3 @@
 ### Bug Fixes
 
 * **source:** correct fractional seconds and HTTP date zones ([#84](https://github.com/BaconDroid/rakuyomi/issues/84)) ([d3c8a66](https://github.com/BaconDroid/rakuyomi/commit/d3c8a664cb23ea1fa3f1d9c043dec79d358e64b6))
-
-# v1.46.4 · 2026-12-19
-
-## [1.46.4](https://github.com/BaconDroid/rakuyomi/compare/v1.46.3...v1.46.4) (2026-12-19)
-
-
-### Bug Fixes
-
-* **storage:** create the poster directory from one path snapshot ([#85](https://github.com/BaconDroid/rakuyomi/issues/85)) ([6b445b7](https://github.com/BaconDroid/rakuyomi/commit/6b445b7721be36dcd1168d40b7bcdd8d85c43990))
