@@ -1,3 +1,15 @@
+# v1.10 · 2026-12-29
+
+Changelog — KOPencil v1.10
+
+Single Modern Toolbar: One clean Modern design with a top-right shortcut strip (↩ Undo, ↪ Redo, ◉ Hide/Show, ≡ Annotated Pages, ⚙ Settings, × Close).
+Annotated Pages Browser & Summary PDF: Jump directly to any annotated page (≡) and export annotated pages only as a clean PDF.
+True-Color Night Mode: Preserves real ink colors in dark mode, protects KOReader's own text highlights from inverting, and adds night-tuned icons.
+Smart EPUB Reflow Upgrade: Restored fast blank-space drawing (no chapter-end stalls), improved handwriting + arrow grouping, and removed stray ticks on wrapped circles.
+Faster Color E-Ink Writing: Smooth 16ms live writing on Kaleido 3 devices with clean single-pass word color refresh.
+Safe Delete Prompts (10 Languages): Yes/No prompt before clearing a page, and typed confirmation (DELETE / SİL / etc.) before clearing a whole book.
+Compatibility & Stability: Fixed Issue #2, improved landscape stylus handling, and synced both Kobo/Kindle (kopencil.koplugin.zip) and Android (kopencil-android.koplugin.zip) builds.
+
 # v1.03 · 2026-12-22
 
 KOPencil v1.03

@@ -818,8 +818,8 @@
       "source": "https://github.com/stradichenko/audiobook.koplugin",
       "source_asset": "audiobook-koplugin-v0.6.28.zip",
       "source_type": "release",
-      "stars": "233",
-      "updated_at": "2026-12-29T14:01:07Z",
+      "stars": "234",
+      "updated_at": "2026-12-29T17:01:27Z",
       "published_at": "2026-12-25T17:29:18Z",
       "readme_url": "packages/koreader/audiobook.koplugin/README.md",
       "readme_hash": "422f2538b6b7c85c7d1bad3bc3a2c42f0a8e98f1",
@@ -2132,8 +2132,8 @@
       "source": "https://github.com/EmirErtorer/CyberUI.koplugin",
       "source_asset": "CyberUI.koplugin-v1.6.1.zip",
       "source_type": "release",
-      "stars": "97",
-      "updated_at": "2026-12-28T20:01:12Z",
+      "stars": "98",
+      "updated_at": "2026-12-29T17:01:27Z",
       "published_at": "2026-12-25T14:08:18Z",
       "prerelease_version": "1.0.5",
       "prerelease_published_at": "2026-10-27T17:05:14Z",
@@ -2319,23 +2319,23 @@
     {
       "id": "drawingboard",
       "name": "Drawingboard",
-      "version": "68",
+      "version": "69",
       "description": "KOReader Plugin - A drawing pad for KOReader — sketch and take notes on your e-reader.",
       "author": "eznas",
       "category": "theme",
       "platforms": ["koreader"],
       "dependencies": [],
-      "size": "265529",
+      "size": "270111",
       "source": "https://github.com/eznas/drawingboard.koplugin",
-      "source_asset": "drawingboard.koplugin-v68.zip",
+      "source_asset": "drawingboard.koplugin-v69.zip",
       "source_type": "release",
       "stars": "5",
-      "updated_at": "2026-12-29T14:01:07Z",
-      "published_at": "2026-12-29T13:16:26Z",
+      "updated_at": "2026-12-29T17:01:27Z",
+      "published_at": "2026-12-29T16:34:03Z",
       "readme_url": "packages/koreader/drawingboard.koplugin/README.md",
       "readme_hash": "907b9ce9301bc15e6e981c3ca38a45a438c9d3bc",
       "release_notes_url": "packages/koreader/drawingboard.koplugin/RELEASE_NOTES.md",
-      "release_notes_hash": "f153a4da4fbcfeb2540e86b7d2f81ca3792e416d69cbb553c7e9205117bb12e2",
+      "release_notes_hash": "245898965623cdbcba5bad89a5590510fbe7b6c3d71a69ba918edc34ab85bf03",
       "versions_url": "packages/koreader/drawingboard.koplugin/versions.json"
     },
     {
@@ -4857,7 +4857,7 @@
     {
       "id": "ink-knight",
       "name": "Ink Knight",
-      "version": "0.9.0",
+      "version": "0.10.0",
       "description": "Chess on e-ink, offline and on Lichess. An engine, puzzles, lessons and a clock with no internet, and live and correspondence games with your Lichess account, all inside KOReader.",
       "author": "beater-studios",
       "category": "games",
@@ -4866,31 +4866,31 @@
       "source": "https://github.com/beater-studios/ink_knight.koplugin",
       "source_type": "release",
       "stars": "27",
-      "updated_at": "2026-12-29T16:01:11Z",
-      "published_at": "2026-12-29T15:32:14Z",
+      "updated_at": "2026-12-29T17:01:27Z",
+      "published_at": "2026-12-29T16:22:32Z",
       "readme_url": "packages/koreader/ink-knight.koplugin/README.md",
-      "readme_hash": "58547a752b3fbd383eaa78b24b7db9aaab393121",
+      "readme_hash": "e1e8fd17ea1225ae20168e6713dfcedd6d155d96",
       "release_notes_url": "packages/koreader/ink-knight.koplugin/RELEASE_NOTES.md",
-      "release_notes_hash": "da7fe4e27877a1402afb3afacfff99e65681f83db7edb9a7fdbe6d59fef2503a",
+      "release_notes_hash": "c095c4b3caa80cdc8568a9716f9b7ad1f7dbb08edd78af34d802bda484a51fde",
       "versions_url": "packages/koreader/ink-knight.koplugin/versions.json",
       "assets": [
         {
           "arch": "any",
           "asset": "ink_knight-20000-puzzles.koplugin.zip",
-          "url": "https://github.com/beater-studios/ink_knight.koplugin/releases/download/v0.9.0/ink_knight-20000-puzzles.koplugin.zip",
-          "size": "2235543"
+          "url": "https://github.com/beater-studios/ink_knight.koplugin/releases/download/v0.10.0/ink_knight-20000-puzzles.koplugin.zip",
+          "size": "2238182"
         },
         {
           "arch": "any",
           "asset": "ink_knight-50000-puzzles.koplugin.zip",
-          "url": "https://github.com/beater-studios/ink_knight.koplugin/releases/download/v0.9.0/ink_knight-50000-puzzles.koplugin.zip",
-          "size": "3531009"
+          "url": "https://github.com/beater-studios/ink_knight.koplugin/releases/download/v0.10.0/ink_knight-50000-puzzles.koplugin.zip",
+          "size": "3533648"
         },
         {
           "arch": "any",
           "asset": "ink_knight.koplugin.zip",
-          "url": "https://github.com/beater-studios/ink_knight.koplugin/releases/download/v0.9.0/ink_knight.koplugin.zip",
-          "size": "1587832"
+          "url": "https://github.com/beater-studios/ink_knight.koplugin/releases/download/v0.10.0/ink_knight.koplugin.zip",
+          "size": "1590471"
         }
       ]
     },
@@ -6257,7 +6257,7 @@
     {
       "id": "kopencil",
       "name": "Kopencil",
-      "version": "1.03",
+      "version": "1.10",
       "description": "koreader koreader-plugin kobo kindle android e-ink epub pdf stylus annotation handwriting lua",
       "author": "yanllsama",
       "category": "productivity",
@@ -6266,25 +6266,25 @@
       "source": "https://github.com/yanllsama/kopencil.koplugin",
       "source_type": "release",
       "stars": "10",
-      "updated_at": "2026-12-29T16:01:11Z",
-      "published_at": "2026-12-22T20:36:19Z",
+      "updated_at": "2026-12-29T17:01:27Z",
+      "published_at": "2026-12-29T16:11:31Z",
       "readme_url": "packages/koreader/kopencil.koplugin/README.md",
       "readme_hash": "cc8a52de444c8674136c5987c34cc9731b57dba4",
       "release_notes_url": "packages/koreader/kopencil.koplugin/RELEASE_NOTES.md",
-      "release_notes_hash": "0ee14d0bbafb7b5ea243cc4566ac9559b73fab8c488a55fe92aade4a74038f1c",
+      "release_notes_hash": "1d7d79c3c6945d93e221dbe6f67eac739aef7d2f00d0d4618ab8b2a61e391bef",
       "versions_url": "packages/koreader/kopencil.koplugin/versions.json",
       "assets": [
         {
           "arch": "any",
           "asset": "kopencil-android.koplugin.zip",
-          "url": "https://github.com/yanllsama/kopencil.koplugin/releases/download/v1.03/kopencil-android.koplugin.zip",
-          "size": "157118"
+          "url": "https://github.com/yanllsama/kopencil.koplugin/releases/download/v1.10/kopencil-android.koplugin.zip",
+          "size": "196892"
         },
         {
           "arch": "any",
           "asset": "kopencil.koplugin.zip",
-          "url": "https://github.com/yanllsama/kopencil.koplugin/releases/download/v1.03/kopencil.koplugin.zip",
-          "size": "155540"
+          "url": "https://github.com/yanllsama/kopencil.koplugin/releases/download/v1.10/kopencil.koplugin.zip",
+          "size": "195944"
         }
       ]
     },
@@ -12107,8 +12107,8 @@
       "dependencies": [],
       "source": "https://github.com/readest/readest",
       "source_type": "release",
-      "stars": "27915",
-      "updated_at": "2026-12-29T16:01:11Z",
+      "stars": "27916",
+      "updated_at": "2026-12-29T17:01:27Z",
       "published_at": "2026-11-26T18:33:38Z",
       "prerelease_version": "0.11.16",
       "prerelease_published_at": "2026-06-28T18:51:29Z",
@@ -12921,8 +12921,8 @@
       "source": "https://github.com/doctorhetfield-cmd/simpleui.koplugin",
       "source_asset": "simpleui.koplugin.zip",
       "source_type": "release",
-      "stars": "2354",
-      "updated_at": "2026-12-29T11:01:06Z",
+      "stars": "2355",
+      "updated_at": "2026-12-29T17:01:27Z",
       "published_at": "2026-12-27T12:04:30Z",
       "prerelease_version": "1.1.2-beta.3",
       "prerelease_published_at": "2026-03-18T20:49:42Z",
