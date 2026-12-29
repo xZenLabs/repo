@@ -115,8 +115,8 @@ Each line opens to a short description with pictures.
 <details>
 <summary><b>X-Ray</b>: characters, places and terms, underlined in the text</summary>
 
-- [Cards](https://github.com/zeeyado/koassistant.koplugin/wiki/Using-X-Ray#marks-and-cards-while-you-read): a tap on an underlined name shows who or what it is; a second tap opens the full entry.
-- [Chapter appearances](https://github.com/zeeyado/koassistant.koplugin/wiki/Using-X-Ray#chapter-appearances): where a name comes up, with every mention a tap away.
+- [Cards](https://github.com/zeeyado/koassistant.koplugin/wiki/Using-X-Ray#underlined-names-and-cards-while-you-read): a tap on an underlined name shows who or what it is; a second tap opens the entry's page.
+- [Mentions by chapter](https://github.com/zeeyado/koassistant.koplugin/wiki/Using-X-Ray#mentions-by-chapter): where a name comes up, with every mention a tap away.
 - [Kept current](https://github.com/zeeyado/koassistant.koplugin/wiki/Using-X-Ray#keeping-the-x-ray-current) while reading: it covers the pages read so far, and each update adds what is new.
 - In a [series](https://github.com/zeeyado/koassistant.koplugin/wiki/Book-Groups-and-Series), the books' X-Rays share what they know, and one page shows everybody in all of them.
 
@@ -125,7 +125,7 @@ Each line opens to a short description with pictures.
     <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="screenshots/readme/how-xray_phone_still.webp">
     <source media="(prefers-reduced-motion: reduce)" srcset="screenshots/readme/how-xray_still.webp">
     <source media="(max-width: 600px)" srcset="screenshots/readme/how-xray_phone.webp">
-    <img src="screenshots/readme/how-xray.webp" alt="Three e-readers: an underlined name is tapped, its card opens, then its full entry; the chapters a main character appears in, the mentions in one of them, and one of these on its page; the X-Ray's categories, the list of characters, and Current State">
+    <img src="screenshots/readme/how-xray.webp" alt="Three e-readers: an underlined name is tapped, its card opens, then the entry's page; the chapters a main character appears in, the mentions in one of them, and one of these on its page; the X-Ray's categories, the list of characters, and Current State">
   </picture>
 </p>
 <p align="center">
@@ -253,7 +253,7 @@ Each line opens to a short description with pictures.
 <summary><b>Books, series and folders</b>: a page and settings for each</summary>
 
 - [Book Hub](https://github.com/zeeyado/koassistant.koplugin/wiki/Book-Settings-and-Book-Hub): one page per book with its saved results, chats, notebook and settings. [Folders](https://github.com/zeeyado/koassistant.koplugin/wiki/Book-Settings-and-Book-Hub#folder-settings) have settings too.
-- [Book Groups](https://github.com/zeeyado/koassistant.koplugin/wiki/Book-Groups-and-Series): a series or a project, made by hand or kept in step with a folder or a collection.
+- [Book Groups](https://github.com/zeeyado/koassistant.koplugin/wiki/Book-Groups-and-Series): a series or a project, made by hand, or kept in step with a folder, a collection, or the series your books name.
 - [Types of Text](https://github.com/zeeyado/koassistant.koplugin/wiki/Research-Mode): a paper, a manual, a textbook or a word of one's own, so that the AI knows what it reads.
 
 <p align="center">
