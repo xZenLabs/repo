@@ -1,3 +1,12 @@
+# v0.17.1 · 2026-12-30
+
+## [0.17.1](https://github.com/ghepting/shelfspace.koplugin/compare/v0.17.0...v0.17.1) (2026-12-30)
+
+
+### Bug Fixes
+
+* stray lines through the ShelfSpace logo ([#119](https://github.com/ghepting/shelfspace.koplugin/issues/119)) ([33adf03](https://github.com/ghepting/shelfspace.koplugin/commit/33adf0312c2abba5ea2c167caf3436efb7e3180c))
+
 # v0.17.0 · 2026-12-30
 
 ## [0.17.0](https://github.com/ghepting/shelfspace.koplugin/compare/v0.16.0...v0.17.0) (2026-12-30)
@@ -40,13 +49,3 @@
 
 * centre a row's name when nothing is written under it ([#106](https://github.com/ghepting/shelfspace.koplugin/issues/106)) ([280c3d0](https://github.com/ghepting/shelfspace.koplugin/commit/280c3d0ab6faf6875e616a4ade6704c41eaef670))
 * the full refresh gesture refreshes the screen while ShelfSpace is open ([#102](https://github.com/ghepting/shelfspace.koplugin/issues/102)) ([230cdf5](https://github.com/ghepting/shelfspace.koplugin/commit/230cdf51387cd3734483c1cad2fc3375006a0871))
-
-# v0.14.0 · 2026-11-14
-
-## [0.14.0](https://github.com/ghepting/shelfspace.koplugin/compare/v0.13.0...v0.14.0) (2026-11-14)
-
-
-### Features
-
-* colour the README logo's empty slot green to match SideShelf ([#99](https://github.com/ghepting/shelfspace.koplugin/issues/99)) ([9ae5684](https://github.com/ghepting/shelfspace.koplugin/commit/9ae568424b8861b334ce1a06f87fbc75e5cdc7bd))
-* hide the chart and summary to give the list the whole page ([#101](https://github.com/ghepting/shelfspace.koplugin/issues/101)) ([98d2823](https://github.com/ghepting/shelfspace.koplugin/commit/98d2823f23e34222423ff919e0e344e071baab09))
