@@ -2329,8 +2329,8 @@
       "source": "https://github.com/eznas/drawingboard.koplugin",
       "source_asset": "drawingboard.koplugin-v69.zip",
       "source_type": "release",
-      "stars": "5",
-      "updated_at": "2026-12-29T17:01:27Z",
+      "stars": "6",
+      "updated_at": "2026-12-30T03:01:14Z",
       "published_at": "2026-12-29T16:34:03Z",
       "readme_url": "packages/koreader/drawingboard.koplugin/README.md",
       "readme_hash": "907b9ce9301bc15e6e981c3ca38a45a438c9d3bc",
@@ -10416,8 +10416,8 @@
       "source": "https://github.com/AnkioTomas/moon",
       "source_asset": "book.koplugin-v0.8.14.zip",
       "source_type": "release",
-      "stars": "585",
-      "updated_at": "2026-12-29T23:01:21Z",
+      "stars": "586",
+      "updated_at": "2026-12-30T03:01:14Z",
       "published_at": "2026-12-23T12:03:12Z",
       "prerelease_version": "0.8.11-native.2",
       "prerelease_published_at": "2026-12-06T05:15:32Z",
@@ -11951,7 +11951,7 @@
     {
       "id": "rakuyomi-2",
       "name": "Rakuyomi",
-      "version": "1.50.3",
+      "version": "1.50.4",
       "description": "A manga reader plugin for KOReader. (This fork adds new features and backward compatibility)",
       "author": "BaconDroid",
       "category": "media",
@@ -11960,49 +11960,49 @@
       "source": "https://github.com/BaconDroid/rakuyomi",
       "source_type": "release",
       "stars": "23",
-      "updated_at": "2026-12-30T00:01:09Z",
-      "published_at": "2026-12-29T23:38:40Z",
+      "updated_at": "2026-12-30T03:01:14Z",
+      "published_at": "2026-12-30T02:23:03Z",
       "readme_url": "packages/koreader/rakuyomi-2.koplugin/README.md",
       "readme_hash": "81aa8b76b4d8536aa4ead8f6c35bfa739e94454b",
       "release_notes_url": "packages/koreader/rakuyomi-2.koplugin/RELEASE_NOTES.md",
-      "release_notes_hash": "e1aa9229c880ca23ca62f9b79ca6f2c806ca5d18695670fc9252b40c63524f7e",
+      "release_notes_hash": "e56f46689106246d49fc7d140f48c4f806ceaa1b23e548993a2c4d9d14cb5905",
       "versions_url": "packages/koreader/rakuyomi-2.koplugin/versions.json",
       "assets": [
         {
           "arch": "arm64",
           "asset": "rakuyomi-aarch64.zip",
-          "url": "https://github.com/BaconDroid/rakuyomi/releases/download/v1.50.3/rakuyomi-aarch64.zip",
-          "size": "13051424"
+          "url": "https://github.com/BaconDroid/rakuyomi/releases/download/v1.50.4/rakuyomi-aarch64.zip",
+          "size": "13052296"
         },
         {
           "arch": "any",
           "asset": "rakuyomi-android.zip",
-          "url": "https://github.com/BaconDroid/rakuyomi/releases/download/v1.50.3/rakuyomi-android.zip",
-          "size": "642359"
+          "url": "https://github.com/BaconDroid/rakuyomi/releases/download/v1.50.4/rakuyomi-android.zip",
+          "size": "643231"
         },
         {
           "arch": "any",
           "asset": "rakuyomi-desktop.zip",
-          "url": "https://github.com/BaconDroid/rakuyomi/releases/download/v1.50.3/rakuyomi-desktop.zip",
-          "size": "14218302"
+          "url": "https://github.com/BaconDroid/rakuyomi/releases/download/v1.50.4/rakuyomi-desktop.zip",
+          "size": "14219174"
         },
         {
           "arch": "kindle",
           "asset": "rakuyomi-kindle.zip",
-          "url": "https://github.com/BaconDroid/rakuyomi/releases/download/v1.50.3/rakuyomi-kindle.zip",
-          "size": "13147493"
+          "url": "https://github.com/BaconDroid/rakuyomi/releases/download/v1.50.4/rakuyomi-kindle.zip",
+          "size": "13148365"
         },
         {
           "arch": "kindle",
           "asset": "rakuyomi-kindlea9.zip",
-          "url": "https://github.com/BaconDroid/rakuyomi/releases/download/v1.50.3/rakuyomi-kindlea9.zip",
-          "size": "13163189"
+          "url": "https://github.com/BaconDroid/rakuyomi/releases/download/v1.50.4/rakuyomi-kindlea9.zip",
+          "size": "13164061"
         },
         {
           "arch": "kindle",
           "asset": "rakuyomi-kindlehf.zip",
-          "url": "https://github.com/BaconDroid/rakuyomi/releases/download/v1.50.3/rakuyomi-kindlehf.zip",
-          "size": "13172654"
+          "url": "https://github.com/BaconDroid/rakuyomi/releases/download/v1.50.4/rakuyomi-kindlehf.zip",
+          "size": "13173526"
         }
       ]
     },
@@ -14619,8 +14619,8 @@
       "plugin_module": "zenos",
       "plugin_module_aliases": ["zen_ui"],
       "source_type": "release",
-      "stars": "1127",
-      "updated_at": "2026-12-29T23:01:21Z",
+      "stars": "1128",
+      "updated_at": "2026-12-30T03:01:14Z",
       "published_at": "2026-12-13T21:04:52Z",
       "prerelease_version": "4.5.0-beta1",
       "prerelease_published_at": "2026-12-18T06:25:35Z",
@@ -14706,8 +14706,8 @@
       "source": "https://github.com/xZenLabs/zen-fm",
       "plugin_module": "zenfm",
       "source_type": "release",
-      "stars": "83",
-      "updated_at": "2026-12-20T03:40:48Z",
+      "stars": "84",
+      "updated_at": "2026-12-30T03:01:14Z",
       "published_at": "2026-11-07T01:30:04Z",
       "prerelease_version": "1.2.2-beta3",
       "prerelease_published_at": "2026-12-05T00:51:11Z",
