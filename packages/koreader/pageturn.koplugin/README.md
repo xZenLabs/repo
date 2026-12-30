@@ -10,7 +10,7 @@
 
 **Install it right on your e-reader** with [Storefront](https://github.com/ultimatejimmy/storefront.koplugin) or the [App Store plugin](https://github.com/omer-faruq/appstore.koplugin): search for "pageturn". Or [download it](https://github.com/athrvk/pageturn.koplugin/releases/latest), unzip it, and copy the folder to `koreader/plugins/`. Then restart KOReader.
 
-> **This plugin is new,** and so far it has been tried on six devices: a Kindle Paperwhite Signature Edition (11th generation) and, by readers on Reddit, a Kindle Paperwhite (1st generation), a Kindle Paperwhite 3 (7th generation), a Kindle Paperwhite (12th generation), a Kindle Colorsoft and a Kobo Aura Edition 2. If you use another one, please [say how it goes](https://github.com/athrvk/pageturn.koplugin/issues).
+> **This plugin is new,** and so far it has been tried on seven devices: a Kindle Paperwhite Signature Edition (11th generation) and, by readers on Reddit, a Kindle Paperwhite (1st generation), a Kindle Paperwhite 3 (7th generation), a Kindle Paperwhite (12th generation), a Kindle Colorsoft, a Kobo Aura Edition 2 and a Kobo Libra Colour. If you use another one, please [say how it goes](https://github.com/athrvk/pageturn.koplugin/issues).
 
 ## See it move
 
@@ -58,7 +58,8 @@ If something goes wrong, or your device is too slow for it, the plugin steps asi
 
 - **After a long, slow drag the screen blinks once.** That wipes away the faint traces the moving page leaves. Quick swipes don't need it. If you set KOReader to never do a full refresh, it doesn't blink.
 - **On many Kobos, the Kindle Paperwhite (1st gen) and some other devices the screen may blink after every turn.** Their normal refresh skips parts of the page, which would stay pale or grey. If you'd rather have no blink, set **Full refresh rate** to **Never** in KOReader, or switch on **Avoid mandatory black flashes in UI**.
-- **On the Kindle Paperwhite (1st gen)** the moving page can leave faint traces. What works best there, says a reader who tried it all: **Page turn detail** on **Low**, and **Full refresh rate** on **Every 6 pages**. Quick swipes also leave less than slow drags.
+- **On the Kindle Paperwhite (1st gen)** the moving page can leave faint traces. What works best there, says a reader who tried it all: **Page turn detail** on **Zero**, and **Full refresh rate** on **Every 6 pages**. For all the detail and clean text, use **High** with **Every page**. Quick swipes also leave less than slow drags.
+- **On the Kobo Libra Colour** a reader saw more traces than usual, and needed **Full refresh rate** on **Every page** for a clean look.
 - **Traces on an older screen?** Try a lower [page turn detail](#choose-how-much-is-drawn).
 - **Battery:** moving pictures cost a little more than a plain page turn. How much has not been measured yet.
 - **To switch it off:** open a book, then **Taps and gestures**, **Page turns**, **Page turn like paper**. The switch only shows while a book is open.

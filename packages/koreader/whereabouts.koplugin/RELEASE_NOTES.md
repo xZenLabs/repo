@@ -1,3 +1,21 @@
+# v2.8.2 · 2026-12-30
+
+# Whereabouts v2.8.2
+
+**Fixed**
+- In a long chapter, a place Gemini passed over near the start and placed further on is now known from where the text first names it. Before, Spoiler Guard hid it until the later passage. Books you have already scanned need a new scan for this one.
+- A big city named together with a known place of the same country, as in "Leeds and London", now counts as a place without "in" or "to" before it.
+- An invented place goes to the county the book itself names right after it, as in "Casterbridge, Dorset", when it was pinned somewhere else. The final check no longer takes such a place off the map for a wrong pin.
+- The last two also put right books you have already scanned, when you open their map.
+
+**Changed**
+- KOReader's log (`crash.log`) now has a line for every Gemini request of a scan: the model, what it was for and whether it was answered. It helps when Google says that a daily limit is reached. Your key and the book's text are not in these lines.
+
+**Please know**
+- These changes were tested in KOReader on a computer, with stand-in Gemini answers. They have not been tried on an e-reader or with real Gemini answers yet.
+- There is no new map to download.
+- To update, replace the whole `whereabouts.koplugin` folder. Your map, API key and scanned books are kept.
+
 # v2.8.1 · 2026-12-28
 
 **New**
@@ -73,25 +91,5 @@
 **Please know**
 - If you use Coordinates, please update on every device. Nothing changes if you don't use it.
 - The fix was tested in KOReader's code on a computer with a stand-in sync server. It has not been tried on an e-reader yet.
-- There is no new map to download.
-- To update, replace the whole `whereabouts.koplugin` folder. Your map, API key and scanned books are kept.
-
-# v2.7.0 · 2026-12-23
-
-# Whereabouts v2.7.0
-
-**Coordinates**
-- **Sync All Books** syncs the maps of every book on the device at once, instead of one book at a time as you open them. With no book open, it is under **Tools → Whereabouts** in KOReader's main menu; in a book, under **Settings → Coordinates**. There is a gesture for it too.
-- It runs in the background, so you can keep reading, and open or close books. Choose it again to see how far it is or to stop it. If Wi-Fi goes, it waits and carries on when Wi-Fi is back.
-- Books you haven't opened yet get their maps too, and KOReader still shows them as new.
-- When a map was changed on two devices, the question which one to keep now says whether each is **Pinned** (Gemini has scanned the book) or **Unpinned**, and counts only the places the map shows.
-- Fixed: a map copied onto a device by hand, or the map of a book that was deleted and put back, was not synced.
-
-**My Atlas**
-- **My Atlas** also opens without a book, under **Tools → Whereabouts** in KOReader's main menu.
-
-**Please know**
-- Sync All Books was tested between two Kindles, and in KOReader on a computer. It has not been tried on a Kobo or an Android device, so reports are very welcome.
-- Install this version on each device you want to use Sync All Books on. Coordinates you already have keep working.
 - There is no new map to download.
 - To update, replace the whole `whereabouts.koplugin` folder. Your map, API key and scanned books are kept.

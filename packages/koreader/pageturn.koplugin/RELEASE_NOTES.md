@@ -11,7 +11,7 @@
 
 **Which one?** If you like how it looks now, leave it on High. The lower levels are for older screens, where the moving page can leave grey traces.
 
-**On a Kindle Paperwhite (1st gen),** choose **Low**, and set **Full refresh rate** to **Every 6 pages** in KOReader. A reader who tried it all there says the upright line on the right no longer appears. Zero works there too, but leaves a mild shadow of the page before.
+**On a Kindle Paperwhite (1st gen),** choose **Zero**, and set **Full refresh rate** to **Every 6 pages** in KOReader. A reader who tried it all there says the upright line on the right no longer appears. For all the detail and clean text, use **High** with **Every page**.
 
 Thanks to redwilier and Academic-Promise-536 on Reddit for the ideas and for testing.
 
