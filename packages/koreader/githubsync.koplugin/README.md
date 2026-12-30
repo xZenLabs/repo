@@ -43,7 +43,7 @@ npx skills add nhoelterhoff/githubsync.koplugin --skill install-githubsync
 
 - **Two-way sync:** downloads new or changed EPUBs, and pushes notes as Markdown, even after being offline.
 - **Safe archiving:** finished books move to `archive/` only after their notes and metadata are backed up. An API error never deletes a book.
-- **QR-code sign-in:** GitHub App sign-in and repository picker on the device. A personal access token also works.
+- **Setup on the device:** sign in with a QR code, then create a private library with guides in it or connect your own repository. A personal access token also works.
 - **Quiet background sync:** runs on Wi-Fi connect, resume and book close, or from a gesture.
 - **Backups and self-updates:** saves highlights, metadata and reading statistics, and checks every update before installing it.
 - **Newspaper editions:** e-ink covers, clickable Front Page, TL;DR boxes and diagrams. Long reads can wait for a Sunday Edition, and delivered stories are skipped.
@@ -110,10 +110,13 @@ Progress sync is independent of highlight backups and KOReader's built-in sync s
 <details>
 <summary><b>Manual setup without an AI agent</b></summary>
 
-1. **Create a GitHub repository**, private if your books should stay private. Add an `epubs/` folder with at least one `.epub`.
-2. **Install the plugin.** Extract `githubsync.koplugin.zip` from the [latest release](https://github.com/nhoelterhoff/githubsync.koplugin/releases/latest) into KOReader's `plugins` folder and restart KOReader.
-3. **Install the [GitHub App](https://github.com/apps/koreader-github-sync)** ([direct link](https://github.com/apps/koreader-github-sync/installations/new)). Choose **Only select repositories** and pick your reading repository. This grants **Contents: Read and write**; without it, private repositories return `404 Not Found`.
-4. **Sign in on the e-reader** with **Tools → GitHub Sync → Sign in with GitHub**. Scan the QR code or open `github.com/login/device`, enter the code, and pick your repository. Then tap **Sync now**.
+1. **Install the plugin.** Extract `githubsync.koplugin.zip` from the [latest release](https://github.com/nhoelterhoff/githubsync.koplugin/releases/latest) into KOReader's `plugins` folder and restart KOReader.
+2. **Choose your library** under **Tools → GitHub Sync**. Both ways sign you in first: scan the QR code or open `github.com/login/device`, and enter the code.
+   - **Create a new library** makes a private repository called `my-library` with a few guide books and instructions for AI agents, then downloads the guides. If GitHub refuses, the plugin shows why and how to do it on GitHub.
+   - **Connect my library** uses a repository you already have. Install the [GitHub App](https://github.com/apps/koreader-github-sync/installations/new) on it first: choose **Only select repositories** and pick it. Without that, private repositories return `404 Not Found`. Nothing is added to it, except an `epubs/` folder if it is empty.
+3. **Add books** to `epubs/` on GitHub and tap **Sync now**.
+
+The files of a new library come from the public [Pagefold](https://github.com/nhoelterhoff/pagefold) repository, so the library is the same whichever app creates it.
 
 **Optional config file:** copy `config.example.lua` to `settings/githubsync_config.lua` to prefill `owner`, `repo`, `branch` and preferences. Leave `token` empty to keep using **Sign in with GitHub**.
 
