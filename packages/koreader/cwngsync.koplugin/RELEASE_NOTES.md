@@ -1,3 +1,11 @@
+# v4.1.119 · 2026-12-30
+
+- **The library on KOReader works with buttons.** On e-readers without a touch screen, such as the Kindle Keyboard, the directional pad now reaches the tabs, the menu, search and close, the Menu key opens the menu, and Home goes back to the first tab. ([#3453](https://github.com/new-usemame/Calibre-Web-NextGen/issues/3453))
+
+- **The classic KOReader page also explains syncing without the plugin**, for KOReader's own progress sync and e-readers such as CrossPoint. It names Storefront as a way to keep the plugin up to date, and says when your library appears. Suggested by iroQuai. ([#3437](https://github.com/new-usemame/Calibre-Web-NextGen/issues/3437))
+
+From [Calibre-Web NextGen v4.1.119](https://github.com/new-usemame/Calibre-Web-NextGen/releases/tag/v4.1.119).
+
 # v4.1.115 · 2026-12-29
 
 - **A book you change in CWNG is brought up to date on your KOReader device too.** Change a title, series, tags or cover, and the next library sync puts the new file over the copy on the device. Your place, highlights and notes stay where they were, even if the battery runs out halfway. Automatic syncs update up to three books at a time, none larger than 10 MB, and only while no book is open; **Sync now** updates them all.
@@ -37,29 +45,3 @@ From [Calibre-Web NextGen v4.1.106](https://github.com/new-usemame/Calibre-Web-N
 - **See the series and volume when you pick a book in KOReader.** In the plugin's library, covers carry a small label such as "Dune #2"; inside a series it is only the number. The plain list and a book's menu show it too. Asked for by uschi1. ([#3261](https://github.com/new-usemame/Calibre-Web-NextGen/issues/3261))
 
 From [Calibre-Web NextGen v4.1.101](https://github.com/new-usemame/Calibre-Web-NextGen/releases/tag/v4.1.101).
-
-# v4.1.98 · 2026-12-26
-
-- **Import your highlights and notes from a Kindle.** On your account page, choose "Import highlights and notes" and then the file My Clippings.txt from the Kindle. Each highlight goes to its book and its place in the text, with the note you wrote to it, in any language the Kindle was set to. If a book isn't recognised, you can choose it yourself. The same file from KOReader or an Xteink reader works too. ([#883](https://github.com/new-usemame/Calibre-Web-NextGen/issues/883), asked for by iroQuai)
-
-- **The library in KOReader has an X to close it.** It sits at the top right, beside the search, and takes you back to the screen you came from. (cwngsync.koplugin#6, asked for by iroQuai)
-
-- **The KOReader plugin downloads straight from the Devices page.** "Set up by hand" used to send you to the old interface for it. ([#584](https://github.com/new-usemame/Calibre-Web-NextGen/issues/584))
-
-- **KOReader no longer interrupts you while your library syncs by itself.** The notices that count the books of a large sync now show only after Sync now and while a device is first set up. To see them every time, turn on Advanced ▸ Show progress of automatic library syncs. ([#2708](https://github.com/new-usemame/Calibre-Web-NextGen/issues/2708), asked for by magdalar)
-
-- **KOReader says when its sign-in is no longer accepted.** After replacing the old cwasync plugin, or changing or removing a password, every sync failed without a word. The plugin now says so and offers to connect again, with a code or a password. It never asks over an open book ([#2693](https://github.com/new-usemame/Calibre-Web-NextGen/issues/2693)).
-
-- **KOReader: a sync that ends while you open a book finishes properly.** The plugin tried to refresh the file browser you had just left, and that error stopped the sync before its last step. A book sent from the website could then stay in the queue although it had arrived.
-
-- **"Share my place" shows for a KOReader device as soon as it has synced.** Until a reading place had been sent, the Devices page said the device always shares its place ([#2693](https://github.com/new-usemame/Calibre-Web-NextGen/issues/2693), [#2722](https://github.com/new-usemame/Calibre-Web-NextGen/issues/2722)).
-
-- **A jump from the table of contents in KOReader now reaches the Kobo and the web reader.** KOReader then names the whole chapter as its place, which CWNG couldn't look up, so the Kobo stayed on its old page until you turned a page in KOReader. ([#324](https://github.com/new-usemame/Calibre-Web-NextGen/issues/324), thanks xVolta)
-
-- **The debug log says why a Kobo keeps its own page.** When CWNG doesn't recognise the copy of a book in KOReader, it now says so and names the file, instead of only "never converted". ([#324](https://github.com/new-usemame/Calibre-Web-NextGen/issues/324), thanks xVolta)
-
-- **The CWNG library fills on KOReader 2025.04.** Every cover was thrown away there, so the library stayed empty and **Sync now** ended with "Your library is updated, except" all your books. On a KOReader older than that, where the plugin can't run, the menu now says to update KOReader instead of showing nothing ([#3362](https://github.com/new-usemame/Calibre-Web-NextGen/issues/3362)).
-
-- **Lists by series in KOReader show your whole library.** KOReader only learned a book's series and authors once its cover had been on screen, so its own series view, or that of plugins such as Bookshelf, missed most books until you had paged through the library. They are now read in the background after a sync. (cwngsync.koplugin#4, reported by cpp-10)
-
-From [Calibre-Web NextGen v4.1.98](https://github.com/new-usemame/Calibre-Web-NextGen/releases/tag/v4.1.98).
