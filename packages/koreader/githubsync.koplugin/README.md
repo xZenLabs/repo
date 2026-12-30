@@ -6,6 +6,8 @@
 
 **GitHub-based sync for KOReader and AI agents: your repo is the library. EPUBs go to your e-reader; highlights, notes, progress and stats come back.**
 
+**Read on your iPhone too:** [Pagefold](https://nhoelterhoff.github.io/pagefold/) is a web app that opens the same library and picks up where your e-reader stopped ([source](https://github.com/nhoelterhoff/pagefold)).
+
 ![Daily Edition in KOReader: broadsheet cover, clickable Front Page, and an article with a TL;DR box](docs/images/hero.png)
 
 **Example output:** [download a sample Daily Edition EPUB](docs/samples/daily-edition-sample.epub) built with the bundled `to_epub.py` script: five short original stories with a cover, Front Page, TL;DR boxes and two diagrams.

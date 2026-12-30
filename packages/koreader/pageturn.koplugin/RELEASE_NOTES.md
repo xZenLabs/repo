@@ -13,6 +13,10 @@
 
 **On a Kindle Paperwhite (1st gen),** choose **Zero**, and set **Full refresh rate** to **Every 6 pages** in KOReader. A reader who tried it all there says the upright line on the right no longer appears. For all the detail and clean text, use **High** with **Every page**.
 
+![Right edge of the page on a Paperwhite 1: clean with Zero, a grey line down the side with Low](https://raw.githubusercontent.com/athrvk/pageturn.koplugin/main/docs/screenshots/paperwhite1.png)
+
+*Kindle Paperwhite (1st gen) after 10 pages without a full refresh: Zero on the left, Low on the right. Photos by redwilier on Reddit.*
+
 Thanks to redwilier and Academic-Promise-536 on Reddit for the ideas and for testing.
 
 **Install or update:** in Storefront or the App Store plugin, search for "pageturn". Or download `pageturn.koplugin.zip`, unzip it, and replace the folder `pageturn.koplugin` in `koreader/plugins/`. Then restart KOReader.
