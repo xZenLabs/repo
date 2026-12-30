@@ -11862,10 +11862,10 @@
       "source_asset": "portolan.koplugin.zip",
       "source_type": "release",
       "stars": "8",
-      "updated_at": "2026-12-30T20:01:13Z",
+      "updated_at": "2026-12-30T21:01:13Z",
       "published_at": "2026-12-30T19:36:10Z",
       "readme_url": "packages/koreader/portolan.koplugin/README.md",
-      "readme_hash": "18ee484f91bced8e689d7b29906b2aa2381caef5",
+      "readme_hash": "fe19d2c98870924ff554e661ebec17b76aa67618",
       "release_notes_url": "packages/koreader/portolan.koplugin/RELEASE_NOTES.md",
       "release_notes_hash": "12a81931a4bb6045b70312dbc5bccdc61db5963bf0586c306f942c523f7d2285",
       "versions_url": "packages/koreader/portolan.koplugin/versions.json"
@@ -12199,7 +12199,7 @@
     {
       "id": "readest",
       "name": "Readest",
-      "version": "0.12.26",
+      "version": "0.12.36",
       "description": "Readest is a modern, feature-rich ebook reader designed for avid readers offering seamless cross-platform access, powerful tools, and an intuitive interface to elevate your reading experience.",
       "author": "readest",
       "category": "media",
@@ -12208,41 +12208,53 @@
       "source": "https://github.com/readest/readest",
       "source_type": "release",
       "stars": "27956",
-      "updated_at": "2026-12-30T20:01:13Z",
-      "published_at": "2026-11-26T18:33:38Z",
+      "updated_at": "2026-12-30T21:01:13Z",
+      "published_at": "2026-12-30T20:36:51Z",
       "prerelease_version": "0.11.16",
       "prerelease_published_at": "2026-06-28T18:51:29Z",
       "readme_url": "packages/koreader/readest.koplugin/README.md",
       "readme_hash": "8d6fc0ecef705e7073108157437bcab0f812489f",
       "release_notes_url": "packages/koreader/readest.koplugin/RELEASE_NOTES.md",
-      "release_notes_hash": "3184390c4e1b0ce1b6b3e2e0550e311a27be0664222f6b2970c07ac1a298fd00",
+      "release_notes_hash": "3ab1afb03d6ef0c37f2494931decbbf5a1e6378d42e5307c1d0ecd81d127d506",
       "prerelease_notes_url": "packages/koreader/readest.koplugin/PRERELEASE_NOTES.md",
       "prerelease_notes_hash": "37a32bcf38b056b1753b17e2d3bdcf50055b9ee22fd6ca1e77c82faac8a0e42e",
       "versions_url": "packages/koreader/readest.koplugin/versions.json",
       "assets": [
         {
           "arch": "any",
-          "asset": "Readest-0.12.26-1.koplugin.zip",
-          "url": "https://github.com/readest/readest/releases/download/v0.12.26/Readest-0.12.26-1.koplugin.zip",
-          "size": "5846422"
+          "asset": "Readest-0.12.36-1.koplugin.zip",
+          "url": "https://github.com/readest/readest/releases/download/v0.12.36/Readest-0.12.36-1.koplugin.zip",
+          "size": "5853425"
         },
         {
           "arch": "any",
-          "asset": "Readest-0.12.26.calibre-plugin.zip",
-          "url": "https://github.com/readest/readest/releases/download/v0.12.26/Readest-0.12.26.calibre-plugin.zip",
-          "size": "82412"
+          "asset": "Readest-0.12.36.calibre-plugin.zip",
+          "url": "https://github.com/readest/readest/releases/download/v0.12.36/Readest-0.12.36.calibre-plugin.zip",
+          "size": "85883"
         },
         {
           "arch": "any",
-          "asset": "Readest-0.12.26.crosspoint-plugin.zip",
-          "url": "https://github.com/readest/readest/releases/download/v0.12.26/Readest-0.12.26.crosspoint-plugin.zip",
-          "size": "8922"
+          "asset": "Readest-0.12.36.crosspoint-plugin.zip",
+          "url": "https://github.com/readest/readest/releases/download/v0.12.36/Readest-0.12.36.crosspoint-plugin.zip",
+          "size": "11440"
+        },
+        {
+          "arch": "kindle",
+          "asset": "Readest_0.12.36_beta-kindle.zip",
+          "url": "https://github.com/readest/readest/releases/download/v0.12.36/Readest_0.12.36_beta-kindle.zip",
+          "size": "61708823"
+        },
+        {
+          "arch": "kobo",
+          "asset": "Readest_0.12.36_beta-kobo.zip",
+          "url": "https://github.com/readest/readest/releases/download/v0.12.36/Readest_0.12.36_beta-kobo.zip",
+          "size": "61823876"
         },
         {
           "arch": "any",
           "asset": "send-to-readest-0.2.1.zip",
-          "url": "https://github.com/readest/readest/releases/download/v0.12.26/send-to-readest-0.2.1.zip",
-          "size": "479825"
+          "url": "https://github.com/readest/readest/releases/download/v0.12.36/send-to-readest-0.2.1.zip",
+          "size": "460154"
         }
       ]
     },
@@ -14017,6 +14029,28 @@
       "release_notes_url": "packages/koreader/timesync-fork.koplugin/RELEASE_NOTES.md",
       "release_notes_hash": "068b48e48955959bba3b8ce0b4886ac2c09ea344791f8f5a80b9ff0e76020aed",
       "versions_url": "packages/koreader/timesync-fork.koplugin/versions.json"
+    },
+    {
+      "id": "titanicbookframes",
+      "name": "Titanicbookframes",
+      "version": "2.5.2",
+      "description": "Decorative page frames for your e-reader. Titanic Book Frames for Koreader draws an Egyptian, Greek, line or patterned border around the page you're reading, and lets you fit it to your screen down...",
+      "author": "Titaniiiic",
+      "category": "theme",
+      "platforms": ["koreader"],
+      "dependencies": [],
+      "size": "7332663",
+      "source": "https://github.com/Titaniiiic/TitanicBookFrames.koplugin",
+      "source_asset": "TitanicBookFrames-v2.5.2.zip",
+      "source_type": "release",
+      "stars": "5",
+      "updated_at": "2026-12-30T21:01:13Z",
+      "published_at": "2026-12-30T06:23:54Z",
+      "readme_url": "packages/koreader/titanicbookframes.koplugin/README.md",
+      "readme_hash": "a9d199d1108b7670321b6a79712456d48af09576",
+      "release_notes_url": "packages/koreader/titanicbookframes.koplugin/RELEASE_NOTES.md",
+      "release_notes_hash": "d455fa261ca5f8b9015d8f90543a43f7264ed36a8a7a210b150af0d71a09b54b",
+      "versions_url": "packages/koreader/titanicbookframes.koplugin/versions.json"
     },
     {
       "id": "todo-koplugin",
