@@ -1,3 +1,47 @@
+# 3.1 · 2026-12-30
+
+**Frotz 3.1** brings support for [TADS games](https://ifdb.org/search?searchfor=tag:TADS), adding around 500 new games to this plugin!
+
+## New
+
+- **TADS games**: the plugin now plays TADS 2 (`.gam`) and TADS 3 (`.t3`) games.
+  You can also find and download them from *Find games on IFDB…*, which has a new
+  TADS filter.
+- **Notepad**: tap the pencil in the title bar to write notes over the story: maps,
+  puzzles, things to try. Each game has its own notes, kept with its saves.
+- **Command history**: press Up/Down to bring back commands you typed earlier in the
+  session. This works with an external keyboard, or with the arrow keys on the
+  on-screen keyboard's symbols page.
+
+## Better Twine support
+
+- **7 more games from the compatibility list are playable**: *16 Ways to Kill a
+  Vampire at McDonalds*, *Cactus Blue Motel*, *Erstwhile*, *A Long Way to the Nearest
+  Star*, *Grimnoir*, *Errand Run* and *4x4 Galaxy*. That makes 52 of the 59 games
+  tested.
+- *Tavern Crawler*, *Winter-Over*, *Fabricationist DeWit Remakes the World* and others
+  run with fewer errors or none.
+- Sidebars (stats, inventory, menus) and pop-up dialogs now appear below the story text.
+- Games that have their own saves or achievements now keep them between sessions.
+- Pictures that work as links can be tapped, and "click anywhere to continue" text
+  shows a `[more]` link.
+
+Twine support is still experimental. See the
+[compatibility list](twinegames.md) for details.
+
+## Installing
+
+Copy the contents of the release to `koreader/plugins`, then restart KOReader.
+
+There is a new interpreter file, `tadsr`. If TADS games don't start, make it
+executable:
+
+    cd koreader/plugins/frotz.koplugin/binaries/<arch>
+    chmod +x tadsr
+
+If a game still doesn't start, run **Interactive Fiction → Diagnose interpreter…** and
+attach `frotz_diag.log` to your report.
+
 # 3.0.1 · 2026-09-30
 
 Fixes a small bug on the twine engine of previous release.
@@ -61,7 +105,3 @@ Images will appear as link texts like `[Illustration 1]` in the transcription. C
 It only supports story related images, not decorative images (like text separators or border decorations).
 
 You can test it with Everybody dies (several images) or Violet or Lost pig (cover image)
-
-# 2.1 · 2026-06-23
-
-This release fixes the use of Bluetooth keyboard with Frotz.
