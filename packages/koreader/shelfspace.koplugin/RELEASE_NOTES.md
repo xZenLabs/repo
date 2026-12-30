@@ -1,3 +1,12 @@
+# v0.17.0 · 2026-12-30
+
+## [0.17.0](https://github.com/ghepting/shelfspace.koplugin/compare/v0.16.0...v0.17.0) (2026-12-30)
+
+
+### Features
+
+* plugin versions, and disabling or deleting a plugin from its card ([#117](https://github.com/ghepting/shelfspace.koplugin/issues/117)) ([64c503a](https://github.com/ghepting/shelfspace.koplugin/commit/64c503ae93a81225c41296e287c79cbf3b8bf201))
+
 # v0.16.0 · 2026-12-29
 
 ## [0.16.0](https://github.com/ghepting/shelfspace.koplugin/compare/v0.15.1...v0.16.0) (2026-12-29)
@@ -41,12 +50,3 @@
 
 * colour the README logo's empty slot green to match SideShelf ([#99](https://github.com/ghepting/shelfspace.koplugin/issues/99)) ([9ae5684](https://github.com/ghepting/shelfspace.koplugin/commit/9ae568424b8861b334ce1a06f87fbc75e5cdc7bd))
 * hide the chart and summary to give the list the whole page ([#101](https://github.com/ghepting/shelfspace.koplugin/issues/101)) ([98d2823](https://github.com/ghepting/shelfspace.koplugin/commit/98d2823f23e34222423ff919e0e344e071baab09))
-
-# v0.13.0 · 2026-11-04
-
-## [0.13.0](https://github.com/ghepting/shelfspace.koplugin/compare/v0.12.1...v0.13.0) (2026-11-04)
-
-
-### Features
-
-* add ShelfSpace storage and ornament modules for Bookshelf ([#96](https://github.com/ghepting/shelfspace.koplugin/issues/96)) ([a88998c](https://github.com/ghepting/shelfspace.koplugin/commit/a88998cca6e861e9a6f8b5ebf6d9ad762f1822f1))

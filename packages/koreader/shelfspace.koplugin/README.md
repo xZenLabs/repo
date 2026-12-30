@@ -69,16 +69,21 @@ You always get a confirmation first, naming what goes and how many books lose th
 
 ### Plugins
 
-Every plugin KOReader has and the space it takes, largest first, with their total over the list, to help you decide which you could do without. It works like the Library, without the checkboxes. Each row has a tile that says whether it is a user plugin, one you added (**USER**), or a built-in one that comes with KOReader (**KO**), its name, **Off** if you turned it off (it still takes its space), and its size.
+Every plugin KOReader has and the space it takes, largest first, with their total over the list, to help you decide which you could do without. It works like the Library, without the checkboxes. Each row has a tile that says whether it is a user plugin, one you added (**USER**), or a built-in one that comes with KOReader (**KO**), its name, its version when it gives one and there is room, **Disabled** if you disabled it (it still takes its space), and its size.
 
-Two badges point at the ones to look at first: **User plugins · 32.4 MB** and **Turned off · 921.8 kB**. Tap one for just those. A badge only appears when it has something in it.
+Two badges point at the ones to look at first: **User plugins · 32.4 MB** and **Disabled · 921.8 kB**. Tap one for just those. A badge only appears when it has something in it.
 
 - **Search** (the magnifier) looks through the plugins' names and their folders' names.
-- **Filter** by user or built-in plugins, by the ones that are turned off, or both.
+- **Filter** by user or built-in plugins, by the ones that are disabled, or both.
 - **Sort** by size, name or date (when a file in the plugin last changed); the arrow beside it flips the direction.
-- **Tap a plugin** for its card: what it does, how many files it has, where it is and when it changed.
+- **Tap a plugin** for its card: what it does, its version, author and website when it gives them, how many files it has, where it is and the date on its newest file. That is not always when you installed it: unpacking a plugin can keep the dates its files had before.
 
-ShelfSpace never deletes a plugin; KOReader's own plugin management does. **Open plugin management** on a plugin's card takes you there, to the page that lists it (it is also in KOReader's menu, under **Tools › More tools**). There you can turn any plugin off, and in recent versions of KOReader pressing and holding one you added offers to delete it. When you close it you are back in ShelfSpace, with the list up to date.
+The card also has the buttons of KOReader's own plugin management, which do the same things:
+
+- **Disable plugin** (or **Enable plugin**). It still takes its space, and keeps its settings.
+- **Delete plugin**, for one you added. It asks first, with a **Delete settings** checkbox when KOReader knows where the plugin's settings are; they are kept unless you select it. Built-in plugins can't be deleted, and neither can a plugin that is a link to a folder kept somewhere else.
+
+KOReader has to restart for either. ShelfSpace offers to the first time (where KOReader can't restart itself, it offers to quit); choose **Restart later** to go on, and the tab keeps a **Restart…** button until you do, so you can disable or delete several and restart once. You can delete ShelfSpace itself this way too: it closes, and is gone after the restart. Older versions of KOReader have **Open plugin management** on the card instead, which takes you to the page of KOReader's menu that lists the plugin (**Tools › More tools › Plugin management**).
 
 The size is the plugin's own folder, not data it keeps elsewhere. A plugin that is a link to a folder kept somewhere else says **Link** and counts as 0 B, since its files take no space here; its card says where it leads.
 
@@ -104,8 +109,9 @@ It is one book at a time on purpose, so every deletion is something you have loo
 Deleting is permanent: there is no trash. So ShelfSpace is conservative.
 
 - Only books and pictures KOReader can open (and the covers and metadata that go with them), and folders holding nothing else, can be deleted. Anything it does not recognise is locked, with the reason shown.
-- System folders, KOReader's own folder and the book you are reading are always locked.
+- System folders, KOReader's own folder (apart from what its tab clears and the plugins you added) and the book you are reading are always locked.
 - Every delete asks first and names what goes.
+- Of KOReader's plugins, only ones you added can be deleted, one at a time from the plugin's card. The ones that come with KOReader are locked.
 - If the library matters to you, keep a copy elsewhere.
 
 ## File types
@@ -163,9 +169,9 @@ Anything else is untested. If you try it on another device, please [tell us how 
 | --- | --- | --- |
 | <img src="assets/overview.png" width="260"> | <img src="assets/library.png" width="260"> | <img src="assets/plugins.png" width="260"> |
 
-| Plugin details | Plugin filters | KOReader's plugin management |
+| Plugin details | Plugin filters | Deleting a plugin |
 | --- | --- | --- |
-| <img src="assets/plugin-card.png" width="260"> | <img src="assets/plugins-filter.png" width="260"> | <img src="assets/plugin-management.png" width="260"> |
+| <img src="assets/plugin-card.png" width="260"> | <img src="assets/plugins-filter.png" width="260"> | <img src="assets/plugin-delete.png" width="260"> |
 
 | Search | Select several | File details |
 | --- | --- | --- |

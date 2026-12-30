@@ -1,3 +1,11 @@
+# v1.6.2 · 2026-12-30
+
+Clearer icons in the Ink Away menu.
+
+### Fixed
+
+- **Icons in the Ink Away menu were hard to tell apart.** Annotations, the screenshot and the notebooks have icons that say what they open, and an option CyberUI doesn't know shows Ink Away's own icon in place of the pen.
+
 # v1.6.1 · 2026-12-25
 
 KOReader's text editor works again, search windows take taps with the keyboard open, and search results are clean.
@@ -58,7 +66,3 @@ A twin: CyberUI and SolarUI, the new Art Nouveau garden home, switch with one ta
 
 - **The twin switch.** A plaque at the top of System, half cyberdeck and half garden, and a tile in the menu's Controls tab, hand home over to SolarUI at once and back. Only the UI in charge opens at start, comes back after a book and styles KOReader's windows, menus and sleep screen; each keeps its own settings. Without SolarUI the switch offers to install it.
 - **Corner to home.** A Home setting makes holding the bottom-right corner in a book open CyberUI's home, and the corner follows whichever twin is in charge.
-
-# v1.3.2 · 2026-11-12
-
-Hotfix: fixes KOReader crashing on start, or when opening Data shard, with Chinese, Japanese and other multi-byte highlights; windows such as the OPDS Add catalog form now open in front of lists; colour-screen popup refresh. Devices stuck restarting recover by updating. See CHANGELOG.md.

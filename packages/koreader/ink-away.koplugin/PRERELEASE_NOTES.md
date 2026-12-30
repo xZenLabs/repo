@@ -1,3 +1,30 @@
+# v4.8.3 · 2026-12-30
+
+Test build on top of 4.8.2: a cyberpunk theme for all of Ink Away, and a fix for the pen lag in books.
+
+**Themes**
+- Settings, Colour and Appearance has a Theme choice: Classic, or Cyber, in the style of the [CyberUI](https://github.com/EmirErtorer/CyberUI.koplugin) plugin.
+- Cyber covers everything: toolbars, menus, the library, notebooks, annotations, flashcards, the Board, the keyboard, and the pages your phone or computer opens.
+- It has seven colour schemes (Neon by default) or two colours of your own, dark or light. Your pages and exports never change.
+
+**Pen lag in books**
+- Writing in a book is as quick as in 4.7.0 again. Since 4.7.1 the pen could lag and freeze on a page with a lot of ink.
+- Kindle Scribe and reMarkable: Ink Away gives the pen back to KOReader completely when it closes.
+- Kobo: a pen that kept highlighting or erasing, even after opening Ink Away again, goes back to writing.
+
+**Annotations browser**
+- Sort by book order, newest first or oldest first, with the days as headings.
+- A long press on More or Prev goes to the last or the first page.
+
+**Also**
+- The book's settings fit the screen without scrolling.
+- Handwritten note opens at once when KOReader is set to ask for the style of every highlight.
+- The eraser's settings fit the screen in languages with long names.
+
+Good to know: once you write a small note in a book, 4.8.0 and older open that book's ink as read-only, so stay on 4.8.1 or newer for that book.
+
+Feedback is very welcome, on the theme and on how the pen feels in books, before this goes into the next stable release.
+
 # v4.8.2 · 2026-12-29
 
 Test build on top of 4.8.1, with your feedback in it:
@@ -50,7 +77,3 @@ Full list of changes in the next stable release.
 Test build. Adds an annotations browser for everything written on a book (with a Highlights tab), a document or your notes beside the book in split screen with writing on the book still possible, WebDAV and git sync, notebook pages up to 3x the screen, dashed outlines, and a reworked highlighter. Fixes a freeze on some Kobos when opening Ink Away from the top menu, and slow highlighter strokes breaking apart. Full list in CHANGELOG.md.
 
 Thanks to @douglascrc-git, @gytwo and @jeremieb for their contributions.
-
-# v4.4.4 · 2026-11-13
-
-Test build. Fixes finger taps going dead or turning into undo on the Kindle Scribe after writing with the pen. Also adds the long-press bookmark on the page number, the panning map on colour readers, hidden-folder picture picking, and remembering the last notebook page. Full list in CHANGELOG.md.

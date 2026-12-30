@@ -1,3 +1,11 @@
+# v1.1.2 · 2026-12-30
+
+A clear icon for every option in the Ink Away menu.
+
+### Fixed
+
+- **Split screen, Board, Annotations and Flashcards in the Ink Away menu all showed the pen.** Every option has an icon of its own that says what it opens, and one SolarUI doesn't know shows Ink Away's own icon.
+
 # v1.1.1 · 2026-12-25
 
 Quick to open with a big library, a reading goal that keeps deleted books, Cyrillic and Greek keyboards, and KOReader's text editor working again.
@@ -65,12 +73,3 @@ Phones and small screens, and an easier way to choose the library's folder.
 - **Phones and other narrow, sharp screens:** text no longer runs over or gets cut off; it now fits the layout, on home and everywhere else.
 - **A crowded dock** takes two rows when there is room above it, instead of squeezing every button into one.
 - The folder picker no longer looks empty without explaining why when the library's top folder has no folders in it.
-
-# v1.0.1 · 2026-11-16
-
-
-A quick fix for 1.0.0.
-
-### Fixed
-
-- Home now shows the book progress style chosen in Settings (vine, blossoms or moons); it always showed the vine.
