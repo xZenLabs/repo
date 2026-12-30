@@ -1,3 +1,17 @@
+# v1.6.16 · 2026-12-30
+
+### 中文
+
+- 修复与其他插件同时使用时，因加载顺序不同导致的启动或功能异常。
+- 减少启动时对源包的重复读取，以及更新后加载其他插件时的文件检查。
+- 旧版可直接更新，无需卸载。若工具菜单中已找不到 Picayomi，请退出 KOReader，备份后用新版覆盖原插件目录，再启动 KOReader。
+
+### English
+
+- Fixed startup and feature failures caused by plugin load order when using PicaYomi alongside other plugins.
+- Reduced repeated source package reads on startup and unnecessary file checks when loading other plugins after an update.
+- Update in place without uninstalling. If Picayomi is missing from Tools, exit KOReader, back up the plugin, extract the new version over the existing plugin folder, and restart KOReader.
+
 # v1.6.15 · 2026-12-30
 
 ### 中文
@@ -61,21 +75,3 @@
 - Large progressive JPEG comic pages use less memory during grayscale reading, allowing background preparation and fewer stalls on page turns.
 - Large comic pages also prepare the next page in the background when spatial display enhancement is turned off.
 - After recovering from a brief network error, background preloading now refills the full configured page window.
-
-# v1.6.11 · 2026-11-29
-
-### 中文
-
-- 打开在线漫画时，自动判断版式可以同时加载第一页或续读页。图片就绪后，缓存容量检查分批在后台执行。
-- 更新禁漫天堂源至 1.1.6 后，较早章节的漫画页会按原顺序显示。
-- 源保存了账号时，首页会显示「账号」。打开账号页可自动恢复登录，同时打开多个页面会共用一次恢复。
-- 修复提交图片验证码后，等待搜索结果时 KOReader 可能闪退的问题。
-- 主程序回退时会保留兼容源版本。再次升级主程序后，可以更新源，也可以在源详情中重试以前加载失败的版本。
-
-### English
-
-- When opening an online comic, the reader can load your first or resumed page while it determines the layout. Cache size checks now run in the background in small batches.
-- Updating the JM source to 1.1.6 restores the original row order on pages from older chapters.
-- The home screen shows Account when a saved login is available. Opening it restores the session, and concurrent pages share one sign-in.
-- Fixed a crash while waiting for search results after submitting an image verification code.
-- Rolling back the plugin keeps a compatible source available. After upgrading the plugin again, you can update the source or retry a previously failed version from its settings.
