@@ -1,3 +1,21 @@
+# v6.6.0-beta.3 · 2026-12-30
+
+## What's New in v6.6.0-beta.3
+
+- **Configurable Popup Corners (suggested by `u/geralddlareg`)**: Added a 3-state **Popup corners** setting (**Style default** / **Rounded** / **Square**) in **Appearance** and **Customize appearance** (with live wireframe preview). Kobo and Kobo Compact can now use rounded corners, Classic can use square corners, and Kindle stays full-bleed square while preserving your saved preference.
+- **Small Menu Rounded Border Fix**: Removed the opaque square background on `PreviewButton` so top and bottom rows no longer cut white notches out of rounded outer card borders.
+- **Redesigned Bilingual Icons & Modal Toggles**: Redesigned `Bilingual.svg` (Editorial Line) and `Bilingual (Duotone).svg` (Bold Duotone) with clean, symmetric 24x24 geometry for e-ink clarity. Added two independent toggles in **Bilingual dictionaries**: **Show Bilingual button in toolbar** (synced 1:1 with `Buttons & Icons`) and **Show inline link in definition** (also wired `ACTION_BILINGUAL` into the Word Review footer).
+- **Monolingual vs. Bilingual Dictionaries (suggested by `u/Ramo_Rami`)**: Mark installed dictionaries as bilingual in **Settings > Dictionaries > Bilingual dictionaries** so monolingual definitions appear first, with auto-fallback and per-frame cascade isolation.
+- **Per-Book Pinned Dictionaries (suggested by `u/rem_nant`)**: Pin and reorder preferred dictionaries per book in the unified 2-tab **Dictionaries** modal (**This book** and **Global order**), plus Flashcards directional action chips and cleaner HTML formatting.
+- **Wikipedia & Cascade Updates**: Added configurable Wikipedia card height, proportional thumbnail scaling, and inline cascade breadcrumbs.
+
+## What to Test
+
+- [ ] **Popup corners & Small Menu**: Switch **Corners** between **Style**, **Rounded**, and **Square** in **Customize appearance** (e.g. Kobo Compact with Rounded corners) and verify both the dictionary card and the Small Menu render clean rounded borders without corner notches.
+- [ ] **Bilingual icon & toggles**: Open **Dictionaries > Bilingual dictionaries**, toggle **Show Bilingual button in toolbar** and **Show inline link in definition**, and check the redesigned Editorial Line / Bold Duotone Bilingual icon in the popup toolbar (including Word Review) and inline link visibility in definitions.
+- [ ] **Bilingual separation & Auto-fallback**: Look up words matching both monolingual and bilingual dictionaries (and words matching only bilingual dictionaries with auto-fallback ON and OFF).
+- [ ] **Per-book pinned dictionaries & Flashcards**: Pin/unpin dictionaries per book, verify `Pinned (0)` stays unchecked and disabled until a dictionary is pinned, and test Flashcards `→ ★ Pinned` / `→ All` and `→ Bilingual (N)` / `→ Monolingual (N)` chips.
+
 # v6.6.0-beta.2 · 2026-12-30
 
 ## What's New in v6.6.0-beta.2

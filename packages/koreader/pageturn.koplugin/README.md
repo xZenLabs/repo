@@ -1,5 +1,7 @@
 # Page turn like paper, for KOReader
 
+[![Downloads](https://img.shields.io/github/downloads/athrvk/pageturn.koplugin/pageturn.koplugin.zip?displayAssetName=false&label=downloads&color=black)](https://github.com/athrvk/pageturn.koplugin/releases)
+
 **Turn the page with your finger, like in a real book.**
 
 ![A page of Alice's Adventures in Wonderland being turned: the corner lifts, the page rolls over, and a quick swipe carries it across](https://raw.githubusercontent.com/athrvk/pageturn.koplugin/main/docs/screenshots/hero.png)
