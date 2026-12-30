@@ -48,9 +48,13 @@ The less black there is on the moving page, the less grey it can leave behind on
 ## Where it works
 
 - **Books with flowing text,** such as EPUB, one page at a time.
+- **Two columns, like an open book.** The right page lifts, folds over the middle and lands on the left; going back, the left one lifts. On **High**, the back of the page already shows the text you are turning to.
+
+  ![Two columns, forward and back: the page folds over the middle, with the next text on its back](https://raw.githubusercontent.com/athrvk/pageturn.koplugin/main/docs/screenshots/columns.png)
+
 - **E-readers that can tell when their screen is done.** KOReader knows how to ask that on most Kindles and on many Kobo, PocketBook and other e-ink devices. If yours can't, the menu says so.
 
-Everywhere else pages turn the way they did before: in PDFs and comics, in continuous view, with two pages side by side, in right-to-left books, and with page-turn buttons. The same goes if you switched off swiping in KOReader, or gave swipes another job, such as going back.
+Everywhere else pages turn the way they did before: in PDFs and comics, in continuous view, in right-to-left books, and with page-turn buttons. The same goes if you switched off swiping in KOReader, or gave swipes another job, such as going back.
 
 If something goes wrong, or your device is too slow for it, the plugin steps aside until you open the book again, and pages turn the normal way.
 

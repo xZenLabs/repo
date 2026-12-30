@@ -1,3 +1,19 @@
+# v0.4.0 · 2026-12-30
+
+**New: two columns turn like an open book.** The right page lifts, folds over the middle and lands on the left. Going back, the left page lifts and lands on the right. The next text is already on the back of the page while it turns, and a soft crease shows in the middle until the page has landed.
+
+![Two columns, forward and back: the page folds over the middle, with the next text on its back](https://raw.githubusercontent.com/athrvk/pageturn.koplugin/main/docs/screenshots/columns.png)
+
+- One page at a time looks and moves the same as before.
+- **Page turn detail** works here too. At **Medium**, **Low** and **Zero** the back of the page stays blank until it lands, and at **Low** and **Zero** there is no crease.
+- **Fixed:** after changing between one and two columns with a book open, the turning page could show the wrong text, or not move like paper at all.
+
+Two columns have been tried by one reader on a real Kindle so far, and it works well there. If it feels slow or leaves grey marks on yours, please tell me in the [issues](https://github.com/athrvk/pageturn.koplugin/issues) or on Reddit, with the name of your e-reader.
+
+Thanks to Irrationalhead on Reddit for the idea and for testing it.
+
+**Install:** in Storefront, search for "pageturn". Or download `pageturn.koplugin.zip`, unzip it, and replace the folder `pageturn.koplugin` in `koreader/plugins/`. Then restart KOReader.
+
 # v0.3.0 · 2026-12-30
 
 **New: choose how much is drawn on the moving page.** Open a book, then **Taps and gestures**, **Page turns**, **Page turn detail**:
@@ -52,16 +68,5 @@ Thanks to [Titaniiiic](https://github.com/Titaniiiic), who makes [TitanicBookFra
 If you switch it back on there, restart KOReader when it asks. The plugin's own switch hasn't changed: **Taps and gestures**, **Page turns**, **Page turn like paper**.
 
 Thanks to the reader who reported it.
-
-**Install or update:** in Storefront or the App Store plugin, search for "pageturn". Or download `pageturn.koplugin.zip`, unzip it, and replace the folder `pageturn.koplugin` in `koreader/plugins/`. Then restart KOReader.
-
-# v0.2.3 · 2026-12-29
-
-**Other plugins' drawings can now stay on the page while it turns.** Until now, a decorative frame, for example, was missing from the page coming in until the page had landed.
-
-- **For readers:** nothing changes until the other plugin supports it.
-- **For plugin makers:** give your view module `paintPageTo(bb, x, y, page)`, and it's called for the incoming page too. See [For developers](https://github.com/athrvk/pageturn.koplugin#for-developers).
-
-Thanks to the maker of [Titanic Book Frames](https://github.com/Titaniiiic/TitanicBookFrames.koplugin) for reporting it.
 
 **Install or update:** in Storefront or the App Store plugin, search for "pageturn". Or download `pageturn.koplugin.zip`, unzip it, and replace the folder `pageturn.koplugin` in `koreader/plugins/`. Then restart KOReader.

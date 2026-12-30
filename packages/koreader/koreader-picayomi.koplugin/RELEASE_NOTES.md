@@ -1,3 +1,15 @@
+# v1.6.15 · 2026-12-30
+
+### 中文
+
+- 修复与部分插件一起使用时 PicaYomi 无法启动、工具菜单中看不到入口的问题。
+- 如果工具菜单中已找不到 Picayomi，请退出 KOReader，备份旧插件后手动安装新版，再重新启动 KOReader。
+
+### English
+
+- Fixed a startup issue that could hide Picayomi from the Tools menu when used alongside certain other plugins.
+- If Picayomi is missing from the Tools menu, exit KOReader, back up the old plugin, install the new version manually, and restart KOReader.
+
 # v1.6.14 · 2026-12-24
 
 ### 中文
@@ -67,15 +79,3 @@
 - The home screen shows Account when a saved login is available. Opening it restores the session, and concurrent pages share one sign-in.
 - Fixed a crash while waiting for search results after submitting an image verification code.
 - Rolling back the plugin keeps a compatible source available. After upgrading the plugin again, you can update the source or retry a previously failed version from its settings.
-
-# v1.6.10 · 2026-11-29
-
-### 中文
-
-- 哔哩轻小说源 1.0.7 支持游客在阅读器上输入图片验证码。点击「换一张」会在原处更新图片，保留键盘和已输入的文字；换图失败可直接重试，全部源搜索会保留其他源的结果。
-- 在详情页收藏或取消收藏时保留当前章节屏。刷新详情和离开页面时更及时地释放图像和封面请求，前台请求超时也能及时显示失败提示。
-
-### English
-
-- Bilinovel source 1.0.7 supports guest image verification in the reader. Refreshing the image keeps the keyboard and entered text in place. Failed refreshes can be retried, and searches across sources retain results from other sources.
-- Adding or removing a favorite keeps your place in the chapter list. Refreshing or leaving the detail page releases images and cover requests sooner, and foreground requests can show a timeout promptly.
