@@ -10,7 +10,7 @@
 
 **Install it right on your e-reader** with [Storefront](https://github.com/ultimatejimmy/storefront.koplugin) or the [App Store plugin](https://github.com/omer-faruq/appstore.koplugin): search for "pageturn". Or [download it](https://github.com/athrvk/pageturn.koplugin/releases/latest), unzip it, and copy the folder to `koreader/plugins/`. Then restart KOReader.
 
-> **This plugin is new,** and so far it has been tried on five devices: a Kindle Paperwhite Signature Edition (11th generation) and, by readers on Reddit, a Kindle Paperwhite (1st generation), a Kindle Paperwhite (12th generation), a Kindle Colorsoft and a Kobo Aura Edition 2. If you use another one, please [say how it goes](https://github.com/athrvk/pageturn.koplugin/issues).
+> **This plugin is new,** and so far it has been tried on six devices: a Kindle Paperwhite Signature Edition (11th generation) and, by readers on Reddit, a Kindle Paperwhite (1st generation), a Kindle Paperwhite 3 (7th generation), a Kindle Paperwhite (12th generation), a Kindle Colorsoft and a Kobo Aura Edition 2. If you use another one, please [say how it goes](https://github.com/athrvk/pageturn.koplugin/issues).
 
 ## See it move
 
@@ -32,6 +32,19 @@ Recorded in KOReader on a PC, and played at about the speed of the Kindle: 6 pic
 
 It counts as a normal page turn, so your statistics, bookmarks and progress work as always.
 
+## Choose how much is drawn
+
+![The same page turn at four levels: High with shadows and text on the back, Medium with shadows, Low with only the page's edge, Zero with plain paper](https://raw.githubusercontent.com/athrvk/pageturn.koplugin/main/docs/screenshots/detail.png)
+
+The less black there is on the moving page, the less grey it can leave behind on older screens. Open a book, then **Taps and gestures**, **Page turns**, **Page turn detail**:
+
+| Detail | The moving page |
+|---|---|
+| **High** | has shadows, and faint text on its back; this is how it starts |
+| **Medium** | has shadows only |
+| **Low** | has only its edge |
+| **Zero** | is plain paper, with no edge either |
+
 ## Where it works
 
 - **Books with flowing text,** such as EPUB, one page at a time.
@@ -46,6 +59,7 @@ If something goes wrong, or your device is too slow for it, the plugin steps asi
 - **After a long, slow drag the screen blinks once.** That wipes away the faint traces the moving page leaves. Quick swipes don't need it. If you set KOReader to never do a full refresh, it doesn't blink.
 - **On many Kobos, the Kindle Paperwhite (1st gen) and some other devices the screen may blink after every turn.** Their normal refresh skips parts of the page, which would stay pale or grey. If you'd rather have no blink, set **Full refresh rate** to **Never** in KOReader, or switch on **Avoid mandatory black flashes in UI**.
 - **On the Kindle Paperwhite (1st gen) faint traces can stay after a turn,** mostly an upright line where the page first lifts. Quick swipes leave less than slow drags, and setting **Full refresh rate** to **Every page** in KOReader gives the cleanest page.
+- **Traces on an older screen?** Try a lower [page turn detail](#choose-how-much-is-drawn).
 - **Battery:** moving pictures cost a little more than a plain page turn. How much has not been measured yet.
 - **To switch it off:** open a book, then **Taps and gestures**, **Page turns**, **Page turn like paper**. The switch only shows while a book is open.
 

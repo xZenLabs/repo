@@ -1,3 +1,12 @@
+# v1.50.5 · 2026-12-30
+
+## [1.50.5](https://github.com/BaconDroid/rakuyomi/compare/v1.50.4...v1.50.5) (2026-12-30)
+
+
+### Bug Fixes
+
+* **frontend:** normalize mark chapters response count ([08eade5](https://github.com/BaconDroid/rakuyomi/commit/08eade553eb9f1291a9edf32b62816ee7e793af4))
+
 # v1.50.4 · 2026-12-30
 
 ## [1.50.4](https://github.com/BaconDroid/rakuyomi/compare/v1.50.3...v1.50.4) (2026-12-30)
@@ -33,18 +42,3 @@
 ### Bug Fixes
 
 * **release:** trigger v1.50.1 for post-v1.50.0 main ([1176ae1](https://github.com/BaconDroid/rakuyomi/commit/1176ae1823e21c2a83848809d9aac9cd4810dcfd))
-
-# v1.50.0 · 2026-12-29
-
-# [1.50.0](https://github.com/BaconDroid/rakuyomi/compare/v1.49.0...v1.50.0) (2026-12-29)
-
-
-### Bug Fixes
-
-* **frontend:** recognize SQLite disk-full startup error ([63d76c3](https://github.com/BaconDroid/rakuyomi/commit/63d76c35b570332d99901c4797e962d8e771ba52))
-
-
-### Features
-
-* **frontend:** add update-all button for outdated sources ([fd38901](https://github.com/BaconDroid/rakuyomi/commit/fd38901d471b735492e22f74e48318bf82299bce))
-* **frontend:** explain startup errors in plain words ([43a23e5](https://github.com/BaconDroid/rakuyomi/commit/43a23e5ad059ac08f74e9ed2a5f9814857aa80fd))

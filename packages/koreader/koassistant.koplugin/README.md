@@ -431,7 +431,7 @@ KOAssistant's menu is at **Tools → KOAssistant**, the first row of KOReader's 
 ## First steps
 
 - Answer the question the first time an action wants your data, or set a kind to Allow or Never for all books under **Settings → Privacy & Data**. [Privacy and Data](https://github.com/zeeyado/koassistant.koplugin/wiki/Privacy-and-Data)
-- Try the highlight menu: Translate, Explain, Quick Explain, Summarize, Quick Define and Dictionary are there by default. [Actions and Menus](https://github.com/zeeyado/koassistant.koplugin/wiki/Actions-and-Menus)
+- Try the highlight menu: Translate, Explain, Quick Explain, Simplify, Quick Define, Dictionary and Summarize are there by default. [Actions and Menus](https://github.com/zeeyado/koassistant.koplugin/wiki/Actions-and-Menus)
 - Try the bypass modes: a single word straight to the AI dictionary, a longer selection straight to a translation. [Dictionary and Translation](https://github.com/zeeyado/koassistant.koplugin/wiki/Dictionary-and-Translation)
 - Long-press any button for what it does and what can be changed there. An action's also has one-time run options (Quick answer, another model, no reasoning, web search).
 - Open a book's X-Ray from Quick Actions and let checkpoints keep it current. [Using X-Ray](https://github.com/zeeyado/koassistant.koplugin/wiki/Using-X-Ray)
@@ -526,7 +526,6 @@ Manual updates, what is safe during an update, update checking, backups, restore
 - **An action ignores your highlights, notes or the book's text.** Each kind is asked for the first time an action wants it, and "Not for this book" sets the book's value to Never: check Book Settings → Privacy & Data for the book and **Settings → Privacy & Data** for all books. With spoiler protection on, highlights and notes from pages after the one you are on are left out too.
 - **"No API key found".** Add the key for the selected provider in **Settings → Model & Keys → Providers & Keys** or in `apikeys.lua`; a sample placeholder such as "your-key-here" counts as no key.
 - **No response or a timeout.** Check the connection and read the error: it names the provider and model and adds one tip.
-- **Menu icons show as boxes.** KOReader ships no emoji font; **Settings → Menus & Buttons → Emoji & Icons → Emoji Font** installs the bundled one (a restart follows), and the rows below it turn the icons off.
 - **Highlight menu or bypass actions do not appear.** In a book: KOReader's gear menu → Taps and gestures → Long-press on text; the action must be "Ask with popup dialog" for the highlight menu to open. A bypass that is on runs whatever is chosen there, except under "Do nothing", where it says so and offers to change it.
 
 The whole list, with fonts for Arabic and other scripts, settings reset and debug mode: [Troubleshooting](https://github.com/zeeyado/koassistant.koplugin/wiki/Troubleshooting).

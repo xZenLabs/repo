@@ -1,3 +1,22 @@
+# v0.3.0 · 2026-12-30
+
+**New: choose how much is drawn on the moving page.** Open a book, then **Taps and gestures**, **Page turns**, **Page turn detail**:
+
+- **High:** shadows, and faint text on the back of the page. This is how it was, and how it starts.
+- **Medium:** shadows only.
+- **Low:** only the page's edge.
+- **Zero:** plain paper, with no edge either.
+
+![The same page turn at High, Medium, Low and Zero](https://raw.githubusercontent.com/athrvk/pageturn.koplugin/main/docs/screenshots/detail.png)
+
+**Which one?** If you like how it looks now, leave it on High. The lower levels are for older screens, where the moving page can leave grey traces: a reader with a Kindle Paperwhite (1st gen) saw fewer of them at the lower levels, but not none. Zero is brand new and hasn't been tried on an e-reader yet, so please say how it looks on yours.
+
+For the cleanest page on a Paperwhite 1, also set **Full refresh rate** to **Every page** in KOReader.
+
+Thanks to redwilier and Academic-Promise-536 on Reddit for the ideas and for testing.
+
+**Install or update:** in Storefront or the App Store plugin, search for "pageturn". Or download `pageturn.koplugin.zip`, unzip it, and replace the folder `pageturn.koplugin` in `koreader/plugins/`. Then restart KOReader.
+
 # v0.2.6 · 2026-12-29
 
 **Kindle Paperwhite (1st gen): a little less grey after a turn.** The plugin's clean-up there left the white parts of the page alone. Each paper turn now ends with a full refresh, so the screen blinks once after a drag or swipe. The same goes for other devices that refresh this way, such as the Kindle Touch. Taps are unchanged.
@@ -40,17 +59,5 @@ Thanks to the reader who reported it.
 - **For plugin makers:** give your view module `paintPageTo(bb, x, y, page)`, and it's called for the incoming page too. See [For developers](https://github.com/athrvk/pageturn.koplugin#for-developers).
 
 Thanks to the maker of [Titanic Book Frames](https://github.com/Titaniiiic/TitanicBookFrames.koplugin) for reporting it.
-
-**Install or update:** in Storefront or the App Store plugin, search for "pageturn". Or download `pageturn.koplugin.zip`, unzip it, and replace the folder `pageturn.koplugin` in `koreader/plugins/`. Then restart KOReader.
-
-# v0.2.2 · 2026-12-29
-
-**For Kobo and other devices where the page looked washed out after a turn.** The moving page is drawn in the screen's fastest mode, which leaves pale letters. On some devices KOReader's normal refresh doesn't redraw them, so the turn now ends with a refresh that does.
-
-- **Which devices:** many Kobos and PocketBooks, and some older Kindles. On those the screen may blink after a turn. Newer Kindles work as before.
-- **Don't want the blink?** Set KOReader's **Full refresh rate** to **Never**, or switch on **Avoid mandatory black flashes in UI**. The page may then stay a little pale.
-- **Not yet tried on a real Kobo.** If you have one, please [say how it looks](https://github.com/athrvk/pageturn.koplugin/issues).
-
-Thanks to the reader on Reddit who tried it on a Kobo Aura Edition 2.
 
 **Install or update:** in Storefront or the App Store plugin, search for "pageturn". Or download `pageturn.koplugin.zip`, unzip it, and replace the folder `pageturn.koplugin` in `koreader/plugins/`. Then restart KOReader.
