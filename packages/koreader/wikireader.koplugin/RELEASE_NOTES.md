@@ -1,3 +1,7 @@
+# v2.1.2 · 2026-12-30
+
+- Fixed WikiReader button duplicating on each Wikipedia lookup
+
 # v2.1.1 · 2026-11-02
 
 - Add WikiReader button to selection and dictionary popups
@@ -16,9 +20,3 @@
 # v1.0.2 · 2026-09-13
 
 - Fixed WikiReader menu access issues with plugins Shortcuts Toolbar and Menu Customizer
-
-# v1.0.1 · 2026-09-11
-
-## Changelog
-
-- Add option to exclude WikiReader articles from KOReader reading statistics and history (excluded by default)
