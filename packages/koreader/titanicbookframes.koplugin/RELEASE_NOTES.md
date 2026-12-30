@@ -1,3 +1,10 @@
+# v2.5.3 · 2026-12-30
+
+changelog:
+Various compatibility issues with Book Nook Plugin
+
+##If you enjoy my work, please consider supporting the project by donating, sharing it with others, or giving it a star on GitHub. Every bit of support is greatly appreciated!
+
 # v2.5.2 · 2026-12-30
 
 changelog:
@@ -63,13 +70,3 @@ Changelog:
 • Folders show how many frames you picked, and presets remember both the picks and the margin type
 • Rotation can use several folders at once, including Favorites.
 • A new frame can appear on every page, not just on opening a book or at each chapter.
-
-# v2.3 · 2026-12-28
-
-Change log:
-• Preset crash: fixed. 
-•Long-press now asks whether to delete the preset. 
-A similar crash when long-pressing a folder with only sub-folders is fixed too.
-• Multiple folders: tick any mix of folders and Favorites under Random or rotating frame.
-• New frame on each page: added to the same menu.
-• Status bar margins: each frame now remembers its own, and presets restore them. Frames you haven't adjusted start from your old setting.
