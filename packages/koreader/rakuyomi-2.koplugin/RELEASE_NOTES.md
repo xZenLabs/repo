@@ -1,3 +1,12 @@
+# v1.50.3 · 2026-12-29
+
+## [1.50.3](https://github.com/BaconDroid/rakuyomi/compare/v1.50.2...v1.50.3) (2026-12-29)
+
+
+### Bug Fixes
+
+* **frontend:** avoid shadowing gettext in cover sizing ([11b0bfc](https://github.com/BaconDroid/rakuyomi/commit/11b0bfc9d989a5e51486fd328d0215139805a92f))
+
 # v1.50.2 · 2026-12-29
 
 ## [1.50.2](https://github.com/BaconDroid/rakuyomi/compare/v1.50.1...v1.50.2) (2026-12-29)
@@ -53,12 +62,3 @@
 
 * **backend:** share clients, cache indexes and coalesce sync ([dc4267a](https://github.com/BaconDroid/rakuyomi/commit/dc4267a1ae1ead4a630f3285319915f6bece73fb))
 * **backend:** trim payloads, reuse canvas pixels and bound runtime threads ([be78b8a](https://github.com/BaconDroid/rakuyomi/commit/be78b8acf13f415d63b7cc5cf370f93fbdfc7a23))
-
-# v1.48.0 · 2026-12-28
-
-# [1.48.0](https://github.com/BaconDroid/rakuyomi/compare/v1.47.1...v1.48.0) (2026-12-28)
-
-
-### Features
-
-* fit details, ship without source lists and share the start flow ([#102](https://github.com/BaconDroid/rakuyomi/issues/102)) ([540538b](https://github.com/BaconDroid/rakuyomi/commit/540538b5aa243ca85c19002c18bf546b39075fd6))
