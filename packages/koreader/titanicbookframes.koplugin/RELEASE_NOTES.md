@@ -1,3 +1,15 @@
+# v2.5.4 · 2026-12-30
+
+##If you enjoy my work, please consider supporting the project by donating, sharing it with others, or giving it a star on GitHub. Every bit of support is greatly appreciated!
+
+Changelog:
+
+##New: separate top and bottom text margins!
+Fit your text to your frame: move it down from a tall header, or up from a detailed footer, without narrowing the page. 
+
+Where to find it:
+Open a book → top menu → typeset (document) tab → Titanic Book Frames → Choose frame → long-press a folder to preview → Adjust → Top text −/+ or Bottom text −/+
+
 # v2.5.3 · 2026-12-30
 
 changelog:
@@ -61,12 +73,3 @@ If you enjoy my work, please consider supporting the project by donating, sharin
 - With overlap on, the status bar's space stays reserved while it's hidden, so margins don't change when you toggle it.
 
 Special thanks to @athrvk the maker of [Pageturn](https://github.com/athrvk/pageturn.koplugin) for adding some codes related that shows the frame with his plugin on coming page
-
-# v2.4 · 2026-12-28
-
-Changelog:
-
-• Tapping a rotation folder now offers All frames or Specific frames, with a live preview in a centred box.
-• Folders show how many frames you picked, and presets remember both the picks and the margin type
-• Rotation can use several folders at once, including Favorites.
-• A new frame can appear on every page, not just on opening a book or at each chapter.

@@ -1,3 +1,18 @@
+# v6.6.0-beta.5 · 2026-12-30
+
+## What's New in v6.6.0-beta.5
+
+- **Vocabulary Builder Multi-Word Auto-Add Fix** (reported by u/Longjumping_Ad_1177): Fixed `patchVocabBuilder()` to accept KOReader's `HandlerSandbox`-wrapped event handlers (callable tables with `__call`), added a `registerPostInitCallback` fallback, and ensured clean own-vs-inherited restoration on `destroy()`. Multi-word selections are now reliably skipped by KOReader's *Auto add new words* on real devices, while single-word auto-add and explicit manual *Save for review* actions continue to work as expected.
+
+Includes everything from `v6.6.0-beta.4`.
+
+## Verification
+- `LUA=luajit ./tests/run.sh`: 32/32 suites green (`test_wordreview`: 77 assertions)
+- `luac5.1 -p`, `luajit -bl`, `luacheck`: 0 warnings / 0 errors
+- Tested on device: multi-word lookups skipped by auto-add, single-word auto-add and manual *Save for review* preserved.
+
+**SHA-256 (`FloatDict.koplugin.zip`):** `d3945a0ba2f45850618067e89584e68b2b1adeb6263fa5f609c2fe30fe8fd22c`
+
 # v6.6.0-beta.4 · 2026-12-30
 
 ## What's New in v6.6.0-beta.4
