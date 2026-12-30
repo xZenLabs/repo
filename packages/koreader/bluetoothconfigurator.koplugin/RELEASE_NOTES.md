@@ -1,3 +1,20 @@
+# v2.2.8 · 2026-12-30
+
+Fixes buttons set to **Back**, reported in #7.
+
+### Fixed
+
+- **A Back button now closes pop-ups and menus.** Pressing it while a message or menu was open did nothing. It now acts exactly like KOReader's own Back key.
+- **Back now works in the file manager.** You could bind it there, but pressing it did nothing.
+
+### Upgrading
+
+Existing Back buttons pick this up automatically; there's no need to set them up again. If you mapped a button to Back in KOReader's `event_map.lua` to work around this, you can remove that line and bind the button in Bluetooth Configurator instead.
+
+A button that does Back together with another action works as before, so it won't close pop-ups.
+
+Thanks to @druss67 for the report.
+
 # v2.2.7 · 2026-12-25
 
 Three fixes for remotes and controllers with a lot of buttons, reported in #5.
@@ -51,7 +68,3 @@ Restores the Reflowable documents and Fixed layout documents categories in the B
 # v2.2.3 · 2026-07-13
 
 Adds controller input diagnostics. Fixes the in-plugin updater on current KOReader versions by using ffi/archiver, with staged validation, backup, and rollback. Normal key handling no longer performs diagnostic device lookups unless diagnostics are active.
-
-# v2.2.2 · 2026-07-07
-
-Maintenance rebuild: fixes the in-plugin updater on current KOReader versions by using ffi/archiver instead of the removed Device:unpackArchive API. Plugin behavior remains v2.2.2.

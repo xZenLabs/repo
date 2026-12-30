@@ -1,0 +1,23 @@
+# Dashboard plugin for KOReader
+# https://github.com/winrich/dashboard.koplugin
+# zenpm:auto-scraped
+id=dashboard
+name=Dashboard
+version=3.23
+description=KOReader plugin: a full-screen e-ink dashboard for Kindle — clock, Chinese lunar calendar & 24 solar terms, weather, current book, countdowns and todos. Turn a sleeping Kindle into an always-on inf...
+author=winrich
+category=productivity
+platforms=koreader
+dependencies=
+source=https://github.com/winrich/dashboard.koplugin
+stars=5
+updated_at=2026-12-30T17:01:14Z
+published_at=2026-12-02T04:28:05Z
+readme_url=packages/koreader/dashboard.koplugin/README.md
+readme_hash=b53effeea2f23841674c53ec221b553ad89fc9fc
+release_notes_url=packages/koreader/dashboard.koplugin/RELEASE_NOTES.md
+release_notes_hash=d88a49cf4ba9d3ff00d1eeac1e9663797d1dbb6a6bbcbd6f6ae4ed97c92e4e6f
+releases=[{"tag_name":"v3.23","assets":[{"name":"dashboard.koplugin.zip","url":"https://github.com/winrich/dashboard.koplugin/releases/download/v3.23/dashboard.koplugin.zip","size":242341,"digest":"sha256:024519c35ef0319a792ca3ff251cadd94990c0a6bc6072b84edab0b83a0421ea"}],"name":"桌面看板 v3.23 · 电量剩余时长估算与天气加固"},{"tag_name":"v3.22","assets":[{"name":"dashboard.koplugin.zip","url":"https://github.com/winrich/dashboard.koplugin/releases/download/v3.22/dashboard.koplugin.zip","size":255278,"digest":"sha256:2542f477fc8be9d98cc9dbaabe5a02c5db33414182b628aef9c3622d1cfa68f9"}],"name":"桌面看板 v3.22 · 电量剩余时长与 IP 显示"},{"tag_name":"v3.21","assets":[{"name":"dashboard.koplugin.zip","url":"https://github.com/winrich/dashboard.koplugin/releases/download/v3.21/dashboard.koplugin.zip","size":253378,"digest":"sha256:3d18f11097b9585180287d98d94876a0c728b9fae36bb3bc55a431319b6bbf8d"}],"name":"v3.21 · 横屏 B/C 等宽与 11 组件合集"},{"tag_name":"v3.20","assets":[{"name":"dashboard.koplugin.zip","url":"https://github.com/winrich/dashboard.koplugin/releases/download/v3.20/dashboard.koplugin.zip","size":253218,"digest":"sha256:3d29722a9ca48b1a176c7b067fd421f4335b65ed403d52002bf6558b85aa9d98"}],"name":"v3.20"},{"tag_name":"v3.4","assets":[{"name":"dashboard.koplugin.zip","url":"https://github.com/winrich/dashboard.koplugin/releases/download/v3.4/dashboard.koplugin.zip","size":244750,"digest":"sha256:bfd35c5c1cb26776cf9641be693db751c565c617dd894971320873ba4c5c8fe3"}],"name":"v3.4"}]
+source_type=release
+source_asset=dashboard.koplugin.zip
+size=242341
