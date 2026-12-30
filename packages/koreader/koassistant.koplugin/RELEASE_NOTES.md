@@ -1,3 +1,201 @@
+# v0.27.2 · 2026-12-30
+
+# KOAssistant v0.27.2 Release Notes
+
+Same-day maintenance/bugfix release for v0.27.0. 
+
+v0.27.2: **KOReader no longer crashes on Android.** Since v0.27.0, KOReader closed by itself on Android as soon as a KOAssistant window showed an emoji, or certain other characters. This happened most often when the AI began to search the web or the text of the book, with any provider. Other devices were not affected.
+
+v0.27.1: **Backups work on Android again.** In v0.27.0, Create Backup ended with an error on every Android device, and so did restoring one and the backups KOAssistant makes by itself. Nothing was lost by it: your chats, settings and older backups are untouched. Other devices were not affected. (#140)
+
+Everything else is v0.27.0.
+
+---
+
+## v0.27.0 Release Notes
+
+The text search tools have been improved, and vision capabilities now lets you select any figure or text you see on a page, scans included, and your chats and X-Rays can now sync to other devices. X-Ray works in PDFs as it does in EPUBs, the settings are in a new order, and there are about 400 changes in all, including improvements in action and group management.
+
+### Highlights
+
+- **The AI searches the text for you more smoothly.** Ask about the book or paper you have open: the AI looks up what it needs, reads only those passages, and can name the page a quotation stands on, more efficiently and effectively than the old tool use.
+- **Ask about a chart, a table or a scanned page.** **Select from Page Image** shows you the page: tap what you mean, or drag across it, and run your actions on it.
+- **X-Ray works in PDFs too**: built in checkpoints as you read, with the names underlined on the page.
+- **One X-Ray for a whole series**, put together from the X-Rays its books already have, at no cost.
+- **Your chats, X-Rays and saved results on every device**, through a folder in your own cloud. Backups can go there too, by themselves.
+- **Say what you are reading**: a novel, a paper, a manual, a textbook. Papers and articles are recognized by themselves, and the AI no longer calls everything a book.
+- **Keep reading while the AI works.** Answers, summaries, quizzes, X-Rays and pictures can all run in the background.
+- **Panels of your own**: any setting, action, page or KOReader function on a panel that opens with a gesture.
+
+### What Changes When You Update
+
+**Two settings change by themselves, once:**
+
+- **Text Search is turned on** (it was called AI Book Tools). In a chat about the text you have open, the AI decides at each message whether to look something up. With book text on Ask, the default, you are asked before it reads. Each message gets 1,500 to 2,000 tokens longer, and a question it looks something up for takes three or four requests; keep that in mind on a free key. What you had set for one book stays. To turn it off: Settings → AI Answers → Text Search, or a tap on **Text** for one chat.
+- **An old limit on long texts is lifted.** If your settings still held the 250 or 500 pages from before v0.18, they move to today's limits, 2,000 pages and 4,000,000 characters. A long document then goes whole, and costs more than a part of it did. To change it: Settings → Privacy & Data → Text Extraction.
+
+**What looks or works differently:**
+
+- **The settings are in a new order, one subject to a page.** Some have clearer names, and what took two rows is often one now. Nothing you set has changed. If you can't find something, use **Search Settings**.
+- **Menus and panels show emojis from the start**, with nothing to install any more. If you ever turned them on or off yourself, they stay as you had them (Settings → Menus & Buttons → Emoji & Icons).
+- **Chats, saved results and translations have one row of buttons, most of them icons.** Hold an icon to see its name; everything else is under **More…**. For words in place of icons, or for two rows: Settings → Menus & Buttons → Window Buttons.
+- **The highlight menu has a new order, with the new action Simplify in it.** If you had changed yours, your order stays and Simplify joins it once; a long press on it takes it out. **About** no longer stands on Quick Actions, unless you had arranged that panel yourself.
+- **All settings of an action are on one page**, and a change counts at once. Long-press an action and tap **Edit…**. The details window, Quick Edit and the Full Editor are gone.
+- **Explain in Context, Analyze in Context and Thematic Connection ask what of the text to send wherever you tap them.** To have one start at once, set **Always run like this** in that popup.
+- **A copy you made of Key Arguments, Discussion Questions or another book action now sends the book's text**, if you allow book text, so it costs more than before. It used to send nothing of the book, without a word.
+- **A tap on X-Ray opens your X-Ray.** It used to open a popup first; that is behind a long press now.
+- **Automatic X-Ray works in PDFs too.** If you have it on for all books, a PDF that already has an X-Ray is now kept up to date as you read, and that takes requests. To leave one out, set **Automatic X-Ray** to Off in its **X-Ray Settings…**.
+- **Things in the X-Ray have one name each**: Create X-Ray is **Build X-Ray**, Passive Marking is **Underline Names**, Never merge is **Not the same**. An entry's page now follows the text size of your chat windows.
+- **Research Mode is now the Type Paper**, and what you had set still counts. For a short paper or an article, spoiler protection is off by itself; turn it on for that text and it stays on.
+- **Spoiler protection hides a model's thinking while it works**, since that may give the ending away. A tap shows it. And **On** now counts for a finished book too, so a book you once set to On is protected again.
+- **Answer now stands where ⚡ stood while an answer arrives.** It skips the thinking and the web search for this one answer. Quick itself is on the toolbar and in the Reply box.
+- **The page-turn buttons no longer close the small popup.** Tap outside it, or press Back.
+- **Pictures are asked for with each provider's least strict content filter**, as Gemini's already were. To use the provider's own: Settings → Images → Content Filter.
+- **Vercel, DeepInfra, Novita AI and Featherless start with a newer model**, if you never picked one there.
+
+After the update the Setup Wizard asks a few short questions, such as what a long press on a word should bring up and whether you want automatic backups. Nothing of that changes until you pick.
+
+### New and Improved
+
+#### Asking about the text
+
+- **The search and the answer come in one window.** You see what the AI looks for and on which pages it stands, and the answer follows in the same place. In our test the answers held as much as before or more, took a little more than half the time and cost about a third less.
+- **Replies can search too**, also in a chat that began with an action. You are asked when the AI wants to read something, no longer at every Send.
+- **The search finds more**: other forms of a word, words that stand in neighbouring sentences, and text printed with curved apostrophes or Arabic vowel marks.
+- **Answers can give the page of a quotation**: the number printed on the page in a PDF, KOReader's stable page number in an EPUB, or the chapter.
+- **Send the whole text with one tap**: **Scope** has a row **Full document**. In a reply, and in any chat while a book is open, **Attach** has **Book text…**: the page you are on, a chapter, or everything up to where you are.
+- **A part of the text can go along with every request**: hold **Scope** and pick it. And **Attach** has **X-Ray entries…**, for just the people you are asking about.
+- **One question at Send names everything that goes along.** Attaching something asks nothing any more.
+
+#### Select from Page Image
+
+- **It works in PDFs, scans, comics and EPUBs**, with your own highlight actions, **Explain Figure**, **Read as Text**, or a question of your own. You find it on Quick Actions, and it can stand in the highlight menu. Your model has to read images, as most do; you can keep another model just for this.
+- **A scan is nearly as handy as text.** Tap a word for its meaning, in the dictionaries on your device too, keep words as highlights with the answer as their note, and have a whole page translated. With **Read pages as images** on, a long press right on the page does it.
+- **Add an image of the page to a chat** with **Attach**, also in a reply.
+- **You decide about these images as about the text around a selection** (**Text around what you tap** in Privacy & Data). The first one you send says who gets it.
+
+#### Chats
+
+- **Search your chats** for the words you remember, or **filter** them by action, model, date, length, star or tag. Both are in the ☰ menu of Chat History.
+- **What you waited for is kept.** After **Stop**, or when the connection drops, the window opens with what had arrived. When a reply fails, your words and what you attached are back in the Reply box.
+- **Send an answer to the background.** **Background** stands beside **Stop** for chats, recaps, summaries and quizzes, and **Run in background** starts an action there. You are told when it is ready (suggested in #131).
+- **Your e-reader stays awake until a run is done** (Kobo, Kindle, PocketBook). It used to fall asleep in the middle.
+- **An answer ends with links** to its reasoning, its sources and what was looked up in the text.
+- **Pick and order the buttons** of the chat window, of saved results and of the toolbar, for a left hand too.
+- **Longer chats about a book cost less on Claude and OpenAI**: about a quarter less for what goes in, in a chat of five messages.
+
+#### X-Ray
+
+- **An entry says who somebody is first, and then what happened**, each piece of news with its place in the book. The X-Rays you have join at their next update. Updates took about half the time and cost about a third less in our tests.
+- **Names in an entry's text are links**, and the small card leads on to other cards. A name that two people share shows you both.
+- **Give a book's X-Ray your own instructions**, such as names in another script, or who gets an entry. A group or a folder can hold them too.
+- **Story Arc and Key Developments open as a page to read**, and an entry's **History** shows on one page what each part of the book added.
+- **In a PDF, Mentions open at once**, and an entry says where it first appears. When a PDF's text cannot be read, you are told before anything is sent.
+- **Pick a part by its pages** in a book that has no table of contents.
+- **Two people of one name each get an entry**, and **Not the same** keeps two apart for good.
+- **Events stand under the right chapter**, also with small models.
+
+#### Groups and folders
+
+- **A group can keep in sync with folders and collections**, or be made of a series, an author or a keyword. A new volume then joins by itself (suggested in #90).
+- **A folder can have settings of its own**: long-press it in the file browser for its Type, languages, spoiler protection, privacy and more. They count for every book in it.
+- **A book can be in several projects**, and each of them counts. A group's hub lists the chats about all its books.
+
+#### Several devices and backups
+
+- **Sync Between Devices** (in Settings → Backup, Sync & Reset) shares your chats, X-Rays, saved results and pinned answers through KOReader's own Cloud storage: WebDAV, Dropbox or FTP. It is off until you pick a folder. **Automatic Sync** does it by itself, and **What to Sync** leaves out what you like, or adds your notebooks. A chat you went on with on two devices becomes two chats, each whole (suggested in #118).
+- **The sync is new, so make a backup before your first one.** So far it was tried on a computer, with WebDAV and FTP servers, and not yet with Dropbox or between two e-readers. It needs KOReader 2026.07 or newer.
+- **A backup holds everything you select**, now also X-Rays, saved results, notebooks and the pictures in your chats. **Replace** and **Merge** do what they say, and a restore that fails leaves all as it was.
+- **Automatic backups**, daily, weekly or monthly, and backups in your cloud folder that any of your devices can restore.
+
+#### Pictures
+
+- **Generate Image draws what you type**, with nothing highlighted. In a book it can look the scene up in the text first.
+- **Change picture…** changes one thing and leaves the rest: "without the beard", "at night".
+- **Your pictures are an album**: on the whole screen, in the order of the book, by person or by style, with all versions of a scene in one place.
+- **Keep a look for a person** of an X-Ray, and every picture of them follows it.
+- **Layout** (one scene, storyboard, map) is a choice beside **Style**, and Style can be None.
+
+#### Dictionary, translation and selections
+
+- **Arabic, Persian, Urdu and Hebrew text in PDFs is read in its right order**, for your dictionaries, your highlights, KOReader's search and the AI.
+- **Selecting text in a PDF keeps out of the margins**: page numbers, line numbers and the journal's address stay out (Settings → Text Selection → Skip Margin Text in PDFs).
+- **KOReader's dictionary in the small popup** lists all your dictionaries that know the word, lets you correct the word, and can have a row of buttons.
+
+#### Actions and panels
+
+- **Simplify** gives you a passage again in plain words. **Main Points** says what is in a chapter as a short list.
+- **Rewrite a built-in action's prompt**; the default stays one tap away. Any action can use the book's text and ask you how much.
+- **Long-press any button** to see what it does, to run it once another way, to move it or to take it off.
+- **Making your own action takes two steps**, and the lists of actions have **New Action…** in their menu.
+- **Quick Settings and Quick Actions take anything**: a setting, an action, a page, one of KOReader's own functions. **New Panel…** makes one of your own, and a single tile can have a gesture.
+- **Setting up KOAssistant takes seven short questions**, with a way back, and an API key can come from a text file.
+
+#### Models and providers
+
+- **NanoGPT and TrustedRouter are built in**, each with the models of many companies behind one key (TrustedRouter contributed in #139).
+- **Model & Keys begins with what you have set up**, with a page for each provider and each model. **Test Model** finds out what a model can do, and KOAssistant goes by it from then on.
+- **Your own server** takes its address the way you have it, such as `192.168.1.20:1234`.
+- **Reasoning for all models has six steps**, from Off where possible to Max.
+- **A setting that a model refuses no longer stops the request.** It goes out again without it, and KOAssistant remembers that for the model.
+- **Newer models** at Amazon Bedrock, DeepInfra, Novita, Chutes, Featherless, Vercel, Doubao and Nebius.
+
+### Fixed
+
+#### Chats and answers
+
+- With streaming on, every question to Cohere ended in "No response received from AI".
+- On a few servers, an answer closed KOReader.
+- A request a provider refused showed only "Error 401: Unauthorized" on an e-reader. Now the provider's own reason is there.
+- With the OpenAI Subscription, a step of an X-Ray or a quiz that took longer than three minutes was lost.
+- A book's chat opened again from a general chat got replies without spoiler protection.
+- With **Web** turned off in a chat, the AI was still told to search the web, and some models then wrote out a search in place of an answer.
+- Brackets were torn apart in lines that mix Arabic or Hebrew with English, and the headings of some tables stood over the wrong columns.
+- **Continue Last Chat** did not find a chat after its book had been moved or renamed.
+
+#### X-Ray
+
+- Jumping to a later chapter and turning one page there moved the X-Ray to that place, with all it says about what you have not read. Now it stays with you.
+- The card of a name from far ahead could give the ending away.
+- An answer that was no X-Ray at all was saved as one, and half an answer as a whole AI merge or AI Wiki.
+- Pages without text stopped every build at that place.
+- Names you had added to an entry were gone when an update gave it another name.
+- An update that comes back broken is asked for once more, and your X-Ray stays if that fails too.
+
+#### Books and PDFs
+
+- Words divided at the end of a line, or holding a curly apostrophe, reached the AI in two pieces, and page titles and numbers stood in the middle of the text.
+- A chapter or a section was sent as whole pages, with the end of the one before it. Now it goes from its heading to the next.
+- A DjVu file's text was not read, and one damaged page hid the text of a whole PDF.
+- A long PDF froze the screen while its text was read. Now you see how far it is, and a tap ends it.
+- When a document was too long to go whole, its first pages were left out without a word. Now you are asked first.
+- In KOReader's continuous view, "Up to current position" could take the wrong page, and checkpoints and chapter quizzes did not follow you.
+
+#### Actions and settings
+
+- An action set never to search the web searched it all the same, such as Summarize for a paper. **Off** holds now.
+- A run on part of a book forgot what you had set before it: **Web**, the words you typed, another model, **Send book information** off.
+- Deleting one of your own actions could switch another one off, or hand its gesture to a different action.
+- Some of what you changed in an action's settings was not saved.
+- **Explain**, tapped in KOReader's dictionary window, was not kept in your chat history.
+
+#### Privacy and storage
+
+- When an action ran on another provider's model, the passages its search of the text found went to your usual provider as well. Now only the provider that the question names gets them.
+- Generate Image, Google Translate and Try again sent the text of an X-Ray entry without asking.
+- What an X-Ray knows from a book that you set to Never is no longer sent.
+- The log you attach to a bug report no longer holds pieces of what you read.
+- A full memory card could cost you a book's newest chats, and a book's chats seemed gone after you had changed where KOReader keeps its metadata.
+
+And many smaller fixes.
+
+### How You Can Help
+
+- **Bug reports, device reports and feature requests**: [open an issue](https://github.com/zeeyado/koassistant.koplugin/issues) and say which device you use.
+- **Translations**: review passes on [Weblate](https://hosted.weblate.org/engage/koassistant/).
+
+**Every change of this release, in full:** [Release Notes v0.27.0](https://github.com/zeeyado/koassistant.koplugin/wiki/Release-Notes-v0-27-0) on the wiki, where every feature is described too.
+
 # v0.27.1 · 2026-12-30
 
 # KOAssistant v0.27.1 Release Notes
@@ -737,190 +935,3 @@ And many smaller fixes.
 - **Translations**: review passes on [Weblate](https://hosted.weblate.org/engage/koassistant/).
 
 **Every change of this release, in full:** [Release Notes v0.26.0](https://github.com/zeeyado/koassistant.koplugin/wiki/Release-Notes-v0-26-0) on the wiki, where every feature is described too.
-
-# v0.25.0 · 2026-11-21
-
-# KOAssistant v0.25.0 Release Notes
-
-Answers are easier to read while they arrive, you get more control over the names an X-Ray underlines in your book, pictures get one popup for all their settings, and there are new models and a new provider, Amazon Bedrock. A long list of bugs is fixed, among them a rare crash and a freeze when the screen turned with the chat input open.
-
-## Highlights
-
-- **Answers arrive formatted.** Bold, headings and lists (Markdown) show as the text comes in, and the window stays on the first page so you can start reading at the top.
-- **The minimal popup shows formatted text too**, and can sit at the bottom of the screen like a footnote.
-- **Proper fonts for Arabic, Persian, Urdu, Hindi (and other Devanagari languages) and emoji**, with nothing to install. Right-to-left text reads in the right direction.
-- **You decide which names an X-Ray underlines.** A new screen, Names and matching…, can stop a name from being underlined, or underline it only when it is written with a capital.
-- **X-Rays tell you more**: a Conclusion at the end of the book, where a name first appears and where you last saw it, and a new short preset, Who's who.
-- **Pictures have one popup** for a note to guide the picture, the X-Ray entries to draw from and every picture setting.
-- **New models** from Anthropic, OpenAI, Google and others, **and a new provider**, Amazon Bedrock.
-- **Deleting a book keeps its notebook**, and backup and restore take better care of what you made.
-
-## Changes
-
-- **Answers no longer scroll by themselves.** A new answer stays on its first page while the rest arrives, and you turn the pages. To have it follow the text again: Settings → Chat & Export Settings → Streaming → Auto-scroll Streaming, or tap Autoscroll in the window for one answer. An X-Ray being built is still followed.
-- **Formatting shows while the answer arrives.** Markdown While Streaming, in the same menu, turns it off.
-- **When a chat opens on its newest reply, the reply starts on a page of its own.** Your question is on the page before it.
-- **Three right-to-left switches are gone** (Auto RTL mode for Chat, Text Mode for RTL Dictionary, Text Mode for RTL Translate). Right-to-left text now displays properly in the normal view: each paragraph, list and table in its own direction, also where Arabic is mixed with English. A dictionary window for a right-to-left language now opens formatted, where it used to open in plain text. If you prefer plain text, Text Mode for Dictionary and the MD ON / TXT ON button are still there.
-- **AI merge between books is experimental for now.** It is a paid step that combines the X-Rays of two books, and it can attach a name to the wrong entry; how often has not been measured yet. The app no longer offers it by itself and the Group Hub has no row for it, but you can still start one from an X-Ray's Link and merge… menu. What the earlier books of a series know is still carried into the later ones automatically, for free.
-- **Some default models changed.** If you never picked a model yourself, you move to your provider's new default, and a notice tells you once: OpenAI now defaults to GPT-6.1 Terra, Mistral to Mistral Large 4, Kimi to Kimi K3 and Qwen to Qwen4-Max, among others. A model you picked yourself stays, unless its provider retired it: then it moves to the replacement, also with a notice.
-- **Pictures: your chat model now writes the picture's description (its prompt).** It follows the book more closely than the fast model did, and it is slower and costs more. To go back: Settings → Advanced → Image Generation → Prompt writer.
-- **Quick Explain uses your domain and the book's Background note**, as Explain does. To switch that off, hold Quick Explain, tap Edit… and set its Domain to None.
-- **Deleting a book keeps its notebook.** It moves to the KOAssistant notebooks folder, a message says where, and Browse Notebooks lists it. The book's chats and saved results are still deleted with the book, and a whole folder deleted in KOReader still takes the notebooks inside it along.
-- **The X-Ray action's long-press menu no longer offers Without book info.** It did not fully work: an X-Ray built in checkpoints still sent the book's title. To build an X-Ray that never names the book, set Book info to None for that book (Book Settings → Privacy & Data).
-
-## New and Improved
-
-### Chat windows
-
-- Dots move after the window's title until the answer is complete, and the window no longer jumps when the answer finishes.
-- Numbered lists keep their numbers (no more 1, 1, 1), and checklists show boxes (☐ ☑).
-- A message you typed on several lines is shown that way, and a highlight of several paragraphs keeps its paragraphs.
-- Your place in a chat is kept when you turn the device, resize the window or switch between Markdown and Plain Text, and the reply box, Save Chat and New Tag stay on top with what you typed. On Kobo and Kindle models with a rotation sensor, the chat window now turns with the device.
-- Minimal popup: set to Always, it scrolls a long answer. Hold a word in it to look the word up, or select more text for the usual menu. The new Popup Style setting (Settings → Minimal Popup) chooses between a floating box and a panel at the bottom of the screen.
-- A new setting picks the font for Arabic-script text: Settings → Display Settings → Rendering → Right-to-left text font.
-
-### X-Ray
-
-- A new screen for an entry's names, **Names and matching…** (in the entry's More… menu). Any name can be switched off, so a name that is also an everyday phrase stops marking ordinary sentences, or set to capitals only, so a character called Will is not underlined in every "will". KOAssistant also decides the capitals question by itself from how the book writes each name, and the screen shows what it counted.
-- An X-Ray that reaches the end of the book ends with a **Conclusion** instead of Current State. An X-Ray that is already at 100% gets one when it is rebuilt.
-- The creation form explains each way of building under the option you pick: what you get and what it costs. A line under the checkpoint options says what spoiler protection will show you (tap it to change the setting), and another warns when a fast model is a poor fit for your choice. The form now fits on an e-reader's screen without scrolling.
-- A new preset, **Who's who**: just the cast, one line each. The shortest and cheapest X-Ray.
-- An X-Ray's last section is called **Current State** in every setting (some screens said "status block"), the Categories button lists what is ticked instead of a preset's name, and Info (in the X-Ray's ☰ menu) shows what an X-Ray was built with.
-- Names with an apostrophe or a hyphen (King's Landing, Mary-Jane) are found in books that print curly apostrophes and typographic hyphens.
-- A change to an X-Ray shows in the page's underlines right away, with no page turn.
-- When you read along, a new character who shares a name with one already in the X-Ray gets an entry of their own instead of taking over the other one's.
-- An entry's page shows **First appears** and **Last seen** with chapter and page (EPUB). With spoiler protection on, Last seen stops where you have read.
-- When a word on your page is underlined because it matches someone who appears only later in the book, the card lets you switch that underline off without telling you who it is.
-
-### Series and groups
-
-- Carried entries stay in step with your groups. If you take a book out of a group, delete a group, change its kind or reorder a series, each X-Ray lets go of what it carried from books it no longer takes entries from. Entries you carried or added by hand stay, and so does what an AI merge added.
-- In a series, the Group Hub asks before it opens a later volume than the one you came from.
-
-### Dictionary and translation
-
-- KOReader's own dictionary can be reached while the dictionary bypass is on: use the Dictionary row in the highlight menu (a very long press on a word opens that menu). It also opens for a word that is an X-Ray name, as does Dictionary in KOAssistant's own selection popup.
-- Translate Page shows the page's paragraphs apart instead of as one block. (A PDF page keeps its lines joined, as before.)
-
-### Pictures
-
-- Generate Image, Illustrate… and a gallery picture's Image settings… all open the same popup: a note to guide the picture, the X-Ray entries to draw from, then Prompt, Style, Shape, Detail, Provider and Model.
-- A note that names a character or a place brings in that X-Ray entry, so a passage that only says "she" can still be drawn right.
-- A picture remembers which X-Ray entries it shows, and an entry's More… menu has Pictures (N)… to see them.
-- Pictures invent less: when the text does not say where a moment happens, the background stays simple.
-- A picture appears sooner on a slow e-reader once the provider has answered.
-
-### Models and providers
-
-- New models: Claude Fable 5.2; GPT-6.2 Sol and Astra, and GPT-6.1 Terra; Gemini 4 Carbon and Hydrogen; Qwen4-Max; Kimi K3 and K3.1 Pro; Mistral Large 4; and the picture models gpt-image-2.6-flare (OpenAI's default) and gpt-image-2.6-sunburst. OpenRouter and similar services list the same models.
-- **Amazon Bedrock** is a new provider, contributed by a user (#113): enter a Bedrock API key and pick your region under Settings → Advanced → Provider Settings. For now its answers appear all at once instead of word by word, and the reasoning settings have no effect on it.
-- API keys (#125): the key window reminds you to check the start of a key you copied inside KOReader, where a selection can miss the first characters. An "API key not valid" error now shows which key was sent: its name, its first 3 characters and its length.
-- X-Rays, summaries and other saved results built with Claude cost less: about 18% for an X-Ray of a whole book on Claude Sonnet 5.5.
-
-### Actions and settings
-
-- An action run on one section of a book (a summary, a quiz, the Reading Guide and others) now tells the model that it is looking at that section, not at the whole book. Small models used to reply that they could not summarize a whole book from one chapter.
-- Built-in actions that leave your domain out (Translate, Fact Check and others; the wiki lists them) can now be set to use it: choose Global for Domain in the action's settings.
-- The highlight menu shows up to 30 KOAssistant actions (15 before).
-
-## Fixed
-
-### Crashes and freezes
-
-- A rare crash that closed KOReader a few seconds after work in the background finished: the indexing of names after an X-Ray is built or its book opened, Fetch models, Test provider, an update check, a book search, a picture request.
-- A freeze when the screen turned, or the window was resized, while the chat input was open.
-- On Android e-readers that go to sleep a few seconds after the last touch (a Boox, for one), a lookup, a download or a book search stopped until you touched the screen. Waiting screens now keep moving, which keeps the device awake (#126).
-- Fetch models and Test provider froze the app while they ran. They now show their progress, and a tap stops them (#126).
-- KOReader could crash on text with a broken character (a held word, a lookup), and when Generate Image was tapped on a highlight that crossed an indented paragraph.
-- KOReader started slowly every time for people who have used the plugin since before v0.22.0, when one book's data could not be moved during that update.
-- KOReader froze for seconds on a book with thousands of X-Ray entries (a long series).
-- The Reading position, Library and Reading habits rows of Book Settings → Privacy & Data crashed on their For this book tab, and the quiz window could crash on Show Answer.
-
-### Chat windows
-
-- Two formatted words in a row (bold then italic, two links) lost the space between them, since v0.24.0.
-- An answer with a command or code under a numbered step could show as unformatted text.
-- A word in a narrow table column could be split over two lines.
-- Emoji sent by some local or self-hosted AI servers came out as broken characters, in the window and in the saved chat.
-- The Plain Text view opened a few lines above the newest reply.
-- The last words of an answer could be missing with some providers.
-- A request to answer in another language ("answer in Arabic") was often ignored.
-
-### X-Ray
-
-- After a Library, Series or Group chat had been opened, X-Rays were shown but not saved and checkpoint builds stopped, until KOReader was restarted (#123).
-- The Preset, Categories, Depth, Type and Carried Entries rows under Settings → Reading & Library → X-Ray did nothing in v0.24.0 and v0.24.1 (#123).
-- With spoiler protection on, an X-Ray built in checkpoints could, in rare cases, show a version that reached past where you had read.
-- A chat or an AI Wiki article about an X-Ray entry of another book than the open one used the open book's spoiler setting, domain and languages.
-- With Card Shows: Full entry, the X-Ray card showed only the description. It now shows the entry's full text.
-- A short name was counted inside longer words: in Vietnamese, Hindi and other Indic scripts, polytonic Greek and Georgian, and in PDFs ("Ann" in "Hannah").
-- Look up in X-Ray could ignore a name's Not matched or Capitals only choice, and missed names typed in another case in Cyrillic, Greek and accented Latin letters.
-- Mentions and Chapter Appearances could wait for ever after the underlines had been turned off.
-- A chat started from an X-Ray entry with one of the action buttons was missing from the X-Ray chats row.
-- After an X-Ray was updated or rebuilt, AI merging the series ran, and charged for, merges that were already done.
-- A long checkpoint build pauses again for your review before an unusually large step; that safeguard had stopped working.
-- The confirmation before an X-Ray is rebuilt in checkpoints promised that the old version would be archived even when version archiving was off.
-- After Delete All, a book's automatic X-Ray could start again by itself.
-- In a group with thirteen or more X-Rayed books, every page turn was slow.
-
-### Privacy and spoilers
-
-- With Book info on None, sending your notebook revealed the book's title: the title line at the top of the notebook went along. It is no longer sent.
-- With Book info on Title only, some actions still sent the author's name.
-- Page bookmarks were sent along with your highlights.
-- A saved result made from your notes was treated as holding highlights only. It now asks before your notes are shared again, when you chat about it, attach it or update it; pinned answers ask the same way.
-- An X-Ray that was built with your highlights could not be continued when Highlights was set to Ask.
-- AI Wiki from a highlight or the dictionary popup silently left out the text around the selection instead of asking.
-- After you cancelled the question about sharing your data, the options you had picked for that cancelled action (another model, a part of the book) could still apply to your next request.
-- If you had switched the Spoiler chip off in a chat, an action started afterwards from the file browser, or from Quick Actions right after a library chat, could run without spoiler protection. A later part of the book that you confirmed for one message also switched the spoiler reminder off for the first message of your next chat.
-- In Chinese, Japanese, Hindi and Arabic text, "the sentence around your selection" was the whole paragraph.
-- The Reading position setting now says when your position is sent. The setting itself did not change.
-
-### Chats and attachments
-
-- Every reply in a chat also sent your first question a second time, so chats cost more than they should.
-- Some answers could damage your saved chats so that they would not open. They open again.
-- Add to Notebook could write into the wrong book's notebook: in a saved Summary or Recap opened after you had continued another book's chat from Chat History.
-- After a chat about another book from the file browser, the dictionary popup's Look up in X-Ray and Generate Image buttons, the dictionary bypass and the X-Ray card could act on that book instead of the open one.
-- A chat about a saved result that you started with another model ran on your main model once the question about your data had been answered.
-- Library chats could not be tagged.
-- Text with a word in curly brackets, such as "{title}", in a selection, a typed message or the book's text had that word replaced before it was sent.
-- A scanned PDF with no text was sent as empty pages. An action now says that no text could be extracted.
-- Attachments waiting in the chat box when you ran an action that takes none were sent later with your first reply. They are now dropped, and a message says so. A text file that is not UTF-8 is refused instead of being sent as unreadable characters.
-
-### Providers and answers
-
-- An answer cut off at the provider's length limit could be saved as if it were complete (an X-Ray, a summary). It is now recognized as cut on every provider.
-- On e-readers and Android, an error that arrived in the middle of an answer lost the provider's own reason: an account that was out of credit was told it had sent too many requests.
-- A reasoning level that your model does not offer made the request fail. The model's default level is used instead.
-- A key you add in the API key window is used right away. Before, a second key waited until you tapped it in the key list, so replacing a dead key kept sending the old one (#125).
-- Test provider called correct answers from OpenAI and DeepSeek unreadable.
-- Saving a first API key switched the provider if you used the OpenAI Subscription, Ollama or a key in configuration.lua.
-- Answers from some self-hosted AI servers were marked as stopped early, so X-Rays and other results were not saved.
-
-### Actions and menus
-
-- Saving one of your own actions keeps everything you did not change. Before, every Save dropped the action's domain, temperature and several other settings. A built-in action saved with nothing changed stays a built-in and keeps following updates.
-- A custom_actions.lua file with an error removed its actions from every menu for good. Their places are now kept, and a notice names the error and its line.
-- Deleting one of your actions removes its gestures and clears a dictionary bypass that pointed at it. Settings → Gestures lists a gesture whose action is gone, so you can remove it.
-- The X-Ray popup and the other result popups end with Close instead of Cancel: closing them cancels nothing, and a build that is running goes on.
-- Cancelling a section list, the reasoning model list or the Quick Answer preset's model lists returns you to the popup you came from instead of leaving you on the page.
-- A new domain or behavior could silently take the place of one you had deleted, in the books and actions that used the deleted one.
-
-### Backups, notebooks and updates
-
-- A backup that could not be written completely (a nearly full card) reported success. It now fails and says why.
-- A restore in Merge mode replaced what you had made after the backup. It now keeps your newer groups, your general and library pinned answers and your own domains, behaviors and providers.
-- A restore that failed halfway could report success, or say "rolled back" while newer chats or groups were gone.
-- After a restore, the next settings change could write the old settings back, and groups or the menu places of your actions could be overwritten.
-- Changing where notebooks are saved could lose a notebook when the copy failed (a full card).
-- A failed automatic update check was tried again every time you opened or closed a book. Attempts are now at least 30 minutes apart (#121).
-
-And many smaller fixes.
-
-## How You Can Help
-
-- **Bug reports, device reports and feature requests**: [open an issue](https://github.com/zeeyado/koassistant.koplugin/issues) and say which device you use.
-- **Translations**: review passes on [Weblate](https://hosted.weblate.org/engage/koassistant/).
-
-Every feature is described in the [wiki](https://github.com/zeeyado/koassistant.koplugin/wiki).

@@ -1,3 +1,22 @@
+# v6.6.0-beta.4 · 2026-12-30
+
+## What's New in v6.6.0-beta.4
+
+- **Dedicated Wikipedia Language Switcher & Configuration** (suggested by u/uanitasuanitatum): Added a dedicated Language button (with new Editorial Line and Bold Duotone Globe icons) to Floating Wikipedia cards. Tap it to switch between active Wikipedia languages or open **Configure languages...** to set comma-separated language codes (saved directly to KOReader's `wikipedia_languages`), while keeping the bottom-left `Wikipedia EN` menu focused on article results.
+- **KOAssistant Action Discovery & Semantic Icons** (reported by u/Longjumping_Ad_1177): Expanded external plugin discovery to include KOAssistant highlight-dialog actions (`+note`, `AI Wiki`, `Chat (KOA)`, `Deep Analysis`, `Dictionary (KOA)`, `Quick Define`), mapped each action to a distinct semantic icon, and added Spanish, Italian, and Portuguese label matching.
+- **Kindle & Small Menu E-Ink Contrast** (reported by u/Longjumping_Ad_1177): Switched inactive Kindle tab text and Small Menu button text to pure black and removed dimming from inactive Kindle tab icons for crisp readability on e-ink displays (disabled tabs remain gray and non-interactive).
+- **Vocabulary Builder Multi-Word Filter** (reported by u/Longjumping_Ad_1177): Multi-word selections no longer auto-save into KOReader's Vocabulary Builder while Floating Dictionary is active with Smart Highlight disabled (manual Save continues to work as expected).
+- **Wikipedia Height & Prose Typography** (suggested by u/Ramo_Rami): Fixed the Wikipedia custom card height `SpinWidget` so `Set` is enabled immediately at the 75% default, and added `dict_justify` alignment plus paragraph indentation and spacing to Floating Wikipedia summaries.
+- **Live Corners on Customize Appearance** (suggested by u/Ramo_Rami): The Customize appearance modal frame now updates its own outer corner radius live as you switch Popup corners or Style.
+- **Highlight Lifecycle, Cascade & Small Menu Fixes** (reported by u/uanitasuanitatum): Keeping Save open no longer leaves words stuck highlighted, Vocab/Settings actions clear the page highlight cleanly, cascade lookups handle vararg-wrapped `onLookupWord` hooks (such as X-Ray), and the Small Menu closes automatically on cascade steps or when a rebuilt card overlaps it.
+
+## What to Test
+
+- [ ] **Wikipedia Language button**: Open a Floating Wikipedia card in Kindle and Classic/Kobo/Compact, tap the Globe icon, configure languages (e.g. `en, it, de`), switch languages, and verify the bottom-left `Wikipedia EN` menu lists only article results.
+- [ ] **Small Menu & cascade**: Open a dictionary card with the Small Menu visible, then trigger a cascade lookup or swipe dictionaries and verify the Small Menu dismisses cleanly without overlapping the card.
+- [ ] **KOAssistant buttons**: Check `Button Bar` and the popup toolbar with KOAssistant enabled to confirm individual actions appear with distinct icons.
+- [ ] **Vocabulary Builder filter**: With Smart Highlight off and KOReader `Auto add new words` on, look up a multi-word phrase, close the card without tapping Save, and verify the phrase is not auto-saved.
+
 # v6.6.0-beta.3 · 2026-12-30
 
 ## What's New in v6.6.0-beta.3

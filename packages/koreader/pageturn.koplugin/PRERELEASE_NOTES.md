@@ -1,3 +1,31 @@
+# v0.4.1-beta.1 · 2026-12-30
+
+**This is a test version,** for screens where old letters stay visible after a page turn, such as the Kobo Libra Colour. If your pages look clean, stay on 0.4.0: nothing else is new here.
+
+**New: Page turn clean-up.** Open a book, then **Taps and gestures**, **Page turns**, **Page turn clean-up**:
+
+| | |
+|---|---|
+| **Normal** | the same as 0.4.0 |
+| **Firm** | the page moves in slower, stronger steps |
+| **Soft wipe** | the page turns light grey for a moment, then white |
+| **Strong wipe** | the same, with a darker grey |
+| **Blink** | a full refresh after every turn with the finger |
+
+Taps are not changed by any of these. In night mode the two wipes do nothing.
+
+These have only been tried in the PC simulator, which can't show old letters. So nobody knows yet which one helps.
+
+**How to test**
+1. Set KOReader's **Full refresh rate** to **Never**, so that it doesn't clean the page in between. Remember what it was.
+2. Pick a clean-up, and turn about 5 pages with quick swipes. Stop on a page with a lot of white, such as the end of a chapter.
+3. Can you still see old letters? Does the way it cleans up bother you?
+4. Do the same with the others, then set the refresh rate back.
+
+Please tell me in the [issues](https://github.com/athrvk/pageturn.koplugin/issues) or on Reddit which e-reader you have and which one looked best.
+
+**Install:** in Storefront, search for "pageturn" and open its versions. Switch on **Allow pre-release updates**, then choose 0.4.1-beta.1. Or download `pageturn.koplugin.zip`, unzip it, and replace the folder `pageturn.koplugin` in `koreader/plugins/`. Then restart KOReader. To go back, install 0.4.0 the same way.
+
 # v0.4.0-beta.1 · 2026-12-30
 
 **This is a test version.** It has only been tried in the PC simulator so far, not on a real e-reader. If you'd rather wait, stay on 0.3.0.

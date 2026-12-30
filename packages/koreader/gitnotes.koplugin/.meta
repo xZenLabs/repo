@@ -1,0 +1,27 @@
+# Gitnotes plugin for KOReader
+# https://github.com/artengin/gitnotes.koplugin
+# zenpm:auto-scraped
+id=gitnotes
+name=Gitnotes
+version=0.3.0
+description=KOReader plugin that syncs Markdown notes from GitHub to your e-reader, with working wikilinks, images and Obsidian formatting
+author=artengin
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/artengin/gitnotes.koplugin
+stars=5
+updated_at=2026-12-30T20:01:13Z
+published_at=2026-12-25T15:09:24Z
+prerelease_version=0.1.0-rc.1
+prerelease_published_at=2026-12-19T17:51:56Z
+readme_url=packages/koreader/gitnotes.koplugin/README.md
+readme_hash=bc0d609efbd985aad542624c57d38b3ddaee2bb9
+release_notes_url=packages/koreader/gitnotes.koplugin/RELEASE_NOTES.md
+release_notes_hash=f6380a590336d8720b040735d90454e0875d9387505a09dcda06fd15b32d6a39
+prerelease_notes_url=packages/koreader/gitnotes.koplugin/PRERELEASE_NOTES.md
+prerelease_notes_hash=c7e3449a03b5681580e8b7378779a7451d7e75b4a01c2073228d37ebd8c039c8
+releases=[{"tag_name":"v0.3.0","assets":[{"name":"gitnotes.koplugin.zip","url":"https://github.com/artengin/gitnotes.koplugin/releases/download/v0.3.0/gitnotes.koplugin.zip","size":64662,"digest":"sha256:2a8c1588a6861efe947f3c8296493a010fc4bf1b0bc9b8c2ef08886794561aef"}]},{"tag_name":"v0.2.1","assets":[{"name":"gitnotes.koplugin.zip","url":"https://github.com/artengin/gitnotes.koplugin/releases/download/v0.2.1/gitnotes.koplugin.zip","size":53481,"digest":"sha256:b3baaf945358c07977ccbb387b56612d8369f5e04d323d368c241314081b02fb"}]},{"tag_name":"v0.2.0","assets":[{"name":"gitnotes.koplugin.zip","url":"https://github.com/artengin/gitnotes.koplugin/releases/download/v0.2.0/gitnotes.koplugin.zip","size":38733,"digest":"sha256:67d6e4135bd58df604cb68a39fa8119046e04ab7b87233da8ca330d850e44fba"}]},{"tag_name":"v0.1.0","assets":[{"name":"gitnotes.koplugin.zip","url":"https://github.com/artengin/gitnotes.koplugin/releases/download/v0.1.0/gitnotes.koplugin.zip","size":34809,"digest":"sha256:c22affa18165b0bc6d8eb08e623758f9e2f00224b5731b460de855bdfcc7da82"}],"name":"v0.1.0"},{"tag_name":"v0.1.0-rc.1","assets":[{"name":"gitnotes.koplugin.zip","url":"https://github.com/artengin/gitnotes.koplugin/releases/download/v0.1.0-rc.1/gitnotes.koplugin.zip","size":34809,"digest":"sha256:c22affa18165b0bc6d8eb08e623758f9e2f00224b5731b460de855bdfcc7da82"}],"name":"v0.1.0-rc.1","prerelease":true}]
+source_type=release
+source_asset=gitnotes.koplugin.zip
+size=64662

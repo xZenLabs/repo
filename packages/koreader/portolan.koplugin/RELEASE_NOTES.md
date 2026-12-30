@@ -1,3 +1,20 @@
+# v0.6.0 · 2026-12-30
+
+**Take a book off the chart.** Exported notes, a manual or a copy of a book under another title can become islands, too. Tap such an island and choose *Take off the chart*. The chart is drawn again without it. If it is your sleep screen, that follows a little later.
+
+- Nothing is deleted. The file and KOReader's reading statistics stay as they are.
+- To bring a book back, open *Books taken off the chart* in the Portolan menu and remove its tick.
+- Portolan remembers the title and the author, so notes stay off the chart when they are exported again under the same name.
+- The other islands keep their shapes, but they may move.
+
+The idea came from the reader who also asked for [the red tents](https://github.com/wesleysmyth/portolan.koplugin/issues/1). Thank you!
+
+![Three screens, one after the other: the dialog of the tapped island with the button "Take off the chart", the question that says nothing is deleted, and the chart drawn again without that island](https://raw.githubusercontent.com/wesleysmyth/portolan.koplugin/main/docs/take-off.png)
+
+I tried this in KOReader for Linux, not on a real e-reader.
+
+**Install or update:** with the App Store or Storefront plugin in KOReader (look for *portolan*), or unpack `portolan.koplugin.zip` into `koreader/plugins/`. Then restart KOReader.
+
 # v0.5.0 · 2026-12-30
 
 Two changes to the signs on the chart. Both were asked for in [the first issue of this project](https://github.com/wesleysmyth/portolan.koplugin/issues/1), by a reader with a Kobo Libra Color. Thank you!
@@ -52,15 +69,3 @@ The pictures are the same, point for point. The files are a little larger, 7% in
 The automatic tests now run at the screen sizes of 6 and 7 inch readers. If you use Portolan on a real one, please [tell me](https://github.com/wesleysmyth/portolan.koplugin/issues) how long the drawing takes and how it looks.
 
 **Install or update:** from App Store or Storefront inside KOReader (look for *portolan*), or unpack `portolan.koplugin.zip` into `koreader/plugins/` and restart KOReader.
-
-# v0.3.0 · 2026-12-27
-
-Suggested by a reader on r/koreader: books by the same author can now lie together on the chart.
-
-Switch on **Keep an author's books together** in the Portolan menu. Then an author's islands are neighbours, with the books of a series side by side. The book you read last still comes last, so the ship stays at the end of the voyage. The sleep screen follows the switch.
-
-It is off by default. As long as it is off, your chart looks exactly as before, and either way every island keeps its shape.
-
-**Install or update:** from App Store or Storefront inside KOReader (look for *portolan*), or unpack `portolan.koplugin.zip` into `koreader/plugins/` and restart KOReader.
-
-Tested in the official KOReader v2026.07.1 for Linux, not yet on a real e-reader. If you try it on yours, please [tell me](https://github.com/wesleysmyth/portolan.koplugin/issues) how long the drawing takes and how it looks.

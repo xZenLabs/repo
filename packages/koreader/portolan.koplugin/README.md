@@ -29,6 +29,8 @@ A portolan is a sea chart of the Middle Ages, drawn by hand from what sailors ha
 
 There is one chart for each year, and a second sheet when a year has many books. Swipe to change the sheet, tap an island to see its book, tap the sea to save the picture and for everything else. A new year comes to the front with its third book.
 
+**Is there something on the chart that doesn't belong there,** such as your exported notes or a manual? Tap its island and choose **Take off the chart**. Nothing is deleted, and the other islands keep their shapes. To bring a book back, remove its tick in the menu under **Books taken off the chart**.
+
 The islands lie in the order in which you read the books. If you'd rather see them by author, switch on **Keep an author's books together** in the menu: then books by the same author are neighbours, and among them the books of a series. The book you read last still comes last.
 
 **Draw the route from book to book** adds a dotted line over the sea from each book to the next, in the order of reading. Such a chart takes longer to draw.
@@ -80,5 +82,7 @@ luajit test/run.lua
 ```
 
 `test/koreader/run.sh` installs the plugin in a real KOReader on a virtual screen and uses it like a reader would: it reads a book, taps islands, saves pictures, goes to sleep and compares the sleeping screen with the chart, point by point.
+
+The same pen draws GitHub accounts: [Here be repos](https://github.com/wesleysmyth/here-be-repos) turns your repositories into islands, for your profile page.
 
 Licence: [MIT](LICENSE)
