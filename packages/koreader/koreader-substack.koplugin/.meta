@@ -1,0 +1,23 @@
+# Koreader Substack plugin for KOReader
+# https://github.com/amanattar/koreader-substack
+# zenpm:auto-scraped
+id=koreader-substack
+name=Koreader Substack
+version=source
+description=Read Substack posts in KOReader’s native EPUB reader, with offline downloads, highlights and automatic cleanup. No ZenOS required.
+author=amanattar
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/amanattar/koreader-substack
+stars=5
+updated_at=2026-12-30T12:01:08Z
+prerelease_version=1.1.0-beta.3
+prerelease_published_at=2026-12-19T12:07:01Z
+readme_url=packages/koreader/koreader-substack.koplugin/README.md
+readme_hash=1d98791d50f0239f4ae5f38844b7fcf2e59ffbdc
+prerelease_notes_url=packages/koreader/koreader-substack.koplugin/PRERELEASE_NOTES.md
+prerelease_notes_hash=f52094a69d2afa0a5153696ba285d51756ac2e7e7c0ff16dc90635e4201fb959
+releases=[{"tag_name":"v1.1.0-beta.3","assets":[{"name":"substack-native-v1.1.0-beta.3-source.zip","url":"https://github.com/amanattar/koreader-substack/releases/download/v1.1.0-beta.3/substack-native-v1.1.0-beta.3-source.zip","size":46769,"digest":"sha256:62eac57a1a4bafa6e3bc0f18ba34737305043be9a58320dc2874403f2d877c9f"},{"name":"substack.koplugin-v1.1.0-beta.3.zip","url":"https://github.com/amanattar/koreader-substack/releases/download/v1.1.0-beta.3/substack.koplugin-v1.1.0-beta.3.zip","size":35551,"digest":"sha256:0d061925a88bc8a4812343c9e22159d8766d434a4e35a0e8a876f7f1377de2c8"}],"name":"Substack Native v1.1.0-beta.3 · Menu fix","prerelease":true},{"tag_name":"v1.1.0-beta.2","assets":[{"name":"substack-native-v1.1.0-beta.2-source.zip","url":"https://github.com/amanattar/koreader-substack/releases/download/v1.1.0-beta.2/substack-native-v1.1.0-beta.2-source.zip","size":45884,"digest":"sha256:a914723055001f039da7a6b6665b37d97ff340cf9beec0494a6969aab8e9bb43"},{"name":"substack.koplugin-v1.1.0-beta.2.zip","url":"https://github.com/amanattar/koreader-substack/releases/download/v1.1.0-beta.2/substack.koplugin-v1.1.0-beta.2.zip","size":35198,"digest":"sha256:a6c652a760e2a2051e00d3d768f067c09537aac5da1c0e69654e8f280f4bda02"}],"name":"Substack Native v1.1.0-beta.2 · Optional reading statistics","prerelease":true},{"tag_name":"v1.1.0-beta.1","assets":[{"name":"substack-native-v1.1.0-beta.1-source.zip","url":"https://github.com/amanattar/koreader-substack/releases/download/v1.1.0-beta.1/substack-native-v1.1.0-beta.1-source.zip","size":44203,"digest":"sha256:2d6514ab9c75d1f44d20f6838ed1a003705a2d745ad63adb5d1db93bec197532"},{"name":"substack.koplugin-v1.1.0-beta.1.zip","url":"https://github.com/amanattar/koreader-substack/releases/download/v1.1.0-beta.1/substack.koplugin-v1.1.0-beta.1.zip","size":34033,"digest":"sha256:fada2734afb8fb245bdbb1b8b95e3e0da036c1961ec30e646842f800d170e0fd"}],"name":"Substack Native for KOReader v1.1.0-beta.1","prerelease":true}]
+source_type=source
+source_url=https://codeload.github.com/amanattar/koreader-substack/zip/refs/heads/main

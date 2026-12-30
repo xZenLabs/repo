@@ -1,3 +1,40 @@
+# v3.5.0 · 2026-12-30
+
+## What's New in v3.5.0 | KOnnotation Integration
+
+### Added
+
+- **KOnnotation preset labels**: reads `konnotation.koplugin` preset definitions (`format: 1`, both bundled and `<DataDir>/konnotation/presets/` overrides) in read-only mode. Resolves `category › label` on non-legacy books (and on highlights created at or after `konnotation_installed_at`), falling back to TomeDown color aliases and built-in labels (`kn_brown` mapped to `Brown`).
+- **KOnnotation sticker export**: discovers `figurinhas/` sticker packs (`png`, `webp`, `svg`, `jpg`, `jpeg`, up to 2 MB per file and 200 images per pack; loose user images under `minhas`; user packs override bundled packs). Adds **KOnnotation stickers** (`Image`, `Hide`, `Raw text`) both globally and per book, plus **Stickers folder** (default `stickers`, up to 3 nested levels, with automatic migration and cloud upload/cleanup).
+- **KOnnotation live sticker transforms**: reads `flip` and `rot` metadata from `KOnnotation._memory` in RAM when a book is open, with sandboxed fallback to `<DataDir>/konnotation/memoria.lua` validated by modification time and file size.
+  - Matches highlights by normalized XPointer endpoints (`sticker.pos0` and `pos1`), using timestamp (`dt`) only as a tie-breaker or fallback.
+  - Exports unique derived RGBA `.png` files (`name-fh.png`, `name-r90.png`, `name-fh-r180.png`, etc.) while leaving untransformed stickers untouched.
+  - Tracks flip and rotation transforms in `a.sticker_hash` so re-orienting an exported sticker invalidates the export cache and updates the Markdown link.
+- **Documentation and translations**: added KOnnotation setup, preset labels, sticker modes, and `Stickers folder` documentation across `README.md`, `OBSIDIAN.md`, `TUTORIAL.md`, and `docs/`, and updated `de.po`, `es.po`, `fr.po`, `it.po`, and `pt_BR.po`.
+
+### Changed
+
+- **Conditional KOnnotation menus**: `KOnnotation stickers` and `Stickers folder` are shown only when `konnotation.koplugin` is installed and enabled.
+- **Sticker placement in Markdown**: places KOnnotation sticker images between the highlight blockquote and context or notes across default, list-item, and editorial layouts, and strips sticker tokens from `00 - Reading Digest.md` and plain `.txt` exports.
+- **URL and path encoding**: `encodeRelPath` percent-encodes spaces, reserved CommonMark/HTML characters (`%`, `#`, `?`, `(`, `)`, `&`, `"`), and non-ASCII UTF-8 bytes without double-encoding existing `%XX` sequences.
+- **Cache format version**: bumped `hashBook` format version to `fmt:12`.
+
+### Fixed
+
+- Read live `open.doc_settings` in `buildBook` so KOnnotation preset changes on an open book apply immediately on export.
+- Deferred `a.sticker_hash` calculation until after Ink Away note merging so sticker tokens inside merged notes invalidate the export cache.
+- Added fallback mapping in `Konnotation.resolveLabel` for raw preset color keys (`brown` to `kn_brown`, `grey` to `gray`, `lilac` to `purple`, `turquoise` to `cyan`, without conflating native `pink`).
+- Normalized ISO-8601 `konnotation_installed_at` timestamps before comparing against KOReader space-separated `item.datetime`.
+- Wrapped `runExport` and `exportDigest` in `xpcall` cleanup so export sessions are always closed and any open progress dialog is dismissed on error.
+- Rejected 0-byte derived sticker PNGs during freshness checks and post-encode validation.
+- Fixed the broken `#install` anchor link in `TUTORIAL.md` to point to `README.md#installation`.
+
+---
+
+**SHA-256** (`tomedown.koplugin-v3.5.0.zip`): `24f222dcff655fbec637e79923ad54e15add4868dbe183184878a8421bd206b5`
+
+**Full Changelog**: https://github.com/imanubdesigner/tomedown.koplugin/compare/v3.4.1...v3.5.0
+
 # v3.4.1 · 2026-12-17
 
 ## What's New in v3.4.1 | Ink Away Memory Optimization & Stability Fixes
@@ -116,17 +153,3 @@ This release hardens file operations, plugin self-updates, and local QR cloud pa
 - **CI:** Retry Codeberg mirror pushes with backoff instead of failing on temporary outages.
 
 **Full Changelog**: https://github.com/imanubdesigner/tomedown.koplugin/compare/v3.2.2...v3.2.3
-
-# v3.2.2 · 2026-12-04
-
-## What's Changed in v3.2.2
-
-### Reliability and Security
-- Settings restore (`restoreSettingsFromFile`): reject Lua bytecode files and sanitize restored tables (maximum depth 8, stripping function, userdata, and thread values) before saving.
-- Update fallback (`curl`): add `--connect-timeout 10` and `-m 20` timeouts to both metadata and archive download requests.
-- Safe file writes (`replaceFile`): check the return value of `close()` on both temporary and direct writes, and remove leftover `.tmp` files if closing fails.
-
-### Documentation
-- Added the step-by-step Obsidian Sync guide (`docs/OBSIDIAN_SYNC.md`) with diagrams, a dedicated chapter in the web docs, and a summary section in `README.md`.
-- Added a note in `README.md` that cloud QR pairing uses plain HTTP over local Wi-Fi and should only be used on a trusted network.
-- Added a tip on KOReader custom highlight color name patches in the Universal Highlights web docs (Discussion #61).
