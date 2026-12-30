@@ -1,5 +1,9 @@
 # v4.0 · 2026-12-29
 
+I added the animation style pape⁠⁠⁠r option using the Pageturn plug⁠in.
+
+Here’s the link to the orig⁠inal plugin: https://github.com/⁠athrvk/pageturn.koplugin⁠⁠⁠⁠
+
 # v3.2 · 2026-09-26
 
 New configuration options:

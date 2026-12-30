@@ -9,9 +9,9 @@
 
 ![The same page turn at High, Medium, Low and Zero](https://raw.githubusercontent.com/athrvk/pageturn.koplugin/main/docs/screenshots/detail.png)
 
-**Which one?** If you like how it looks now, leave it on High. The lower levels are for older screens, where the moving page can leave grey traces: a reader with a Kindle Paperwhite (1st gen) saw fewer of them at the lower levels, but not none. Zero is brand new and hasn't been tried on an e-reader yet, so please say how it looks on yours.
+**Which one?** If you like how it looks now, leave it on High. The lower levels are for older screens, where the moving page can leave grey traces.
 
-For the cleanest page on a Paperwhite 1, also set **Full refresh rate** to **Every page** in KOReader.
+**On a Kindle Paperwhite (1st gen),** choose **Low**, and set **Full refresh rate** to **Every 6 pages** in KOReader. A reader who tried it all there says the upright line on the right no longer appears. Zero works there too, but leaves a mild shadow of the page before.
 
 Thanks to redwilier and Academic-Promise-536 on Reddit for the ideas and for testing.
 
