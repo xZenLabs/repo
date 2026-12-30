@@ -18,7 +18,7 @@ A portolan is a sea chart of the Middle Ages, drawn by hand from what sailors ha
 |---|---|
 | Island | A book. Its shape comes from title and author and never changes, so you will know it again next year |
 | Dotted line | Your way through the book |
-| Small tent, large tent | A day of reading, a week of reading, as many as fit on the line |
+| Small empty tent, large filled tent | A day of reading, a week of reading, as many as fit on the line. On a colour screen the large ones are red |
 | Cross | Finished |
 | Flag | This is how far you got |
 | Dashed coast | Not read yet |
@@ -32,6 +32,10 @@ There is one chart for each year, and a second sheet when a year has many books.
 The islands lie in the order in which you read the books. If you'd rather see them by author, switch on **Keep an author's books together** in the menu: then books by the same author are neighbours, and among them the books of a series. The book you read last still comes last.
 
 **Draw the route from book to book** adds a dotted line over the sea from each book to the next, in the order of reading. Such a chart takes longer to draw.
+
+**Put the flag on finished books** swaps two signs: a flag for every land you have conquered, and the cross marks the spot you have reached in the others.
+
+![Two islands of the sample chart, twice. Left, on a colour screen: the tents of the weeks are red, a flag marks how far Moby-Dick has been read, and a cross that Kidnapped is finished. Right, in grey and with the switch on: the same tents are dark, Moby-Dick has the cross and Kidnapped the flag](docs/signs.png)
 
 **Draw a symbol for each book's genre** puts one of these beside or below the name. Tap an island to read what its symbol means.
 
@@ -65,7 +69,7 @@ This works where KOReader has a sleep screen of its own: Kobo, Kindle (without a
 
 ## Compatibility
 
-**The first report from a real e-reader:** a reader on [r/koreader](https://www.reddit.com/r/koreader/comments/1yuw9bq/) says it works great so far on a Kobo Clara BW. I haven't tried it on a device myself. It is tested in the official KOReader v2026.07.1 for Linux, at the screen sizes of 6 and 7 inch readers. It is plain Lua and needs no network, so it should run wherever KOReader does. If you use it on a Kobo, Kindle, PocketBook or Android device, please [tell me](https://github.com/wesleysmyth/portolan.koplugin/issues/new?template=device.yml) how long the drawing takes and how it looks. A photo would help most, I don't have one of a real screen yet.
+**Reports from real e-readers:** it works great on a Kobo Clara BW, says a reader on [r/koreader](https://www.reddit.com/r/koreader/comments/1yuw9bq/), and on a Kobo Libra Color, says [another](https://github.com/wesleysmyth/portolan.koplugin/issues/1). I haven't tried it on a device myself. It is tested in the official KOReader v2026.07.1 for Linux, at the screen sizes of 6 and 7 inch readers. It is plain Lua and needs no network, so it should run wherever KOReader does. If you use it on a Kobo, Kindle, PocketBook or Android device, please [tell me](https://github.com/wesleysmyth/portolan.koplugin/issues/new?template=device.yml) how long the drawing takes and how it looks. A photo would help most, I don't have one of a real screen yet.
 
 ## For developers
 
