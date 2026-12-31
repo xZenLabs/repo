@@ -69,8 +69,9 @@ If something goes wrong, or your device is too slow for it, the plugin steps asi
   ![Right edge of the page on a Paperwhite 1: clean with Zero, a grey line down the side with Low](https://raw.githubusercontent.com/athrvk/pageturn.koplugin/main/docs/screenshots/paperwhite1.png)
 
   *Kindle Paperwhite (1st gen) after 10 pages without a full refresh: Zero on the left, Low on the right. Photos by redwilier on Reddit.*
-- **On the Kobo Libra Colour** a reader saw more traces than usual, and needed **Full refresh rate** on **Every page** for a clean look.
-- **Traces on an older screen?** Try a lower [page turn detail](#choose-how-much-is-drawn).
+- **On Kobos with a colour screen** the page moves in slower, stronger steps, because old letters stayed visible after quicker ones. In dark mode that isn't enough, so there the screen also blinks after every turn, unless **Full refresh rate** is on **Never** or **Avoid mandatory black flashes in UI** is on. If you still see old letters then, set **Page turn clean-up** to **Blink**. A reader tried this on a Libra Colour.
+- **Old letters still visible after a turn?** In the same menu, set **Page turn clean-up** to **Firm** for slower, stronger steps, or to **Blink** for a full refresh after every turn.
+- **Grey traces on an older screen?** Try a lower [page turn detail](#choose-how-much-is-drawn).
 - **Battery:** moving pictures cost a little more than a plain page turn. How much has not been measured yet.
 - **To switch it off:** open a book, then **Taps and gestures**, **Page turns**, **Page turn like paper**. The switch only shows while a book is open.
 

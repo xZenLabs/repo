@@ -1,3 +1,23 @@
+# v0.4.1 · 2026-12-31
+
+**Cleaner pages on Kobos with a colour screen.** On a Kobo Libra Colour, old letters stayed visible after turning the page with a finger. On colour Kobos the page now moves in slower, stronger steps, which leave much less behind. In dark mode that isn't enough, so there the screen blinks once after every turn. If you set **Full refresh rate** to **Never**, or switched on **Avoid mandatory black flashes in UI**, it doesn't blink.
+
+You don't have to set anything. On other e-readers nothing changes.
+
+**New setting: Page turn clean-up.** If old letters stay visible on your screen too, open a book, then **Taps and gestures**, **Page turns**, **Page turn clean-up**:
+
+| | |
+|---|---|
+| **Normal** | how it starts on most e-readers |
+| **Firm** | the page moves in slower, stronger steps; how it starts on colour Kobos |
+| **Blink** | a full refresh after every turn with the finger |
+
+So far one reader has tried this, on a Libra Colour. If you have another colour Kobo, please tell me how it looks in the [issues](https://github.com/athrvk/pageturn.koplugin/issues) or on Reddit.
+
+Thanks to quarl0w on Reddit, who tried every choice and took photos.
+
+**Install:** in Storefront, search for "pageturn". Or download `pageturn.koplugin.zip`, unzip it, and replace the folder `pageturn.koplugin` in `koreader/plugins/`. Then restart KOReader.
+
 # v0.4.0 · 2026-12-30
 
 **New: two columns turn like an open book.** The right page lifts, folds over the middle and lands on the left. Going back, the left page lifts and lands on the right. The next text is already on the back of the page while it turns, and a soft crease shows in the middle until the page has landed.
@@ -58,15 +78,5 @@ Thanks to redwilier on Reddit for the report, and for trying this version on a P
 **Switched off in Plugin management, the plugin now leaves the menu too.** Its line used to stay there, greyed out, until KOReader was restarted.
 
 Thanks to [Titaniiiic](https://github.com/Titaniiiic), who makes [TitanicBookFrames](https://github.com/Titaniiiic/TitanicBookFrames.koplugin), for finding both and trying out the first one. This version was otherwise tested in KOReader on a PC, not yet on my own Kindle.
-
-**Install or update:** in Storefront or the App Store plugin, search for "pageturn". Or download `pageturn.koplugin.zip`, unzip it, and replace the folder `pageturn.koplugin` in `koreader/plugins/`. Then restart KOReader.
-
-# v0.2.4 · 2026-12-29
-
-**Switching the plugin off in Plugin management now works right away.** Before, it kept turning pages until KOReader was restarted, even in the next book.
-
-If you switch it back on there, restart KOReader when it asks. The plugin's own switch hasn't changed: **Taps and gestures**, **Page turns**, **Page turn like paper**.
-
-Thanks to the reader who reported it.
 
 **Install or update:** in Storefront or the App Store plugin, search for "pageturn". Or download `pageturn.koplugin.zip`, unzip it, and replace the folder `pageturn.koplugin` in `koreader/plugins/`. Then restart KOReader.
