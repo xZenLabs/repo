@@ -1,3 +1,58 @@
+# v0.6 · 2026-12-31
+
+# v0.6
+
+Bookmarks are here. Page bookmarks show in their own tab, with their notes, next to your highlights and notes. There is also a new export page, there are more filters, and a lot of bugs are fixed.
+
+This is everything since v0.5.1.
+
+## New
+- Bookmarks tab, after All, Highlights and Notes. It only shows when a book has bookmarks, and a book with only bookmarks opens on it
+- Tap a bookmark to add or edit its note, go to the exact page, step to the previous or next bookmark, or delete it
+- Bookmarks have their own sort order and their own settings page with a preview
+- Export page with a preview of the file: Markdown or plain text, what to include, one file or one per book, file name and folder. Copy puts it on the clipboard. Bookmarks can be exported too
+- Filter by KOReader collection, author, series and language
+- Sort by last edited. The dates then show when you edited an annotation
+- After Go to highlight the list opens where you were, with the same filter, tab and page (until KOReader restarts)
+- Annotations button in a book's long-press menu, it opens that book's list. It only shows for books with annotations or bookmarks
+- One "Annotations" gesture for both places: in a book it opens that book, in the file browser all books. "Annotations: Bookmarks" does the same on the Bookmarks tab. Gestures you already set keep working
+- Optional: KOReader's own Bookmarks can open the Bookmarks tab here. Off by default
+- Dates page in Settings: short or long month names, 12 or 24 hour clock like KOReader, and when to show the year and the time
+- Translations: the plugin follows KOReader's language. Chinese (Simplified and Traditional) included (thanks GOSENGWONG, pull request #10), some newer texts are still in English. More languages can be added as a .po file in the `locale` folder
+
+## Changed
+- Underline and strikeout lines have the color of the highlight, like in the book. On a black and white screen they stay black
+- Highlight colors use the names and colors set in KOReader, on KOReader versions where you can change them
+- Filter & sort: the Notes row is gone (the tabs do that), Reset all keeps the tab, and sort has its own page
+- Books, Chapters and Tags pickers have no Select all, and count what the open tab shows
+- A saved filter also keeps the sort order of your bookmarks, and leaves you on the tab you are on
+- Swipes in the list only follow the plugin's own setting
+- With the scrollbar style, a list that fits on one page uses the full width
+- New note icon
+
+## Fixed
+- Two different books with the same title were seen as one book
+- Reload annotations keeps your filter, tab and page
+- When a note, color, style or delete can't be saved you get a message, and the note you typed is not lost
+- Books in KOReader's old format show their notes. You can edit them after opening the book once, before that an edit could get lost
+- Search ignores capitals in all languages, not only in English
+- Gestures passed on to KOReader no longer turn the page of the book behind the list or open a second list
+- Chapter heading on each page can be turned off
+- Rotating with a menu or annotation open no longer leaves the old one on screen
+- Cancel puts back the filter and the sort order you had
+- Invert highlights show when you filter on a color and a style together
+- Long words, long links and Chinese and Japanese text wrap better
+- With a line spacing below 0, short notes were a bit higher than planned, so a page could end up too full
+- The highlight and note counts in KOReader's statistics also stay right on the newest KOReader versions (nightly) when you add or remove a note
+
+## Faster
+- Opening the list again is a lot faster with many annotations, and so are page turns
+- The library scan checks far fewer files, you notice this most with many books
+
+The first time you open the list after updating is slower, because all books are read again once.
+
+Install: unzip into a folder named `annotationsviewer.koplugin` in KOReader's `plugins` folder and restart.
+
 # v0.5.1 · 2026-11-09
 
 ## New
@@ -83,7 +138,3 @@ Install: copy the `annotationsviewer.koplugin` folder from the zip to KOReader's
 * @SethMilliken made their first contribution in https://github.com/xblain/annotationsviewer.koplugin/pull/1
 
 **Full Changelog**: https://github.com/xblain/annotationsviewer.koplugin/compare/v0.2...v0.3
-
-# v0.2 · 2026-01-31
-
-**Full Changelog**: https://github.com/xblain/annotationsviewer.koplugin/compare/v0.1...v0.2

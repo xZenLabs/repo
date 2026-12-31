@@ -1,3 +1,17 @@
+# v0.6.0 · 2026-12-31
+
+<!-- Release notes generated using configuration in .github/release.yml at 984801fe9092ee2dfebe16a315c5cb5647ae05b9 -->
+
+## What's Changed
+### Other Changes
+* Link Pagefold at the top of the README by @nhoelterhoff in https://github.com/nhoelterhoff/githubsync.koplugin/pull/30
+* Create or connect a library in the first setup (v0.6.0) by @nhoelterhoff in https://github.com/nhoelterhoff/githubsync.koplugin/pull/31
+* Add the agent skills to new libraries and keep book text quoted by @nhoelterhoff in https://github.com/nhoelterhoff/githubsync.koplugin/pull/32
+* Prepare releases as drafts that a maintainer publishes by @nhoelterhoff in https://github.com/nhoelterhoff/githubsync.koplugin/pull/33
+
+
+**Full Changelog**: https://github.com/nhoelterhoff/githubsync.koplugin/compare/v0.5.0...v0.6.0
+
 # v0.5.0 · 2026-12-29
 
 <!-- Release notes generated using configuration in .github/release.yml at v0.5.0 -->
@@ -62,14 +76,3 @@ Versions up to 0.4.0 did not verify HTTPS certificates. Someone on the same netw
 
 
 **Full Changelog**: https://github.com/nhoelterhoff/githubsync.koplugin/compare/v0.3.2...v0.3.3
-
-# v0.3.2 · 2026-12-25
-
-## What's Changed
-* fix: update menu path copy in plugin UI, docs, and issue template by @nhoelterhoff in https://github.com/nhoelterhoff/githubsync.koplugin/pull/12
-* feat: add headless KOReader Linux E2E test harness and CI job by @nhoelterhoff in https://github.com/nhoelterhoff/githubsync.koplugin/pull/11
-* feat: add e-ink images, editor's note, numbered covers, and Sunday edition to to_epub.py by @nhoelterhoff in https://github.com/nhoelterhoff/githubsync.koplugin/pull/13
-* chore: bump version to 0.3.2 by @nhoelterhoff in https://github.com/nhoelterhoff/githubsync.koplugin/pull/14
-
-
-**Full Changelog**: https://github.com/nhoelterhoff/githubsync.koplugin/compare/v0.3.1...v0.3.2

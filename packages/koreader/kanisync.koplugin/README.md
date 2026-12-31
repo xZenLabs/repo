@@ -1,10 +1,10 @@
 # Kanisync
 
-[![Contributors][contributors-shield]][contributors-url]
-[![Forks][forks-shield]][forks-url]
-[![Stargazers][stars-shield]][stars-url]
-[![Issues][issues-shield]][issues-url]
-[![GPL-3.0 License][license-shield]][license-url]
+![GitHub Release](https://img.shields.io/github/v/release/Saterz/kanisync.koplugin?include_prereleases)
+[![GPL-3.0 License](https://img.shields.io/github/license/Saterz/kanisync.koplugin)](https://github.com/Saterz/kanisync.koplugin/blob/main/LICENSE)
+![GitHub Downloads (all assets, all releases)](https://img.shields.io/github/downloads/Saterz/kanisync.koplugin/total)
+![Stargazers](https://img.shields.io/github/stars/Saterz/kanisync.koplugin?style=flat)
+[![AI Assisted](https://www.aihonestybadge.com/badges/ai-assisted-small.svg)](https://www.aihonestybadge.com)
 
 A KOReader plugin to sync your reading progress with [AniList](https://anilist.co)
 
@@ -72,14 +72,3 @@ This plugin would have not been possible without these awesome projects:
 
 - [KOReader](https://koreader.rocks)
 - [AniList](https://anilist.co)
-
-[contributors-shield]: https://img.shields.io/github/contributors/Saterz/kanisync.koplugin.svg?style=for-the-badge
-[contributors-url]: https://github.com/Saterz/kanisync.koplugin/graphs/contributors
-[forks-shield]: https://img.shields.io/github/forks/Saterz/kanisync.koplugin.svg?style=for-the-badge
-[forks-url]: https://github.com/Saterz/kanisync.koplugin/network/members
-[stars-shield]: https://img.shields.io/github/stars/Saterz/kanisync.koplugin.svg?style=for-the-badge
-[stars-url]: https://github.com/Saterz/kanisync.koplugin/stargazers
-[issues-shield]: https://img.shields.io/github/issues/Saterz/kanisync.koplugin.svg?style=for-the-badge
-[issues-url]: https://github.com/Saterz/kanisync.koplugin/issues
-[license-shield]: https://img.shields.io/github/license/Saterz/kanisync.koplugin.svg?style=for-the-badge
-[license-url]: https://github.com/Saterz/kanisync.koplugin/blob/main/LICENSE
