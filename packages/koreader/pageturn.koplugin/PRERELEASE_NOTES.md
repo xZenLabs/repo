@@ -1,3 +1,28 @@
+# v0.5.0-beta.1 · 2026-12-31
+
+**This is a test version.** It has been tested a lot in the PC simulator, but on only one real e-reader, a Kindle Paperwhite Signature Edition, and not yet with buttons, right-to-left books, PDFs or comics there. If you'd rather wait, stay on 0.4.1.
+
+**New: fold the corner.** Pull the top corner of the page inwards and hold still for a moment. The page stays folded, just as you left it, and it's bookmarked.
+
+![A folded page corner with a soft shadow, and the next page behind it](https://raw.githubusercontent.com/athrvk/pageturn.koplugin/fold/docs/screenshots/fold.png)
+
+- A fold is KOReader's own bookmark, so it's in your bookmark list. Bookmarks you already have show as a small fold.
+- Tap the corner to unfold it, or swipe a big fold back towards the corner.
+- Turn a folded page, and the fold goes with it.
+- If you like, a brighter front light gives the fold a darker shadow. That's off at first.
+
+**New: page-turn buttons turn the page like paper too.** This is on from the start. A calm press takes about half a second longer than before. Press quickly, or hold the button, and pages turn at once. You can switch it off in the menu.
+
+**New: more kinds of books.** Books read from right to left, and PDFs and comics when you set **View mode** to **page** and the page fits the width of the screen.
+
+**All settings are in one place now,** in plainer words: open a book, then **Taps and gestures**, **Page turns**, **Page turn like paper**. What you chose before stays as it was.
+
+**Please tell me:** which e-reader you have, whether folding feels natural, whether you ever fold a page by accident, and whether your buttons or Bluetooth page turner work. You can write in the [issues](https://github.com/athrvk/pageturn.koplugin/issues) or on Reddit.
+
+Thanks to watercolornpaper on Reddit for asking about buttons.
+
+**Install:** in Storefront, search for "pageturn" and open its versions. Switch on **Allow pre-release updates**, then choose 0.5.0-beta.1. Or download `pageturn.koplugin.zip`, unzip it, and replace the folder `pageturn.koplugin` in `koreader/plugins/`. Then restart KOReader. To go back, install 0.4.1 the same way.
+
 # v0.4.1-beta.1 · 2026-12-30
 
 **This is a test version,** for screens where old letters stay visible after a page turn, such as the Kobo Libra Colour. If your pages look clean, stay on 0.4.0: nothing else is new here.
