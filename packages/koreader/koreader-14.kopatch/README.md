@@ -16,13 +16,13 @@ Create the folder if it doesn't exist. The `2-` prefix is required: KOReader onl
 
 All patches work independently and together. If one fails to attach (for example, after a plugin update), it logs to `koreader/crash.log` and leaves things as they were. Each patch logs its version to `crash.log` on startup.
 
-**SimpleUI 3.2:** SimpleUI 3.2.0 renamed its files. SimpleUI Tweaks 2.16.7, Side Panel 1.0.45, Reading Log Tweaks 2.10.2, ReadMastery Notify 1.0.7 and Quick Shelf 1.6.6 work with 3.2 and with older SimpleUI. Older versions of these patches quietly lose their SimpleUI tweaks on 3.2, so update them together.
+**SimpleUI 3.2:** SimpleUI 3.2.0 renamed its files. SimpleUI Tweaks 2.16.13, Side Panel 1.0.45, Reading Log Tweaks 2.10.2, ReadMastery Notify 1.0.7 and Quick Shelf 1.6.6 work with 3.2 and with older SimpleUI. Older versions of these patches quietly lose their SimpleUI tweaks on 3.2, so update them together.
 
 **Upgrading from SimpleUI Mod:** the patch is now `2-simpleui-tweaks.lua`. Delete `2-simpleui-mod.lua` (a leftover copy is skipped, but there's no reason to keep it). Your saved settings carry over.
 
 | Patch | File | Requires | Version |
 |---|---|---|---|
-| [SimpleUI Tweaks](#simpleui-tweaks) | `2-simpleui-tweaks.lua` | simpleui.koplugin | 2.16.9 |
+| [SimpleUI Tweaks](#simpleui-tweaks) | `2-simpleui-tweaks.lua` | simpleui.koplugin | 2.16.13 |
 | [SimpleUI Side Panel](#simpleui-side-panel) | `2-simpleui-sidepanel.lua` | simpleui.koplugin | 1.0.45 |
 | [Reading Log Tweaks](#reading-log-tweaks) | `2-readinglog-tweaks.lua` | [readinglog.koplugin](https://github.com/stevenzamora1/reading-log) 1.4+ | 2.10.2 |
 | [Critter phrases](#simpleui-tweaks) | `critter-phrases.lua` | SimpleUI Tweaks, Reading Log Tweaks, Quick Shelf | 1.2.0 |
@@ -44,7 +44,7 @@ All patches work independently and together. If one fails to attach (for example
 | [Screenshot Timer](#screenshot-timer) | `2-screenshot-timer.lua` | none | 1.0.0 |
 | [Test Mode](#test-mode) | `debug/2-zz-test-mode.lua` | none (holds back ShelfSync, BookOrbit, Progress sync, Statistics, ReadMastery, SimpleUI when installed) | 1.0.5 |
 | [Custom Quotes for SimpleUI](#custom-quotes-for-simpleui) | `Quotes.lua` | simpleui.koplugin | 1.0.0 |
-| [BookOrbit Tweaks](#bookorbit-tweaks) | `2-bookorbit-tweaks.lua` | bookorbit.koplugin | 2.17.7 |
+| [BookOrbit Tweaks](#bookorbit-tweaks) | `2-bookorbit-tweaks.lua` | bookorbit.koplugin | 2.17.12 |
 | [OrbitShelf Tweaks](#orbitshelf-tweaks) | ~~`2-orbitshelf-tweaks.lua`~~ | bookshelf.koplugin + bookorbit.koplugin | discontinued |
 
 Versioning across the patches: `1.0.x` is a fix, `1.x.0` is a new feature, and `2.0.0` is a change that affects how existing saved settings or backups work.
@@ -65,7 +65,7 @@ Colour and typography control for the SimpleUI home screen, plus a Night Mode "d
 Settings: Tools → SimpleUI Tweaks (or Tools → Add-ons → SimpleUI Tweaks with the Add-ons menu installed).
 
 - **Modules:** text colour with a separate Night Mode colour, set for all modules and overridable per module. Recolour grey text, progress bar/ring/border colours per module, bold per module or all.
-- **Currently Reading:** swipe left/right to step through your most recent books still in progress (4 by default, 2-6; finished ones skipped), with dots on the cover showing where you are. Tap opens the book shown. **Open Book From Cover Only** (Modules, off by default; 2.14.14, working since 2.14.15): only a tap on the cover opens it, a tap anywhere else on the module does nothing; tap the wrong spot four times in a row and the critter tells you (cutely) to tap the cover. Keep missing and it keeps changing its tip (2.14.16).
+- **Currently Reading:** swipe left/right to step through your most recent books still in progress (4 by default, 2-6; finished and on-hold ones skipped), with dots on the cover showing where you are. Tap opens the book shown. **Open Book From Cover Only** (Modules, off by default; 2.14.14, working since 2.14.15): only a tap on the cover opens it, a tap anywhere else on the module does nothing; tap the wrong spot four times in a row and the critter tells you (cutely) to tap the cover. Keep missing and it keeps changing its tip (2.14.16).
 - **Tiny Critter bubble width** (SimpleUI 3.0): Modules → Critter Bubble Width — Default, **Dynamic**, Wide, Wider or Full Row, so longer lines fit on fewer rows. Its chat answers follow the bubble. **Dynamic** keeps SimpleUI's width for short lines and grows only as much as a long one needs (the critter and bubble then sit at the start of the row, like Full Row). With SimpleUI 3.0.3's pixel bubble, Dynamic counts its new shadow so the text still shows whole (2.14.17).
 - **Tiny Critter insights** (SimpleUI 3.0): Modules → Critter Insights, on by default. The critter tells you about your reading: your best reading day this month, book milestones this year (5, 10, 25, 50, 75, 100, then every 50), getting back on a roll after a break, the book you're on being 25 minutes or less from the end, the finish rate your yearly goal needs ("20 books to go, 69 days left. About one every 3 days catches you up.", worded for on pace or catching up), a gentle nudge after 3+ quiet days, and whether you read more on weekends or weekdays. They wait for the critter like its own reactions (book finished, comeback), at most 3 a day, and only when your stats back them: a milestone when you finish that book (once a year each), back on a roll once per comeback, a nudge once per quiet stretch, goal pace and weekend reading once a week (weekend reading needs 4+ weekend and 8+ weekday reading days in 8 weeks, and doesn't flip-flop). Best day is in minutes read. One statistics read a day, no timers. Its chat no longer suggests the same book twice in a day. Needs the critter's Reactions on.
 - **Side panel:** moved out in 2.14.6 — see SimpleUI Side Panel below.
@@ -646,11 +646,11 @@ It's on the patch updater (Check for Patch Updates → Extras) with its own vers
 
 ## BookOrbit Tweaks
 
-**File:** `2-bookorbit-tweaks.lua` · **Requires:** [bookorbit.koplugin](https://github.com/bookorbit/bookorbit) · **Version:** 2.17.7
+**File:** `2-bookorbit-tweaks.lua` · **Requires:** [bookorbit.koplugin](https://github.com/bookorbit/bookorbit) · **Version:** 2.17.12
 
 Settings live under **Tools → BookOrbit Tweaks** (or **Tools → Add-ons → BookOrbit Tweaks** when the Add-ons menu patch is installed).
 
-The menu is grouped (2.15.15): **Opening And Navigation** (Reopen BookOrbit At, Keep Open Through Sleep, Open Book Only From Buttons, Loop Pages, Second Swipe Opens Tools Menu), **Redraws And Flashing** (Draw BookOrbit Once On Open, Draw New Covers Once, Flash To Reduce Ghosting), **Night Mode** (Keep Covers Original, Keep Continue Reading Colour At Night), **Action Colours**, **Library Filter**, **Collections** (Add To Collection, Create API Key File, Forget Saved API Key, About The API Key), and **Server Management** (2.15.18: the Troubleshooting group is gone; the pill trace is in the BookOrbit diagnostic).
+The menu is grouped (2.15.15): **Opening And Navigation** (Reopen BookOrbit At, Keep Open Through Sleep, Open Book Only From Buttons, Cover Opens Book Details, Loop Pages, Second Swipe Opens Tools Menu), **Redraws And Flashing** (Draw BookOrbit Once On Open, Draw New Covers Once, Flash To Reduce Ghosting), **Night Mode** (Keep Covers Original, Keep Continue Reading Colour At Night), **Action Colours**, **Library Filter**, **Collections** (Add To Collection, Create API Key File, Forget Saved API Key, About The API Key), and **Server Management** (2.15.18: the Troubleshooting group is gone; the pill trace is in the BookOrbit diagnostic).
 
 ![BookOrbit Tweaks menu](images/bookorbit-tweaks-menu.png)
 ![BookOrbit Library Filter submenu](images/bookorbit-library-filter.png)
@@ -712,6 +712,10 @@ With the OrbitShelf plugin (1.2.12 on, its own **Add To Collection** setting on)
 ### Open Book Only From Buttons
 
 **Open Book Only From Buttons** (off by default) — on the dashboard, only the Resume / Download pill and the round play button open the book. A tap anywhere else on the Continue Reading tile (cover, title, progress) does nothing.
+
+**Cover Opens Book Details** (off by default, 2.17.8) — a tap on the Continue Reading cover opens the book's details instead of the book; Resume / Download still open the book. It is under Opening And Navigation.
+
+With OrbitShelf installed, OrbitShelf is main for these two options (2.17.11): it copies the setting once, the rows live in its BookOrbit Offline Use submenu, and the rows here stay visible, greyed out as **Set In OrbitShelf** and showing the OrbitShelf setting. A change made in OrbitShelf applies straight away, with no restart (2.17.12). Without OrbitShelf, both work here as before.
 
 ### Action colours
 

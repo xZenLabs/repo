@@ -6611,9 +6611,9 @@
       "source": "https://github.com/BrownTigerz/-KOReader.patches",
       "source_type": "source",
       "stars": "13",
-      "updated_at": "2026-12-29T21:08:52Z",
+      "updated_at": "2026-12-31T20:08:39Z",
       "readme_url": "packages/koreader/koreader-14.kopatch/README.md",
-      "readme_hash": "1066778720527acde8f5b46beb859594e4e21ffa",
+      "readme_hash": "ed37a986a5220eff92515ec8150752240eb59fe1",
       "versions_url": "packages/koreader/koreader-14.kopatch/versions.json",
       "assets": [
         {
@@ -6626,7 +6626,7 @@
           "arch": "any",
           "asset": "2-bookorbit-tweaks.lua",
           "url": "https://raw.githubusercontent.com/BrownTigerz/-KOReader.patches/main/2-bookorbit-tweaks.lua",
-          "size": "226607"
+          "size": "232850"
         },
         {
           "arch": "any",
@@ -6716,7 +6716,7 @@
           "arch": "any",
           "asset": "2-simpleui-tweaks.lua",
           "url": "https://raw.githubusercontent.com/BrownTigerz/-KOReader.patches/main/2-simpleui-tweaks.lua",
-          "size": "228837"
+          "size": "242684"
         },
         {
           "arch": "any",
@@ -8435,8 +8435,8 @@
       "dependencies": [],
       "source": "https://github.com/asxelot/koreader-nonblocking-wifi",
       "source_type": "source",
-      "stars": "11",
-      "updated_at": "2026-12-30T17:08:44Z",
+      "stars": "12",
+      "updated_at": "2026-12-31T20:08:39Z",
       "published_at": "2026-07-23T09:49:29Z",
       "readme_url": "packages/koreader/koreader-nonblocking-wifi.kopatch/README.md",
       "readme_hash": "0b61445b6a1e4d45d2bdc25a6502a13802eff96b",
@@ -10988,8 +10988,8 @@
       "source": "https://github.com/greywolf1499/opds_plus.koplugin",
       "source_asset": "opds_plus.koplugin.zip",
       "source_type": "release",
-      "stars": "231",
-      "updated_at": "2026-12-30T22:01:13Z",
+      "stars": "232",
+      "updated_at": "2026-12-31T20:01:07Z",
       "published_at": "2026-12-24T23:42:08Z",
       "readme_url": "packages/koreader/opds-plus.koplugin/README.md",
       "readme_hash": "943ad27f1f68e1b3e3001d994e126f4c9010d931",
@@ -13099,8 +13099,8 @@
       "source": "https://github.com/doctorhetfield-cmd/simpleui.koplugin",
       "source_asset": "simpleui.koplugin.zip",
       "source_type": "release",
-      "stars": "2359",
-      "updated_at": "2026-12-31T16:01:11Z",
+      "stars": "2361",
+      "updated_at": "2026-12-31T20:01:07Z",
       "published_at": "2026-12-27T12:04:30Z",
       "prerelease_version": "1.1.2-beta.3",
       "prerelease_published_at": "2026-03-18T20:49:42Z",
