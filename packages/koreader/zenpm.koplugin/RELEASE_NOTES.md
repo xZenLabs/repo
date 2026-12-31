@@ -1,3 +1,11 @@
+# v1.8.1 · 2026-12-31
+
+## What's Changed
+
+- Fix: installs and updates failing on Android because the ZenPM companion crashed
+- Remove leftover temporary folders that failed installs left in the plugins folder
+- Fix: queuing a disabled plugin for uninstall loaded it, e.g. Aire
+
 # v1.8.0 · 2026-12-23
 
 ## What's Changed
@@ -37,11 +45,3 @@
 
 - Better DNS error handling
 - Show updates on folders (icons/wallpapers)
-
-# v1.7.2 · 2026-10-15
-
-## What's Changed
-
-- Round button feedback
-- Show all stable + beta release notes on betas
-- Fix icon pack installed name
