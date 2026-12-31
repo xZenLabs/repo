@@ -1,3 +1,9 @@
+# v0.10.1 · 2026-12-31
+
+
+- On a color screen, the marks of the board are in color, on every board style: the last move, the piece picked and where it can go, a king in check, arrows and circles, the stars of Learn chess, and the inaccuracies, mistakes and blunders of a review and its chart. By @Kile in #8, tested on a Kindle Colorsoft.
+- On a color screen, the time at the bottom and the clocks of a game no longer leave their old digits under the new ones, and a page closed over the board leaves less of itself behind. Also by @Kile in #8.
+
 # v0.10.0 · 2026-12-29
 
 
@@ -26,8 +32,3 @@
 - Analysis depth: Quick, Normal or Deep, each with about how long a game takes, chosen in the settings, in the offline menu and where the analysis is offered at the end of a game. A deeper analysis makes fewer mistakes and takes longer.
 - Beside each player, the pieces that side has more than the other and "+n" for the side ahead, as on Lichess: in games on Lichess, correspondence, offline games, the review and broadcasts. With the same material nothing shows.
 - Computer's time, in the offline menu: Normal, Long (5 s) or Very long (15 s) for each move of the strongest level, which plays better with more time. While it thinks for long, its plate says so and the buttons that do nothing meanwhile are drawn in gray. A move with no other choice is played at once.
-
-# v0.7.1 · 2026-11-17
-
-
-- Position analysis: when Lichess has no evaluation of the position, a button analyzes it with the plugin's Stockfish for a few seconds, and shows the evaluation and the best line marked as the plugin's engine. In the offline part, the editor has the analysis too, with only the plugin's engine, where it runs.

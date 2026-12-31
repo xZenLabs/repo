@@ -2,7 +2,7 @@
 
 See where the places in your book are, on an offline world map, or on the maps printed in the book itself. Scan a book once, then glance at the map while you read.
 
-**Version:** 2.8.4  
+**Version:** 2.8.5  
 **Works with:** EPUB books. Looking up a single name also works in PDFs.  
 **Needs:** a one-time 62 MB map download, and your own Google Gemini API key to scan books.
 
@@ -50,7 +50,7 @@ After a scan, the map and the list work without internet.
 - The **Places** switch at the left end of the line under the map hides the places, so the map's own names show. Switch it on again to bring them back.
 - The **Fade Map** switch beside it makes the world map paler, so the book's places stand out. Countries with one of the places shown keep their names in black. If you don't use it, turn off **Settings → Fade Map Switch**.
 - On a page or in a chapter that names no places, the map shows the last place mentioned before it, even in an earlier chapter, and says so for a moment. If you turn off **Settings → Last Place Mentioned**, it opens on the chapter instead, and **Page** shows the map without places.
-- When a page names more than one place, **Page** opens on the first, with a card at the bottom of the map. Tap its arrows or swipe across it to go from one place to the next, and tap the name for its details.
+- When a page names more than one place, **Page** opens on the first, with a card at the bottom of the map. Tap its arrows or swipe across it to go from one place to the next, and tap the name for its details. If you don't use the card, turn off **Settings → Page View Places**. The map then opens where most of the page's places are, and the target button shows them all.
 - **Settings → Map Opens On** chooses the view the map opens on: **Default** (the page, or the chapter or book when there is nothing to show), **Page**, **Chapter** or **Book**.
 - **Page**, **Chapter** and **Book** switch what is shown, and the map stays where it is, unless **Page** has several places to go through. **List of Places**, opened from the map, starts on the same view.
 - **+** and **−** zoom in small steps. On the world map, pinching with two fingers moves three steps at once. The closest zooms enlarge the most detailed map there is, so they pull places apart but show no more detail, and the map's own lettering gets large.
@@ -95,7 +95,7 @@ Each map is named by the title printed on it, such as "The South", which Gemini 
 
 ## Install
 
-1. Install **Whereabouts** from the Storefront plugin, or do it by hand: download `Whereabouts_v2.8.4_Manual_Install.zip` from [Releases](https://github.com/kar1walsh/whereabouts.koplugin/releases), unzip it, and copy the `whereabouts.koplugin` folder into `koreader/plugins/`.
+1. Install **Whereabouts** from the Storefront plugin, or do it by hand: download `Whereabouts_v2.8.5_Manual_Install.zip` from [Releases](https://github.com/kar1walsh/whereabouts.koplugin/releases), unzip it, and copy the `whereabouts.koplugin` folder into `koreader/plugins/`.
 2. Restart KOReader and open a book.
 3. Open **Tools → Whereabouts → Open Map**. The first time, it takes you through three steps: the world map download, your API key (see **Scan a book** below) and a first scan. Tap **Not Now** at any step to leave it for later. You can keep reading while the map downloads, and carry on later if the Wi-Fi drops.
 

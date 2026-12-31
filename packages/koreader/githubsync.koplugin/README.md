@@ -95,10 +95,10 @@ npx skills add nhoelterhoff/githubsync.koplugin --skill install-githubsync
 
 ## Reading streak
 
-**Tools → GitHub Sync → Reading streak** shows how many days in a row you have read, on the e-reader and in [Pagefold](https://github.com/nhoelterhoff/pagefold) together, with the last seven days, your longest streak and the days this month. You can also give it a gesture: **General → GitHub Sync: Reading streak**.
+**Tools → GitHub Sync → Reading streak** shows how many days in a row you have read, on the e-reader and in [Pagefold](https://github.com/nhoelterhoff/pagefold) together, with the last seven days, your longest streak, the days this month and your reading time in the last seven days. You can also give it a gesture: **General → GitHub Sync: Reading streak**.
 
-- A day on the e-reader counts from one minute of reading. The days come from KOReader's own **Reading statistics**, so keep that plugin on.
-- A day on the phone counts once Pagefold has saved your place on GitHub. With Wi-Fi on, opening the streak fetches new days. Offline, it uses the ones it already knows.
+- A day counts from one minute of reading, on all devices together. The time on the e-reader comes from KOReader's own **Reading statistics**, so keep that plugin on.
+- The time on the phone comes from Pagefold, which saves it to `stats/iphone/` in the format of KOReader's statistics. With Wi-Fi on, opening the streak fetches what is new. Offline, it uses what it already knows.
 
 ## Continue reading on another device
 
