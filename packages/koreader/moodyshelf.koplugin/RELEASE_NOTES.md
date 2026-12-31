@@ -1,3 +1,20 @@
+# v0.9.6 · 2026-12-31
+
+This is the biggest MoodyShelf update yet!
+
+- Four new themes: Slow Jams, Black Lace, The Wizard's Tower and Knit & Crochet
+- Moody Friends: a little crew that comments on your reading
+- A plant you grow by watering it and reading
+- MoodyShelf can be your whole home screen, no Simple UI needed
+- Progress bars, soft pictures, and the time and title on your book's pages
+- Shelf decorations, series, search and a matching lock screen
+
+Black Lace, Dark Romance, The Receipt and The Brigand's Map are free downloads now, at the bottom of the theme list. If you already have one, copy the new folder over the old one and it stays.
+
+Fixed: missing words with the Appearance plugin (thank you, soranotdora!) and the Mini bookshelf not showing up.
+
+The full list is in the changelog.
+
 # v0.9.5 · 2026-12-27
 
 Fixes for Simple UI
