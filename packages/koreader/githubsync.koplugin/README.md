@@ -93,6 +93,13 @@ npx skills add nhoelterhoff/githubsync.koplugin --skill install-githubsync
 - **Sync with one tap:** in **Taps and gestures → Gesture manager**, pick a gesture, then **General → GitHub Sync: Sync now**.
 - **[Project: Title](https://github.com/joshuacant/ProjectTitle)** shows your library as covers. **[KOAssistant](https://github.com/zeeyado/koassistant.koplugin)** answers questions about highlighted text.
 
+## Reading streak
+
+**Tools → GitHub Sync → Reading streak** shows how many days in a row you have read, on the e-reader and in [Pagefold](https://github.com/nhoelterhoff/pagefold) together, with the last seven days, your longest streak and the days this month. You can also give it a gesture: **General → GitHub Sync: Reading streak**.
+
+- A day on the e-reader counts from one minute of reading. The days come from KOReader's own **Reading statistics**, so keep that plugin on.
+- A day on the phone counts once Pagefold has saved your place on GitHub. With Wi-Fi on, opening the streak fetches new days. Offline, it uses the ones it already knows.
+
 ## Continue reading on another device
 
 Reading progress sync is on by default. To turn it off on a device, uncheck **Tools → GitHub Sync → Settings → Sync reading progress across devices**. Use the same repository, branch and metadata folder. Download the same EPUB through GitHub Sync on each reader. Set each device's clock correctly.

@@ -1,3 +1,28 @@
+# v0.5.0 · 2026-12-31
+
+**New: fold the corner.** Pull the top corner of the page inwards and hold still for a moment. The page stays folded, just as you left it, and it's bookmarked.
+
+![A folded page corner with a soft shadow, and the next page behind it](https://raw.githubusercontent.com/athrvk/pageturn.koplugin/v0.5.0/docs/screenshots/fold.png)
+
+- A fold is KOReader's own bookmark, so it's in your bookmark list. Bookmarks you already have show as a small fold.
+- Tap the corner to unfold it, or swipe a big fold back towards the corner.
+- Turn a folded page, and the fold goes with it.
+- If you like, a brighter front light gives the fold a darker shadow. That's off at first.
+
+**New: page-turn buttons turn the page like paper too.** This is on from the start. A calm press takes about half a second longer than before. Press quickly, or hold the button, and pages turn at once. You can switch it off in the menu.
+
+**New: more kinds of books.** Books read from right to left, and PDFs and comics when you set **View mode** to **page** and the page fits the width of the screen.
+
+**All settings are in one place now,** in plainer words: open a book, then **Taps and gestures**, **Page turns**, **Page turn like paper**. What you chose before stays as it was.
+
+**Not tried much yet:** folding has been tried on one e-reader, a Kindle Paperwhite Signature Edition. Buttons, right-to-left books, PDFs and comics have only been tried in KOReader on a PC. If something goes wrong, you can switch off **Fold a corner to bookmark** and **Also with page-turn buttons** in the menu, or go back to 0.4.1.
+
+**Please tell me:** which e-reader you have, whether folding feels natural, whether you ever fold a page by accident, and whether your buttons or Bluetooth page turner work. You can write in the [issues](https://github.com/athrvk/pageturn.koplugin/issues) or on Reddit.
+
+Thanks to watercolornpaper on Reddit for asking about buttons.
+
+**Install:** in Storefront, search for "pageturn". Or download `pageturn.koplugin.zip`, unzip it, and replace the folder `pageturn.koplugin` in `koreader/plugins/`. Then restart KOReader.
+
 # v0.4.1 · 2026-12-31
 
 **Cleaner pages on Kobos with a colour screen.** On a Kobo Libra Colour, old letters stayed visible after turning the page with a finger. On colour Kobos the page now moves in slower, stronger steps, which leave much less behind. In dark mode that isn't enough, so there the screen blinks once after every turn. If you set **Full refresh rate** to **Never**, or switched on **Avoid mandatory black flashes in UI**, it doesn't blink.
@@ -68,15 +93,5 @@ If you'd rather have no blink, set **Full refresh rate** to **Never** in KOReade
 On other devices nothing changes, so there is no need to hurry with this update.
 
 Thanks to redwilier on Reddit for the report, and for trying this version on a Paperwhite 1.
-
-**Install or update:** in Storefront or the App Store plugin, search for "pageturn". Or download `pageturn.koplugin.zip`, unzip it, and replace the folder `pageturn.koplugin` in `koreader/plugins/`. Then restart KOReader.
-
-# v0.2.5 · 2026-12-29
-
-**Pages now turn like paper right after you change the font, margins or status bar.** Before, turns stayed plain until KOReader had loaded the book again, which takes a few seconds without a touch.
-
-**Switched off in Plugin management, the plugin now leaves the menu too.** Its line used to stay there, greyed out, until KOReader was restarted.
-
-Thanks to [Titaniiiic](https://github.com/Titaniiiic), who makes [TitanicBookFrames](https://github.com/Titaniiiic/TitanicBookFrames.koplugin), for finding both and trying out the first one. This version was otherwise tested in KOReader on a PC, not yet on my own Kindle.
 
 **Install or update:** in Storefront or the App Store plugin, search for "pageturn". Or download `pageturn.koplugin.zip`, unzip it, and replace the folder `pageturn.koplugin` in `koreader/plugins/`. Then restart KOReader.

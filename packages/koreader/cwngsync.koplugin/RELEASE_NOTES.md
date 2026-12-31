@@ -1,3 +1,13 @@
+# v4.1.128 · 2026-12-31
+
+- **Books downloaded in KOReader say what your library says.** Title, authors, series, tags and cover you changed in CWNG are now in the file the KOReader plugin downloads and in books you send to it, as they already were over OPDS. Reading places and highlights stay where they are ([#3245](https://github.com/new-usemame/Calibre-Web-NextGen/issues/3245)).
+
+- **An e-reader you removed works again after you pair it again.** It stayed switched off, so every KOReader sync was refused although pairing said it worked. It also keeps the name you gave it ([#2351](https://github.com/new-usemame/Calibre-Web-NextGen/issues/2351)).
+
+- **"Sync now" in KOReader works with a slow server.** When you tap Sync now, Push or Pull, the plugin waits up to 30 seconds for an answer, not 5. Syncs that happen by themselves stay short, so page turns and sleep are never held up ([#2795](https://github.com/new-usemame/Calibre-Web-NextGen/issues/2795)).
+
+From [Calibre-Web NextGen v4.1.128](https://github.com/new-usemame/Calibre-Web-NextGen/releases/tag/v4.1.128).
+
 # v4.1.126 · 2026-12-31
 
 - **KOReader: every cover at the same size.** The library screen in KOReader can show all covers in the shape of a book, so the rows line up. Turn it on under Advanced, "Show every cover at the same size". Only the picture on screen changes, not your files ([#3464](https://github.com/new-usemame/Calibre-Web-NextGen/issues/3464)).
@@ -39,13 +49,3 @@ From [Calibre-Web NextGen v4.1.115](https://github.com/new-usemame/Calibre-Web-N
 - **Series labels in the KOReader plugin's library all sit at the foot of the cover.** On a book that wasn't downloaded yet the label was higher than on the others. Reported by iroQuai. (cwngsync.koplugin#4)
 
 From [Calibre-Web NextGen v4.1.109](https://github.com/new-usemame/Calibre-Web-NextGen/releases/tag/v4.1.109).
-
-# v4.1.106 · 2026-12-27
-
-- **The KOReader plugin speaks Dutch, French, German, Italian and Spanish.** Most of it was in English there. Reported by iroQuai. (cwngsync.koplugin#4)
-
-- **With ZenOS, series labels sit on their own covers.** In the KOReader plugin's library they were all drawn at the left edge of the screen. Reported by iroQuai. (cwngsync.koplugin#4)
-
-- **The KOReader plugin's own releases say what changed.** Each one lists the entries about KOReader since the plugin's release before it, so you can read them in a plugin store before you update. Thanks iroQuai. (cwngsync.koplugin#8)
-
-From [Calibre-Web NextGen v4.1.106](https://github.com/new-usemame/Calibre-Web-NextGen/releases/tag/v4.1.106).
