@@ -4,6 +4,8 @@
 
 ### First-class frames for every page. All aboard, KOReader readers!
 
+<br>
+<div style="page-break-after: always"></div>
 <img src="Preview/TBF1-v3.0.png" width="100%">
 <img src="Preview/TBF2-v3.0.png" width="100%">
 <img src="Preview/TBF3-v3.0.png" width="100%">
