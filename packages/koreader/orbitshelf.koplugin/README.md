@@ -6,12 +6,13 @@ OrbitShelf is a KOReader plugin that connects [Bookshelf](https://github.com/And
 
 If this plugin is useful to you, you can [support my work on Ko-fi](https://ko-fi.com/browntigerz).
 
-
 ![OrbitShelf on the home shelf](images/orbitshelf-home.png)
+
+
 
 | | |
 |---|---|
-| **Version** | 2.2.17 |
+| **Version** | 2.2.18 |
 | **KOReader** | v2026.07 or newer |
 | **Needs** | [bookshelf.koplugin](https://github.com/AndyHazz/bookshelf.koplugin) (Bookshelf 6.x recommended) and bookorbit.koplugin, signed in |
 | **Optional** | SimpleUI (footer critter, the stats critters), X-Ray or KOAssistant, Glimpse, ReadMastery, ShelfSync (each adds to the Book Page and Reading Stats when installed) |
@@ -21,9 +22,10 @@ If this plugin is useful to you, you can [support my work on Ko-fi](https://ko-f
 
 ## Features
 
-- **Reading Stats** (new in 2.2). **Book | Stats | All Time** at the top of the Book Page. **Stats**: one book in tiles: time, days, pace, when you'll likely finish, this week, Day by Day (a ring of the whole read), the calendar, chapters, habits and **Moments**, with highlights, bookmarks, X-Ray and Glimpse a tap away. **All Time**: all your reading (time, days, books, the months ring, authors, genres, habits) and **Your Year** (a ring of the year and the year's shelf of spines: tap one for that book). From your KOReader statistics or from BookOrbit's reading sessions (every device, listening too). ReadMastery's rewards, X-Ray (or KOAssistant's) and Glimpse's pictures show up too, spoiler-free. What you've seen once works offline, and **Save All Stats For Offline** saves the lot.
+- **New in 2.2.18.** **Library picker**: All Libraries, or Choose one library — or several with the **Multi Library** switch — and the shelves and Offline Library follow the pick. **Offline Library** saves per picked library with **Save In Background** or **Save And Watch** (Pause / Resume, Hide to let it carry on, time elapsed and about-left while it works), **Check For New Books** (On Wi-Fi Connect, On Refresh / Sync, Both, or Off), **Delete All Offline**, and rows that grey out with the reason when there is nothing to build, rebuild or delete. **What Counts As A Genre**: Genres Only, Tags Only or Both, rewritten behind a progress popup you can **Continue In Background** (Cancel puts the old setting back). **Offline Library In BookOrbit**: with Wi-Fi off, BookOrbit's own Home, lists, Authors, Series and Search open from what's saved instead of turning Wi-Fi on. **BookOrbit Catch-Up** (on by default): a book read with no Wi-Fi is sent to BookOrbit later, quietly. **Cover Opens Book Page** and **Open Book Only From Buttons** for taps in Bookshelf. **Look › Tile Icons** for the stats tiles, and **Footer › Hold Home Menu**: Pills or List. Manage Downloads gains **Re-download** beside Remove, holding the footer critter gains **Go To Page**, and very large libraries (15,000+ books) browse from saved lists kept on disk a piece at a time instead of all in memory.
+- **Reading Stats** (new in 2.2). **Book | Stats | All Time** at the top of the Book Page. **Stats**: one book in tiles: time, days, pace, when you'll likely finish, this week, Day by Day (a ring of the whole read), the calendar, chapters, habits and **Moments**, with highlights, bookmarks, X-Ray and Glimpse a tap away. **All Time**: all your reading (time, days, books, the months ring, authors, genres, habits) and **Your Year** (a ring of the year and the year's shelf of spines: tap one for that book). From your KOReader statistics or from BookOrbit's reading sessions (every device, listening too). ReadMastery's rewards, X-Ray (or KOAssistant's) and Glimpse's pictures show up too, gated to where you are where the source data supports it. What you've seen once works offline, and **Save All Stats For Offline** saves the lot.
 - **Settings window** (new in 2.2). Groups on the left, their settings on the right, open until ✕. **Settings › Advanced › Get Setup** walks through the main choices a page at a time, each showing what it does (shown once after install or update).
-- **Languages** (new in 2.2.15). **Settings › Advanced › Language**: Automatic (KOReader's language) or any language with a file in `locale/`. Português (Brasil) is complete; Español is complete (a draft until a native speaker checks it); தமிழ் (Tamil) is complete (2.2.17; the newest lines are a draft until a native speaker checks them). A line with no translation shows in English. Translators: copy `locale/orbitshelf.pot` to `<language>.po`, fill it in, and turn on **Translation Diagnostics** to see what's missing or too long (`koreader/settings/orbitshelf/logs/translations.log`).
+- **Languages** (new in 2.2.15). **Settings › Advanced › Language**: Automatic (KOReader's language) or any language with a file in `locale/`. Português (Brasil), Español (a draft until a native speaker checks it) and தமிழ் (Tamil) cover the lines up to 2.2.17; lines added in 2.2.18 show in English until they're translated. A line with no translation shows in English. Translators: copy `locale/orbitshelf.pot` to `<language>.po`, fill it in, and turn on **Translation Diagnostics** to see what's missing or too long (`koreader/settings/orbitshelf/logs/translations.log`).
 - **Gestures** (new in 2.2.15). KOReader's Gesture manager lists **OrbitShelf: Reading Stats · <your device>**, **Reading Stats · BookOrbit**, **All Time · <your device>** and **All Time · BookOrbit** (the BookOrbit ones only with BookOrbit on). Reading Stats opens over the book you're reading (on the home screen: the last book read); **Book** on it opens the Book Page, ✕ is back to the page. None is set by default.
 - **Edit Cards.** **Settings › Books › All Time Cards / Book Stats Cards**: presets (Classic, Quick Look, Habits, Books, Everything) or your own order, pages and widths; a book's own stats rows can be moved or switched off too.
 - **Look** (new in 2.2). **Colour** on or off (off: everything plain), **Colour Theme** (Vibrant, Pastel, Ocean, Sunset, Forest, Kobo Mono or your own), **Popup Style** (Standard, Rainbow, or Solid in a colour you pick), **Book Sheet Cover** (2.2.17: Small, or Across The Top, faded) and **Screen Flashes** for each kind of screen.
@@ -35,7 +37,7 @@ If this plugin is useful to you, you can [support my work on Ko-fi](https://ko-f
 - **Search BookOrbit.** Bookshelf's search can look in your BookOrbit library instead of the device (works offline from the saved list).
 - **Return To.** Bookshelf can always open (and come back from a book) on a shelf you pick, or keep its own last-shelf behaviour.
 - **Add To Collection.** Hold a book (or tap one not on the device) to add it to or remove it from your BookOrbit collections. Signs in like the BookOrbit website; the password can be saved encrypted, shared with BookOrbit Tweaks if you have it.
-- **Bulk Download / Remove.** From **Manage Downloads** (or a book's More…): pick where from (This shelf, Unread, a series, author, genre or collection, Not opened in a year, Biggest files …), then tick books. **View ▾**: Two columns, **Detailed** (series #, status, pages, file type and size, added or last opened) or Covers; **Sort ▾**; **From ▾** goes back to pick another. Tap ticks, hold opens the Book Page. Downloads check size and free space first, then go one at a time; tick **Also save their BookOrbit stats for offline** to take the stats along.
+- **Bulk Download / Remove.** From **Manage Downloads** (or a book's More…): pick where from (This shelf, Unread, a series, author, genre or collection, Not opened in a year, Biggest files …), then tick books. **View ▾**: Two columns, **Detailed** (series #, status, pages, file type and size, added or last opened) or Covers; **Sort ▾**; **From ▾** goes back to pick another. Tap ticks, hold opens the Book Page. Download shows the size as you tick, then lists the titles to confirm or cancel; Remove lists them too, and has **Recently Downloaded** (the last 14 days, newest first). Downloads check size and free space first, then go one at a time; tick **Also save their BookOrbit stats for offline** to take the stats along.
 - **Remove Finished Books.** **Downloads → Remove Finished Books…** removes the finished BookOrbit books you haven't opened here for a while (**Not Opened For**: 7, 30 or 90 days, or any). It always asks first, and the books stay in BookOrbit.
 - **Reading Status.** Set a book's BookOrbit status (Read, Reading, Want To Read …) from its hold menu, the Book Page, or the hero's **Status** button.
 - **Book Page.** Everything about a book on one page. Hold a book that isn't on the device (with **Hold A Book Opens: Book Page**), tap **Book Page** in its quick menu, or, for a BookOrbit book on the device, tap the **Book Page** card in Bookshelf's book menu. The cover shows its status (Read, On Hold 30% …) and On device / Queued; beside it the title (tap for all of it), author, series, status, progress and when it was last read (this Kobo's history or BookOrbit's), a finished date for a book finished here, pages / year / language / genres (two, then +N: tap for all of them, and one for its Genres shelf), and the buttons: Download / Open, Reading Status / Collection, BookOrbit / Remove. The top bar has Bulk Download, Bulk Remove and Help, with where the book is and the free space. Then the description (tap to read it all) and, at the bottom, the series in order (5 at a time, swipe or the arrows for more) or more by the author. **Similar ›** (or a swipe left past them) switches to Similar books (BookOrbit's own picks, else by genre); **‹ Series** or a swipe right goes back. It works offline from what's saved, closes on sleep and when a book opens, and BookOrbit opened from it comes back to it.
@@ -53,6 +55,7 @@ If this plugin is useful to you, you can [support my work on Ko-fi](https://ko-f
 - **Help built in.** **Tools → OrbitShelf → Help**: Getting Started, Shelves, Book Page, Downloads And The Queue, Offline Library, Look / Footer / Flashing, Something's Wrong and What's New, each in a small window. What's New also pops up once after an update.
 - **Plays well with Simple UI.** Waking to Simple UI's home with Bookshelf left open closes Bookshelf under it, so Bookshelf doesn't pop up by itself when Wi-Fi connects.
 - **Tells you what broke.** Problems go to `crash.log`, including which other patch or plugin interfered.
+
 
 ![OrbitShelf settings](images/orbitshelf-menu.png)
 
@@ -129,6 +132,7 @@ Your settings, genres, saved lists, offline library and covers carry over. If th
 |---|---|---|
 | **BookOrbit Account** | About The API Key, Create API Key File, Set API Key…, Forget Saved API Key; **Save All Stats For Offline** (every book you've read in BookOrbit and your years, saved now; Wi-Fi on) | — |
 | **Books → Book Page: Reading Stats** | Book \| Stats \| All Time on the Book Page | On (new installs) |
+| **Books → BookOrbit Catch-Up** | A book read with no Wi-Fi (5 page turns or 2 minutes; Finished always counts) is remembered and sent to BookOrbit when Wi-Fi is back, quietly; no network, it waits | On |
 | **Books → Hold A Book Opens** | Holding a book not on the device: Quick Menu or Book Page | Quick Menu |
 | **Books → Next Book In Series** | Finishing a book: Off, Ask (back home) or Add To Queue | Off |
 | **Downloads → Book Type** | Read-along books: Text Only, With Narration, Both, or Same As BookOrbit | Text Only |
@@ -137,15 +141,23 @@ Your settings, genres, saved lists, offline library and covers carry over. If th
 | **Footer → Footer Critter** | SimpleUI critter in place of the page numbers; its settings: what it says (Page, Witty, Picks, Sayings) | Off |
 | **Footer → Close X** | Off, Left, Right or Bookshelf's Side: the hamburger becomes a one-tap close X | Bookshelf's Side |
 | **Footer → Home Button** | Off, This Shelf or a shelf you pick: back to page 1 | Off |
+| **Footer → Hold Home Menu** | Holding the footer Home button: Pills (one row) or List (three bigger rows); greyed while Home Button is off | Pills |
 | **Look → Cover Marks** | Download mark on covers not on the device (queued books show a clock); its settings: Mark Style | Off |
 | **Look → Hero Buttons** | Download / Queue and Open In BookOrbit on the hero; Remove, Open and Sync icons for books on the device; its settings: size | Off |
 | **Look → Colour** | Buttons, popup sections, the Book Page's boxes and Settings in colour; off, everything plain (charts keep their colours) | Off |
 | **Look → Colour Theme** | Vibrant, Pastel, Ocean, Sunset, Forest, Kobo Mono or Custom | Vibrant |
 | **Look → Popup Style** | The popups' edge: Standard, Rainbow or Solid (Solid Colour: one of 8) | Standard |
+| **Look → Tile Icons** | A small icon beside each stats tile's title, in place of the colour dash | Off |
 | **Look → Book Sheet Cover** | A book's popup: the cover small beside the title, or across the top fading down (grey screens: a band) | Small |
 | **Look → Screen Flashes** | Book Page, Book Page Changes, Hero, Popups, Shelf Pages, Stats Page, Stats Page Changes: No, Quick or Full Flash | as before |
-| **Offline → Keep Library Offline** | Saves every book's cover and details; its settings: Check For New Books, Update Now, Delete | Off |
-| **Offline → Build / Rebuild Genres** | Looks up genres in the background | — |
+| **Library → Library** | What the shelves show and what's saved offline: All Libraries, or Choose one library (several with **Multi Library**); Download Offline, Update and Remove Offline for the libraries picked | All Libraries |
+| **Library → Check For New Books** | When saved libraries look for new or changed books by themselves: On Wi-Fi Connect, On Refresh / Sync, Both, or Off (Update only) | On Wi-Fi Connect |
+| **Library → Offline Library In BookOrbit** | With Wi-Fi off, BookOrbit opens from the saved libraries instead of turning Wi-Fi on; greyed until a library is saved offline | Off |
+| **BookOrbit Offline Use → Cover Opens Book Page** | In Bookshelf, a tap on a BookOrbit book opens its Book Page instead of the book; greyed while Use BookOrbit In Bookshelf is off | Off |
+| **BookOrbit Offline Use → Open Book Only From Buttons** | In Bookshelf, a tap does not open a book by accident; only its buttons do (with Cover Opens Book Page on, a tap still opens the Book Page) | Off |
+| **Offline → Build / Rebuild Genres** | Looks up genres in the background; greyed while building, while genres update in the background, once Offline Library has them (Build), or with nothing saved to rebuild (Rebuild) | — |
+| **Offline → What Counts As A Genre** | Genres Only, Tags Only or Both for the genre chips, Genres shelf and genre lists; changing it rewrites the lists (Continue In Background, Cancel keeps the old setting) | Both |
+| **Offline → Delete All Offline** | Removes every saved library's covers and details, one library after another; greyed when nothing is saved. Downloaded books and BookOrbit aren't touched | — |
 | **Shelves → Use BookOrbit In Bookshelf** | Adds the BookOrbit shelf source | Off |
 | **Shelves → Rewrite Stock Series / Authors / Genres** | Points Bookshelf's own chips at BookOrbit | Off |
 | **Shelves → Search BookOrbit** | Bookshelf's search looks in BookOrbit | Off |
@@ -153,18 +165,20 @@ Your settings, genres, saved lists, offline library and covers carry over. If th
 | **Advanced → Language** | OrbitShelf's words: Automatic (KOReader's) or a language with a file in `locale/`; after a restart | Automatic |
 | **Advanced → Translation Diagnostics** | For translators: `koreader/settings/orbitshelf/logs/translations.log` (OK / MISSING / SAME / BROKEN / CUT), off by itself after 3 days | Off |
 | **Advanced → Diagnostics** | Detailed log in crash.log for 30 minutes after each start, off by itself after 3 days | Off |
-| **Advanced → Clean Up Cache…** | Removes old covers and saved lists | — |
+| **Advanced → Clean Up Cache…** | Removes old covers and leftovers, and clears the saved Reading Stats numbers (worked out again when needed), even with Offline Library on; its saved books and lists are not touched | — |
 | **Advanced → Get Setup** | The walk-through again | — |
 | **Help** | How OrbitShelf works one topic at a time, and What's New | — |
 | **Shelf editor → Show** / **BookOrbit · Queue** | All Books, On Device or Not On Device / a shelf of the books waiting to download | All Books |
 
 ### How Offline Library works
 
-- **Start** asks first, showing the number of books and a rough size and time.
-- It works two batches at a time in the background, and the shelf fills in as it goes.
-- **Wi-Fi off or sleep** pauses it. It carries on when Wi-Fi is back.
-- After the first run, only new or changed books are looked up. **Check For New Books** sets when that happens.
-- **Turning it off** asks whether to keep or delete what's saved.
+- **Library** picks what the shelves show and what's saved: All Libraries, or Choose — one library, or several with **Multi Library** on.
+- **Download Offline** asks first, showing the number of books and a rough size and time, then **Save In Background** or **Save And Watch**. Watch keeps the Kobo awake with the light on (best plugged in for big libraries) and shows the count, time elapsed and about how long is left; **Pause** stops for now, **Resume** picks up where it stopped, and **Hide** lets it carry on in the background and lets the Kobo sleep. The Offline Library card in Settings shows the same progress, with Watch / Pause / Resume.
+- It works in the background, and the shelf fills in as it goes. If a save stops early it says so and how much was kept; starting again carries on from there.
+- **Wi-Fi off or sleep** pauses it. It carries on when Wi-Fi is back, and the window is restored on wake where the device allows it.
+- After the first run, only new or changed books are looked up. **Check For New Books** sets when that happens: On Wi-Fi Connect, On Refresh / Sync, Both, or Off (Update only).
+- **Remove Offline** removes one picked library; **Delete All Offline** removes every saved library, one after another. Rows grey out when they don't apply (nothing saved, already building, genres already saved with Offline Library), and the row says why.
+- Changing **What Counts As A Genre** rewrites the genre lists behind a progress popup with time elapsed; **Continue In Background** sends it behind you while it finishes, and Cancel puts the old setting back.
 
 ---
 
@@ -201,6 +215,10 @@ orbitshelf.koplugin/
 ├── main.lua                   start-up, menu, Wi-Fi and sleep events, changelog
 ├── orbitshelf_core.lua        settings, crash.log reporting, conflict checks
 ├── orbitshelf_bookorbit.lua   BookOrbit lists, covers, offline details, download / remove, Book Description
+├── orbitshelf_bocatalog.lua   Offline Library In BookOrbit (BookOrbit's own lists from what's saved)
+├── orbitshelf_watch.lua       Save And Watch (the saving window: Pause / Resume / Hide)
+├── orbitshelf_catchup.lua     BookOrbit Catch-Up (offline reading sent later)
+├── orbitshelf_store.lua       big lists kept on disk (a piece at a time in memory)
 ├── orbitshelf_genres.lua      background lookups (Genres, Offline Library)
 ├── orbitshelf_source.lua      the Bookshelf source and its shelves
 ├── orbitshelf_hero.lua        hero buttons, status line, flash
@@ -210,6 +228,7 @@ orbitshelf.koplugin/
 ├── orbitshelf_extras.lua      Reading Status, Next In Series, Not On Device mark
 ├── orbitshelf_queue.lua       the Queue (downloads and statuses waiting for Wi-Fi)
 ├── orbitshelf_bookpage.lua    the Book Page
+├── orbitshelf_placeholder.lua placeholder descriptions (no saved description)
 ├── orbitshelf_menu.lua        settings (their rows), Help, What's New
 ├── orbitshelf_settings.lua    the Settings window
 ├── orbitshelf_setup.lua       Get Setup, the walk-through (once after install / update; Settings › Advanced)
@@ -261,8 +280,9 @@ Covers are in `koreader/cache/bookorbit/`, shared with BookOrbit.
 
 ## Changelog
 
-The full history is in [CHANGELOG.md](CHANGELOG.md).
+Recent history is below.
 
+- **2.2.18:** Library picker (All Libraries, or Choose one or several with Multi Library) driving the shelves and Offline Library; Offline Library per picked library with Save In Background / Save And Watch (Pause, Resume, Hide, time elapsed), Check For New Books modes, Delete All Offline, and greyed rows that say why; What Counts As A Genre (Genres Only / Tags Only / Both) with a progress popup, Continue In Background and Cancel; Offline Library In BookOrbit (BookOrbit opens from what's saved with Wi-Fi off); BookOrbit Catch-Up on by default; Cover Opens Book Page and Open Book Only From Buttons; Look › Tile Icons; Footer › Hold Home Menu (Pills / List); Re-download beside Remove in Manage Downloads; Go To Page from holding the footer critter; Book Page back-trail naming where it was opened from; placeholder covers and descriptions for books with none saved; reading status matching BookOrbit everywhere with Use BookOrbit on; and big-library work so 15,000+ books browse from saved lists on disk a piece at a time, with saved lists protected from partial refreshes and Delete All verified to zero. Nothing you set is changed by the update, except BookOrbit Catch-Up, which is on.
 - **2.2.17:** Everything in one folder, `koreader/settings/orbitshelf/` (KOReader's settings file stays small: no more hangs on big libraries), a folder per BookOrbit library (renamed with it), genres asked from BookOrbit first, downloads with Wi-Fi off wait for the network; a book's popup with its cover, details and description (Look › Book Sheet Cover: Small or Across The Top, faded), no plain Cancel; every genre on the Book Page (+N) with a tap to its shelf; chips follow Popup Style; look-ups count only once read; Book Page and Stats from inside a book flash and say the book; Español, Tamil complete; going back to an older version keeps your settings. Nothing you set is changed by the update.
 - **2.2.16:** Translations (Português (Brasil), a Tamil draft) with Language and Translation Diagnostics; gestures for Reading Stats and All Time (this device or BookOrbit); the hero's Manage Downloads and Book Icon Opens; Bulk Download / Remove's new picker (Two columns, Detailed, Covers; From / Sort / View); Edit Cards with presets and a book's own stats rows; Get Setup reworked; Side Panel / Reading Log / Quick Shelf work with Use BookOrbit off; saved BookOrbit stats open at once and refresh in the background; the stats tiles sized to fit, with friendlier device names. Tested as 2.2.1–2.2.16. Nothing you set is changed by the update.
 - **2.2.0:** Reading Stats (Book | Stats | All Time, Your Year, Moments with ReadMastery, X-Ray / KOAssistant and Glimpse, This Kobo or BookOrbit, saved for offline), the Book Page redesigned with More ▾, a Settings window with Quick Setup, and Look's Colour, Colour Theme, Popup Style and Screen Flashes. Look's choices now kept after a restart; the API key shared with BookOrbit Tweaks opens in OrbitShelf.

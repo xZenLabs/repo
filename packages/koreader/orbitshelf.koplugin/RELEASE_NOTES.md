@@ -1,3 +1,33 @@
+# v2.2.18 · 2026-12-31
+
+## 2.2.18 (2026-12-31)
+
+**Library picker** (Settings › Library): All Libraries, or Choose one library — or several with the **Multi Library** switch. The shelves, counts and Offline Library follow the pick, and switching libraries changes the books shown straight away.
+
+**Offline Library, per picked library:**
+- **Save In Background** or **Save And Watch**. Watch keeps the Kobo awake with the light on (best plugged in for big libraries) and shows the count, time elapsed and about how long is left. **Pause** stops for now, **Resume** picks up where it stopped, **Hide** lets it carry on in the background and lets the Kobo sleep; the window is restored on wake where the device allows it. A save that stops early says so and how much was kept — starting again carries on from there.
+- **Check For New Books**: On Wi-Fi Connect (the default), On Refresh / Sync, Both, or Off (Update only).
+- **Delete All Offline** removes every saved library's covers and details, one library after another, and says so if removal is incomplete. Downloaded books and BookOrbit aren't touched.
+- Rows grey out when they don't apply — nothing saved, already building, genres already saved with Offline Library — and the row says why.
+
+**What Counts As A Genre** (Settings › Offline): Genres Only, Tags Only or Both (the default) for the genre chips, the Genres shelf and the genre lists. Changing it rewrites the lists behind a progress popup with time elapsed; **Continue In Background** sends it behind you while it finishes, and Cancel puts the old setting back.
+
+**Offline Library In BookOrbit** (off by default): with Wi-Fi off, BookOrbit opens on its saved Home without turning Wi-Fi on, and its book lists, Authors, Series and Search open from the libraries saved offline.
+
+**BookOrbit Catch-Up** (Settings › Books, on by default): a book read with no Wi-Fi — 5 page turns or 2 minutes; marking it Finished always counts — is remembered and sent to BookOrbit later, quietly. No network: it waits, and each book is kept until BookOrbit has it.
+
+**Taps in Bookshelf** (BookOrbit Offline Use, both off by default): **Cover Opens Book Page** — a tap on a BookOrbit book opens its Book Page instead of the book. **Open Book Only From Buttons** — a tap does not open a book by accident; only its buttons do. With both on, a tap still opens the Book Page. If you set these in BookOrbit Tweaks, OrbitShelf picks them up once and keeps the two in step.
+
+**Look and footer:** **Look › Tile Icons** (off by default) puts a small icon beside each stats tile's title. **Footer › Hold Home Menu**: Pills (one row, the default) or List (three bigger rows). Holding the footer critter gains **Go To Page**.
+
+**Downloads and the Book Page:** Manage Downloads gains **Re-download** beside Remove (greyed with Wi-Fi off). The Book Page names where you opened it from (‹ SimpleUI, ‹ Bookshelf, ‹ BookOrbit, or the book you came from) and tapping through Series / More By / Similar trails back one book at a time. Books with no cover or description saved show a clean placeholder instead of a blank. With Use BookOrbit on, reading status matches BookOrbit on the Book Page, the shelf and SimpleUI's Continue Reading, with no polling.
+
+**Very large libraries:** saved lists are kept on disk and read a piece at a time, so a 15,000+ book library browses without holding it all in memory. Saved lists are checked before they replace the old one, so a partial refresh or an interrupted save is meant to leave the saved list in place. Search with Wi-Fi off is meant to stay offline and not turn Wi-Fi on by itself. Expect a first Offline Library save of a huge library to take a while; it can pause, sleep and carry on.
+
+**Translations:** lines added in 2.2.18 aren't translated yet and show in English; `locale/orbitshelf.pot` carries every line for translators.
+
+Nothing you set is changed by the update, except BookOrbit Catch-Up, which is on.
+
 # v2.2.17 · 2026-12-06
 
 New
@@ -68,26 +98,3 @@ The big one since 2.0.2, tested on the Kobo as 2.1.7 to 2.1.37 (their notes are 
   - **With Narration** — the book with its audio (for apps that play EPUB narration). If the book has no narration file: **No narration file for this book.** (nothing is downloaded)
   - **Both** — text-only copy plus "… - With Narration" beside it; remove takes both. The done note lists what arrived and what didn't (text / narration none / narration failed)
   - **Same As BookOrbit** — follow the server's EPUB delivery setting for this device
-
-# v2.0.1 · 2026-11-15
-
-2.0.0 was never released on its own, so this release carries both 2.0.0 and 2.0.1.
-
-## 2.0.1
-- A reading status set with Wi-Fi off can be dropped before it's sent: Reading Status… starts with Don't Send <status> while one is waiting, and the covers go back to the status the book had. The hero's button says Status · Queued meanwhile.
-- The BookOrbit · Queue shelf shows books waiting to download only.
-- Clean-up: an unused return value removed.
-
-## 2.0.0 — OrbitShelf 2.0 ("your library, ready offline")
-- Book Page: hold a book, or Book Page in its menu — cover with status, title, author, series, status, progress and last read, pages / year / language / genres; buttons beside the cover (full-width under it on a tall book); Bulk Download, Bulk Remove and Help in the top bar with where the book is and the free space; the description; the series, more by the author, or similar books with status and On device / Queued on each cover. The page opens on the series (or More by); Similar › or a swipe left past it shows Similar books, ‹ or a swipe right goes back. Also in Bookshelf's book menu (and the file browser's) for a BookOrbit book on the device. Opens over Bookshelf, closes on sleep and when a book opens; BookOrbit opened from it comes back to it.
-- The Queue: with Wi-Fi off, downloads and reading statuses wait; the queue runs once 15 s after Wi-Fi connects (statuses first, books one at a time, 50 MB kept free) or Download Queue Now. A sent status sticks after a refresh. Clock mark on queued covers; BookOrbit · Queue shelf. No timers, no polling; sleep pauses it.
-- Up Next shelf: the next book in every series you've started.
-- Covers show BookOrbit's reading status and progress (Bookshelf's own badges) for books not on the device.
-- Remove Finished Books (Downloads, Not Opened For) and a Finished Books select in Bulk Remove. Bulk Remove on every Book Page.
-- Hero: Status button for a quick Reading Status; Remove Queue on a queued book.
-- Settings regrouped: Shelves, Books, Downloads, Look, Offline, Footer, Advanced, Help. Always on: Add To Collection, Reading Status, Bulk Download / Remove (under More… in a book's menu). Single choices for Flash, Hero Buttons, Close X, Home Button, Next Book In Series (Off / Ask / Add To Queue), read from the 1.x settings: nothing you set is changed, and 1.2.x still loads them.
-- Help at the bottom of Tools › OrbitShelf (Getting Started … What's New, newest version first), each topic in a window sized to it; What's New pops up once after the update.
-- Bigger footer critter.
-- Waking to Simple UI's home (its Start With Home Screen) with Bookshelf left open closes Bookshelf under the home, so it no longer pops up by itself when Wi-Fi connects.
-- Fix: paging a series strip past the book shown jumped back to the books around it, so a long series' later books never showed.
-- Clean-up: the start-up environment lines (versions, patches, plugins) only with Diagnostics on; unused code removed.
