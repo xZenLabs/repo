@@ -2,7 +2,7 @@
 
 See where the places in your book are, on an offline world map, or on the maps printed in the book itself. Scan a book once, then glance at the map while you read.
 
-**Version:** 2.8.2  
+**Version:** 2.8.4  
 **Works with:** EPUB books. Looking up a single name also works in PDFs.  
 **Needs:** a one-time 62 MB map download, and your own Google Gemini API key to scan books.
 
@@ -33,12 +33,12 @@ See where the places in your book are, on an offline world map, or on the maps p
 - **Open Map** shows the places on your page, in the chapter or in the whole book. Tap a pin to see where it is, the sentence of the book it comes from, and the chapter it first comes up in.
 - **List of Mentions**, on a place's card, lists every time the place comes up in the book, with chapter, page and the words around it. Tap one to go to that page.
 - **List of Places** shows every place from A to Z or by kind, with how often it is mentioned. Filter it to this page, this chapter or this book.
-- **Scan Book for Places** finds the places for you, once per book. You can keep reading, stop, and carry on later. Tap it while it runs to see how far it is. The menu shows how much is done, and says **Not Complete** until everything is.
+- **Scan Book for Places** finds the places for you, once per book. You can keep reading, stop, and carry on later. Tap it while it runs to see how far it is. The menu shows how much is done, and says **Not Complete** until everything is. If Gemini refuses to read a chapter because of what is in it, the scan goes on without it. That chapter then shows the places known from the rest of the book, and the message at the end names it.
 - **More Scans** has **Scan Chapter**, for the chapter you are in, and **Scan Offline**, for the whole book or this chapter, which needs no internet and no API key. The offline scan looks for names from the map's own place list. It is quick, but it misses places and makes more mistakes. **Auto Scan** scans each new book by itself when you first open it. It is off until you turn it on; without Wi-Fi it waits, and if you close the book it goes on the next time.
 - **Show on Map** looks up a name you select in the text and opens the map on it, with the book's other places around it. It needs no scan and no internet.
 - **Edit** a pin to correct it, or hold your finger on the map to add a place. A place shown as Other can be given another symbol with **Change Symbol**. Your changes are kept if you scan again.
 - **Hide from Map**, under Edit, keeps a place off the map, the sleep screen and My Atlas. It stays in the List of Places, marked (Hidden), and **Show on Map Again** brings it back.
-- **My Atlas** is a world map of the countries, capitals, cities and towns from the scanned books on this device, as far as you've read them. It also opens without a book, under **Tools → Whereabouts** in KOReader's main menu. Its list can show just one of those kinds. The **shuffle** button (two crossing arrows) goes to a random place, close up, with a quote from the book it is in. Tap the card, or the button again, for another. Under **Settings → Atlas Settings**, **Places to Show** picks the kinds on the map, **Finished Books Only** leaves out what you are still reading, and **Keep Deleted Books in My Atlas** also shows books you deleted and books that are only on your other devices.
+- **My Atlas** is a world map of the countries, capitals, cities and towns from the scanned books on this device, as far as you've read them. Only places that Gemini found go in it, not those from **Scan Offline**. It also opens without a book, under **Tools → Whereabouts** in KOReader's main menu. Its list can show just one of those kinds. The **shuffle** button (two crossing arrows) goes to a random place, close up, with a quote from the book it is in. Tap the card, or the button again, for another. Under **Settings → Atlas Settings**, **Places to Show** picks the kinds on the map, **Finished Books Only** leaves out what you are still reading, and **Keep Deleted Books in My Atlas** also shows books you deleted and books that are only on your other devices.
 - **Spoiler Guard** hides places that come up after your page. It is on for fiction and off for history. A scan works out which the book is, and you can change either: **This Book → Book Type**, or Spoiler Guard itself, which each book remembers.
 
 After a scan, the map and the list work without internet.
@@ -95,7 +95,7 @@ Each map is named by the title printed on it, such as "The South", which Gemini 
 
 ## Install
 
-1. Install **Whereabouts** from the Storefront plugin, or do it by hand: download `Whereabouts_v2.8.2_Manual_Install.zip` from [Releases](https://github.com/kar1walsh/whereabouts.koplugin/releases), unzip it, and copy the `whereabouts.koplugin` folder into `koreader/plugins/`.
+1. Install **Whereabouts** from the Storefront plugin, or do it by hand: download `Whereabouts_v2.8.4_Manual_Install.zip` from [Releases](https://github.com/kar1walsh/whereabouts.koplugin/releases), unzip it, and copy the `whereabouts.koplugin` folder into `koreader/plugins/`.
 2. Restart KOReader and open a book.
 3. Open **Tools → Whereabouts → Open Map**. The first time, it takes you through three steps: the world map download, your API key (see **Scan a book** below) and a first scan. Tap **Not Now** at any step to leave it for later. You can keep reading while the map downloads, and carry on later if the Wi-Fi drops.
 
@@ -106,8 +106,8 @@ To update, replace the whole `whereabouts.koplugin` folder. Your map, API key an
 ## Scan a book
 
 1. Create an API key in [Google AI Studio](https://aistudio.google.com/app/apikey).
-2. Enter it in **Tools → Whereabouts → Settings → Gemini API Key**.
-3. Open an EPUB and choose **Scan Book for Places**. It tells you roughly how many requests it needs before anything is sent.
+2. Open an EPUB and enter the key in **Tools → Whereabouts → Settings → Gemini API Key**. The setting is only there while a book is open. A new key can take a minute to start working.
+3. Choose **Scan Book for Places**. It tells you roughly how many requests it needs before anything is sent.
 
 *Around the World in Eighty Days* took 8 requests. A very long history book may need 25 to 45. Each of the book's own maps adds 1 request. Google's free tier allows only a limited number of requests a day, and its limits and prices change, so check the [pricing page](https://ai.google.dev/gemini-api/docs/pricing) first. If you reach the limit, Whereabouts shows Google's message; finished chapters and maps are kept, and **Scan Again** carries on.
 

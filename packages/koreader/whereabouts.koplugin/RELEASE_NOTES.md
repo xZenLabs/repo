@@ -1,3 +1,39 @@
+# v2.8.4 · 2026-12-31
+
+# Whereabouts v2.8.4
+
+**Changed**
+- When Google refuses an API key, the message now also says so in plain words and what to do about it. Before, it showed only Google's own text about an "OAuth 2 access token". A new key can take a minute to start working.
+- When My Atlas is empty, it now says that only places Gemini found come into it, and that places found by **Scan Offline** do not.
+- The README says that the API key setting is only there while a book is open.
+
+**Please know**
+- These changes were tested in KOReader on a computer, with a stand-in for Google. They have not been tried on an e-reader yet.
+- There is no new map to download.
+- To update, replace the whole `whereabouts.koplugin` folder. Your map, API key and scanned books are kept.
+
+# v2.8.3 · 2026-12-31
+
+# Whereabouts v2.8.3
+
+**New**
+- A book can now be finished when Gemini refuses to read part of it because of what is in it. Before, one refused chapter kept the map at Not Complete for ever.
+  - What is refused is asked for again, in smaller pieces, so one chapter does not hold back the others sent with it. Only what Gemini refuses twice by itself is passed over.
+  - A chapter that was passed over still gets pins: your device looks in it for places that Gemini found in the other chapters. A place named only in that chapter will be missing.
+  - The message at the end says which chapter Gemini would not read. To ask for it again, open it and choose **Scan Chapter**.
+  - This can add up to 20 requests to a scan. Past that, it asks you first.
+- If Gemini refuses the final check, it is asked once more with only the place names. If it refuses that too, the map is finished without the check, and the message says that a few places may be wrong.
+- If Gemini refuses a picture of the book's own map, that picture is left out and the scan goes on.
+
+**Fixed**
+- An unreadable answer from Gemini no longer ends the scan while other chapters are still waiting to be sent.
+- In Japanese, Chinese and Korean, messages that count something now show the right number instead of always 1.
+
+**Please know**
+- These changes were tested in KOReader on a computer, with stand-in Gemini answers. They have not been tried on an e-reader or with real Gemini answers yet.
+- There is no new map to download.
+- To update, replace the whole `whereabouts.koplugin` folder. Your map, API key and scanned books are kept.
+
 # v2.8.2 · 2026-12-30
 
 # Whereabouts v2.8.2
@@ -62,34 +98,5 @@
 
 **Please know**
 - These changes were tested in KOReader on a computer, with stand-in Gemini answers, a pretend map download and a pretend sleep. They have not been tried on an e-reader or with real Gemini answers yet.
-- There is no new map to download.
-- To update, replace the whole `whereabouts.koplugin` folder. Your map, API key and scanned books are kept.
-
-# v2.7.2 · 2026-12-26
-
-# Whereabouts v2.7.2
-
-**Scanning**
-- Fixed: Hell, Heaven and other names of the afterlife were pinned to real towns, such as Hell in Michigan. Now they are left off the map, unless the book clearly means a town ("Hell, Michigan"). **Scan Book Offline** never pins them; to add such a town yourself, select its name and choose **Show on Map**.
-- Fixed: a book whose last pages list the publisher's addresses could get stuck at 90%, because the final check's answer was turned down. New scans also skip pages called "About the Publisher".
-- Fixed: when the final check found a pin in the wrong spot, the passages went off the map with it. Now they move to the right pin, if the book clearly has one.
-
-**Please know**
-- Maps you already have stay as they are. To take a wrong afterlife pin off an older map, scan its chapter again, or hide the place from the map.
-- A book stuck at 90% needs one more request: open it and choose **Scan Book for Places**.
-- The fixes were tested in KOReader's code on a computer, with real books and stand-in Gemini answers. They have not been tried on an e-reader or with real Gemini answers yet.
-- There is no new map to download.
-- To update, replace the whole `whereabouts.koplugin` folder. Your map, API key and scanned books are kept.
-
-# v2.7.1 · 2026-12-24
-
-# Whereabouts v2.7.1
-
-**Coordinates**
-- Fixed: if a book's scan was deleted on one device, and something was then added to its map there before it had synced, the new map could replace the book's full map on your other devices without asking. Now you are asked which map to keep.
-
-**Please know**
-- If you use Coordinates, please update on every device. Nothing changes if you don't use it.
-- The fix was tested in KOReader's code on a computer with a stand-in sync server. It has not been tried on an e-reader yet.
 - There is no new map to download.
 - To update, replace the whole `whereabouts.koplugin` folder. Your map, API key and scanned books are kept.

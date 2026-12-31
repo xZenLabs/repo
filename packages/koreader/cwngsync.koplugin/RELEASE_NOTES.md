@@ -1,3 +1,13 @@
+# v4.1.126 · 2026-12-31
+
+- **KOReader: every cover at the same size.** The library screen in KOReader can show all covers in the shape of a book, so the rows line up. Turn it on under Advanced, "Show every cover at the same size". Only the picture on screen changes, not your files ([#3464](https://github.com/new-usemame/Calibre-Web-NextGen/issues/3464)).
+
+- **KOReader: bookmarks in a PDF are shown as bookmarks.** They looked like a highlight with the text "in Chapter 6". The ones you already have change at the book's next sync ([#3438](https://github.com/new-usemame/Calibre-Web-NextGen/issues/3438)).
+
+- **Page bookmarks from KOReader are shown as bookmarks too.** They looked like a highlight with the text "in Chapter 6". On the Highlights page and a book's own highlights page they now have the bookmark icon, with the chapter under it, and the Markdown download says Bookmark. This includes the ones you already have. In a PDF they still look like a highlight. Reported by iroQuai ([#3438](https://github.com/new-usemame/Calibre-Web-NextGen/issues/3438)).
+
+From [Calibre-Web NextGen v4.1.126](https://github.com/new-usemame/Calibre-Web-NextGen/releases/tag/v4.1.126).
+
 # v4.1.119 · 2026-12-30
 
 - **The library on KOReader works with buttons.** On e-readers without a touch screen, such as the Kindle Keyboard, the directional pad now reaches the tabs, the menu, search and close, the Menu key opens the menu, and Home goes back to the first tab. ([#3453](https://github.com/new-usemame/Calibre-Web-NextGen/issues/3453))
@@ -39,9 +49,3 @@ From [Calibre-Web NextGen v4.1.109](https://github.com/new-usemame/Calibre-Web-N
 - **The KOReader plugin's own releases say what changed.** Each one lists the entries about KOReader since the plugin's release before it, so you can read them in a plugin store before you update. Thanks iroQuai. (cwngsync.koplugin#8)
 
 From [Calibre-Web NextGen v4.1.106](https://github.com/new-usemame/Calibre-Web-NextGen/releases/tag/v4.1.106).
-
-# v4.1.101 · 2026-12-27
-
-- **See the series and volume when you pick a book in KOReader.** In the plugin's library, covers carry a small label such as "Dune #2"; inside a series it is only the number. The plain list and a book's menu show it too. Asked for by uschi1. ([#3261](https://github.com/new-usemame/Calibre-Web-NextGen/issues/3261))
-
-From [Calibre-Web NextGen v4.1.101](https://github.com/new-usemame/Calibre-Web-NextGen/releases/tag/v4.1.101).
