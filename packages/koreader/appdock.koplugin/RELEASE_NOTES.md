@@ -1,3 +1,10 @@
+# v10.0.6 · 2026-12-31
+
+- Fixed Reading pet widget
+- Incerase tabbar height
+- improved bookshelf
+- reworked Analog Clock and DGuard
+
 # v10.0.0 · 2026-12-30
 
 After Months of work, AppDock 10 is finally launching.
@@ -33,13 +40,3 @@ Der Release enthält dieselben 97 Plugin-Dateien wie 9.12.0. Daher ist keine Än
 - Admin kann in AppDock API-Keys hinzufügen. Anzeigen, Löschen, Dateiimport und lokale Limitänderungen wurden entfernt.
 - DockAI benötigt ein angemeldetes TBS-Konto. Zähler setzen um Mitternacht UTC bzw. Montag UTC zurück.
 - Admin-Passwortprüfung erfolgt auf dem Server; das frühere im Plugin enthaltene Passwort wurde aus dem Client entfernt.
-
-# v9.8.2 · 2026-11-17
-
-# AppDock 9.8.2
-
-## Deutsch
-- **Fix:** Behebt einen Homescreen-Startabsturz auf Farbgeräten. Ein KOReader-FFI-Farbobjekt wird nicht mehr mit `nil` verglichen.
-
-## English
-- **Fix:** Fixes a homescreen startup crash on color devices by avoiding comparison of a KOReader FFI color object with `nil`.
