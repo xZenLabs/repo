@@ -1,3 +1,51 @@
+# v0.7.2 · 2026-12-31
+
+**A larger chart on the home screen of Simple UI.** Until now it filled half a page at most, even on a page of its own.
+
+- Hold the chart on the home screen and tick *Large, for a page with little else*. It is as high then as fits below the clock and the date, and more books have room on it.
+- The line for Simple UI in Portolan's menu tells you about this, too.
+
+<img src="https://raw.githubusercontent.com/wesleysmyth/portolan.koplugin/main/docs/home-simpleui.png" width="49%" alt="The home screen of Simple UI: the time, the date and below them a large chart of 2026 with fifteen islands">
+
+If you don't use [Simple UI](https://github.com/doctorhetfield-cmd/simpleui.koplugin), nothing changes. The chart as a card on the home screens of Bookshelf, Simple UI and ZenOS came with [version 0.7.0](https://github.com/wesleysmyth/portolan.koplugin/releases/tag/v0.7.0).
+
+This is tested automatically in KOReader for Linux with Simple UI 3.2.1, on screens like those of 6 and 7 inch readers, not on a real e-reader. If something looks different on your device, please [tell me](https://github.com/wesleysmyth/portolan.koplugin/issues/new).
+
+**Install or update:** with the App Store or Storefront plugin in KOReader (look for *portolan*), or unpack `portolan.koplugin.zip` into `koreader/plugins/`. Then restart KOReader.
+
+# v0.7.1 · 2026-12-31
+
+**One tap to the card in Bookshelf.** Portolan's menu now has a line for the home screen you use.
+
+- [Bookshelf](https://github.com/AndyHazz/bookshelf.koplugin): tap *Show on the home screen of Bookshelf*, and the chart stands on your first shelf with books, unless that one shows them as a list. Tap the line again to take it off.
+- [Simple UI](https://github.com/doctorhetfield-cmd/simpleui.koplugin) and [ZenOS](https://github.com/xZenLabs/zen-os): there the card is switched on in their own settings, and the line tells you the way. In ZenOS you find Portolan's menu under the ring at the top, *KOReader* and *Tools*.
+
+If you use none of the three, the menu stays as it was.
+
+The card itself came with [version 0.7.0](https://github.com/wesleysmyth/portolan.koplugin/releases/tag/v0.7.0): the chart on your home screen, drawn in the background after you have read. A tap opens the whole chart.
+
+<img src="https://raw.githubusercontent.com/wesleysmyth/portolan.koplugin/main/docs/home-bookshelf.png" width="49%" alt="The home screen of Bookshelf: a wide, low chart stands on a wooden shelf like a picture"> <img src="https://raw.githubusercontent.com/wesleysmyth/portolan.koplugin/main/docs/home-zenos.png" width="49%" alt="The home page of ZenOS: the time, the date and below them a chart of 2026">
+
+This is tested automatically in KOReader for Linux with Bookshelf 7.0.2, Simple UI 3.2.1 and ZenOS 4.4.2, not on a real e-reader. If something looks different on your device, please [tell me](https://github.com/wesleysmyth/portolan.koplugin/issues/new).
+
+**Install or update:** with the App Store or Storefront plugin in KOReader (look for *portolan*), or unpack `portolan.koplugin.zip` into `koreader/plugins/`. Then restart KOReader.
+
+# v0.7.0 · 2026-12-31
+
+**The chart on your home screen.** If your KOReader starts with [Bookshelf](https://github.com/AndyHazz/bookshelf.koplugin), [Simple UI](https://github.com/doctorhetfield-cmd/simpleui.koplugin) or [ZenOS](https://github.com/xZenLabs/zen-os), you can put the chart there as a card. It fits itself to its place, and a small one shows only your newest books, a very small one only its name. Tap it to open the whole chart, or move to it with the arrow keys and press Enter.
+
+- Bookshelf: hold the button of the *Home* shelf, tap *Modules*, then *Portolan* and *Chart of the books read*.
+- Simple UI: *Settings → Home Screen → Edit Home Screen Layout → Page 1 (Home) → Add Module → Statistics → Portolan: chart of the books read*. There isn't enough room below *Recent Books*, so remove those with the bin, or tap *Add Page* and put the chart on *Page 2*.
+- ZenOS: tap the top of the screen, then the ring, then *Home* and *Widgets*. The page is full at first, so switch something off, for example *Book strip*, then switch on *Portolan: chart of the books read*.
+
+The card is drawn in the background after you have read, and kept, so your home screen doesn't wait for it. If you use none of the three, nothing changes for you.
+
+<img src="https://raw.githubusercontent.com/wesleysmyth/portolan.koplugin/main/docs/home-zenos.png" width="49%" alt="The home page of ZenOS: the time, the date and below them a chart of 2026"> <img src="https://raw.githubusercontent.com/wesleysmyth/portolan.koplugin/main/docs/home-bookshelf.png" width="49%" alt="The home screen of Bookshelf: a wide, low chart stands on a wooden shelf like a picture">
+
+This is tested automatically in KOReader for Linux with Bookshelf 7.0.2, Simple UI 3.2.1 and ZenOS 4.4.2, not on a real e-reader. If something looks different on your device, please [tell me](https://github.com/wesleysmyth/portolan.koplugin/issues/new).
+
+**Install or update:** with the App Store or Storefront plugin in KOReader (look for *portolan*), or unpack `portolan.koplugin.zip` into `koreader/plugins/`. Then restart KOReader.
+
 # v0.6.0 · 2026-12-30
 
 **Take a book off the chart.** Exported notes, a manual or a copy of a book under another title can become islands, too. Tap such an island and choose *Take off the chart*. The chart is drawn again without it. If it is your sleep screen, that follows a little later.
@@ -27,45 +75,3 @@ The [web page](https://wesleysmyth.github.io/portolan.koplugin/) can do both, to
 I tried this in KOReader for Linux, at the size of a Libra Color and with colours switched on, but not on a real colour e-reader. If you have one, please [tell me](https://github.com/wesleysmyth/portolan.koplugin/issues/new?template=device.yml) how the red looks.
 
 **Install or update:** with the App Store or Storefront plugin in KOReader (look for *portolan*), or unpack `portolan.koplugin.zip` into `koreader/plugins/`. Then restart KOReader.
-
-# v0.4.1 · 2026-12-28
-
-One small addition: **About Portolan** in the Portolan menu. It shows which version you have, the address of this project and the address of the [web page](https://wesleysmyth.github.io/portolan.koplugin/) that draws the chart in a browser. Tap **Show a QR code** and scan it, and your phone opens Portolan's page on GitHub without any typing.
-
-That should help when something goes wrong, or when you'd like to show how the chart looks on your screen. [Reports and photos from real e-readers](https://github.com/wesleysmyth/portolan.koplugin/issues/new?template=device.yml) are very welcome.
-
-Nothing else has changed since 0.4.0.
-
-**Install or update:** with the App Store or Storefront plugin in KOReader (look for *portolan*), or unpack `portolan.koplugin.zip` into `koreader/plugins/`. Then restart KOReader.
-
-# v0.4.0 · 2026-12-28
-
-Two new things for your chart. Both are switches in the Portolan menu and off at first, so your chart stays as it is until you want them.
-
-**A symbol for each book's genre.** A reader asked for it. Twenty small ink drawings can stand near the names: a stiletto for crime, a planet for science fiction, a balloon for travel, a bat for horror and so on. Tap an island to read what its symbol means.
-
-![The twenty symbols with their genres, from crime and science fiction to philosophy and politics](https://raw.githubusercontent.com/wesleysmyth/portolan.koplugin/v0.4.0/docs/genres.png)
-
-The genre comes from the keywords in the book's file, in English, German, French, Spanish or Italian. I tried the English words on the library entries of about 78,000 real books. A book gets no symbol if no keyword fits, if there is no room near its name, or if it is no longer on the device or in KOReader's history.
-
-If a symbol is wrong or missing, hold the book in the file browser, choose *Book information*, hold the line *Keywords* and tap *Set custom*. Replace the text with the genre, for example *Fantasy*, and tap *Save*.
-
-**The route from book to book.** That was a reader's idea, too. A dotted line leads over the sea from each book to the next, in the order in which you read them. It sails around islands, names and sea serpents. The route takes extra time to draw: on my test machine a chart takes one and a half to three and a half times as long with it, and a full one with 32 books takes the longest.
-
-Both are on the [web page](https://wesleysmyth.github.io/portolan.koplugin/), too. There the genre comes from your shelves on Goodreads, your tags on StoryGraph, the subjects at LibraryThing or a column *Genre* in a table of your own. For any other book you choose it in the list.
-
-I still haven't been able to try Portolan on a real e-reader myself. If you use it on one, please [tell me how it runs](https://github.com/wesleysmyth/portolan.koplugin/issues/new?template=device.yml).
-
-**Install or update:** with the App Store or Storefront plugin in KOReader (look for *portolan*), or unpack `portolan.koplugin.zip` into `koreader/plugins/`. Then restart KOReader.
-
-# v0.3.1 · 2026-12-28
-
-Closing a book should be smoother when the chart is your sleep screen.
-
-After you close a book, Portolan draws the sleep screen again in the background. The drawing always left room to turn a page, but saving the picture didn't: KOReader's own way of writing a PNG packs the whole screen in one go. At the size of a 7 inch screen that was by far the longest time KOReader didn't respond: 250 to 800 ms on my test machine, and probably more on an e-reader. Portolan now packs the picture itself, a few rows at a time. In the same test the longest such pause is now 80 to 125 ms.
-
-The pictures are the same, point for point. The files are a little larger, 7% in my test.
-
-The automatic tests now run at the screen sizes of 6 and 7 inch readers. If you use Portolan on a real one, please [tell me](https://github.com/wesleysmyth/portolan.koplugin/issues) how long the drawing takes and how it looks.
-
-**Install or update:** from App Store or Storefront inside KOReader (look for *portolan*), or unpack `portolan.koplugin.zip` into `koreader/plugins/` and restart KOReader.

@@ -55,7 +55,7 @@ The genre comes from the keywords in the book's file, in English, German, French
 
 **By hand:** download `portolan.koplugin.zip` from the [latest release](https://github.com/wesleysmyth/portolan.koplugin/releases/latest), unpack it, copy the folder `portolan.koplugin` into `koreader/plugins/` on your device and restart KOReader.
 
-Then open the menu with the tools (the crossed screwdriver and wrench) and choose **Portolan: chart of the books read**. You can also put it on a gesture: the action is under *General*.
+Then open the menu with the tools (the crossed screwdriver and wrench) and choose **Portolan: chart of the books read**. In ZenOS the tools are under the ring at the top, in **KOReader**. You can also put it on a gesture: the action is under *General*.
 
 No books yet? **Show a sample chart** draws the picture above.
 
@@ -64,6 +64,20 @@ No books yet? **Show a sample chart** draws the picture above.
 Switch on **Use as sleep screen** in the same menu. The chart is drawn ahead of time, in the background, after you close a book and once a day. Falling asleep takes no longer than with any other picture. KOReader's sleep screen message would cover the chart, so it is switched off meanwhile. When you switch the chart off, the sleep screen you had before comes back, with its message.
 
 This works where KOReader has a sleep screen of its own: Kobo, Kindle (without advertisements), reMarkable, Cervantes and Sony PRS-T. On PocketBook and Android the device looks after that itself, so the menu doesn't offer it there. You can still look at the chart and save it as a picture.
+
+## On your home screen
+
+If your KOReader starts with [Bookshelf](https://github.com/AndyHazz/bookshelf.koplugin), [Simple UI](https://github.com/doctorhetfield-cmd/simpleui.koplugin) or [ZenOS](https://github.com/xZenLabs/zen-os), the chart can be a card there. It fits itself to the place you give it, and a small one shows only your newest books, a very small one only its name. Tap it to open the whole chart, or move to it with the arrow keys and press Enter.
+
+<img src="docs/home-zenos.png" width="32%" alt="The home page of ZenOS: the time, the date and below them a chart of 2026 with fifteen islands, a whale, a sea serpent and a compass rose"> <img src="docs/home-simpleui.png" width="32%" alt="The home screen of Simple UI: the time, the date and below them a large chart of 2026 with fifteen islands"> <img src="docs/home-bookshelf.png" width="32%" alt="The home screen of Bookshelf: the book being read, and below it a wide, low chart that stands on a wooden shelf like a picture, with five islands">
+
+| Home screen | Where to add the card |
+|---|---|
+| Bookshelf, 6.1 or newer | In Portolan's menu, tap **Show on the home screen of Bookshelf**. The chart stands on your first shelf with books then, unless that one shows them as a list. To move it or to change its width, hold the button of the shelf and tap **Modules** |
+| Simple UI | **Settings → Home Screen → Edit Home Screen Layout → Page 1 (Home) → Add Module → Statistics → Portolan: chart of the books read**. There isn't enough room below **Recent Books**, so remove those with the bin, or tap **Add Page** and put the chart on **Page 2**. On a page with little else it can be larger: hold the chart there and tick **Large** |
+| ZenOS | Tap the top of the screen, then the ring, then **Home** and **Widgets**. The page is full at first, so switch something off, for example **Book strip**, then switch on **Portolan: chart of the books read** |
+
+The card is drawn in the background after you have read, and kept, so your home screen doesn't wait for it. It is tested automatically with Bookshelf 7.0.2, Simple UI 3.2.1 and ZenOS 4.4.2. The ways through the menus were tried in KOReader for Linux, with the settings that each of the three starts with. If something looks different on your device, please [tell me](https://github.com/wesleysmyth/portolan.koplugin/issues/new).
 
 ## Good to know
 
