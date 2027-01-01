@@ -38,6 +38,9 @@ ZenPM is a package manager for KOReader plugins. It is the recommended way to in
 
 ### Configuration
 
+> [!NOTE]
+> Because of the current refactor and AniList's limitations with their API applications (only a single redirect URL can be configured), it is not possible to get an access token from the link below at the moment.
+
 1. Get your access token from [this link](https://anilist.co/api/v2/oauth/authorize?client_id=40345&response_type=token).
 2. On a computer, create `settings/Kanisync/anilist_token.key` in the KOReader installation directory if it does not already exist.
 3. Add your AniList access token from the redirect URL to `anilist_token.key` as plain text and safely eject your device.

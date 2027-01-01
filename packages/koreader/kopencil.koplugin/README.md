@@ -4,16 +4,16 @@
   <p><em>Write on EPUBs. Resize without fear. — fast, minimal stylus annotation &amp; drawing for KOReader.</em></p>
   <p>
     <a href="https://github.com/yanllsama/kopencil.koplugin/releases/latest">
-      <img src="https://flat.badgen.net/github/release/yanllsama/kopencil.koplugin?label=Release&color=0EA5E9&labelColor=0F172A&icon=github" alt="Release">
+      <img src="https://img.shields.io/github/v/release/yanllsama/kopencil.koplugin?style=flat&label=Release&color=0EA5E9&labelColor=0F172A&logo=github&logoColor=white" alt="Release">
     </a>
     <a href="https://github.com/yanllsama/kopencil.koplugin/releases">
-      <img src="https://flat.badgen.net/github/assets-dl/yanllsama/kopencil.koplugin?label=Downloads&color=0EA5E9&labelColor=0F172A" alt="Downloads">
+      <img src="https://img.shields.io/github/downloads/yanllsama/kopencil.koplugin/total?style=flat&label=Downloads&color=0EA5E9&labelColor=0F172A" alt="Downloads">
     </a>
     <a href="https://github.com/yanllsama/kopencil.koplugin/commits/main">
-      <img src="https://flat.badgen.net/github/last-commit/yanllsama/kopencil.koplugin?label=Updated&color=0EA5E9&labelColor=0F172A" alt="Updated">
+      <img src="https://img.shields.io/github/last-commit/yanllsama/kopencil.koplugin?style=flat&label=Updated&color=0EA5E9&labelColor=0F172A" alt="Updated">
     </a>
     <a href="LICENSE">
-      <img src="https://flat.badgen.net/github/license/yanllsama/kopencil.koplugin?label=License&color=0EA5E9&labelColor=0F172A" alt="AGPLv3 License">
+      <img src="https://img.shields.io/github/license/yanllsama/kopencil.koplugin?style=flat&label=License&color=0EA5E9&labelColor=0F172A" alt="AGPLv3 License">
     </a>
   </p>
   <p>
