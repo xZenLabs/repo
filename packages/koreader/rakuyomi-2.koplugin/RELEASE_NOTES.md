@@ -7,6 +7,10 @@
 
 * **ui:** show and update the chapter download progress ([#106](https://github.com/BaconDroid/rakuyomi/issues/106)) ([5d26bc3](https://github.com/BaconDroid/rakuyomi/commit/5d26bc3be5b32e621eded4e320d892071d6a6c33))
 
+### Contributors
+
+Merci beaucoup @darkgeem pour cette contribution !
+
 # v1.50.5 · 2026-12-30
 
 ## [1.50.5](https://github.com/BaconDroid/rakuyomi/compare/v1.50.4...v1.50.5) (2026-12-30)
