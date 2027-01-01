@@ -1,3 +1,15 @@
+# v1.6.0-beta.14 · 2027-01-01
+
+**Bookshelf QuickPanel now works with OrbitUI.** Install the separate QuickPanel plugin to add Bookshelf modules in the file manager and reader. Keep standalone Bookshelf and SimpleUI disabled. Thanks for the request in [#11](https://github.com/komadorirobin/orbitui.koplugin/issues/11).
+
+- **BookOrbit lists** reserve space for the dock. The toolbar, alphabet index, rows and pager fit the available height. The dock can stay enabled. [#12](https://github.com/komadorirobin/orbitui.koplugin/issues/12)
+- **BookOrbit statistics** on Home stay with your selected source. Reading today, This week and Reading streak share a background refresh after the cards appear. Offline, previous figures show their date. A dash means there is no usable value for the account. [#13](https://github.com/komadorirobin/orbitui.koplugin/issues/13)
+- **Shortcuts and library** gain a launcher for plugins and system actions, a home folder chooser and lock, and persistent collection sorting. You can hide the current book from To Be Read. Bookshelf can now notify other modules of changes to the cached library.
+
+Back up your settings before updating. This preview still needs testing on physical readers, especially e-ink refresh, hardware keys and rotation. BookOrbit tests used simulated account responses.
+
+Enable preview releases in OrbitUI and check for updates, or install the attached `orbitui.koplugin.zip` manually. The stable channel remains on 1.5.0.
+
 # v1.6.0-beta.13 · 2026-12-26
 
 **Group related series on your shelves.** Bookshelf 7.0.2 adds **Nested series**. Turn it on to group names like `Saga.Prequel` and `Saga.Sequels` under `Saga`. Choose **Split at a dot or colon** to include names like `Saga: Side Stories` too. This option is off by default. Open a group to see each series in its own box. Back returns you to the shelf page you left.
@@ -37,17 +49,5 @@ The dock now stays visible in the **BookOrbit catalog** by default. You can swit
 
 - **Close BookOrbit** takes you back to the screen you opened it from. Opening the BookOrbit menu from Home could previously leave you in KOReader’s file browser.
 - Prefer a full-screen catalog? Turn off **OrbitUI → Dock & interface → Edit dock → Show dock in BookOrbit**. You can also search for the setting in English or Swedish. OrbitUI respects your existing choice if you already turned it off, as well as the global dock switch.
-
-To update in KOReader, enable preview releases in OrbitUI’s update settings and check for updates. For a manual installation, download the attached `orbitui.koplugin.zip`.
-
-# v1.6.0-beta.9 · 2026-12-12
-
-Three new tools for readers who follow a series. All three are optional and work offline.
-
-- **Series check** helps you spot gaps, duplicate volume numbers and inconsistent series names. Open **Libraries & shelves → your library → Series check**, or assign it to a quick action. If you use BookOrbit, you can also see which files have no local match.
-- **New since last visit** shows new unread volumes in series you’ve started. Long-press a Reading dashboard card and choose **Replace module… → Home modules (SimpleUI) → New since last visit**. The first visit records your existing volumes. Later, tap a cover to open the series or tap the heading to see the full list.
-- **Smart manga shelf** groups series by reading status. Go to **Libraries & shelves → your library → Add shelf → Smart manga shelf**. Long-press the shelf tab to switch between **Still to read**, **In progress**, **Next volume available**, **Paused series**, **Caught up** and **Not started**.
-
-Reading one edition counts for that volume in both new views. You can still open every edition in the series box. Existing layouts and reading records stay as they are.
 
 To update in KOReader, enable preview releases in OrbitUI’s update settings and check for updates. For a manual installation, download the attached `orbitui.koplugin.zip`.
