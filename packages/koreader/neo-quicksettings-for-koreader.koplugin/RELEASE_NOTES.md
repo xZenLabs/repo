@@ -1,3 +1,50 @@
+# v2.00 · 2027-01-01
+
+# Neo Quick Settings v2.00
+
+Major release packed with new customization tools, widgets, icon packs, and UI improvements since **v1.21**.
+
+---
+
+## Highlights
+
+### Live 2D Panel Editor
+- Move buttons & widgets freely on a 2D grid
+- Resize width (`1x`–`10x`) and height (`1x`–`4x`)
+- Group multiple items, `+ Add`, `- Delete`, and `↶ Undo` (15 steps)
+- **5–10 named Custom Layout slots** (long-press non-Classic styles to delete)
+
+### 8 Interactive Widgets
+- **Currently Reading** — swipe up/down across books + Physical Page Sync Pro support
+- **7-Day Weekly Reading Chart** — visual daily reading minutes
+- **Book-Only Reading Timer** — on-widget iOS toggle, Countdown & Count Up modes
+- **Last Highlight** — tap inside a book to jump straight to Bookmarks
+- **Recent Books**, **Daily Stats & Streak**, **Clock & Battery**, and **Light Presets**
+
+### Icons & Color Icon Manager
+- **8 Built-in Icon Packs** bundled in a single `icons/packs.zip` archive (auto-cleaning cache)
+- **Modern Color Icon Manager** with ZIP archive browsing
+- **Iconify Online Search** with color & contrast tone selection
+- **Multi-Select Bulk Delete** & one-tap **Restore Deleted Icons**
+
+### Sliders & Light Presets
+- **7 Horizontal** + **4 Vertical in-Grid** slider styles
+- **Single / Dual Light-Warmth Mode** (warmth auto-hidden on devices without warm light)
+- **Quick Light Presets** — 8 built-in + 6 custom user presets
+- **Auto Day/Night Light Schedule**
+
+### Usability & Tools
+- **3 Favorite Group Drawer Styles:** Expandable Dock, Folder Popover, Tabbed Pill
+- **Footer Shortcut Button** next to the clock (tap = Settings, hold = Edit Mode, KOStyle-matched)
+- **Custom Screen Orientation Filter** (2–4 directions), **Focus Mode**, **Incognito Mode**, and Gesture actions
+- **Single-File Backup & Transfer** (Kobo ↔ Kindle), built-in **GitHub Updater**, and **13 live auto-synced languages**
+
+---
+
+> **Note:** Neo Quick Settings is highly configurable — please adjust the layout, buttons, sliders, and icons to fit your own device.
+>
+> **Work in Progress:** This plugin is under active development and may contain bugs. Please don't hesitate to report any issues on [GitHub Issues](https://github.com/yanllsama/Neo-QuickSettings-for-KOReader/issues)!
+
 # v1.21 · 2026-08-28
 
 Added a smart timer that automatically pauses in sleep mode.
