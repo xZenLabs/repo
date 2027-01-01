@@ -1,3 +1,16 @@
+# v0.9.7 · 2027-01-01
+
+**New**
+- Night mode only for your books: MoodyShelf stays light while your book is dark. Theme > Night mode is for > Only my books. Thank you, Ambitious-Scale8980, for the idea!
+- Mix decorations from any theme. Hold one on your shelf to swap it, trade places or keep the spot empty.
+- Two arrows next to the house in KOReader's file browser: one opens all your folders as a tree, the other goes up one folder.
+
+**Fixed**
+- Covers of newly added books could stay missing, even after a scan. Scans now pick up where they stopped.
+- If an EPUB's cover isn't listed in its details, MoodyShelf looks for it inside the book. Still missing one? Library > Find missing covers.
+
+**To update:** download moodyshelf.koplugin.zip below (not "Source code"), unzip it, copy the folder over your old one and restart KOReader. Your settings stay.
+
 # v0.9.6 · 2026-12-31
 
 This is the biggest MoodyShelf update yet!
@@ -36,9 +49,3 @@ New: Your Year in Books! See your whole reading year in every theme, with all yo
 3 new black and white themes: The Receipt, Case File and The Brigand's Map!
 
 To update: download moodyshelf.koplugin.zip below, unzip it, and replace the moodyshelf.koplugin folder in .adds/koreader/plugins/ on your Kobo. Then restart KOReader. Your settings and reading history stay.
-
-# v0.9.2 · 2026-12-26
-
-Every tab now has its own look in all 8 themes, and it's bigger and easier to read inside Simple UI.
-
-To install: download moodyshelf.koplugin.zip below, unzip it, and copy the moodyshelf.koplugin folder into .adds/koreader/plugins/ on your Kobo. Then restart KOReader. Back up your reading stats first. The steps are on the main page.
