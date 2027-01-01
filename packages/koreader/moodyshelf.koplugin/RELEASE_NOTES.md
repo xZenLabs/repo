@@ -11,6 +11,8 @@
 
 **To update:** download moodyshelf.koplugin.zip below (not "Source code"), unzip it, copy the folder over your old one and restart KOReader. Your settings stay.
 
+**Updated January 1:** fixed books in the same series being hidden when their titles start the same. If you downloaded 0.9.7 before this note was added, please download it again.
+
 # v0.9.6 · 2026-12-31
 
 This is the biggest MoodyShelf update yet!

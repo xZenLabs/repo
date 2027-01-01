@@ -1,3 +1,24 @@
+# 2.0.0 · 2027-01-01
+
+- (feat) **Full-screen ShelfSync dashboard**: ShelfSync now opens as a full-screen dashboard directly from **Tools > ShelfSync** (moved out of **More tools**) or via the new **ShelfSync: Open dashboard** gesture. When a book is open, the dashboard shows its cover, title, author, reading progress, linked services, last known status, and automatic tracking summary, along with quick access to **Sync progress**, **Edit progress**, **Reading status**, **Link or relink**, **Write a review**, **Automatic tracking**, **Book options**, **Connections**, and **Settings**.
+- (feat) **Tabbed book linking and unlinking**: **Link or relink** now opens a single full-screen dialog with tabs for each enabled service so you can search, link, and relink the current book across all services in one place. Linked services show a checkmark on their tab, display the linked title/edition in the footer, and include an **Unlink** action to remove the local link without removing the book from the service.
+- (feat) **Unified Reading status menu**: View and update the current book's reading status across all linked services, a chosen subset of services, or a single service from one menu (jumping straight to the status list when only one service is linked). Opening **Reading status** refreshes remote statuses when online and offers to mark services with no status as Currently Reading.
+- (feat) **Unified Edit progress picker**: Replace the old per-service progress editors with a single **Edit progress** picker that lists each linked service alongside its current progress. Update all eligible services together or one service at a time using a local page number, an edition page number, or a percentage, with a preview of each service's target value and warnings before moving progress backward or overwriting an unknown position.
+- (feat) **Task-based Connections, Tracking, Book options, and Settings menus**: Replace the old per-service **Providers** submenus with shared menus organized by task:
+  - **Connections** lists all services with their current state (`Connected`, `Sign in`, or `Disabled`) to enable services and manage accounts in one place.
+  - **Automatic tracking** toggles automatic syncing for the current book across all linked services at once or per service.
+  - **Book options** brings together **Remove reading status from services** (for one or more selected services at once), **Change edition** (StoryGraph and Hardcover), **Jump to a service's position**, and **Service-specific book actions** (StoryGraph notes/dates/private toggle, Hardcover actions, Goodreads notes, and Pagebound forum notes).
+  - **Settings** groups shared tracking, auto-link, and update settings with **Service-specific options** (LibraryThing read collection and book source, plus Hardcover's book suggestions).
+- (feat) **Inline QR code for Hardcover sign-in**: Signing in with Hardcover (OAuth) now shows the QR code directly alongside the link and verification code in one dialog.
+- (feat) **Half-star rating display**: **Write a review** now renders half-star icons accurately for half-star ratings.
+- (fix) StoryGraph: identify requests as ShelfSync instead of impersonating a browser, avoiding Cloudflare challenges that blocked searching, linking, and syncing.
+- (fix) Goodreads: improve book search and auto-linking so real editions appear first and aren't matched to "Unknown Author" entries.
+
+
+---
+
+Full changelog: [CHANGELOG.md](https://github.com/Lyfts/ShelfSync/blob/main/CHANGELOG.md#200)
+
 # 1.9.1 · 2026-12-29
 
 - (fix) Include the device's time zone when checking Fable reading progress, fixing rejected requests.
@@ -61,12 +82,3 @@ Full changelog: [CHANGELOG.md](https://github.com/Lyfts/ShelfSync/blob/main/CHAN
 ---
 
 Full changelog: [CHANGELOG.md](https://github.com/Lyfts/ShelfSync/blob/main/CHANGELOG.md#185)
-
-# 1.8.4 · 2026-11-15
-
-- (fix) Don't send a jump, e.g. following a link, a table of contents entry or Go to page, as reading progress. Going back afterwards sent nothing, so the jump stayed as your progress. Jumps are recognised by the location KOReader saves to its history before them. Pages read from there are still sent as usual, and closing the book with no page turned since a jump uses the page it started from.
-
-
----
-
-Full changelog: [CHANGELOG.md](https://github.com/Lyfts/ShelfSync/blob/main/CHANGELOG.md#184)
