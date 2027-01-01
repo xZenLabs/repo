@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v1.0.0","assets":[{"name":"vncoxide.koplugin-1.0.0.zip","url":"https://github.com/KopiasCsaba/vncoxide.koplugin/releases/download/v1.0.0/vncoxide.koplugin-1.0.0.zip","size":207391,"digest":"sha256:2f4df6295e54fcec87d3991c20f421714a1aadfed2d992d5e8a770f0b3ffb477"}],"name":"1.0.0"}]
+}

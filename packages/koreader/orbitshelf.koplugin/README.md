@@ -12,7 +12,7 @@ If this plugin is useful to you, you can [support my work on Ko-fi](https://ko-f
 
 | | |
 |---|---|
-| **Version** | 2.2.18 |
+| **Version** | 2.2.19 |
 | **KOReader** | v2026.07 or newer |
 | **Needs** | [bookshelf.koplugin](https://github.com/AndyHazz/bookshelf.koplugin) (Bookshelf 6.x recommended) and bookorbit.koplugin, signed in |
 | **Optional** | SimpleUI (footer critter, the stats critters), X-Ray or KOAssistant, Glimpse, ReadMastery, ShelfSync (each adds to the Book Page and Reading Stats when installed) |
@@ -144,6 +144,7 @@ Your settings, genres, saved lists, offline library and covers carry over. If th
 | **Footer → Hold Home Menu** | Holding the footer Home button: Pills (one row) or List (three bigger rows); greyed while Home Button is off | Pills |
 | **Look → Cover Marks** | Download mark on covers not on the device (queued books show a clock); its settings: Mark Style | Off |
 | **Look → Hero Buttons** | Download / Queue and Open In BookOrbit on the hero; Remove, Open and Sync icons for books on the device; its settings: size | Off |
+| **Appearance → Show Time Left In Hero** | About how long is left on the hero of a started, unfinished book | Off |
 | **Look → Colour** | Buttons, popup sections, the Book Page's boxes and Settings in colour; off, everything plain (charts keep their colours) | Off |
 | **Look → Colour Theme** | Vibrant, Pastel, Ocean, Sunset, Forest, Kobo Mono or Custom | Vibrant |
 | **Look → Popup Style** | The popups' edge: Standard, Rainbow or Solid (Solid Colour: one of 8) | Standard |

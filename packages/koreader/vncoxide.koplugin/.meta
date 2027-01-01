@@ -1,0 +1,23 @@
+# Vncoxide plugin for KOReader
+# https://github.com/KopiasCsaba/vncoxide.koplugin
+# zenpm:auto-scraped
+id=vncoxide
+name=Vncoxide
+version=1.0.0
+description=A VNC client for e-book readers running KOReader
+author=KopiasCsaba
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/KopiasCsaba/vncoxide.koplugin
+stars=5
+updated_at=2027-01-01T01:01:01Z
+published_at=2026-11-26T13:42:36Z
+readme_url=packages/koreader/vncoxide.koplugin/README.md
+readme_hash=8dfcf4c09f5190c7bbb485d4ff6642027998dc93
+release_notes_url=packages/koreader/vncoxide.koplugin/RELEASE_NOTES.md
+release_notes_hash=c0b9ed45d1cd2fa466560dc19bca162f8bc374c59be6b1f62ba9fbcd76a81916
+releases=[{"tag_name":"v1.0.0","assets":[{"name":"vncoxide.koplugin-1.0.0.zip","url":"https://github.com/KopiasCsaba/vncoxide.koplugin/releases/download/v1.0.0/vncoxide.koplugin-1.0.0.zip","size":207391,"digest":"sha256:2f4df6295e54fcec87d3991c20f421714a1aadfed2d992d5e8a770f0b3ffb477"}],"name":"1.0.0"}]
+source_type=release
+source_asset=vncoxide.koplugin-1.0.0.zip
+size=207391
