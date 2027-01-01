@@ -5401,8 +5401,8 @@
       "source": "https://github.com/JohnBumstead/kindle-dashboard",
       "source_asset": "kindledashboard.koplugin.zip",
       "source_type": "release",
-      "stars": "19",
-      "updated_at": "2026-12-31T19:01:06Z",
+      "stars": "20",
+      "updated_at": "2027-01-01T02:01:17Z",
       "published_at": "2026-12-23T18:54:24Z",
       "readme_url": "packages/koreader/kindle-dashboard.koplugin/README.md",
       "readme_hash": "c31f3784d32b0574d21ad0c84b19f2fc86169da1",
@@ -12095,7 +12095,7 @@
     {
       "id": "rakuyomi-2",
       "name": "Rakuyomi",
-      "version": "1.50.5",
+      "version": "1.50.6",
       "description": "A manga reader plugin for KOReader. (This fork adds new features and backward compatibility)",
       "author": "BaconDroid",
       "category": "media",
@@ -12104,49 +12104,49 @@
       "source": "https://github.com/BaconDroid/rakuyomi",
       "source_type": "release",
       "stars": "23",
-      "updated_at": "2026-12-30T04:01:15Z",
-      "published_at": "2026-12-30T03:20:17Z",
+      "updated_at": "2027-01-01T02:01:17Z",
+      "published_at": "2027-01-01T01:28:00Z",
       "readme_url": "packages/koreader/rakuyomi-2.koplugin/README.md",
-      "readme_hash": "81aa8b76b4d8536aa4ead8f6c35bfa739e94454b",
+      "readme_hash": "8c3659e1b96700b73dbf41937820a6d6cae000e3",
       "release_notes_url": "packages/koreader/rakuyomi-2.koplugin/RELEASE_NOTES.md",
-      "release_notes_hash": "8773696da5898de5e7f7e71e19393673962b84ded06f3a5bb8bb05b18008932b",
+      "release_notes_hash": "36d94f27f14eed9a625d3ceb3ce81b4b80633f732c4870ab047778812aa60cd1",
       "versions_url": "packages/koreader/rakuyomi-2.koplugin/versions.json",
       "assets": [
         {
           "arch": "arm64",
           "asset": "rakuyomi-aarch64.zip",
-          "url": "https://github.com/BaconDroid/rakuyomi/releases/download/v1.50.5/rakuyomi-aarch64.zip",
-          "size": "13052296"
+          "url": "https://github.com/BaconDroid/rakuyomi/releases/download/v1.50.6/rakuyomi-aarch64.zip",
+          "size": "13053566"
         },
         {
           "arch": "any",
           "asset": "rakuyomi-android.zip",
-          "url": "https://github.com/BaconDroid/rakuyomi/releases/download/v1.50.5/rakuyomi-android.zip",
-          "size": "643231"
+          "url": "https://github.com/BaconDroid/rakuyomi/releases/download/v1.50.6/rakuyomi-android.zip",
+          "size": "644501"
         },
         {
           "arch": "any",
           "asset": "rakuyomi-desktop.zip",
-          "url": "https://github.com/BaconDroid/rakuyomi/releases/download/v1.50.5/rakuyomi-desktop.zip",
-          "size": "14219174"
+          "url": "https://github.com/BaconDroid/rakuyomi/releases/download/v1.50.6/rakuyomi-desktop.zip",
+          "size": "14220444"
         },
         {
           "arch": "kindle",
           "asset": "rakuyomi-kindle.zip",
-          "url": "https://github.com/BaconDroid/rakuyomi/releases/download/v1.50.5/rakuyomi-kindle.zip",
-          "size": "13148365"
+          "url": "https://github.com/BaconDroid/rakuyomi/releases/download/v1.50.6/rakuyomi-kindle.zip",
+          "size": "13149635"
         },
         {
           "arch": "kindle",
           "asset": "rakuyomi-kindlea9.zip",
-          "url": "https://github.com/BaconDroid/rakuyomi/releases/download/v1.50.5/rakuyomi-kindlea9.zip",
-          "size": "13164061"
+          "url": "https://github.com/BaconDroid/rakuyomi/releases/download/v1.50.6/rakuyomi-kindlea9.zip",
+          "size": "13165331"
         },
         {
           "arch": "kindle",
           "asset": "rakuyomi-kindlehf.zip",
-          "url": "https://github.com/BaconDroid/rakuyomi/releases/download/v1.50.5/rakuyomi-kindlehf.zip",
-          "size": "13173526"
+          "url": "https://github.com/BaconDroid/rakuyomi/releases/download/v1.50.6/rakuyomi-kindlehf.zip",
+          "size": "13174796"
         }
       ]
     },
@@ -12273,8 +12273,8 @@
       "dependencies": [],
       "source": "https://github.com/readest/readest",
       "source_type": "release",
-      "stars": "28006",
-      "updated_at": "2027-01-01T01:01:01Z",
+      "stars": "28008",
+      "updated_at": "2027-01-01T02:01:17Z",
       "published_at": "2026-12-30T20:36:51Z",
       "prerelease_version": "0.11.16",
       "prerelease_published_at": "2026-06-28T18:51:29Z",
@@ -14547,8 +14547,8 @@
       "source": "https://github.com/finlater/weread.koplugin",
       "source_asset": "weread.koplugin-v1.7.0.zip",
       "source_type": "release",
-      "stars": "1154",
-      "updated_at": "2026-12-31T16:01:11Z",
+      "stars": "1153",
+      "updated_at": "2027-01-01T02:01:17Z",
       "published_at": "2026-12-04T09:42:00Z",
       "readme_url": "packages/koreader/weread.koplugin/README.md",
       "readme_hash": "8b137891791fe96927ad78e64b0aad7bded08bdc",

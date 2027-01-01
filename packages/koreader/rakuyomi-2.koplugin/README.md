@@ -14,6 +14,8 @@
 
 ## Supported platforms
 
+Requires **KOReader 2026.03 or newer**.
+
 Releases are built for Kindle, Kobo, PocketBook, reMarkable, desktop Linux and Android.
 
 ### Android

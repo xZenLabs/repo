@@ -1,3 +1,12 @@
+# v1.50.6 · 2027-01-01
+
+## [1.50.6](https://github.com/BaconDroid/rakuyomi/compare/v1.50.5...v1.50.6) (2027-01-01)
+
+
+### Bug Fixes
+
+* **ui:** show and update the chapter download progress ([#106](https://github.com/BaconDroid/rakuyomi/issues/106)) ([5d26bc3](https://github.com/BaconDroid/rakuyomi/commit/5d26bc3be5b32e621eded4e320d892071d6a6c33))
+
 # v1.50.5 · 2026-12-30
 
 ## [1.50.5](https://github.com/BaconDroid/rakuyomi/compare/v1.50.4...v1.50.5) (2026-12-30)
@@ -33,12 +42,3 @@
 ### Bug Fixes
 
 * **frontend:** restore the Continue Reading confirmation ([6a02881](https://github.com/BaconDroid/rakuyomi/commit/6a02881814472e8ccde41f774a5468ee9cceed6b))
-
-# v1.50.1 · 2026-12-29
-
-## [1.50.1](https://github.com/BaconDroid/rakuyomi/compare/v1.50.0...v1.50.1) (2026-12-29)
-
-
-### Bug Fixes
-
-* **release:** trigger v1.50.1 for post-v1.50.0 main ([1176ae1](https://github.com/BaconDroid/rakuyomi/commit/1176ae1823e21c2a83848809d9aac9cd4810dcfd))
