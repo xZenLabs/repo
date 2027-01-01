@@ -1,3 +1,61 @@
+# v4.9.0 · 2027-01-01
+
+Four new themes for all of Ink Away, a backup copy of every notebook, small handwritten notes right on your highlights and a pen that keeps up in books again. This includes everything from the 4.8.1, 4.8.2 and 4.8.3 prereleases.
+
+![The four new themes: Cyber, Solar, Comic and KOReader](https://raw.githubusercontent.com/EmirErtorer/ink-away.koplugin/v4.9.0/assets/screenshots/themes.png)
+
+## Themes
+
+Choose one in Settings, Theme. It changes the toolbars, menus, library, notebooks, annotations, flashcards and the Board. Your pages and exports never change, and Classic stays as it is.
+
+- **Cyber**: cyberpunk, in the style of the [CyberUI](https://github.com/EmirErtorer/CyberUI.koplugin) plugin, with seven colour schemes.
+- **Solar**: an Art Nouveau garden, in the style of the [SolarUI](https://github.com/EmirErtorer/SolarUI.koplugin) plugin, with four colour schemes. A black and white mode, on by itself on grey screens, is clearer and leaves less ghosting.
+- **Comic**: a printed comic book, with six colour schemes. Manga, all ink and paper, is the one for grey screens.
+- **KOReader**: KOReader's own menus, windows and lists, for slower readers and for anyone who wants everything to look the same. The library is a plain list, with small covers if you turn them on.
+- Cyber, Solar and Comic also take two colours of your own, light or dark.
+
+## Your notebooks are safer
+
+- A notebook, drawing or board could be lost when the reader ran out of space or restarted in the middle of a save ("Could not open that file. empty"). A save now replaces the old file only once all of it is on the disk.
+- Ink Away keeps an earlier save of each one beside it. If a file is damaged, its last good copy opens by itself. The copies take about as much space as the files. You can turn them off in Settings, Files.
+- Cloud sync never sends an empty notebook over a good one, and no longer takes a notebook that is being saved for a deleted one.
+
+## Handwritten notes on highlights (#135)
+
+- A note opens in a small window right beside the words, with the page still in sight. Tap outside to close it and tap the highlight to open it again.
+- Hold the grip along its edge, then drag, to resize it. Hold a corner to change the width too. Every note then opens in that size.
+- "Open as full page" gives a note a whole page, and "Small window" brings it back.
+- "Write a note after highlighting" (off by default) opens it under every new highlight.
+
+## Annotations browser (#136)
+
+- Handwritten notes show in their own ink under the passage, with a "With a note" filter.
+- Tapping a card shows a preview first: the words around the highlight, your whole note and buttons to go there, open the note, copy it or delete the ink. Tapping the page number still goes straight to the page.
+- Sort by book order, newest first or oldest first. The View button has three text sizes and a list layout.
+- Ink, highlights and book covers keep their colours in dark mode and in KOReader's night mode.
+- A long press on More or Prev goes to the last or the first page.
+
+## While annotating a book
+
+- Hold a finger on a word to look it up, or drag over more words for the reader's own menu (highlight, translate, Wikipedia...). The pen keeps writing. If your finger draws, it works with the lasso. "Long press looks up words" in the book's settings turns it off.
+- The book's settings fit the screen without scrolling.
+
+## Fixes
+
+- Writing in a book is as quick as in 4.7.0 again. Since 4.7.1 the pen could lag and freeze on a page with a lot of ink.
+- Erasing in a notebook keeps up with the pen better on large screens like the Kindle Scribe's.
+- Kindle Scribe and reMarkable: Ink Away gives the pen back to KOReader completely when it closes.
+- Kobo: a pen that kept highlighting or erasing, even after opening Ink Away again, goes back to writing.
+- PocketBook InkPad One: pen pressure uses the pen's own range (#134). It needs a KOReader that passes the pen's pressure on.
+- With SimpleUI or ZenOS showing a wallpaper, the active tool's button was a blank white square. It shows its icon.
+- Handwritten note opens at once when KOReader is set to ask for the style of every highlight.
+- The colour behind highlighted typed text keeps its hue in night mode.
+- The eraser's settings fit the screen in languages with long names.
+
+Good to know: once you write a small note in a book, 4.8.0 and older open that book's ink as read-only, so don't go back to those versions for that book.
+
+Thank you to everyone who tested the prereleases and reported problems.
+
 # v4.8.0 · 2026-12-25
 
 Every annotation of a book in one place (the annotations browser), your page live on a computer with video and timelapse, writing on the book while its notes are beside it, another document beside the book, Bluetooth page turners, sync to your own WebDAV server or a git repository, larger pages and dashed lines, and fixes for books whose annotations wouldn't load, ink too big on another reader, Dropbox on Android, a freeze on Kobo and the Scribe's eraser.
@@ -394,25 +452,3 @@ A fix that brings back the ink of books that showed up empty. **If a book you wr
 **Install:** download `ink-away.koplugin-v4.5.4.zip` below, unzip it, and copy the `ink-away.koplugin` folder into KOReader's `plugins` folder, replacing the old one. Or update from inside Ink Away (Settings, Updates), then restart KOReader. Guide: https://ink-away-docs.vercel.app
 
 **Full changelog:** https://github.com/EmirErtorer/ink-away.koplugin/compare/v4.5.3...v4.5.4
-
-# v4.5.3 · 2026-11-25
-
-A fix for big notebooks that would no longer open, plus night mode, Kobo and Simplified Chinese. If a notebook of yours showed "main function has more than 65536 constants", update and it opens again, with nothing lost.
-
-### Added
-
-- **Ink Away in Simplified Chinese**, by gytwo (#88).
-
-### Changed
-
-- **Ink Away's controls follow KOReader's night mode** by default (Appearance: System), so they go dark with the rest of KOReader. Light and Dark still keep the look you chose (#89).
-
-### Fixed
-
-- **Big notebooks open again, and there is no size limit anymore** (#92). A notebook of some 70 pages of handwriting could stop opening with "main function has more than 65536 constants": Ink Away keeps a notebook as one file of Lua tables, and LuaJIT only reads a file with fewer than 65,536 tables and texts in one piece. Such a notebook now opens as it is, with every page and stroke, and big notebooks, drawings and book ink are saved in parts that any Ink Away version reads, so pages and strokes have no limit. Small files are written exactly as before.
-- **On a Kobo, pictures put on a book no longer show up as books** in Kobo's own library. Your own stickers, inserted pictures and screen clips are kept in the book's KOReader folder, which Kobo looks through. They are now kept under a name Kobo doesn't read as a picture. Pictures from earlier versions are renamed the next time their book is opened, and Kobo drops them from its library the next time it looks (at a USB connection). The annotations stay exactly as they were.
-- **In night mode, colours in Ink Away's menus show as themselves.** A yellow sticker in the sticker sheet looked blue, and rounded buttons such as Done had square corners. Sticker and picture previews, swatches, pen samples and the theme colour now look right in every look (#89).
-
-**Install:** download `ink-away.koplugin-v4.5.3.zip` below, unzip it, and copy the `ink-away.koplugin` folder into KOReader's `plugins` folder, replacing the old one. Or update from inside Ink Away: Settings, Updates. Guide: https://ink-away-docs.vercel.app
-
-**Full changelog:** https://github.com/EmirErtorer/ink-away.koplugin/compare/v4.5.2...v4.5.3

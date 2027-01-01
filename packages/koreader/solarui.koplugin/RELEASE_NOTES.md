@@ -1,3 +1,15 @@
+# v1.2.1 · 2027-01-01
+
+Updating from inside SolarUI no longer closes KOReader, and the library opens about 4 times faster the first time.
+
+### Fixed
+
+- **Updating from Settings could close KOReader** right after the new version was installed. The update itself was fine and nothing was lost: opening KOReader again was enough. Updating to this version from any earlier one is safe.
+
+### Changed
+
+- **The library opens about 4 times faster the first time** after a start (45 ms before, 11 ms after, on a computer with 2,692 books). Its first page is made ready while home is showing, and its covers are kept between starts.
+
 # v1.2.0 · 2027-01-01
 
 The speed release. SolarUI starts 2.5 times faster, goes home from a book 5 times faster and uses far less memory. The freezes and crashes you reported are fixed too.
@@ -76,21 +88,3 @@ Arched covers for series and folders, Rakuyomi's covers, and fixes from your rep
 - **Rakuyomi's library and search show their covers**, as rows or as a grid, following the view chosen in Rakuyomi.
 - **Rakuyomi's download bar moves** with the chapters downloaded.
 - **A long press in a text field** opens KOReader's clipboard window again, to paste, copy or select.
-
-# v1.0.3 · 2026-11-23
-
-
-A black and white mode for screens without colour, fixes from your reports, and a white page for the Custom scheme.
-
-### Added
-
-- **Black and white:** everything in ink and page only, the drawings as clean ink outlines, for screens without colour (Settings, Look). The garden keeps its colours unless you turn it black and white too. Yüzsüz keeps her own fur either way.
-- **Custom scheme paper:** cream, white or mist in light mode, and a forest, black or slate page in dark mode (Settings, Look, with Custom chosen).
-- **Switching to CyberUI asks first**, so a stray tap never swaps the whole look.
-
-### Fixed
-
-- **Translations were missing from the release download**, so SolarUI showed in English whatever KOReader's language. All ten languages now ship: Deutsch, Ελληνικά, Español, Français, Italiano, Polski, Português (Brasil), Português (Portugal), Русский and Türkçe.
-- **Home's books this year** now counts the books you finished this year, the same number as the reading log's Goal tab.
-- **KOReader crashed when opening Settings, About** on newer KOReader versions, whose QR codes are made differently now.
-- **White boxes round the clock, the top bar and the garden's animals** on e-ink screens: those parts now refresh without losing the page's colours.
