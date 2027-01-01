@@ -1,3 +1,13 @@
+# v5.0.0 · 2027-01-01
+
+Note: after updating, go to Settings > Advanced > Data from KOReader to sync the new statistics format.
+- Fixed language issues.
+- Updated the Quick Controls UI.
+- Added an option to hide the navigation bar.
+- Restored missing titles in Rank Journey.
+- Added page border styling.
+- Added a manga text-zoom tool for KOReader.
+
 # v4.0.1 · 2026-12-28
 
 - Added a new menu UI inside the reader view.
@@ -21,10 +31,3 @@ ReadQuest-4.0.0
 # v3.9.8 · 2026-12-19
 
 Fix Custom layout sleep screen
-
-# v3.9.7 · 2026-12-18
-
-1. [ ] Home (long-press cover): Menu for Details, Mark finished (sync ReadQuest), Reset data (pick progress/bookmarks/highlights/notes/cover/metadata), Delete file (separate confirm, block invalid paths & open books), Cancel.
-2. [ ] Quick Controls: Page bookmark markers (excluding highlights/notes) on scrubber; tap to jump to exact XPointer.
-3. [ ] Weekly challenges: No in-reading toasts; recap queued on Home after completion; new week adds prior pass/progress line.
-4. [ ] Left-edge brightness: Swipe in 0–100% steps (10% increments).
