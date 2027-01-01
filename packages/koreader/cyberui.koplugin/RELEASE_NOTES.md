@@ -1,3 +1,30 @@
+# v1.7.0 · 2027-01-01
+
+Faster books and library, and no more frozen screens. The first time you open the library after a start takes less than half as long, and fast taps are safe.
+
+| | 1.6.2 | 1.7.0 | |
+|---|---|---|---|
+| Library, first time after a start | 47 ms | 18 ms | **2.6x faster** |
+| Opening a book, with the opening card | 66 ms | 54 ms | **17% faster** |
+| Start and open the library | 236 ms | 206 ms | **13% faster** |
+
+Medians on a computer with a library of 2,692 books. An e-reader is slower in both columns.
+
+### Changed
+
+- **The library opens much faster the first time after a start.** Folder counts and the first covers are remembered between starts.
+- **Books open faster with the opening card on.** KOReader's "Opening file" message no longer covers the card for books in folders.
+- **Home appears sooner when you leave a book.** Your progress is saved right after home is shown.
+- **Lighter library pages**, a quicker "recent" order in big libraries and less memory used after a start.
+
+### Fixed
+
+- **The screen could freeze until the device was restarted.** A book opened, or the device put to sleep, while a notice was showing (the payout after reading, for example) could end up under a hidden CyberUI window that took every touch.
+- **Quick taps no longer open a book twice**, or press something on a screen that was not drawn yet.
+- **A damaged book cover cache no longer stops KOReader from starting**, and damaged files of CyberUI's own are made again.
+- **After midnight, "today" stayed yesterday** on home until KOReader was restarted.
+- **Older grey screens in night mode:** pressing something as wide as the screen could crash KOReader.
+
 # v1.6.2 · 2026-12-30
 
 Clearer icons in the Ink Away menu.
@@ -56,13 +83,3 @@ Speed everywhere: starts, book opens and closes, library pages and sorting, with
 - **A swipe down closes a styled list** again, as it does in KOReader.
 - **KOReader crashed when opening System, About** on newer KOReader versions, whose QR codes are made differently now.
 - **Progress under covers in the library** now fills to the exact share; it showed only empty or full.
-
-# v1.4.0 · 2026-11-16
-
-
-A twin: CyberUI and SolarUI, the new Art Nouveau garden home, switch with one tap.
-
-### Added
-
-- **The twin switch.** A plaque at the top of System, half cyberdeck and half garden, and a tile in the menu's Controls tab, hand home over to SolarUI at once and back. Only the UI in charge opens at start, comes back after a book and styles KOReader's windows, menus and sleep screen; each keeps its own settings. Without SolarUI the switch offers to install it.
-- **Corner to home.** A Home setting makes holding the bottom-right corner in a book open CyberUI's home, and the corner follows whichever twin is in charge.

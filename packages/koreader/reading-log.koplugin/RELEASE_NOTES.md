@@ -1,3 +1,59 @@
+# v1.6.0 · 2027-01-01
+
+### Log reading done away from KOReader (#15)
+
+- **Log a session** for reading on paper, in an audiobook or in another
+  app: the day, when you started, time read and pages. It counts everywhere:
+  goals, streaks, the cover calendar, the Yearly page and the Year in
+  review. KOReader's statistics file is never changed.
+- **Add a book** you read elsewhere: cover picture, title, author, pages,
+  genre, description, status, start and finish dates, and its sessions.
+  Tick **Also put it on my shelves** to have it show up in Bookshelf and the
+  file browser as a small EPUB.
+- Log from anywhere: **Tools > Reading Log > Your reading**, the new **Log
+  reading** module, or by tapping any day on the cover calendar.
+
+### Your reading, better menus
+
+- **Books you've read** is now a full-screen grid of covers you can sort and
+  filter (on this device, added by hand, no longer on the device). Each book
+  has its own page: dates, genres, collections, time read, every session,
+  and Hide from stats / Hide from yearly recap / Delete stats.
+- **Past reading sessions** is a full page with covers, grouped by day, with
+  **Go to a day**.
+- **Change or delete any session**, KOReader's own too (your change can be
+  undone). Overlapping sessions of the same book can be combined into one.
+- The Tools menu is tidied into **Your reading**, **Streaks and weeks** and
+  **Screens and modules**.
+
+### New popups when you tap cards
+
+- **Year goal**: that year's books.
+- **Reading trends**: different charts for each trends over the year.
+- **TBR year and Book club**: a month's books as cards, and choosing books
+  now shows their covers (the TBR year shows each book's month under it).
+- **Show all** on these popups shows every book as a grid of covers.
+
+### Cover calendar: the whole year
+
+- A **Year** button turns the card into the year: a row for each month with
+  the covers of the books finished in it, and the year's pages, books and
+  time. Tap a month for its books.
+
+### Also new
+
+- **Full refresh on page change** (#14): clears the ghosting colour screens
+  leave when the Dashboard changes page. Off by default.
+- **Each year keeps its own goal.** Changing this year's no longer changes
+  past years; set past years in the Year goal card's settings. The Year goal
+  and Finish speed cards follow the year shown on the Yearly page.
+
+
+### Fixed
+
+- Tapping the Longest sitting tile in the Year in review did nothing.
+- A cover calendar day's popup didn't free its memory when closed.
+
 # v1.5.3 · 2026-12-12
 
 ## New
@@ -180,44 +236,3 @@ Tools > Reading Log > **Open the dashboard**, or the new **Reading Log dashboard
 Tools > Reading Log > About and updates > **Check for updates**, then restart KOReader. Or download `readinglog-1.5.0.zip` below and replace the `readinglog.koplugin` folder in `koreader/plugins`.
 
 The full list is in the [changelog](CHANGELOG.md).
-
-# v1.4.0 · 2026-10-30
-
-Reading Log is now one KOReader plugin that works with Simple UI and with Bookshelf. New in this version: Cyber and Dark Academia styles, five ornaments, a Device card, a Lifetime pages card, and a small panel under the reader's menu.
-
-**To install:** download `readinglog-1.4.0.zip` below, unzip it, copy the `readinglog.koplugin` folder into KOReader's `plugins` folder and restart KOReader. You can also install it from the App Store plugin. On the Simple UI version already? Use Tools > Reading Log > Check for updates.
-
-## Coming from 1.3
-
-- **Bookshelf micro-modules version:** install the plugin as above. On the next start, Reading Log copies your settings across and offers to remove the old copy in `settings/bookshelf/micromodules`, then asks you to restart. Your Bookshelf layouts keep their cards.
-- **Simple UI version: replace the `readinglog.koplugin` folder. 
-
-Your settings live in `koreader/settings/readinglog.lua`, so updates keep them.
-
-## New
-
-- **One plugin for Simple UI and Bookshelf.** It installs and updates like any other KOReader plugin, with no files to copy into Bookshelf's settings. Bookshelf 6 loads the cards straight from the plugin. Both home screens share one settings file.
-- **Check for updates** in Tools > Reading Log, now for Bookshelf too. It shows what's new and installs only when you say so. It can also check once a day on its own.
-- **Style: Cyber.** A black page in neon yellow and cyan, cards with two corners cut off, and every card's cyber look at once. Rings become segments that light up, Continue reading becomes a HUD, the Year goal a terminal, the Monthly challenge a neural network, the quote cards a terminal window, Reading trends a diagnostics readout and the Finish forecast a countdown. The clock and page titles glitch.
-- **Style: Dark Academia.** Parchment cards on a dark study's page, set in a serif with a brass rule inside each frame. Rings become pocket watches, Continue reading hangs your cover in a gilt frame, the Year goal is a globe you shade in as you read, and the Monthly challenge is a chess board that plays the Immortal Game move by move. Bar charts are rows of candles, the quote cards manuscript pages with a wax seal, and the Finish forecast an almanac entry.
-- **Modules as ornaments:** five new modules with no card. They hang on the wallpaper or stand on Bookshelf's shelf among your books:
-  - **Books this year:** how many books you've finished this year.
-  - **Streak flame:** your reading streak, as a flame that grows the longer it runs.
-  - **Letter board:** a few words of your own.
-  - **Today's pages:** the pages you've read today.
-  - **Pages turned:** every page you've turned, or just this year's.
-- **Device card:** battery, storage, memory, Wi-Fi and front light, each with a level bar. Tap it for KOReader's battery statistics.
-- **Lifetime pages card:** every page you've ever turned in KOReader, your daily average, a bar to the next round number, and this year's, this month's and this week's pages.
-- **Reader panel:** off until you switch it on in Tools > Reading Log. The reader's top menu opens on a small panel with the cover, two lines of figures, a progress bar (or this week's rings) and up to eight buttons. Each button can run any action from KOReader's gesture list, with a glyph, one of KOReader's icons or a picture of your own. Every part can be switched off.
-
-## Changes and fixes
-
-- **Library stats match Bookshelf's count.** With Bookshelf, each book counts under the status Bookshelf gives it, like its own Shelf size card. A book marked New no longer counts as Reading because of a percentage left in it.
-- **Simple UI: no white box around framed cards.** Cyber and Dark Academia cards and the ornaments now sit straight on the wallpaper.
-- **Quote of the day:** Another picks a random highlight now instead of the next one in the same book.
-- **Bookshelf:** cards show the colours you give them with the palette icon (#4). Opening a book and its book menu use Bookshelf's own calls (#5). Times follow KOReader's 12- or 24-hour clock.
-
-
-## What you need
-
-KOReader with Simple UI 2.7.5 or newer, or Bookshelf 6.0 or newer

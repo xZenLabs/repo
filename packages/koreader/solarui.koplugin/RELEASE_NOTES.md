@@ -1,3 +1,39 @@
+# v1.2.0 · 2027-01-01
+
+The speed release. SolarUI starts 2.5 times faster, goes home from a book 5 times faster and uses far less memory. The freezes and crashes you reported are fixed too.
+
+| | 1.1.2 | 1.2.0 | |
+|---|---|---|---|
+| Start | 431 ms | 171 ms | **2.5x faster** |
+| Leaving a book | 115 ms | 23 ms | **4.9x faster** |
+| Next library page | 45 ms | 12 ms | **3.7x faster** |
+| Search, first letters | 255 ms | 62 ms | **4.1x faster** |
+| Search, each letter after | 97 ms | 12 ms | **8.5x faster** |
+| Memory at home | 43 MB | 20 MB | **less than half** |
+| Memory in a book | 83 MB | 51 MB | **39% less** |
+
+Medians of five runs on a computer with a library of 2,692 books. An e-reader is slower in both columns.
+
+### Changed
+
+- **Starts much faster.** Artwork is kept ready between starts, and statistics are not added up from the beginning every time.
+- **Home appears sooner when you leave a book**, and your progress is saved right after.
+- **The library stays quick with thousands of books.** Search, sorting and groups answer faster, and the next page is ready before you turn to it.
+- **Covers of new books appear as they are read**, the page you are looking at first. They used to wait until all of them were done.
+- **Only what changed is drawn again** for a tap, a notice, a slider or the clock, so less of the screen flashes.
+- **Uses much less memory**, which leaves more for your book.
+
+### Fixed
+
+- **The screen could freeze until the device was restarted.** A book opened, or the device put to sleep, while a notice was showing could end up under a hidden SolarUI window that took every touch.
+- **Quick taps no longer open a book twice**, press something on a screen that was not drawn yet, or crash KOReader's picture viewer.
+- **Deleted books count in the reading goal** when KOReader kept their details, also those deleted before 1.1.1.
+- **The companion's quotes from your highlights** never appeared. They do.
+- **After midnight, "today" stayed yesterday** on home and in the garden until KOReader was restarted.
+- **Covers changed in KOReader or in another plugin** show their new picture.
+- **A damaged cache file** is made again by itself, and a damaged book cover cache no longer slows every screen down.
+- **Older grey screens in night mode:** pressing something as wide as the screen could crash KOReader.
+
 # v1.1.2 · 2026-12-30
 
 A clear icon for every option in the Ink Away menu.
@@ -58,18 +94,3 @@ A black and white mode for screens without colour, fixes from your reports, and 
 - **Home's books this year** now counts the books you finished this year, the same number as the reading log's Goal tab.
 - **KOReader crashed when opening Settings, About** on newer KOReader versions, whose QR codes are made differently now.
 - **White boxes round the clock, the top bar and the garden's animals** on e-ink screens: those parts now refresh without losing the page's colours.
-
-# v1.0.2 · 2026-11-17
-
-
-Phones and small screens, and an easier way to choose the library's folder.
-
-### Added
-
-- **The library's top folder** can be changed from inside SolarUI: a Top folder button in the "Library opens in" picker, and Settings, Home, Library opens in, Change the library's top folder.
-
-### Fixed
-
-- **Phones and other narrow, sharp screens:** text no longer runs over or gets cut off; it now fits the layout, on home and everywhere else.
-- **A crowded dock** takes two rows when there is room above it, instead of squeezing every button into one.
-- The folder picker no longer looks empty without explaining why when the library's top folder has no folders in it.
