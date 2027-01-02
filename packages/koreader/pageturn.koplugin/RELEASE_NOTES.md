@@ -1,3 +1,17 @@
+# v0.5.1 · 2027-01-02
+
+**New: it works on PocketBooks.** Until now the plugin couldn't tell there when the screen was done, so it switched itself off. A reader tried it on a PocketBook Era: the page follows the finger, and the page-turn buttons work too.
+
+On other e-readers nothing changes, so you can stay on 0.5.0 if you like.
+
+**Not tried much yet:** the Era is the only PocketBook it has been tried on. If old letters stay visible after a turn, open a book, then **Taps and gestures**, **Page turns**, **Page turn like paper**, **Old letters still visible?**, and choose **Blink**.
+
+**Please tell me** how it goes on your PocketBook, and which one you have. You can write in the [issues](https://github.com/athrvk/pageturn.koplugin/issues) or on Reddit.
+
+Thanks to CodytheHero on Reddit for asking for the Era and testing it.
+
+**Install:** in Storefront, search for "pageturn". Or download `pageturn.koplugin.zip`, unzip it, and replace the folder `pageturn.koplugin` in `koreader/plugins/`. Then restart KOReader.
+
 # v0.5.0 · 2026-12-31
 
 **New: fold the corner.** Pull the top corner of the page inwards and hold still for a moment. The page stays folded, just as you left it, and it's bookmarked.
@@ -79,19 +93,5 @@ Thanks to Irrationalhead on Reddit for the idea and for testing it.
 *Kindle Paperwhite (1st gen) after 10 pages without a full refresh: Zero on the left, Low on the right. Photos by redwilier on Reddit.*
 
 Thanks to redwilier and Academic-Promise-536 on Reddit for the ideas and for testing.
-
-**Install or update:** in Storefront or the App Store plugin, search for "pageturn". Or download `pageturn.koplugin.zip`, unzip it, and replace the folder `pageturn.koplugin` in `koreader/plugins/`. Then restart KOReader.
-
-# v0.2.6 · 2026-12-29
-
-**Kindle Paperwhite (1st gen): a little less grey after a turn.** The plugin's clean-up there left the white parts of the page alone. Each paper turn now ends with a full refresh, so the screen blinks once after a drag or swipe. The same goes for other devices that refresh this way, such as the Kindle Touch. Taps are unchanged.
-
-**Some traces remain on the Paperwhite 1,** mostly a faint upright line where the page first lifts. For the cleanest page there, set **Full refresh rate** to **Every page** in KOReader.
-
-If you'd rather have no blink, set **Full refresh rate** to **Never** in KOReader, or switch on **Avoid mandatory black flashes in UI**. More grey stays then.
-
-On other devices nothing changes, so there is no need to hurry with this update.
-
-Thanks to redwilier on Reddit for the report, and for trying this version on a Paperwhite 1.
 
 **Install or update:** in Storefront or the App Store plugin, search for "pageturn". Or download `pageturn.koplugin.zip`, unzip it, and replace the folder `pageturn.koplugin` in `koreader/plugins/`. Then restart KOReader.
