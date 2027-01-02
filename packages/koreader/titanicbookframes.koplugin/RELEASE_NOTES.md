@@ -1,3 +1,27 @@
+# v3.1 · 2027-01-02
+
+### Titanic Book Frames v3.1
+
+Enjoying the plugin? Support it on [Ko-fi](https://ko-fi.com/titaniiiic), share it, or star it on GitHub. Every bit of support is greatly appreciated!
+
+## New
+
+- Update menu in the main menu: shows the new version's changelog and installs it only after you confirm. Your own frames are kept.
+- Notify me about new versions (on by default): checks once a day when a book opens, if Wi-Fi is connected.
+- Aggressive Mode (Experimental), under Frame Refresh: keeps the frame and bookmark corner still while reading, even through KOReader's full refreshes.
+- Dotted guide lines show the text margins while you adjust them.
+- Dialogs can be swiped as well as dragged, including with ZenOS. Hold the top bar without moving to reset the position.
+
+## Frame refresh changes
+
+- The page refresh is now limited to the text margins plus 0.1 mm. The status bar and Bookends lines refresh separately.
+- In (Keep frame still on page turns) mode, the whole frame follows KOReader's full refresh rate. Beside adding or removing a bookmark refreshes only its corner. 
+
+## Fixes
+
+- Text margins now account for the ZenOS top status bar.
+- Unequal top and bottom margins are no longer overwritten by Sync T/B Margins.
+
 # v3.0 · 2026-12-31
 
 ### Titanic Book Frames - Changelog
@@ -61,36 +85,3 @@ changelog:
 
 
 ##If you enjoy my work, please consider supporting the project by donating, sharing it with others, or giving it a star on GitHub. Every bit of support is greatly appreciated!
-
-# v2.5.1 · 2026-12-29
-
-If you enjoy my work, please consider supporting the project by donating, sharing it with others, or giving it a star on GitHub. Every bit of support is greatly appreciated! 
-
-**Changelog:**
-
-##New:
-
-• Keep frame still on page turns: only the page area refreshes, not the frame itself. It's on by default, under Frame Customization > Frame Refresh, with a Refresh frames for PDFs option.
-• ▦ Browse Frames button in the frame dialog. Cancel still returns you to where you started.
-• Fast Browse toggle: previewing changes only the frame, and the text is laid out on Apply.
-• Left and right together option when adjusting status bar margins.
-• ‹ Back button inside frame folders.
-•Night mode for chapter art
-
-##Changed:
-
-• Favorites moved from the main menu into the Choose frame list.
-• "Choose a frame" is now Choose frame.
-• The status bar now stays between the frame's side strips, unless you set margins that reach over them.
-• Space for the status bar stays reserved while it's hidden, so showing or hiding it doesn't move the page.
-
-##Removed:
-
-• The Overlap status bar option, along with the plugin turning that setting on by itself.
-
-##Fixed:
-
-• The thumbnail grid's Back button now returns to the folder list it came from.
-• The favorite star in the preview dialog updates when you star a frame from Browse Frames.
-• Rotating frames now update status bar placement even with clearance turned off.
-• Night mode in some frames
