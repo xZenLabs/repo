@@ -1,3 +1,21 @@
+# v0.5.1-beta.1 · 2027-01-01
+
+**This is a test version for PocketBook e-readers.** On any other e-reader, stay on 0.5.0: nothing is new for you here.
+
+**New: it should now run on PocketBooks.** Until now the plugin switched itself off there, because KOReader doesn't tell plugins when a PocketBook's screen has finished drawing. This version asks the PocketBook itself.
+
+It has only been tried on a made-up PocketBook on a PC, never on a real one. It may be slow, leave old letters on the screen, or crash KOReader. If it does, go back to your old version.
+
+**Please tell me:**
+- which PocketBook you have
+- whether the page follows your finger when you drag it slowly, and when you swipe quickly
+- whether old letters stay visible after a turn
+- what the **PocketBook test** line says. Turn a few pages with your finger first. Then, in the same book, open **Taps and gestures**, **Page turns**, **Page turn like paper**. It's the last line there.
+
+You can write in the [issues](https://github.com/athrvk/pageturn.koplugin/issues) or on Reddit.
+
+**Install:** in Storefront, search for "pageturn" and open its versions. Switch on **Allow pre-release updates**, then choose 0.5.1-beta.1. Or download `pageturn.koplugin.zip`, unzip it, and replace the folder `pageturn.koplugin` in KOReader's `plugins` folder. Then restart KOReader. To go back, install 0.5.0 the same way.
+
 # v0.5.0-beta.1 · 2026-12-31
 
 **This is a test version.** It has been tested a lot in the PC simulator, but on only one real e-reader, a Kindle Paperwhite Signature Edition, and not yet with buttons, right-to-left books, PDFs or comics there. If you'd rather wait, stay on 0.4.1.
