@@ -1,3 +1,20 @@
+# v10.0.13 · 2027-01-02
+
+# Fixes
+- Fix input dialogs losing their result when the AppDock keyboard opens ("Done" no longer treated as cancelled)
+- Fix stale keyboard remaining visible on the E-Ink screen after closing (now refreshes the widget area on close)
+
+# Installation
+Download `appdock.koplugin-10.0.13.zip`, unzip it, and copy the `appdock.koplugin` folder into your KOReader `plugins/` directory (replace the existing folder if present), then restart KOReader.
+
+# v10.0.12 · 2027-01-02
+
+# v10.0.11 · 2027-01-02
+
+# Fixes
+- Fix shortcut app
+- Fix error message tet wrap
+
 # v10.0.10 · 2027-01-02
 
 # Shortcuts
@@ -12,23 +29,3 @@
 - Refined the InkDash color rendering with cached ordered dithering for the supported E-Ink colors.
 - Improved Pen gestures and interaction: drag in from the right edge, live on-screen strokes, crop/move previews, and smoother editing.
 - Updated the Pen launcher and help bubble to match the shared InkHelp shape.
-
-# v10.0.8 · 2027-01-01
-
-# Introducing InkTools
-- Swipe from the right edge to the center or bring the Stylus near the screen
-- Screenshot (+editing), scribble on screen, part. screenshot
-# Fixes
-- Inkdash
-
-# v10.0.7 · 2026-12-31
-
-# Bookshelf Update
-<img width="632" height="840" alt="Regal_10_3_2" src="https://github.com/user-attachments/assets/a4f66160-e700-4f49-98c9-6cd86842dd95" />
-
-# v10.0.6 · 2026-12-31
-
-- Fixed Reading pet widget
-- Incerase tabbar height
-- improved bookshelf
-- reworked Analog Clock and DGuard
