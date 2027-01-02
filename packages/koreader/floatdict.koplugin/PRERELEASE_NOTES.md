@@ -1,3 +1,23 @@
+# v6.6.0-beta.10 · 2027-01-02
+
+Beta release for FloatDict v6.6.0 with cleaner Wikipedia breadcrumbs, configurable text selection behavior, smarter auto-fit positioning, and a tidier Wikipedia menu.
+
+### Added
+- **Wikipedia text selection mode:** Choose between **KOReader default** (1 word opens Dictionary, 2+ words open Wikipedia, hold 3s to swap) and **Wikipedia first** (short hold opens Wikipedia, hold 3s opens Dictionary) in the Wikipedia menu. Applies to both summary cards and full-screen articles.
+- **Full-screen settings submenu:** Grouped **Full-screen style**, **Full-screen corners**, **Full-screen bar buttons**, and **Full-screen breadcrumbs** into a single **Full-screen settings** submenu. It hides automatically when **Full-screen articles** is turned off and updates live when toggled.
+
+### Fixed
+- **Cleaner Wikipedia breadcrumbs:** Expanding a summary card to a full-screen article in the same language now replaces the trailing summary step instead of repeating the same entry twice. Cross-language switches and the initial dictionary step stay intact.
+- **Consistent near-word positioning:** Normalized selection boxes across Wikipedia and Translate, forwarded Small Menu boxes, cleared stale bridge context after cancellations or native fallbacks, and kept **Near word** active for auto-fit non-Kindle cards at any max height ceiling. Short summaries now hug the selected word and fall back to the screen edge only when the rendered height does not fit.
+- **Instant empty-summary handling:** Entries returning KOReader's empty "No introduction." placeholder now show the translated "No summary available. Open the full article to read it." message immediately without an extra blocking request.
+
+### Localization
+- Updated all 5 translation catalogs (`en`, `es`, `it`, `pt`, `pt-BR`) for the new settings strings.
+
+### Package
+- Asset: `FloatDict.koplugin.zip` (109 files)
+- SHA-256: `10ebdcb2abea29e81086deb72fb0118d23a3e2910af223a8bcda2100555ec237`
+
 # v6.6.0-beta.9 · 2027-01-02
 
 Fixed full-screen Wikipedia articles to use the globe icon (Language.svg / Language (Duotone).svg) for the top-left language switcher across all 4 layouts (Kobo, Classic, Kobo Compact, Kindle), keeping Translate Text distinct in the action bar. Added unit test coverage in tests/test_wiki_fullpage.lua.
@@ -63,18 +83,3 @@ Includes everything from `v6.6.0-beta.5`.
 - Verified in KOReader headless runtime (`/usr/lib/koreader/luajit`, `SDL_VIDEODRIVER=dummy`): `ReaderHighlight.hold_pos`, `selected_text`, and `clear_id` clear cleanly after *Save* + card close and *Open Vocab*.
 
 **SHA-256 (`FloatDict.koplugin.zip`):** `36a071b17ce4217c62c699ec22e48b1fcb91e04fd80d73bce02d1d559ed6a1b9`
-
-# v6.6.0-beta.5 · 2026-12-30
-
-## What's New in v6.6.0-beta.5
-
-- **Vocabulary Builder Multi-Word Auto-Add Fix** (reported by u/Longjumping_Ad_1177): Fixed `patchVocabBuilder()` to accept KOReader's `HandlerSandbox`-wrapped event handlers (callable tables with `__call`), added a `registerPostInitCallback` fallback, and ensured clean own-vs-inherited restoration on `destroy()`. Multi-word selections are now reliably skipped by KOReader's *Auto add new words* on real devices, while single-word auto-add and explicit manual *Save for review* actions continue to work as expected.
-
-Includes everything from `v6.6.0-beta.4`.
-
-## Verification
-- `LUA=luajit ./tests/run.sh`: 32/32 suites green (`test_wordreview`: 77 assertions)
-- `luac5.1 -p`, `luajit -bl`, `luacheck`: 0 warnings / 0 errors
-- Tested on device: multi-word lookups skipped by auto-add, single-word auto-add and manual *Save for review* preserved.
-
-**SHA-256 (`FloatDict.koplugin.zip`):** `d3945a0ba2f45850618067e89584e68b2b1adeb6263fa5f609c2fe30fe8fd22c`
