@@ -55,6 +55,7 @@ All of these are under Tools › **Readwise** when you have both plugins. With o
 | **Current document** | While reading: Archive, Move to Later/Shortlist/Inbox, or send progress and highlights now. |
 | **Open Readwise folder** | Opens the download folder in the file browser. |
 | **Match books** | Which of your books are matched to one in Readwise Books, see [below](#books-to-readwise-plugin). |
+| **Finished books** | The books on this device that you've finished in Readwise Books, to remove them in one go, see [below](#books-to-readwise-plugin). |
 | **Check for updates** | Looks for a newer version of the plugins and installs it over Wi-Fi, after asking. |
 
 ## Quicker access
@@ -71,6 +72,7 @@ Then restart KOReader. These files only change the order of the Tools menu. If y
 - Readwise: sync now (books and articles, if you have both plugins)
 - Readwise: sync articles only
 - Readwise: sync books only (Books to Readwise plugin)
+- Readwise: finished books (Books to Readwise plugin)
 - Readwise: browse Inbox / Later / Shortlist / Archive
 - Readwise: archive current document (while reading)
 
@@ -148,7 +150,17 @@ It also picks up your place from elsewhere: if you've read on in the Readwise Bo
 
 - **Sync now** sends new reading sessions. The first time, it asks whether to send your earlier reading history from KOReader's statistics too, or only sessions from now on.
 - **Match books** lists your books in KOReader and whether each is matched to a book in your Readwise Books library. Books are matched automatically by ISBN (from the EPUB's metadata) or by title and author. Volumes of a series are told apart, also when only the subtitle differs; if it isn't clear which book it is, you choose. For a book that isn't matched, tap it to choose the right book from your library, add it to Readwise Books, or not sync it at all. Other than EPUBs from the `Readwise` folder, and the EPUBs you're reading if you turned uploading on, books are never added to your library unless you choose to.
-- **Settings:** moving books between shelves (on by default), uploading the EPUBs you're reading, automatically or only with **Sync now** (off until you say yes, see below), sending highlights (off until you say yes, see below), syncing right after you close a book or the Kindle goes to sleep, when Wi-Fi is on (on by default), and the access token.
+- **Finished books** lists the books on this device that are on your Finished shelf in Readwise Books, to remove them, see below.
+- **Settings:** moving books between shelves (on by default), the Finished banner on covers (on by default), uploading the EPUBs you're reading, automatically or only with **Sync now** (off until you say yes, see below), sending highlights (off until you say yes, see below), syncing right after you close a book or the Kindle goes to sleep, when Wi-Fi is on (on by default), and the access token.
+
+**Finished books:** books on this device that are on your **Finished** shelf in Readwise Books get a "Finished" banner across the top right corner of their cover, wherever KOReader shows covers. To clear them out, open **Finished books**: books downloaded from Readwise are already ticked, and you tick your own files yourself, or everything with **Tick all**. Then tap **Remove ticked books from this device**. It shows the titles and asks before deleting anything.
+
+- Only the files on this device are deleted. Nothing changes in Readwise, and KOReader's data for books you opened (position, highlights) stays on the device.
+- Your own files are listed too, marked "your own file". Make sure you have a copy elsewhere if you may want them again.
+- The Readwise Reader plugin doesn't download removed books again when it syncs, as long as they're on the Finished shelf. You can still download one by tapping it in **Browse**.
+- Banners and the list are updated at every sync, so a book you finished elsewhere shows up after **Sync now**. After you close a book, only books you've opened on this device are checked, and at most three covers are changed. A finished book that was downloaded in the same sync gets its banner at the next one. If you move a book off the Finished shelf, its banner goes away.
+- Books are found by their match (see **Match books**), or by ISBN or title and author. With the Readwise Reader plugin installed, EPUBs you never opened are found too; without it, only books in KOReader's history. The Did not finish shelf doesn't count.
+- The banner is on a copy of the cover, saved as KOReader's custom cover for the book; the book file isn't changed. A cover you chose yourself stays as it is, without a banner. To do without banners, turn off **Finished banner on covers** in the settings; the list still works.
 
 **Highlights:** highlights and notes you make in your EPUBs are sent to Readwise too. The first time there are any, **Sync now** asks; nothing is sent unless you say yes. After that, new ones go with your reading: when you close the book, around sleep, and at **Sync now**.
 
@@ -207,6 +219,8 @@ Books to Readwise plugin (`bookstoreadwise.koplugin/`):
 | `booksstats.lua` | Reads KOReader's reading statistics and groups them into sessions |
 | `booksepub.lua` | Checks whether an EPUB is copy-protected |
 | `booksmatch.lua` | ISBN checks and title/author matching |
+| `booksfinished.lua` | Finds the finished books on the device and keeps track of their banners (no UI code) |
+| `booksbanner.lua` | Draws a cover with the Finished banner |
 | `booksapi.lua` | Readwise Books v1 HTTP client with rate-limit retry |
 | `booksfolder.lua` | Lets only one copy of the plugin run, and moves it from its old folder (no UI code) |
 

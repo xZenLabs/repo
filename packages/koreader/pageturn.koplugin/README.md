@@ -91,6 +91,7 @@ If something goes wrong, or your device is too slow for it, the plugin steps asi
 - **On Kobos with a colour screen** the page moves in slower, stronger steps, because old letters stayed visible after quicker ones. In dark mode that isn't enough, so there the screen also blinks after every turn, unless **Full refresh rate** is on **Never** or **Avoid mandatory black flashes in UI** is on. If you still see old letters then, set **Clean-up** to **Blink**. A reader tried this on a Libra Colour.
 - **Old letters still visible after a turn?** In **Page turn like paper**, open **Old letters still visible?** and choose **Firm** for slower, stronger steps, or **Blink** for a full refresh after every turn.
 - **Grey traces on an older screen?** Try a lower [page turn detail](#choose-how-much-is-drawn).
+- **Languages:** the menu follows KOReader's language: English, Chinese (simplified), Dutch, French, German, Italian, Polish, Portuguese (Brazil), Russian, Spanish and Turkish. The translations were made with AI and no native speaker has checked them yet. If something sounds wrong, tell me or send a fix: each language is one file in [`l10n`](l10n), which [Poedit](https://poedit.net) can open.
 - **Battery:** moving pictures cost a little more than a plain page turn. How much has not been measured yet.
 - **To switch it off:** open a book, then **Taps and gestures**, **Page turns**, **Page turn like paper**, and untick **Turn pages like paper**. The switch only shows while a book is open.
 

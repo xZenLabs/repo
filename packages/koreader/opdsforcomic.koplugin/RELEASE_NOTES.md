@@ -1,3 +1,57 @@
+# 0.1.11 · 2027-01-02
+
+## 中文更新说明
+
+本次 `0.1.11` 重点完成 **Kaleido 3 彩色墨水屏（已在 Kobo Libra Colour 实机验证）** 的全链路适配与色彩/刷新调优，同时严格保持 **512 MB 黑白墨水屏零影响**。
+
+### 核心更新
+
+- **无曝光感均衡刷新（`GLR16 + 硬件抖动 + G2`）**（仅彩屏显示）：
+  - 显示面板（长按工具栏「旋转」）新增彩屏刷新档位：`↻ 均衡` / `↻ 5页` / `↻ 3页` / `↻ 每页`（默认 **`↻ 均衡`**）；
+  - 通过单帧将 `GLR16` 与 `GLRC16` 解耦，在保留 MTK 硬件 4-bit Floyd-Steinberg 抖动与 `CFA_EINK_G2` 锐利色彩的同时，彻底消除 `GLRC16` 慢速两阶段色彩曝光渐变；单帧后自动恢复，退出阅读器无条件复位，不污染 KOReader 全局设置。
+- **明暗与色彩双轴调节（S-Curve + 非线性自然饱和度）**（仅彩屏显示）：
+  - 彩屏底栏第 5 按钮「明暗」升级为原生双滑块 **`明暗与色彩`**（左：明暗 `0.5–10.0`，右：饱和度 `1.0–2.5`，步长 `0.1`，带 `↺ 1.0 / 1.0` 一键重置）；
+  - 采用融合 S-Curve 对比度（端点与中点锚定 `0→0, 128→128, 255→255`，不提灰暗部描边）与零裁切非线性 HSV Vibrance LUT（保留白纸/气泡底色、色相守恒），关闭自动裁剪时直接在后台 `Predecode` 子进程顺手完成不卡翻页。
+- **1 GB 彩屏自适应缓存预算与 RGB24/RGB32 流水线**：
+  - `Perf.budgets()` 自动按屏幕类型与物理内存扩展预算（1 GB+ 彩屏：解码缓存 `24/60 MiB`、6 槽预缩放 `10/48 MiB`、后台预解码 `24/48 MiB`、RSS 护栏 `300–380 MB`），确保 `1264×1680` RGB24/RGB32 彩页稳定命中各级缓存；
+  - 新增 RGB24/RGB32 流式 `k×k` 盒滤 + 两趟 FFI 双线性分片预缩放；
+  - 超 8 Mpx 彩色 JPEG 走 TurboJPEG 原生 DCT `1/2 / 1/4 / 1/8` 输出 RGB24（支持 CMYK→RGB），超 8 Mpx 彩色 PNG/WebP 自动预算降采样入缓存。
+- **长按页码状态透视增强**：彩屏显示像素格式（`RGB24`/`RGB32`）、当前彩屏刷新档位与饱和度倍率。
+- **黑白墨水屏零影响**：所有彩屏 UI 与处理分支均严格受 `Device:hasColorScreen()` 隔离，512 MB 黑白屏（如 Kobo Aura One LE）的缓存预算、工具栏（单滑块「明暗」）和刷新逻辑与 `0.1.10` 完全一致。
+
+### 安装 / 升级
+
+1. 下载下方 **`opdsforcomic.koplugin.zip`** 并解压出 `opdsforcomic.koplugin/`（内含全部 11 个 `.lua` 文件）；
+2. 整体覆盖放入 KOReader 的 `plugins/` 目录；
+3. 完全退出 KOReader 再重新启动（开启调试日志后打开章节会显示 `[perf-fixes 0.1.11]`）。
+
+---
+
+## English Release Notes
+
+`0.1.11` brings full **Kaleido 3 colour e-ink optimization** (hardware-verified on **Kobo Libra Colour**), strictly isolated so **512 MB monochrome e-ink readers remain completely untouched**.
+
+### Highlights
+
+- **No-exposure-fade balanced refresh (`GLR16 + HW Dither + G2`)** *(colour screens only)*:
+  - Display panel (long press `Rotate`) adds 4 colour refresh modes: `↻ Regal` / `↻ 5p` / `↻ 3p` / `↻ 1p` (defaulting to **`↻ Regal`**);
+  - Decouples `GLR16` from `GLRC16` per repaint, keeping MTK hardware 4-bit Floyd-Steinberg dithering and `CFA_EINK_G2` sharpness while eliminating the slow two-stage colour exposure fade; restored immediately after each paint and unconditionally on reader close.
+- **Dual-axis Tone & Color control (S-Curve + non-linear Vibrance)** *(colour screens only)*:
+  - Toolbar button 5 (`Tone`) opens KOReader's native `DoubleSpinWidget` (`Tone & Color`: Gamma `0.5–10.0` + Saturation `1.0–2.5` in `0.1` steps, with one-tap `↺ 1.0 / 1.0` reset);
+  - Fuses gentle endpoint/midpoint-anchored S-curve contrast (`0→0, 128→128, 255→255`) with a zero-clipping, hue-preserving non-linear HSV Vibrance LUT that protects dark ink outlines and neutral paper backgrounds, offloaded to the background `Predecode` worker when Auto-crop is off.
+- **Adaptive 1 GB colour cache budgets & RGB24/RGB32 pipeline**:
+  - `Perf.budgets()` scales caches on 1 GB+ colour devices (`24/60 MiB` decoded stash, `10/48 MiB` 6-slot prescaled LRU, `24/48 MiB` pre-decode, `300–380 MB` RSS guards);
+  - Adds streaming RGB24/RGB32 `k×k` box + 2-pass FFI bilinear chunked prescaling and budget downscaling for oversized (> 8 Mpx) colour JPEGs (native TurboJPEG DCT `1/2..1/8` RGB + CMYK→RGB), PNGs, and WebPs.
+- **Long-press page-stats card**: displays pixel format (`RGB24`/`RGB32`), active colour refresh mode, and saturation on colour displays.
+- **Zero impact on monochrome readers**: every colour UI element and pipeline branch is strictly gated on `Device:hasColorScreen()`.
+
+### Checksum
+
+- `opdsforcomic.koplugin.zip` (`163,063` bytes, 11 `.lua` files)
+- SHA-256: `2ce318b9b262e0a8dedac9456ee0ff556cec22c1cb9adce6e3a792904f9c1412`
+
+**Full Changelog**: https://github.com/hugo1120/opdsforcomic.koplugin/compare/0.1.10...0.1.11
+
 # 0.1.10 · 2026-12-30
 
 ## 0.1.10 (2026-12-30)
@@ -241,71 +295,3 @@ Building on 0.1.6's low-memory decoder, this release targets the screen panel si
 Validated with a full static audit and fix pass, LuaJIT 2.1 compilation and 60-upvalue checks on all 9 Lua files, 463 local regression checks, and on-device verification on a 512 MB Kobo Aura One LE running KOReader v2026.07.2.
 
 **Known boundaries**: the low-memory path still applies to PNG / JPEG on monochrome screens only; panel-sized PNGs preserve fit-to-screen sharpness with a lower high-zoom ceiling than 0.1.6's 8 MiB copy; split mode continues to record progress by source image.
-
-# 0.1.6 · 2026-10-08
-
-## 0.1.6 — 512 MB 设备低内存阅读，超大图不再失败
-
-本版让黑白屏上的超大跨页扫描图走低内存解码：之前会解码失败、占掉大量内存的 9000×6480 级源图，现在可以正常连读和来回翻。同时把 16 万字节的 `opdsforcomic_pse.lua` 拆成职责单一的模块，并按「内存优先」重新定尺缓存。
-
-### 更新内容
-
-- **超大图低内存解码（仅黑白屏）**：超过约 800 万像素的 PNG/JPEG 走新路线——PNG 用设备自带的 libpng 直接解成灰度、再用 Leptonica 原生缩图；JPEG 用 TurboJPEG 在解码时缩小。保留约 800 万像素的灰度阅读副本。适屏阅读的清晰度保持正常，高倍率放大的细节会少于原图。彩色屏和普通尺寸图片仍走原路径。
-- **缓存按内存优先重新定尺**：解码后的整页、半页缓存单张上限 **8 MiB**、合计 **16 MiB**（原 32 / 64 MiB）；压缩数据内存缓存目标 8 MiB，并至少保留两页。为 512 MB 设备让出常驻内存。
-- **失败语义更正确**：内存不足时保留已下载的原始数据并冷却 10 秒后重试，不再把内存不足当坏图反复重下；只有确认是解码失败才丢弃并重新取图。低内存路线不会偷偷回退到高内存路径，超出预算时给出明确提示。
-- **模块拆分**：把 `opdsforcomic_pse.lua` 按职责拆开——`opdsforcomic_perf`（性能计时）、`opdsforcomic_worker`（后台预取子进程）、`opdsforcomic_image`（独立 MuPDF 上下文解码，不再产生中间整幅 RGB 副本）、`opdsforcomic_lowmem`（低内存解码）。运行时 Lua 文件从 5 个增加到 **9 个**。
-- **后台预取**：子进程带字节与时间上限、超时抢占、文件描述符与待机锁回收和熔断；临时启动失败按 2 / 4 / 8 / 16 / 30 秒退避重试。
-- **章节缓存与进度刷新**：切章时按源页刷新缓存和进度，重绘不再误取消正在进行的预取。
-
-### 实测与取舍
-
-- 已在 512 MB 的 Kobo Aura One 上实测：此前会失败的 9000×6480 级源图章节可正常连读并来回翻，没有出现占位图或内存不足提示；同样的源图在上一版会出现解码失败。
-- 代价是这类源图每次翻页都要等解码：约 2200 万像素的源图约 1.4 秒，约 5900 万像素的约 2.6 秒，加上取图合计约 1.5 ~ 4 秒。屏幕刷新本身仍是 0.1 秒级，等待来自解码。源图像素越大越明显。
-- 这类超大图不进入解码缓存（每次重新解码），这是为省内存有意做的取舍。
-- **不能承诺整个 KOReader 始终低于 200 MB。** 独立 ARM 原生测试进程里，9033×6480 PNG 的完整处理峰值从约 362 MiB 降到约 89 MiB，大 JPEG 约 23 MiB；但真机整机占用还包含 KOReader 自身、字体和当前画面，200 MB 只是告警阈值，不是硬限制。
-
-### 安装与验证
-
-1. 从本页 Assets 下载 **`opdsforcomic.koplugin.zip`**，解压出 `opdsforcomic.koplugin` 文件夹。
-2. **完全退出 KOReader**，把整个文件夹覆盖到设备实际 KOReader 安装目录的 `plugins/` 下。Kobo 通常为 `.adds/koreader/plugins/`，Kindle 通常为 `koreader/plugins/`。
-3. 重新启动 KOReader。日志中应出现 `[perf-fixes 0.1.6]`。
-
-**本版有 9 个 Lua 文件，请整体覆盖安装**（0.1.5 只有 5 个）；不要在旧目录上只替换部分文件。
-
-验证包括独立代码审查、9 个 Lua 文件的 LuaJIT 加载检查，以及 10,699 项本地检查（含 5,938 项拆页回翻、3,211 项原生低内存解码像素断言与真实 ARM 图片库实测）。图像处理速度和整机内存仍取决于设备与源图。
-
-**已知边界**：低内存路线只作用于黑白屏的 PNG / JPEG，彩色屏和其他图片格式保持原有行为，不等于所有格式都有统一的内存上限；进度按服务器源图保存，重新开章不保证恢复到同一半页。
-
----
-
-## 0.1.6 — Low-memory reading on 512 MB readers, oversized images no longer fail
-
-This release routes oversized spread scans on monochrome screens through a low-memory decoder: 9000×6480-class source images that used to fail to decode and consume a large amount of memory now stream and page back and forth normally. The 160 KB `opdsforcomic_pse.lua` is split into single-purpose modules, and the caches are re-sized with memory first.
-
-### Changes
-
-- **Low-memory decoding for oversized images (monochrome screens only)**: PNG/JPEG above roughly 8 megapixels take a new path — PNG decodes straight to grayscale with the device's own libpng and is then scaled natively by Leptonica; JPEG is scaled while decoding by TurboJPEG. A ~8-megapixel grayscale reading copy is kept. Fit-to-screen sharpness is unchanged; zooming in shows less detail than the original. Colour screens and ordinary sizes keep the old path.
-- **Caches re-sized with memory first**: decoded whole pages and halves retain up to **8 MiB each and 16 MiB in total** (was 32 / 64 MiB); compressed data targets an 8 MiB RAM budget and keeps at least two pages. This frees resident memory on 512 MB devices.
-- **Better failure semantics**: on an allocation failure the already-downloaded raw data is kept and retried after a 10-second cooldown, instead of treating an out-of-memory failure as a corrupt image and downloading it again and again. Only a confirmed decode failure drops the data. The low-memory path never quietly falls back to the high-memory one, and exceeding the budget is reported explicitly.
-- **Modules split apart**: `opdsforcomic_pse.lua` is divided by responsibility — `opdsforcomic_perf` (timing), `opdsforcomic_worker` (background prefetch subprocess), `opdsforcomic_image` (decoding in its own MuPDF context, with no intermediate full-size RGB copy) and `opdsforcomic_lowmem` (low-memory decoding). The plugin now ships **9 runtime Lua files**, up from 5.
-- **Background prefetching**: the subprocess has byte and time ceilings, timeout preemption, file-descriptor and standby-lock reclaim and a circuit breaker; a temporary start failure backs off over 2 / 4 / 8 / 16 / 30 seconds.
-- **Chapter cache and progress refresh**: switching chapters refreshes caches and progress by source page, and a redraw no longer cancels a prefetch in flight.
-
-### Measurements and trade-offs
-
-- Tested on a 512 MB Kobo Aura One: chapters whose source images are 9000×6480-class now stream and page back and forth normally, with no placeholder pages and no out-of-memory notices, where the previous release failed to decode the same images.
-- The cost is that every turn on such a source image waits for its decode: roughly 1.4 s for a ~22-megapixel image and 2.6 s for a ~59-megapixel one, about 1.5 – 4 s per turn including the fetch. The screen refresh itself is still in the 0.1 s range; the wait is the decode, and grows with the pixel count.
-- These oversized images are not kept in the decoded cache (each visit decodes again) — a deliberate trade-off for memory.
-- **A whole-KOReader footprint below 200 MB cannot be promised.** In an isolated ARM native test process the peak for a 9033×6480 PNG drops from about 362 MiB to about 89 MiB, and a large JPEG sits near 23 MiB; a real session also carries KOReader itself, fonts and the current screen. 200 MB is a warning threshold, not a hard limit.
-
-### Installation and validation
-
-1. Download **`opdsforcomic.koplugin.zip`** from this release's Assets and extract the `opdsforcomic.koplugin` folder.
-2. **Quit KOReader completely**, then overwrite the plugin folder under the actual KOReader installation's `plugins/` directory. Common locations are `.adds/koreader/plugins/` on Kobo and `koreader/plugins/` on Kindle.
-3. Restart KOReader. The log should show `[perf-fixes 0.1.6]`.
-
-**This release has 9 Lua files — overwrite the whole folder** (0.1.5 had 5). Do not replace a subset of files in the old directory.
-
-Validation includes independent code review, a LuaJIT load check on all 9 Lua files, and 10,699 local checks (5,938 reverse-navigation checks, 3,211 native low-memory decode pixel assertions, and real ARM image-library measurements). Image processing time and whole-device memory still depend on the device and the source images.
-
-**Known boundaries**: the low-memory path applies to PNG / JPEG on monochrome screens only; colour screens and other image formats keep the old behaviour, and this is not a uniform memory ceiling for every format. Progress is saved by source image, so reopening may return to a different half of that image.

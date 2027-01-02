@@ -1,3 +1,16 @@
+# v1.17.0 · 2027-01-02
+
+**Books you've finished in Readwise Books are marked on their cover, and you can clear them off the device in one go.**
+
+- Books on your **Finished** shelf in Readwise Books get a "Finished" ribbon across the top right corner of their cover. It's updated at every sync, and goes away if you move the book off the shelf. The book file isn't changed, and a cover you chose yourself stays as it is. To turn the ribbons off, use **Finished banner on covers** in the settings for books.
+- **Finished books**, new in the Readwise menu, lists the finished books on the device so you can remove them together. Books downloaded from Readwise are already ticked. You tick your own files yourself, because they can't be downloaded again. It asks before deleting anything.
+- Only the files on that device are deleted. Your positions and highlights stay, and nothing changes in Readwise. Syncs don't download the books again while they're on the Finished shelf; you can still get one back from **Browse**.
+- The list can be opened with a gesture: **Readwise: finished books**.
+
+A finished book that's downloaded during a sync gets its ribbon at the next one.
+
+To update: **Tools > Readwise > Check for updates**, then restart KOReader. If you're updating from 1.15.0 or earlier, restart it twice. On Android, close and reopen it instead. To install over USB, copy `readwise.koplugin` and `bookstoreadwise.koplugin` from the zip into `koreader/plugins/`. The zip's `readwisebooks.koplugin` is only there for the updater in older versions.
+
 # v1.16.2 · 2026-12-31
 
 **Switching devices partway through a book now works for short stretches of reading too.**
@@ -55,19 +68,5 @@ To update: **Tools > Readwise > Check for updates**, then restart KOReader twice
 **After updating, run Sync now once:** it sorts the files you already have into the folders and fixes the emails, without downloading them again. Your positions and highlights are kept.
 
 Also fixed: an unread document that moved to another synced location was deleted and downloaded again. Now its file just moves.
-
-To update: **Tools › Readwise › Check for updates**, or copy both `.koplugin` folders from the zip into `koreader/plugins/`. On Android, close and reopen KOReader afterwards.
-
-# v1.14.0 · 2026-12-29
-
-**Add web links to Reader while you read.**
-
-Tap a web link in an article or book, and KOReader's link menu now also has:
-- **Add to Reader**: saves the page to your default location in Reader.
-- **Add to Reader Shortlist**: saves it and moves it to your Shortlist, also when it was already in Reader.
-
-Offline, links are kept on the device and sent at the next sync. The buttons appear once your Readwise token is set.
-
-A link that's already in Reader isn't added twice, but Reader moves it to your default location again. Shortlisted articles that this device knows about stay in the Shortlist.
 
 To update: **Tools › Readwise › Check for updates**, or copy both `.koplugin` folders from the zip into `koreader/plugins/`. On Android, close and reopen KOReader afterwards.

@@ -2,7 +2,7 @@
 
 ### Titanic Book Frames v3.1
 
-Enjoying the plugin? Support it on [Ko-fi](https://ko-fi.com/titaniiiic), share it, or star it on GitHub. Every bit of support is greatly appreciated!
+Enjoying the plugin? Support it on Ko-fi (https://ko-fi.com/titaniiiic), share it, or star it on GitHub. Every bit of support is greatly appreciated!
 
 ## New
 

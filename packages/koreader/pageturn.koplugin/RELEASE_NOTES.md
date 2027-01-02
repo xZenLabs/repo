@@ -1,3 +1,17 @@
+# v0.6.0 · 2027-01-02
+
+**New: the menu speaks your language.** It follows the language KOReader is set to. Besides English there are ten: Chinese (simplified), Dutch, French, German, Italian, Polish, Portuguese (Brazil), Russian, Spanish and Turkish.
+
+**New: a tip about folding.** After you turn five pages by hand, a short message tells you once that you can fold a corner to bookmark the page. Tap or swipe to close it. It doesn't come if you switched folding off.
+
+Turning pages works just as it did in 0.5.1.
+
+**Not checked yet:** the translations were made with AI, and no native speaker has read them. This version has only been run in KOReader on a PC so far.
+
+**Please tell me** if something sounds wrong in your language, or if you'd like another one. Each language is one file in [`l10n`](https://github.com/athrvk/pageturn.koplugin/tree/main/l10n), which [Poedit](https://poedit.net) can open. You can write in the [issues](https://github.com/athrvk/pageturn.koplugin/issues) or on Reddit.
+
+**Install:** in Storefront, search for "pageturn". Or download `pageturn.koplugin.zip`, unzip it, and replace the folder `pageturn.koplugin` in `koreader/plugins/`. Then restart KOReader.
+
 # v0.5.1 · 2027-01-02
 
 **New: it works on PocketBooks.** Until now the plugin couldn't tell there when the screen was done, so it switched itself off. A reader tried it on a PocketBook Era: the page follows the finger, and the page-turn buttons work too.
@@ -72,26 +86,3 @@ Two columns have been tried by one reader on a real Kindle so far, and it works 
 Thanks to Irrationalhead on Reddit for the idea and for testing it.
 
 **Install:** in Storefront, search for "pageturn". Or download `pageturn.koplugin.zip`, unzip it, and replace the folder `pageturn.koplugin` in `koreader/plugins/`. Then restart KOReader.
-
-# v0.3.0 · 2026-12-30
-
-**New: choose how much is drawn on the moving page.** Open a book, then **Taps and gestures**, **Page turns**, **Page turn detail**:
-
-- **High:** shadows, and faint text on the back of the page. This is how it was, and how it starts.
-- **Medium:** shadows only.
-- **Low:** only the page's edge.
-- **Zero:** plain paper, with no edge either.
-
-![The same page turn at High, Medium, Low and Zero](https://raw.githubusercontent.com/athrvk/pageturn.koplugin/main/docs/screenshots/detail.png)
-
-**Which one?** If you like how it looks now, leave it on High. The lower levels are for older screens, where the moving page can leave grey traces.
-
-**On a Kindle Paperwhite (1st gen),** choose **Zero**, and set **Full refresh rate** to **Every 6 pages** in KOReader. A reader who tried it all there says the upright line on the right no longer appears. For all the detail and clean text, use **High** with **Every page**.
-
-![Right edge of the page on a Paperwhite 1: clean with Zero, a grey line down the side with Low](https://raw.githubusercontent.com/athrvk/pageturn.koplugin/main/docs/screenshots/paperwhite1.png)
-
-*Kindle Paperwhite (1st gen) after 10 pages without a full refresh: Zero on the left, Low on the right. Photos by redwilier on Reddit.*
-
-Thanks to redwilier and Academic-Promise-536 on Reddit for the ideas and for testing.
-
-**Install or update:** in Storefront or the App Store plugin, search for "pageturn". Or download `pageturn.koplugin.zip`, unzip it, and replace the folder `pageturn.koplugin` in `koreader/plugins/`. Then restart KOReader.

@@ -1,3 +1,11 @@
+# v10.0.10 · 2027-01-02
+
+# Shortcuts
+- Added block-based shortcut creation and editing.
+- Configure which shortcuts appear in the InkTools pen menu.
+- Attach automation triggers to shortcuts.
+- Refined InkTools pen interactions and InkDash rendering.
+
 # v10.0.9 · 2027-01-01
 
 # InkTools refinement
@@ -24,15 +32,3 @@
 - Incerase tabbar height
 - improved bookshelf
 - reworked Analog Clock and DGuard
-
-# v10.0.0 · 2026-12-30
-
-After Months of work, AppDock 10 is finally launching.
-What changed?
-- New UI Framework InkUI
-- Lot of new apps
-- Old DApps reworked
-- Game Hub added
-- Bookshelf, tab navigation bar
-
-Special thx to 00nly1
