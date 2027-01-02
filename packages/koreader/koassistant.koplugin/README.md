@@ -198,6 +198,7 @@ Each line opens to a short description with pictures.
 
 - [Attachments](https://github.com/zeeyado/koassistant.koplugin/wiki/Contexts-and-Chat#session-controls-chips): part of the book's text, the notebook, X-Ray entries, saved results, other chats, text files, images of a page.
 - [Web search, Text Search and reasoning](https://github.com/zeeyado/koassistant.koplugin/wiki/Reasoning-Web-Search-and-Text-Search): current information from the web, the AI searching the text of the open book.
+- [Page numbers in answers](https://github.com/zeeyado/koassistant.koplugin/wiki/Contexts-and-Chat#page-numbers-in-answers): a tap on one shows the passage and opens its page in the book.
 - [Library](https://github.com/zeeyado/koassistant.koplugin/wiki/Contexts-and-Chat#library-mode): how books compare, and what to read next.
 - [Background tasks](https://github.com/zeeyado/koassistant.koplugin/wiki/Chat-Windows#background-tasks): reading goes on while an answer is made.
 
