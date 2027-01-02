@@ -111,8 +111,8 @@ Official releases: see [latest release](../../releases/latest).
 
 Rolling data snapshot — the pinned upstream data CI builds from.
 
-- entries: 12016
-- refreshed: 2026-12-18 22:57 UTC
+- entries: 12358
+- refreshed: 2027-01-02 08:17 UTC
 - manifest: `data/snapshot_manifest.json` (committed; `quran-ebook snapshot verify` checks the unpacked cache against it)
 
 Not a release — do not download unless you are reproducing builds.
