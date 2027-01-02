@@ -9,11 +9,15 @@
 
 ## 安装
 
-1. 下载发行版 zip：`assistant_zh.koplugin-v1.14.1-zh.zip`
+1. 打开 [最新版 Release](https://github.com/Kerwin75631591/assistant_zh.koplugin/releases/latest)，在 **Assets** 中下载 `assistant_zh.koplugin-*.zip` 正式发行包（不要选择 GitHub 自动生成的 `Source code` 压缩包）。
 2. 解压后把 **`assistant_zh.koplugin`** 文件夹放入 KOReader 的 `plugins/` 目录（与 KOReader 程序文件同级；若同时装有原版 `assistant.koplugin`，两者互不影响）
 3. 重启 KOReader
 
 > 发行版 zip **不包含** `configuration.lua`（见下方「发行版说明」），首次使用前需自行创建。
+
+## 相关插件
+
+- [独立 X-Ray 中文版](https://github.com/Kerwin75631591/xray-zh.koplugin)：适合全书人物、时间线、地点及长篇分段分析；本 AI 助手则侧重划词翻译、解释、词典、摘要、Term X-Ray 和 DeepSeek 联网搜索。
 
 ## 配置
 
@@ -83,6 +87,11 @@ node -e "const p=require('luaparse');const fs=require('fs');fs.readdirSync('.').
 | 中文语境分析 | 无中文分词模块 | 新增中文 LexRank 模块 + 中文分句 |
 | 插件标识 | `assistant` | `assistant_zh`（可并存） |
 | 界面语言 | 多语言（含中文） | 中文翻译已同步补全 |
+
+## 支持与反馈
+
+- 遇到问题请提交 [Issue](https://github.com/Kerwin75631591/assistant_zh.koplugin/issues)，注明 KOReader 版本、插件版本、复现步骤和报错信息，请勿附上 API Key 等敏感信息。
+- 觉得好用欢迎 ⭐ Star。
 
 ## 许可证
 

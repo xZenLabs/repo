@@ -1,3 +1,16 @@
+# v2.8.6 · 2027-01-02
+
+# Whereabouts v2.8.6
+
+**Fixed**
+- Gemini sometimes names a place but leaves out the sentence it comes from. Most of those places were dropped, and a long chapter could lose many at once. If Gemini says which place it means, Whereabouts now finds the sentence in the book itself and runs its usual checks on it.
+
+**Please know**
+- A book you have already scanned keeps its gaps until you scan again. To fill one chapter, open it and choose **Scan Chapter**.
+- This was tested in KOReader on a computer with a pretend Gemini. It has not been tried on an e-reader or with real Gemini yet.
+- There is no new map to download.
+- To update, replace the whole `whereabouts.koplugin` folder. Your map, API key and scanned books are kept.
+
 # v2.8.5 · 2026-12-31
 
 # Whereabouts v2.8.5
@@ -61,21 +74,6 @@
 
 **Changed**
 - KOReader's log (`crash.log`) now has a line for every Gemini request of a scan: the model, what it was for and whether it was answered. It helps when Google says that a daily limit is reached. Your key and the book's text are not in these lines.
-
-**Please know**
-- These changes were tested in KOReader on a computer, with stand-in Gemini answers. They have not been tried on an e-reader or with real Gemini answers yet.
-- There is no new map to download.
-- To update, replace the whole `whereabouts.koplugin` folder. Your map, API key and scanned books are kept.
-
-# v2.8.1 · 2026-12-28
-
-**New**
-- **Several places on a page**: the map's **Page** view now opens on the first place the page names, with a card at the bottom ("1 of 3 on this page"). Tap its arrows or swipe across it for the next place, and tap the name for its details.
-- **Fewer messages while you read**: a scan runs in the background without opening a progress screen or saying that it is trying again. One message comes up at the end: that it has finished, or why it could not be completed. To see how a scan is going, tap **Scan Book for Places** while it runs.
-
-**Fixed**
-- A place could be missing in one chapter although Gemini had placed it, when nothing in that chapter's text, such as "in" or "to" before the name, showed that it was a place. If another chapter shows it, it now counts in both. Books you have already scanned are put right when you open their map, with no new scan.
-- With Spoiler Guard on, a place named on your page could be left out when the sentence the scan saved for it came later. It is now shown, without that sentence.
 
 **Please know**
 - These changes were tested in KOReader on a computer, with stand-in Gemini answers. They have not been tried on an e-reader or with real Gemini answers yet.

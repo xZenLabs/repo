@@ -37,9 +37,9 @@
 
 ## 📦 安装
 
-### 方式一：直接拷贝（推荐）
+### 从正式发行版安装（推荐）
 
-1. 下载本仓库，将 **`xray-zh.koplugin`** 文件夹整体拷贝到 KOReader 的插件目录：
+1. 打开 [最新版 Release](https://github.com/Kerwin75631591/xray-zh.koplugin/releases/latest)，在 **Assets** 中下载 `xray-zh.koplugin.zip`（不要选择 GitHub 自动生成的 `Source code` 压缩包）。解压后，将 **`xray-zh.koplugin`** 文件夹整体拷贝到 KOReader 的插件目录：
 
    | 设备 | 插件目录 |
    |---|---|
@@ -51,9 +51,15 @@
 
 > ⚠️ 若之前安装过原版 `xray` 或旧版本，请先删除旧插件文件夹，避免菜单重复。
 
-### 方式二：OPDS / 其他
+### 从源码安装（开发者）
 
-（如后续提供打包发布，可补充 OPDS 源地址）
+也可以克隆或下载本仓库源码，将插件文件夹拷贝到上述插件目录，再重启 KOReader。
+
+---
+
+## 🔗 相关插件
+
+- [KOReader 中文 AI 助手](https://github.com/Kerwin75631591/assistant_zh.koplugin)：适合划词翻译、词典、摘要、Term X-Ray 和 DeepSeek 联网搜索。独立 X-Ray 则侧重整本书的人物、时间线及长篇分段分析。
 
 ---
 
@@ -272,7 +278,7 @@ A：插件会把每次请求的详细信息（书名、提供商、模型、端�
 
 ## ⭐ 支持与反馈
 
-- 遇到问题请提交 [Issue](https://github.com/你的用户名/xray-zh.koplugin/issues)
+- 遇到问题请提交 [Issue](https://github.com/Kerwin75631591/xray-zh.koplugin/issues)
 - 觉得好用欢迎 ⭐ Star
 
 **免责声明**：本项目为个人学习交流用途，与 DeepSeek / Google / OpenAI 等公司无任何关联。使用 AI 服务产生的费用由用户自行承担。
