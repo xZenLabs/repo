@@ -1,3 +1,26 @@
+# v7.0.3 · 2027-01-02
+
+- If you send books from Calibre wirelessly, sending one no longer loses the saved custom columns for your whole library (KOReader 2026.07 and later). If you also use Bookends, update it to 6.2.0 too
+- The wallpaper picker shows six pictures at a time instead of one. Tap one to use it
+- **First unread in series** under **Face out** now works with **Series boxes** set to **Lay flat**: the next book to read faces out, with the rest of the series stacked either side (#662)
+- Series laid flat no longer end with a single book on its own in the last stack - stacks are balanced so no orphan books
+- Books sent over Wi-Fi while the shelf is open, with LocalSend for example, show up sooner, with their covers. Books in folders inside folders show up on their own too (#648)
+- Going back through a Genres, Authors or Series shelf in spines no longer skips pages
+- Authors like "Martin Luther King, Jr." are sorted under K, not J, company names stay as they are, and books with several authors show them all when you choose a name format
+- **Recently added** faces out the right books on every shelf, and a book you send again moves to its new place in Latest added
+- A new home folder shows its books straight away
+- KOReader no longer freezes for up to a minute, with a shelf that loads from a server, when that server cannot be reached
+- Linking to Hardcover no longer suggests a different volume of the same series when book titles are the same except a volume number
+- `[if:rating>=4]` and similar conditions work in the top panel, and a missing value no longer counts as 0
+- The ornament menu fits the screen in languages with longer button names, such as French and German
+- Opening a book that faces out always plays the right animation
+- The author name choice **Auto** is now called **Unchanged**. It works as before
+- Ready for **Abandoned**, the reading status coming in the next KOReader release (already in nightly builds) (#669)
+
+For plugin authors: plugins can add their own filters to shelves (#667, thanks @GallowsDove), and a source's folders can be drawn as groups of their books (#657, thanks @shamirandres).
+
+Performance improvement for opening books one after another, and much less memory used when paging quickly through a large library.
+
 # v7.0.2 · 2026-12-26
 
 - On Android, downloading the Bookshelf guide no longer crashes KOReader, and theme packs install from a phone or computer (#661, reported by @jsartti)
@@ -79,34 +102,3 @@
 - The close X in a module's settings stays its normal size when the title wraps
 - A page turn's animation stops at the footer
 - Performance improvement for page turns on Spines shelves
-
-# v6.8.0 · 2026-12-06
-
-## New
-
-- **Arrange books** on any Spines shelf, from the shelf editor's **View mode** beside **Face out**. Pick a book on the shelf, then **Face out** or **Lay flat** it whatever the shelf's Face out says, so even a favourite can stand spine out, or **Add ornament…** beside it. The card counts the books set by hand, and its cross resets them
-- On a sorted shelf the books keep the shelf's sort, which Arrange names (**Shelf sort: Title**). On a collection's shelf Arrange moves books as before
-- **Choose for each book** is gone from the Face out page. Shelves that used it now read **All books** and keep the books you turned or laid flat
-- New gesture action **Bookshelf: shuffle face-out books**, for a Spines shelf with Random face out (#626)
-- A series box on a Spines shelf fades once every book in it is read, following **Fade finished books** > **Show on spine shelves** (#639)
-
-## MangaDex
-
-- New **Cover in the downloaded file** (Settings > MangaDex, on by default): each volume you download gets its cover as its first page, so it keeps it after Reset book data and in other apps
-- If MangaDex refuses a sign-in (it does for API clients made since its 4 December sign-in change), **Sign in…** now says why instead of showing you signed in (#642)
-- On the **Downloaded** shelf, a title opened from **Related**, **More like this**, an author, a tag or a search shows its chapters and volumes, instead of "Nothing downloaded yet"
-- On the **Downloaded** shelf, each volume and chapter shows its own cover after a restart, not the title's
-- Picking another list for a MangaDex shelf under **Source** no longer resets **Series boxes**, **Book sizes** or a **Face out** of **Favorites**
-
-## Fixes
-
-- Series boxes work again on shelves from third-party sources (#640)
-- Searching an OPDS catalogue served by calibre 9.18 or later finds the matching books, not the whole library (#636)
-- Refreshing an OPDS catalogue fetches its covers again, so a changed cover shows, and **Clear cover cache** clears catalogue covers too (#637)
-- With %quote in the top panel, tapping a quote opens the highlight even when it fits, and on templates that show %description only when there is no quote (#599)
-- On Android, Bookshelf's cached covers and pack pictures no longer show in the gallery or photo pickers (ones already listed go once the phone restarts)
-- Unlocking with a PIN lock no longer leaves a patch of the sleep screen on the shelf (#641)
-- With Anti-ghosting set to **Ghostbusters**, dialogs over the shelf flash clean as they close, and going into a series, group, folder or search and back clears the old menu tabs
-- Counts in Russian, Ukrainian and Slovak use the right word form for every number (2 to 4 books, for example)
-- Selecting a face-out cover on a Spines shelf no longer turns the wallpaper above it paler on colour screens such as the Kobo Libra Colour
-- In Arrange, a tap beside a stack of flat books picks the book drawn there, a tap on a page's first book no longer opens an ornament from the next page, and **Add ornament…** on a stacked book puts the ornament after the stack

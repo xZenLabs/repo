@@ -1,3 +1,13 @@
+# v1.6.0-beta.15 · 2027-01-02
+
+**BookOrbit’s dock icon now uses the current galaxy outline** on a transparent background. The outline is purple on color screens with color enabled and black in grayscale. If BookOrbit is already in your dock, the built-in icon updates automatically. Your shortcut and settings stay in place.
+
+Open **About OrbitUI** for the [BookOrbit project](https://github.com/bookorbit/bookorbit), attribution, additional terms, license and both SVG sources. The documents are available offline, even without the BookOrbit plugin.
+
+Thanks to [alxhslm](https://github.com/alxhslm) for reporting [#14](https://github.com/komadorirobin/orbitui.koplugin/issues/14) and providing both icons.
+
+Enable preview releases in OrbitUI and check for updates, or install the attached `orbitui.koplugin.zip` manually. Back up your KOReader settings first. The stable channel remains on 1.5.0.
+
 # v1.6.0-beta.14 · 2027-01-01
 
 **Bookshelf QuickPanel now works with OrbitUI.** Install the separate QuickPanel plugin to add Bookshelf modules in the file manager and reader. Keep standalone Bookshelf and SimpleUI disabled. Thanks for the request in [#11](https://github.com/komadorirobin/orbitui.koplugin/issues/11).
@@ -40,14 +50,5 @@ To update in KOReader, enable preview releases in OrbitUI’s update settings an
 - **Reading Stats** has four new optional cards. See how many books you’ve finished this year, your projected year-end total based on the last 30 days, your longest streak and how consistently you’ve read over the last two weeks.
 - **Landscape mode** makes better use of spare room in two-column layouts. Home keeps space for the footer and dock.
 - **Wi-Fi** can now show when the radio is on but disconnected, on devices where KOReader reports both states.
-
-To update in KOReader, enable preview releases in OrbitUI’s update settings and check for updates. For a manual installation, download the attached `orbitui.koplugin.zip`.
-
-# v1.6.0-beta.10 · 2026-12-12
-
-The dock now stays visible in the **BookOrbit catalog** by default. You can switch straight to Home or a shelf, even if you opened the catalog without a BookOrbit shortcut.
-
-- **Close BookOrbit** takes you back to the screen you opened it from. Opening the BookOrbit menu from Home could previously leave you in KOReader’s file browser.
-- Prefer a full-screen catalog? Turn off **OrbitUI → Dock & interface → Edit dock → Show dock in BookOrbit**. You can also search for the setting in English or Swedish. OrbitUI respects your existing choice if you already turned it off, as well as the global dock switch.
 
 To update in KOReader, enable preview releases in OrbitUI’s update settings and check for updates. For a manual installation, download the attached `orbitui.koplugin.zip`.

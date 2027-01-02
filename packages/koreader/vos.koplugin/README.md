@@ -154,3 +154,8 @@ Open **VOS > About > Reset to Defaults**. For manual recovery, close KOReader be
 ## Credits
 
 VOS grew from the author's KOReader user-patch collection. Thanks to [joshuacant](https://github.com/joshuacant), [sebdelsol](https://github.com/sebdelsol), and Reddit user `u/medinauta` for code and structural ideas used in the original patches, and to the KOReader contributors for the platform VOS builds on.
+
+
+## License
+
+Visual Overhaul Suite is licensed under the GNU AGPL-3.0-or-later (see `LICENSE`).

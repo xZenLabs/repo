@@ -6,7 +6,7 @@
 
 **GitHub-based sync for KOReader and AI agents: your repo is the library. EPUBs go to your e-reader; highlights, notes, progress and stats come back.**
 
-**Read on your iPhone too:** [Pagefold](https://nhoelterhoff.github.io/pagefold/) is a web app that opens the same library and picks up where your e-reader stopped ([source](https://github.com/nhoelterhoff/pagefold)).
+**Read on your phone too:** [Pagefold](https://nhoelterhoff.github.io/pagefold/), a free web app for iPhone and Android, opens the same library and picks up where your e-reader stopped. [See how they work together](#works-with-pagefold).
 
 ![Daily Edition in KOReader: broadsheet cover, clickable Front Page, and an article with a TL;DR box](docs/images/hero.png)
 
@@ -21,6 +21,16 @@ EPUBs · articles · feeds  →  your AI agent + skill  →  GitHub repo  ⇄  K
 1. **GitHub is the sync layer.** Books travel from the repo to the device, and reading data travels back. EPUBs pushed to `epubs/` in your private repo sync to your e-reader through the `githubsync.koplugin` plugin. Highlights and notes come back to `notes/` as Markdown about 5 seconds after you save them.
 2. **A skill handles setup and EPUB building.** [`install-githubsync`](skills/install-githubsync/SKILL.md) sets up KOReader and includes [`to_epub.py`](skills/install-githubsync/scripts/to_epub.py) to turn articles, X posts, newsletters and RSS into e-ink EPUBs — including Daily and Sunday Editions.
 3. **Your favorite agent runs it.** Grok Bot, Claude Code, Codex, Cursor or Langdock pushes EPUBs to your repo and can act on instructions you write in your notes while reading.
+
+## Works with Pagefold
+
+[Pagefold](https://github.com/nhoelterhoff/pagefold) is this plugin's companion for your phone: an open source reader that looks and behaves like KOReader. Both use your own GitHub repository, with no other service for your books and notes.
+
+- **Same books:** an EPUB in `epubs/` arrives on both. You can also add one from the phone.
+- **Same place:** stop on the e-reader and continue on the phone, or the other way around. On the e-reader, the plugin asks before it jumps.
+- **Highlights and notes:** Pagefold shows the ones from your e-reader. The ones you make on the phone are saved in `notes/` too, as `<book>.iphone.md`, but do not appear on the e-reader.
+
+**To start:** open **[nhoelterhoff.github.io/pagefold](https://nhoelterhoff.github.io/pagefold/)** on your phone, tap **Connect my library** and sign in with GitHub. Keep the plugin's default folder names and your repository's default branch, and use plugin v0.5.0 or later to share your place.
 
 ## Quickstart with your AI agent
 

@@ -1,0 +1,23 @@
+# Tindle Os plugin for KOReader
+# https://github.com/tejalgoyal2/tindle-os
+# zenpm:auto-scraped
+id=tindle-os
+name=Tindle Os
+version=2.5.1
+description=A hand-drawn home screen for a jailbroken Kindle. A KOReader plugin, with a small website of your own to send books and to-dos.
+author=tejalgoyal2
+category=theme
+platforms=koreader
+dependencies=
+source=https://github.com/tejalgoyal2/tindle-os
+stars=5
+updated_at=2027-01-02T15:01:03Z
+published_at=2027-01-01T01:58:15Z
+readme_url=packages/koreader/tindle-os.koplugin/README.md
+readme_hash=0895fbf127588d67a2f3dfdc220d6fd60ede05c5
+release_notes_url=packages/koreader/tindle-os.koplugin/RELEASE_NOTES.md
+release_notes_hash=df5f7d53bcca21b1b9c700a08b2427feb6cb89b64574c556b239cfeb27193907
+releases=[{"tag_name":"v2.5.1","assets":[{"name":"tindle-os-2.5.1.zip","url":"https://github.com/tejalgoyal2/tindle-os/releases/download/v2.5.1/tindle-os-2.5.1.zip","size":333509,"digest":"sha256:7571d0dabf341142ad083b0063eb8f8b860a0b00504458cef6f5ada5b5030b91"}],"name":"Tindle OS 2.5.1"},{"tag_name":"v2.5","assets":[{"name":"tindle-os-2.5.zip","url":"https://github.com/tejalgoyal2/tindle-os/releases/download/v2.5/tindle-os-2.5.zip","size":333497,"digest":"sha256:85ac8076758cdbe45217dcd8c9419dc4f8cc06e0c998efc19e8b7c51e703d7b7"}],"name":"Tindle OS 2.5"},{"tag_name":"v2.4.1","assets":[{"name":"tindle-os-2.4.1.zip","url":"https://github.com/tejalgoyal2/tindle-os/releases/download/v2.4.1/tindle-os-2.4.1.zip","size":333155,"digest":"sha256:93ac926c74606c6bb03ecbc7af84fa96013be500417e4fd121dac4666ff25d1a"}],"name":"Tindle OS 2.4.1"}]
+source_type=release
+source_asset=tindle-os-2.5.1.zip
+size=333509
