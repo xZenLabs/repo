@@ -1,4 +1,3 @@
-
 <p align="center">
   <picture>
     <img src="docs/meguru-logo.png" alt="Meguru" width="320">
@@ -14,11 +13,16 @@
 
 <br>
 
-Meguru is a manga reader for KOReader. It's faster than the stock mupdf reader on large files and built for manga: auto-crop, manga mode, two-page view, night mode and panel zoom.
+Meguru is a manga reader for KOReader. It's faster than the stock mupdf reader on large files and built for manga: auto-crop, manga mode, two-page view, night mode, panel view and a magnifier.
 
-It opens `.cbz` files on your device, and can also stream manga straight from your server (Kavita, Suwayomi, Komga, Maki) through OPDS, with no downloading. Streams open in the same reader, so everything works the same.
+It opens `.cbz` files on your device and can also stream manga from your server (Kavita, Suwayomi, Komga, Maki) through OPDS, with no downloading.
 
-**Contents:** [Installation](#installation) · [The reader](#the-reader) · [OPDS streaming](#opds-streaming)
+<p align="center">
+  <img src="docs/meguru-reader.png" width="62%" alt="Meguru magnifier">
+  <img src="docs/meguru-reader-menu.png" width="36.8%" alt="Meguru magnifier zoom levels">
+</p>
+
+**Contents:** [Installation](#installation) · [The reader](#the-reader) · [Magnifier](#magnifier) · [Panel view](#panel-view) · [OPDS streaming](#opds-streaming)
 
 ## Installation
 
@@ -30,58 +34,79 @@ It opens `.cbz` files on your device, and can also stream manga straight from yo
 
 Works the same for local `.cbz` files and `.meguru` streams.
 
-
 | Feature | What it does |
 |---|---|
 | Auto-crop | Trims empty margins and removes printed page numbers |
 | Fit | Full page, fit to width or fit to height |
-| Two pages | Two pages side by side |
-| Manga mode | Pages turn right-to-left |
-| Auto-rotate | Rotates the screen for wide double-page spreads |
+| Two pages | Shows two pages side by side |
+| Manga mode | Turns pages right-to-left |
+| Rotate wide pages | Turns double-page spreads sideways |
+| Magnifier | Hold to enlarge details |
+| Panel view | Reads the page panel by panel |
 | Night mode | Natural colours instead of a harsh negative |
 | Derainbow[^1] | Removes the rainbow shimmer on colour e-ink screens |
 | Hidden status bar | Less clutter while reading |
-| Panel reading | Long-press (or two-finger tap) for panel-by-panel reading (see below) |
 
 > [!TIP]
 > Tap a setting to apply it to the current book. Long-press it to make it the default for every new book.
 
-**Panel reading** opens on a long-press by default — **Settings → Open panels with** moves it to a two-finger tap — and has three views:
+## Magnifier
 
-- **Panel Cut**: each panel is shown by itself
-- **Pan & Zoom**: the whole page stays, and a window moves over it panel by panel
-- **Free View**: pinch and drag the page freely
+Hold a finger on a page or panel to enlarge that spot. The bubble follows your finger and closes when you lift it.
 
-The panel view can also be started from a gesture, a profile or a remote button: pick **Meguru: toggle panel view** in KOReader's action list while a Meguru book is open. It starts at the page's first panel, and the same action closes the view again.
+The round button above Meguru's bottom menu controls it:
 
-Tap the middle of the screen to switch views or change the zoom. With **Auto-rotate** on, the screen also rotates to fit each panel's proportions, in the direction set by **Rotate wide pages**.
+| Action | Result |
+|---|---|
+| Tap the button | Turns the magnifier on or off |
+| Long-press the button | Shows the zoom levels (1.3×, 1.6×, 2.2× by default) |
+| Long-press a zoom level | Lets you set your own value |
 
-**Panels+:** Meguru works with [Panels+](https://github.com/KristanLaimon/PanelsPlus), which adds OCR and text selection (needs an OCR model installed). OCR is available only through Panels+.
+While the magnifier is on, it takes priority over other long-press actions, including panel view and Panels+.
 
-**Magnifier:** Meguru works with [Magnifier](https://github.com/Craftwork2720/magnifier.koplugin), a separately installed companion plugin that lets you hold to enlarge speech bubbles and small details, including on two-page spreads.
+If you also have the [Magnifier](https://github.com/Craftwork2720/magnifier.koplugin) plugin installed, it keeps working in KOReader's PDF reader and image viewer. Both share the same on/off state and zoom levels.
+
+## Panel view
+
+Open it with a **two-finger tap**. To use a long-press instead, go to **Settings → Open panels with** and turn the magnifier off. Devices without multitouch always use a long-press.
+
+> [!NOTE]
+> With two-finger tap selected, it replaces KOReader's corner taps while a Meguru book is open.
+
+There are three views:
+
+- **Panel Cut:** shows each panel by itself.
+- **Pan & Zoom:** keeps the whole page and moves a window over it, panel by panel.
+- **Free View:** lets you pinch and drag the page freely.
+
+Tap the middle of the screen to switch views or change the zoom. With **Auto-rotate** on, a panel is turned to fit its shape, in the direction set by **Rotate wide pages**.
+
+You can also assign **Meguru: toggle panel view** to a gesture, profile or remote button. It starts at the first panel of the page, and the same action closes the view.
+
+**Panels+:** Meguru works with [Panels+](https://github.com/KristanLaimon/PanelsPlus), which adds OCR and text selection. OCR needs an OCR model installed and is available only through Panels+.
+
+## Books and series
 
 ### Opening .cbz files
 
 Use **Open with… → Meguru** in the file browser.
 
-If a file has a `ComicInfo.xml` (what Rakuyomi writes), its title, author and summary are used. You can turn this off in Settings to use file names instead.
+If a file has a `ComicInfo.xml` (what Rakuyomi writes), Meguru uses its title, author and summary. You can turn this off in Settings to use file names instead.
 
 > [!IMPORTANT]
-> On first run Meguru becomes the default reader for `.cbz` (once, and it leaves any reader you already chose alone). To undo it or turn it back on: ⋮ → Tools → Meguru → Settings → *Set Meguru as default reader for .cbz*. You can also tick *Always use this engine for file type* in the "Open with…" dialog; that choice wins over the automatic one.
+> On first run Meguru becomes the default reader for `.cbz` (once, and it leaves any reader you already chose alone). To undo it or turn it back on: ⋮ → Tools → Meguru → Settings → *Set Meguru as default reader for .cbz*. Ticking *Always use this engine for file type* in the "Open with…" dialog overrides it.
 
 ### Moving through a series
 
-⋮ → Tools → Meguru opens the next or previous chapter, fetching it if needed. Turn on **Auto-open next in series** (same Settings submenu) to do it automatically when you finish a chapter.
+⋮ → Tools → Meguru opens the next or previous chapter, fetching it if needed. Turn on **Auto-open next in series** (in Settings) to do it automatically when you finish a chapter.
 
-This also works for local `.cbz` folders, in natural order (`2.cbz` before `10.cbz`). The rows only appear when there is another book to move to.
+This also works for local `.cbz` folders, in natural order (`2.cbz` before `10.cbz`). The menu rows appear only when there is another book to move to.
 
 <br>
 
 ## OPDS streaming
 
-An optional extra: read straight from your server in the same reader, with all the features above.
-
-Requires the built-in OPDS plugin (enabled by default), pointed at a Kavita, Suwayomi, Komga or Maki server.
+Read straight from your server with all the features above. You need the built-in OPDS plugin (enabled by default), pointed at a Kavita, Suwayomi, Komga or Maki server.
 
 Unlike KOReader's built-in page streamer, a Meguru stream is a real book: it appears in History, keeps your progress and can sync with the server. The `.meguru` file is only a pointer, so it takes up almost no space.
 
@@ -91,18 +116,18 @@ Unlike KOReader's built-in page streamer, a Meguru stream is a real book: it app
 2. Tap the entry, then **▶ Meguru this series**.
 3. Choose where to start. Meguru saves the stream and opens it.
 
-The same **▶ Meguru this series** row at the top of a series listing opens the first chapter you haven't read.
+The **▶ Meguru this series** row at the top of a series listing opens the first chapter you haven't read.
 
 ### Where streams are saved
 
 File browser → Tools → Meguru → Settings → **OPDS**:
 
-- **Main folder for .meguru streams: …** set once, used for all new streams. Existing streams are not moved.
-- **Subfolder per server**: saves to `<folder>/<server>/<series>/`
+- **Main folder for .meguru streams:** set once, used for all new streams. Existing streams are not moved.
+- **Subfolder per server:** saves to `<folder>/<server>/<series>/`.
 
 ### Where to start reading
 
-When the server is further ahead than your local progress, Meguru asks where to continue. Every button names its own stream, and the ▶ marks the server's position:
+When the server is further ahead than your local progress, Meguru asks where to continue. Every button names its own stream, and ▶ marks the server's position:
 
 ```
 Meguru: Now That We Draw
@@ -115,8 +140,8 @@ The first button always opens the stream you tapped. Tapping outside the dialog 
 
 ### Good to know
 
-- A stream needs a reachable server. If a page can't load, the reason is shown on the page and it fills in when you're back online.
-- Creating a stream also saves a `.cover.jpg` in its folder (can be turned off in Settings → OPDS → Covers for folders).
+- A stream needs a reachable server. If a page can't load, the reason is shown on the page, and it fills in when you're back online.
+- Creating a stream also saves a `.cover.jpg` in its folder (you can turn this off in Settings → OPDS → Covers for folders).
 - **Check for updates** in ⋮ → Tools → Meguru → Settings. It never installs without asking.
 
 <br>

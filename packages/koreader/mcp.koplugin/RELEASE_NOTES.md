@@ -1,3 +1,22 @@
+# v0.11.2 · 2027-01-02
+
+## What's Changed
+
+* Reduce battery use of the relay client while idle by @athrvk in https://github.com/laughedelic/mcp.koplugin/pull/34
+* Keep polling pending relay connections until the connect deadline by @1nwooozip in https://github.com/laughedelic/mcp.koplugin/pull/36
+
+### Fixes
+- Connecting to the relay now works on slow networks. The reader used to give up if the connection took longer than about 0.1 seconds; now it waits up to 10 seconds, as intended.
+
+### Battery
+- In remote mode the reader wakes up much less while it waits for requests: about 2 times a second instead of about 10, after a minute without a request. The first request after a quiet spell can take up to half a second longer.
+- When the relay can't be reached, the reader waits longer between attempts, up to 30 seconds. It tries again right away when KOReader reports that Wi-Fi is back.
+- The website's settings guide has a new section on battery use.
+
+Thanks to @athrvk and @1nwooozip for their first contributions!
+
+**Full Changelog**: https://github.com/laughedelic/mcp.koplugin/compare/v0.11.1...v0.11.2
+
 # v0.11.1 · 2026-11-30
 
 ## What's Changed
@@ -73,21 +92,3 @@ The registry entry now links to the website (https://laughedelic.github.io/mcp.k
 - Relay requests no longer wait for the connection to close once the full response has arrived.
 
 **Full Changelog**: https://github.com/laughedelic/mcp.koplugin/compare/v0.9.0...v0.10.0
-
-# v0.9.0 · 2026-11-28
-
-## What's Changed
-
-* Save highlights through KOReader's highlighter, add note_format by @laughedelic in https://github.com/laughedelic/mcp.koplugin/pull/22
-
-### Improvements
-- Highlights made by the AI are saved the same way as your own. They use your default style and color, and get the chapter title. In PDFs they're written into the file when "Write highlights into PDF" is on.
-- Highlighting a passage by its text now works in PDF and DjVu books, not only in EPUB and other reflowable books.
-- Notes can be markdown or HTML (new `note_format` option). KOReader 2026.07 and later show them formatted.
-- The bookmarks resource now includes each highlight's color, style and note format.
-
-### Fixes
-- A highlight at a position that isn't in the book is now refused, where before it could save a broken, empty highlight.
-- Removed the deprecated `name` field from `_meta.lua`, so KOReader 2026.03+ no longer logs a warning about it.
-
-**Full Changelog**: https://github.com/laughedelic/mcp.koplugin/compare/v0.8.1...v0.9.0
