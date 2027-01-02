@@ -86,9 +86,9 @@ npx skills add nhoelterhoff/githubsync.koplugin --skill install-githubsync
   </tr>
 </table>
 
-| Sign in by QR code | Pinned in **Tools** | **GitHub Sync** menu |
+| Sign in by QR code | At the end of **Tools** | **GitHub Sync** menu |
 | :---: | :---: | :---: |
-| <img src="docs/images/koreader-signin-qr.png" alt="Sign in with GitHub QR code dialog" width="240" /> | <img src="docs/images/koreader-tools-menu.png" alt="GitHub Sync at the top of KOReader's Tools menu" width="240" /> | <img src="docs/images/koreader-githubsync-menu.png" alt="GitHub Sync submenu" width="240" /> |
+| <img src="docs/images/koreader-signin-qr.png" alt="Sign in with GitHub QR code dialog" width="240" /> | <img src="docs/images/koreader-tools-menu.png" alt="GitHub Sync at the end of KOReader's Tools menu" width="240" /> | <img src="docs/images/koreader-githubsync-menu.png" alt="GitHub Sync submenu" width="240" /> |
 
 | Cover | Front Page | Story with TL;DR | Diagram |
 | :---: | :---: | :---: | :---: |
@@ -128,7 +128,7 @@ Progress sync is independent of highlight backups and KOReader's built-in sync s
 <summary><b>Manual setup without an AI agent</b></summary>
 
 1. **Install the plugin.** Extract `githubsync.koplugin.zip` from the [latest release](https://github.com/nhoelterhoff/githubsync.koplugin/releases/latest) into KOReader's `plugins` folder and restart KOReader.
-2. **Choose your library** under **Tools → GitHub Sync**. Both ways sign you in first: scan the QR code or open `github.com/login/device`, and enter the code.
+2. **Choose your library** under **Tools → GitHub Sync**, at the end of the **Tools** menu. Both ways sign you in first: scan the QR code or open `github.com/login/device`, and enter the code.
    - **Create a new library** makes a private repository called `my-library` with a few guide books and instructions and skills for AI agents, then downloads the guides. If GitHub refuses, the plugin shows why and how to do it on GitHub.
    - **Connect my library** uses a repository you already have. Install the [GitHub App](https://github.com/apps/koreader-github-sync/installations/new) on it first: choose **Only select repositories** and pick it. Without that, private repositories return `404 Not Found`. Nothing is added to it, except an `epubs/` folder if it is empty.
 3. **Add books** to `epubs/` on GitHub and tap **Sync now**.

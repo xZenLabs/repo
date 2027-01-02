@@ -109,10 +109,34 @@ Official releases: see [latest release](../../releases/latest).
 
 # data-snapshot · 2026-07-20
 
-Rolling data snapshot — the pinned upstream data CI builds from.
+For a book to read: [the books are on the release page](https://github.com/zeeyado/quran-ebook/releases/latest). This page is for those who want the texts as data.
 
-- entries: 12358
-- refreshed: 2027-01-02 08:17 UTC
-- manifest: `data/snapshot_manifest.json` (committed; `quran-ebook snapshot verify` checks the unpacked cache against it)
+Quran texts, translations in 42 languages, tafsirs and word-by-word meanings, in two files. All of it is JSON: plain text that every programming language reads.
 
-Not a release — do not download unless you are reproducing builds.
+| File | What is in it |
+|---|---|
+| `quran-texts-2027-01-02-1f9d6d.zip` (27 MB) | The Quran texts, translations and tafsir of the published books (54 texts) as the books print them: checked, with the corrections of the project, in one simple form. For an app, a website or a study. |
+| `quran-sources-2027-01-02-3124d4.zip` (81 MB) | 110 texts as their sources gave them, with nothing corrected; the word-by-word meanings are among them. For building the books and for comparing with a source. |
+| `index.csv` | The list of the texts in both files, for a spreadsheet: language, translator, source, day, licence. |
+
+In each file a read-me says how it is read.
+
+### Building a book
+
+Needed: macOS or Linux, git, and Python 3.12 or newer (on Ubuntu and Debian also the package `python3-venv`).
+
+```
+git clone --filter=blob:none -b dev https://github.com/zeeyado/quran-ebook && cd quran-ebook
+python3 -m venv .venv && . .venv/bin/activate && pip install -r requirements.lock && pip install -e . --no-deps
+quran-ebook snapshot fetch && quran-ebook build --offline configs/bilingual/en_sahih.yaml
+```
+
+The third line downloads `quran-sources` by itself.
+
+### Licences
+
+Each text belongs to its translator, publisher or source. The list names the licence of each, and what the place it was fetched from says about passing it on. If something here is yours and you want it credited differently, corrected or removed, [open an issue](https://github.com/zeeyado/quran-ebook/issues). It will be done, in the older files too.
+
+### Older files
+
+The data of each published set of books stays on this page. Which `quran-sources` file belongs to a commit of the repository stands in its `data/snapshot_manifest.json`, and `quran-ebook snapshot fetch` takes that one. `quran-data-snapshot.tar.gz` is the data in an older form: v1.0.0-beta1 is built from it.
