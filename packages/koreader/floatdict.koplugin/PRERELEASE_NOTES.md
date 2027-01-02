@@ -1,3 +1,38 @@
+# v6.6.0-beta.9 · 2027-01-02
+
+Fixed full-screen Wikipedia articles to use the globe icon (Language.svg / Language (Duotone).svg) for the top-left language switcher across all 4 layouts (Kobo, Classic, Kobo Compact, Kindle), keeping Translate Text distinct in the action bar. Added unit test coverage in tests/test_wiki_fullpage.lua.
+
+# v6.6.0-beta.8 · 2027-01-02
+
+## Full-screen Wikipedia articles
+
+- Added a standalone full-screen Wikipedia article viewer with scrollable text and images, controlled by the new `Full-screen articles` toggle (default ON) in the Wikipedia submenu. Turning it off keeps the classic summary card and native full article view.
+- Added independent `Full-screen style` (default Kobo) and `Full-screen corners` (Square or Rounded; Kindle is always Square) settings.
+- Implemented all four layouts: Kobo (multi-row footer wrap), Classic (bold title, italic source, full-width footer with dividers), Kobo Compact (unified single-row header that wraps on overflow), and Kindle (always-square top tab bar with multi-row wrap).
+- Added a dedicated `Full-screen bar buttons` editor (9th Wikipedia submenu item) with 2-level inheritance (`Inherit from Wikipedia`, default ON), snapshot copy when overriding, and clean zero-button layouts.
+- Added the `Save as EPUB` action (`ACTION_WIKI_EPUB`) with bundled `EPUB.svg` and `EPUB (Duotone).svg` icons, wired `Translate Text.svg` and `Translate Text (Duotone).svg` for full-screen Translate, and removed Search-in-book and Search-in-dict from the full-screen bar.
+- Added long-press text selection with word-count and hold-duration routing: single word short hold opens Dictionary, long hold (3 s or more) opens Wikipedia; multi-word phrase short hold opens Wikipedia, long hold opens Dictionary. Aligned the same routing on Wikipedia summary cards.
+- Added adaptive breadcrumbs and lightweight cascade history (max depth 12, text cache limit 3, max 2 live full-screen articles) across summary cards (always on a top row in Kobo Compact) and all four full-screen layouts.
+- Added an independent `Full-screen breadcrumbs` toggle (10th Wikipedia submenu item, inherits the global breadcrumbs setting).
+- Preserved parent summary cards until a replacement lookup succeeds, reopened cached parents when child cards close, dismissed the lookup progress dialog before showing an article, and added a translated fallback when an article summary is empty.
+
+## Copy selected text and Small Menu fix
+
+- Added the `Copy selected text` (`Copy`) action (`ACTION_COPY`, hidden by default) with bundled `Copy.svg`. Available on dictionary cards, Small Menu, Wikipedia summary cards, and full-screen Wikipedia articles, and disabled when clipboard support is unavailable.
+- Unified clipboard copying through a shared helper using `util.cleanupSelectedText`, also used by Floating Translate.
+- Fixed Small Menu phrase handling by suppressing KOReader's "No results found" fuzzy-search dialog on multi-word phrase selections when Small Menu is enabled.
+
+## Release notes and quality
+
+- Bumped plugin version in `_meta.lua` from `6.5.0` to `6.6.0` (66 bundled SVG icons total).
+- Updated all 5 translation catalogs (`en`, `es`, `it`, `pt`, `pt-BR`) for all new strings.
+- Fixed `tests/test_edit_word.lua` to mutate the cached `Device.screen` table in place instead of replacing `package.loaded["device"]`.
+- Verified with all 34 test suites passing (`LUA=luajit ./tests/run.sh`), `luac5.1`, and `luacheck` (0 warnings, 0 errors).
+
+## Install
+
+Download `FloatDict.koplugin.zip` below, extract it into your KOReader `plugins/` directory, and restart KOReader.
+
 # v6.6.0-beta.7 · 2026-12-31
 
 ## What's New in v6.6.0-beta.7
@@ -43,40 +78,3 @@ Includes everything from `v6.6.0-beta.4`.
 - Tested on device: multi-word lookups skipped by auto-add, single-word auto-add and manual *Save for review* preserved.
 
 **SHA-256 (`FloatDict.koplugin.zip`):** `d3945a0ba2f45850618067e89584e68b2b1adeb6263fa5f609c2fe30fe8fd22c`
-
-# v6.6.0-beta.4 · 2026-12-30
-
-## What's New in v6.6.0-beta.4
-
-- **Dedicated Wikipedia Language Switcher & Configuration** (suggested by u/uanitasuanitatum): Added a dedicated Language button (with new Editorial Line and Bold Duotone Globe icons) to Floating Wikipedia cards. Tap it to switch between active Wikipedia languages or open **Configure languages...** to set comma-separated language codes (saved directly to KOReader's `wikipedia_languages`), while keeping the bottom-left `Wikipedia EN` menu focused on article results.
-- **KOAssistant Action Discovery & Semantic Icons** (reported by u/Longjumping_Ad_1177): Expanded external plugin discovery to include KOAssistant highlight-dialog actions (`+note`, `AI Wiki`, `Chat (KOA)`, `Deep Analysis`, `Dictionary (KOA)`, `Quick Define`), mapped each action to a distinct semantic icon, and added Spanish, Italian, and Portuguese label matching.
-- **Kindle & Small Menu E-Ink Contrast** (reported by u/Longjumping_Ad_1177): Switched inactive Kindle tab text and Small Menu button text to pure black and removed dimming from inactive Kindle tab icons for crisp readability on e-ink displays (disabled tabs remain gray and non-interactive).
-- **Vocabulary Builder Multi-Word Filter** (reported by u/Longjumping_Ad_1177): Multi-word selections no longer auto-save into KOReader's Vocabulary Builder while Floating Dictionary is active with Smart Highlight disabled (manual Save continues to work as expected).
-- **Wikipedia Height & Prose Typography** (suggested by u/Ramo_Rami): Fixed the Wikipedia custom card height `SpinWidget` so `Set` is enabled immediately at the 75% default, and added `dict_justify` alignment plus paragraph indentation and spacing to Floating Wikipedia summaries.
-- **Live Corners on Customize Appearance** (suggested by u/Ramo_Rami): The Customize appearance modal frame now updates its own outer corner radius live as you switch Popup corners or Style.
-- **Highlight Lifecycle, Cascade & Small Menu Fixes** (reported by u/uanitasuanitatum): Keeping Save open no longer leaves words stuck highlighted, Vocab/Settings actions clear the page highlight cleanly, cascade lookups handle vararg-wrapped `onLookupWord` hooks (such as X-Ray), and the Small Menu closes automatically on cascade steps or when a rebuilt card overlaps it.
-
-## What to Test
-
-- [ ] **Wikipedia Language button**: Open a Floating Wikipedia card in Kindle and Classic/Kobo/Compact, tap the Globe icon, configure languages (e.g. `en, it, de`), switch languages, and verify the bottom-left `Wikipedia EN` menu lists only article results.
-- [ ] **Small Menu & cascade**: Open a dictionary card with the Small Menu visible, then trigger a cascade lookup or swipe dictionaries and verify the Small Menu dismisses cleanly without overlapping the card.
-- [ ] **KOAssistant buttons**: Check `Button Bar` and the popup toolbar with KOAssistant enabled to confirm individual actions appear with distinct icons.
-- [ ] **Vocabulary Builder filter**: With Smart Highlight off and KOReader `Auto add new words` on, look up a multi-word phrase, close the card without tapping Save, and verify the phrase is not auto-saved.
-
-# v6.6.0-beta.3 · 2026-12-30
-
-## What's New in v6.6.0-beta.3
-
-- **Configurable Popup Corners (suggested by `u/geralddlareg`)**: Added a 3-state **Popup corners** setting (**Style default** / **Rounded** / **Square**) in **Appearance** and **Customize appearance** (with live wireframe preview). Kobo and Kobo Compact can now use rounded corners, Classic can use square corners, and Kindle stays full-bleed square while preserving your saved preference.
-- **Small Menu Rounded Border Fix**: Removed the opaque square background on `PreviewButton` so top and bottom rows no longer cut white notches out of rounded outer card borders.
-- **Redesigned Bilingual Icons & Modal Toggles**: Redesigned `Bilingual.svg` (Editorial Line) and `Bilingual (Duotone).svg` (Bold Duotone) with clean, symmetric 24x24 geometry for e-ink clarity. Added two independent toggles in **Bilingual dictionaries**: **Show Bilingual button in toolbar** (synced 1:1 with `Buttons & Icons`) and **Show inline link in definition** (also wired `ACTION_BILINGUAL` into the Word Review footer).
-- **Monolingual vs. Bilingual Dictionaries (suggested by `u/Ramo_Rami`)**: Mark installed dictionaries as bilingual in **Settings > Dictionaries > Bilingual dictionaries** so monolingual definitions appear first, with auto-fallback and per-frame cascade isolation.
-- **Per-Book Pinned Dictionaries (suggested by `u/rem_nant`)**: Pin and reorder preferred dictionaries per book in the unified 2-tab **Dictionaries** modal (**This book** and **Global order**), plus Flashcards directional action chips and cleaner HTML formatting.
-- **Wikipedia & Cascade Updates**: Added configurable Wikipedia card height, proportional thumbnail scaling, and inline cascade breadcrumbs.
-
-## What to Test
-
-- [ ] **Popup corners & Small Menu**: Switch **Corners** between **Style**, **Rounded**, and **Square** in **Customize appearance** (e.g. Kobo Compact with Rounded corners) and verify both the dictionary card and the Small Menu render clean rounded borders without corner notches.
-- [ ] **Bilingual icon & toggles**: Open **Dictionaries > Bilingual dictionaries**, toggle **Show Bilingual button in toolbar** and **Show inline link in definition**, and check the redesigned Editorial Line / Bold Duotone Bilingual icon in the popup toolbar (including Word Review) and inline link visibility in definitions.
-- [ ] **Bilingual separation & Auto-fallback**: Look up words matching both monolingual and bilingual dictionaries (and words matching only bilingual dictionaries with auto-fallback ON and OFF).
-- [ ] **Per-book pinned dictionaries & Flashcards**: Pin/unpin dictionaries per book, verify `Pinned (0)` stays unchecked and disabled until a dictionary is pinned, and test Flashcards `→ ★ Pinned` / `→ All` and `→ Bilingual (N)` / `→ Monolingual (N)` chips.
