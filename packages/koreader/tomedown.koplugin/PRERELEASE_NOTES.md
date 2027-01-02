@@ -1,3 +1,22 @@
+# v3.6.0-beta.2 · 2027-01-02
+
+### Fixed
+
+- **Offline EPUB handwritten snippet alignment** (#82): matched KOReader's layout settings when rendering closed EPUB books in `openRenderedReflowDoc` so page snippets line up more closely with handwritten SVG strokes.
+  - Read `copt_font_size` (scaled via `Screen:scaleBySize`) instead of the non-existent `font_size` key, and scale all four `setPageMargins` values.
+  - Mapped `copt_block_rendering_mode` (`0` to `3`) to KOReader's `BLOCK_RENDERING_FLAGS` bitmasks, including the legacy fallback for books with `last_xpointer` and no `docsettings_reset_done`.
+  - Fixed the inverted `copt_view_mode` mapping (`0` = `"page"`, `1` = `"scroll"`).
+  - Passed `copt_word_spacing` as a `{scale, condense}` table instead of calling `tonumber(...)`.
+  - Passed the resolved base stylesheet path (`css`, `copt_css` / `copt_fb2_css`, or `default_css`) to `setStyleSheet`, and applied `copt_status_line`, `header_font`, fractional font positioning, CJK width scaling, and global `G_reader_settings` fallbacks.
+  - Added regression test `5h` in `tests/test_handwritten.lua`.
+
+---
+
+**Full Changelog**: https://github.com/imanubdesigner/tomedown.koplugin/compare/v3.6.0-beta.1...v3.6.0-beta.2
+
+**SHA-256** (`tomedown.koplugin-v3.6.0-beta.2.zip`, 27 files):
+`ffe484800f9d02645ebc68b7d3ff1998bfc234361399d885d5ac7fc5cc638627`
+
 # v3.6.0-beta.1 · 2027-01-02
 
 ### Added
@@ -98,20 +117,3 @@ Beta release focused on KOnnotation live sticker transforms (flip and rotation v
 
 ## Checksum (SHA-256)
 `a62b4c1b7f90672268b134d286b94f5a2943107de0c70251732fc2f82ad402f1  tomedown.koplugin-v3.5.0-beta.2.zip`
-
-# v3.5.0-beta.1 · 2026-12-25
-
-### Added
-- Read-only integration with `konnotation.koplugin` (#73): exported highlights now show the active preset's `category › label` (using `›`, U+203A, matching KOnnotation's UI) across Markdown book exports (standard, list-item, editorial), Reading Digest, and plain text exports.
-- Reads bundled and user KOnnotation JSON presets directly from disk (no `require("konnotation/*")`), supporting per-book presets (`konnotation_preset`), global default (`konnotation_default_preset`, fallback `vanilla-plus`), `legacy`, pre-install timestamp fallback (`konnotation_installed_at`), `konnotation_lang`, and palette mapping including `purple` (`lilac`), `olive` (`pink`), and `kn_brown` (`brown`).
-- Added `Brown` fallback label for `kn_brown` highlights in `COLOR_LABELS` and all 5 translation catalogs (`de`, `es`, `fr`, `it`, `pt_BR`).
-
-### Changed
-- On non-Legacy books, KOnnotation's resolved `category › label` takes precedence over global TomeDown and ZenOS color aliases. Legacy books and unresolved labels keep the existing fallback chain (`TomeDown aliases -> KOReader/ZenOS -> COLOR_LABELS`).
-- Highlight `drawer` and resolved `color_label` are now included in the export hash (`fmt:10`), so switching a book's KOnnotation preset triggers an automatic re-export.
-- `[sticker: ...]` and `[figurinha: ...]` tokens remain untouched in exported notes.
-
-### Asset Checksum
-`sha256:084f415230469cd6e2365d12b868b7f94139abddc93649234ea5fb216cdccaac`  `tomedown.koplugin-v3.5.0-beta.1.zip`
-
-Full changelog: https://github.com/imanubdesigner/tomedown.koplugin/compare/v3.4.1...v3.5.0-beta.1

@@ -6,12 +6,17 @@ Beta release for FloatDict v6.6.0 fixing beta update detection and bypassing sta
 - **Beta version stamping:** `tools/release-zip.sh` now writes the exact release tag version (for example `6.6.0-beta.11`) into the packaged `_meta.lua`, so **Check for beta updates** detects newer betas and the final `6.6.0` release correctly.
 - **Fresh manual update checks:** Manual **Check for updates** and **Check for beta updates** now bypass the 1-hour cache so newly published releases appear right away. Silent checks continue to use the cache.
 
-### Note for users already on `v6.6.0-beta.1` to `v6.6.0-beta.10`
-Older beta zips reported `6.6.0` inside `_meta.lua`, so the in-app updater treated them as newer than `6.6.0-beta.11`. Install this release once via **About & Updates > Developer updates > Development branch** or manually from the zip below. Future beta updates and the final `6.6.0` release will appear automatically.
-
 ### Package
 - Asset: `FloatDict.koplugin.zip` (109 files)
 - SHA-256: `b315d8776587493302d97e40ce9f340bc06cc6d14d94467e03a8e4a2ce45c464`
+
+### Updating from `v6.6.0-beta.01` to `v6.6.0-beta.10`
+Older beta zips reported `6.6.0` inside `_meta.lua`, so the in-app updater treated them as newer than `6.6.0-beta.11`. To unblock future beta updates (your settings stay intact):
+1. Open **About & Updates > Developer updates > Reset to latest stable release** (`v6.5.0`).
+2. Restart KOReader.
+3. Open **About & Updates > Check for beta updates** and install `v6.6.0-beta.11`.
+
+Alternatively, extract `FloatDict.koplugin.zip` manually into `koreader/plugins/FloatDict.koplugin/`. Future beta updates and the final `6.6.0` release will then appear automatically.
 
 # v6.6.0-beta.10 · 2027-01-02
 

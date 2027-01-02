@@ -118,6 +118,7 @@ Each line opens to a short description with pictures.
 - [Cards](https://github.com/zeeyado/koassistant.koplugin/wiki/Using-X-Ray#underlined-names-and-cards-while-you-read): a tap on an underlined name shows who or what it is; a second tap opens the entry's page.
 - [Mentions by chapter](https://github.com/zeeyado/koassistant.koplugin/wiki/Using-X-Ray#mentions-by-chapter): where a name comes up, with every mention a tap away.
 - [Kept current](https://github.com/zeeyado/koassistant.koplugin/wiki/Using-X-Ray#keeping-the-x-ray-current) while reading: it covers the pages read so far, and each update adds what is new.
+- [Corrected](https://github.com/zeeyado/koassistant.koplugin/wiki/Using-X-Ray#correcting-an-entry) where it is wrong: every part of an entry can be changed by hand, and each change taken back.
 - In a [series](https://github.com/zeeyado/koassistant.koplugin/wiki/Book-Groups-and-Series), the books' X-Rays share what they know, and one page shows everybody in all of them.
 
 <p align="center">

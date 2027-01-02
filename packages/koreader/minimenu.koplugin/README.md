@@ -22,8 +22,12 @@ or v1.0.1, update by hand once, as above.
 1. **Tools (<picture><source media="(prefers-color-scheme: dark)" srcset="assets/koreader-tools-icon-dark.svg"><img src="assets/koreader-tools-icon.svg" alt="" height="18" align="absmiddle"></picture>) › MiniMenu › New menu…** creates a new menu.
 2. Open the menu's page and choose **Edit items…** to add, remove and
    arrange items.
-3. Bind it in **Settings (<picture><source media="(prefers-color-scheme: dark)" srcset="assets/koreader-settings-icon-dark.svg"><img src="assets/koreader-settings-icon.svg" alt="" height="18" align="absmiddle"></picture>) › Taps and gestures › Gesture manager** under
-   **General › MiniMenu: <name>**.
+3. Choose **Gestures** on the menu's page and check the gestures that open
+   it. **Tools › MiniMenu › Gestures** can also open a different menu for
+   each book type, for example one for comics and another for EPUBs.
+
+Menus are also KOReader actions (**General › MiniMenu: <name>**), for
+profiles, keyboard shortcuts, the Gesture manager and other plugins.
 
 ## Development
 
