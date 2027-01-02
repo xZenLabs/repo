@@ -1,3 +1,19 @@
+# v6.2.0 · 2027-01-02
+
+**New**
+
+- **Author name formatting**, in **Bookends settings**: show authors as **First Last** or **Last, First**, or leave them **Unchanged**. It works with any preset. A name stored surname first needs its comma to be recognised (#141)
+- More book details work in conditions, such as `[if:rating>=4]`, `[if:status=finished]` and `[if:file_count>1]`. The [full list](https://andyhazz.github.io/bookends-docs/reference/conditions/) is in the docs
+
+**Fixed**
+
+- If you send books from Calibre wirelessly, sending one no longer loses the custom columns saved on your device for the whole library (KOReader 2026.07 and later). Any that have already gone come back for a book when you send it again. If you also use Bookshelf, update it to 7.0.3 too, once that's out
+- Presets are only saved when something has changed, and a crash or flat battery while saving shouldn't lose one
+
+Ready for **Abandoned**, the reading status coming in the next KOReader release (already in nightly builds).
+
+Performance improvement for presets with a lot of conditions.
+
 # v6.1.0 · 2026-12-29
 
 **New**
@@ -58,14 +74,3 @@
 
 - `%calibre{}` found nothing when no home folder had been set, on devices where Calibre puts `metadata.calibre` in KOReader's default home (e.g. Kobo).
 - Book descriptions that write accented letters as HTML codes (`P&aacute;nfilo`) now show the letters.
-
-# v5.30.0 · 2026-10-06
-
-**Fixed**
-
-- With Bookshelf 5.3 or later, Bookends leaves room for Bookshelf's status line again. Bookshelf 5.3 moved the status line's settings, so Bookends stopped finding them.
-- Typing in the token library's search box and then picking a token, or tapping Close, while the keyboard was still open left the keyboard behind. KOReader then stopped responding to taps until it was restarted.
-
-**New**
-
-- Calibre metadata is now also looked for in the folder above your home folder. Calibre puts `metadata.calibre` in the root of the device, so it's now found when home is a Books folder inside that root.

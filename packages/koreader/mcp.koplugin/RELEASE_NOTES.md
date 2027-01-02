@@ -1,3 +1,27 @@
+# v0.12.0 · 2027-01-02
+
+## What's Changed
+
+* Add reading stats tool and resource by @athrvk in https://github.com/laughedelic/mcp.koplugin/pull/33
+* Attach the plugin to each release as mcp.koplugin.zip by @athrvk in https://github.com/laughedelic/mcp.koplugin/pull/39
+
+### Reading stats (new)
+- Ask your AI app about your reading: "How much did I read this week?", "What's my reading streak?", "When will I finish this book at my current pace?"
+- It covers time and pages read today, over the last 7 and 30 days and all time, your streak, a daily breakdown, your most-read books, and habits such as your busiest weekday. For the open book it adds time spent, pace and estimated time left.
+- The numbers come from KOReader's built-in Reading statistics plugin, which records by default, and include the session in progress. It works without an open book too.
+- For AI apps: a new `get_reading_stats` tool and a `library://stats` resource.
+
+### Installing
+- Each release now includes `mcp.koplugin.zip` with just the plugin, ready to unpack into KOReader's `plugins` folder. Plugin stores that install from release files, such as Storefront, now have the plugin to pick instead of only the ChatGPT package.
+
+### Improvements
+- Book details now include the reading status and rating you set in KOReader.
+- The privacy policy lists reading statistics and library details among what connected AI apps can read.
+
+Thanks to @athrvk for reading stats and the plugin download!
+
+**Full Changelog**: https://github.com/laughedelic/mcp.koplugin/compare/v0.11.2...v0.12.0
+
 # v0.11.2 · 2027-01-02
 
 ## What's Changed
@@ -64,31 +88,3 @@ The privacy policy (`PRIVACY.md`) and the website describe what offline memory s
 The registry entry now links to the website (https://laughedelic.github.io/mcp.koplugin/) and has a shorter description. The plugin itself is unchanged from 0.10.0.
 
 **Full Changelog**: https://github.com/laughedelic/mcp.koplugin/compare/v0.10.0...v0.10.1
-
-# v0.10.0 · 2026-11-29
-
-## What's Changed
-
-* Add end-to-end tests in a real KOReader, and fix two bugs they found by @laughedelic in https://github.com/laughedelic/mcp.koplugin/pull/26
-* Finish relay HTTP responses at Content-Length; make e2e run in cloud sessions by @laughedelic in https://github.com/laughedelic/mcp.koplugin/pull/28
-* Simpler setup: pairing codes, connected apps, directory listing prep by @laughedelic in https://github.com/laughedelic/mcp.koplugin/pull/23
-* Add a landing page and docs site on GitHub Pages by @laughedelic in https://github.com/laughedelic/mcp.koplugin/pull/24
-
-### Easier setup
-- **Connect an AI app** shows a one-time 6-digit code (like `482 913`) on the reader. Enter it when your AI app asks you to sign in. There is no permanent passcode to keep track of any more. Needs the public relay, which supports this already; older relays keep the device ID and passcode screens.
-- When the AI app finishes signing in, the code screen closes and the reader tells you which app connected.
-- **Connected apps** lists the apps connected to your reader. Tap one to disconnect it.
-- The first-run screen shows a pairing code, and the setup instructions are rewritten to match.
-- The sign-in page on the relay splits the code into 3+3 digits and shows that it is connecting when you press Enter.
-
-### Directory listings
-- The server is described for the official MCP Registry (`io.github.laughedelic/koreader`), published automatically with each release.
-- New privacy policy (`PRIVACY.md`), app icon, and a title on every tool. `annotate` is marked as able to overwrite an existing note.
-- New website with setup guides: https://laughedelic.github.io/mcp.koplugin/
-
-### Fixes
-- In PDF and DjVu books, `get_reading_context`, `get_book_metadata` and `search_book` no longer fail.
-- The local server can be restarted right away without "address already in use".
-- Relay requests no longer wait for the connection to close once the full response has arrived.
-
-**Full Changelog**: https://github.com/laughedelic/mcp.koplugin/compare/v0.9.0...v0.10.0
