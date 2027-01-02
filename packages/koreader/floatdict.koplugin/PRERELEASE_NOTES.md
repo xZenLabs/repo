@@ -1,3 +1,18 @@
+# v6.6.0-beta.11 · 2027-01-02
+
+Beta release for FloatDict v6.6.0 fixing beta update detection and bypassing stale cache on manual update checks.
+
+### Fixed
+- **Beta version stamping:** `tools/release-zip.sh` now writes the exact release tag version (for example `6.6.0-beta.11`) into the packaged `_meta.lua`, so **Check for beta updates** detects newer betas and the final `6.6.0` release correctly.
+- **Fresh manual update checks:** Manual **Check for updates** and **Check for beta updates** now bypass the 1-hour cache so newly published releases appear right away. Silent checks continue to use the cache.
+
+### Note for users already on `v6.6.0-beta.1` to `v6.6.0-beta.10`
+Older beta zips reported `6.6.0` inside `_meta.lua`, so the in-app updater treated them as newer than `6.6.0-beta.11`. Install this release once via **About & Updates > Developer updates > Development branch** or manually from the zip below. Future beta updates and the final `6.6.0` release will appear automatically.
+
+### Package
+- Asset: `FloatDict.koplugin.zip` (109 files)
+- SHA-256: `b315d8776587493302d97e40ce9f340bc06cc6d14d94467e03a8e4a2ce45c464`
+
 # v6.6.0-beta.10 · 2027-01-02
 
 Beta release for FloatDict v6.6.0 with cleaner Wikipedia breadcrumbs, configurable text selection behavior, smarter auto-fit positioning, and a tidier Wikipedia menu.
@@ -18,11 +33,11 @@ Beta release for FloatDict v6.6.0 with cleaner Wikipedia breadcrumbs, configurab
 - Asset: `FloatDict.koplugin.zip` (109 files)
 - SHA-256: `10ebdcb2abea29e81086deb72fb0118d23a3e2910af223a8bcda2100555ec237`
 
-# v6.6.0-beta.9 · 2027-01-02
+# v6.6.0-beta.09 · 2027-01-02
 
 Fixed full-screen Wikipedia articles to use the globe icon (Language.svg / Language (Duotone).svg) for the top-left language switcher across all 4 layouts (Kobo, Classic, Kobo Compact, Kindle), keeping Translate Text distinct in the action bar. Added unit test coverage in tests/test_wiki_fullpage.lua.
 
-# v6.6.0-beta.8 · 2027-01-02
+# v6.6.0-beta.08 · 2027-01-02
 
 ## Full-screen Wikipedia articles
 
@@ -53,7 +68,7 @@ Fixed full-screen Wikipedia articles to use the globe icon (Language.svg / Langu
 
 Download `FloatDict.koplugin.zip` below, extract it into your KOReader `plugins/` directory, and restart KOReader.
 
-# v6.6.0-beta.7 · 2026-12-31
+# v6.6.0-beta.07 · 2026-12-31
 
 ## What's New in v6.6.0-beta.7
 
@@ -67,19 +82,3 @@ Includes everything from `v6.6.0-beta.6`.
 - `luac5.1 -p`, `luajit -bl`, `luacheck`: 0 warnings / 0 errors in 35 files
 
 **SHA-256 (`FloatDict.koplugin.zip`):** `cd31a7c2cc0d232d239da2be306e8b493347900d598b855bfd563fd158bd7fd2`
-
-# v6.6.0-beta.6 · 2026-12-30
-
-## What's New in v6.6.0-beta.6
-
-- **Stuck Highlight After Save Fix** (reported by u/uanitasuanitatum): Added `ACTION_VOCABULARY` to `keep_open` in `modules/preview.lua` so tapping *Save* keeps the dictionary card open across Classic, Kobo, and Kobo Compact styles, allowing card dismissal to clear the page highlight cleanly.
-- **Session Highlight Cleanup Parity**: Added highlight cleanup when opening *Vocabulary Builder*, *Settings*, *Search*, or standalone *Lookup History* from the Small Menu, Floating Translate, and Floating Wikipedia, plus standalone *Save* on the Small Menu and Kindle X-Ray disabled parity.
-
-Includes everything from `v6.6.0-beta.5`.
-
-## Verification
-- `LUA=luajit ./tests/run.sh`: 32/32 suites green (`test_user_reports_650`: 116, `test_floating_translate`: 149, `test_floating_wikipedia`: 215, `test_l10n`: 6787)
-- `luac5.1 -p`, `luajit -bl`, `luacheck`: 0 warnings / 0 errors
-- Verified in KOReader headless runtime (`/usr/lib/koreader/luajit`, `SDL_VIDEODRIVER=dummy`): `ReaderHighlight.hold_pos`, `selected_text`, and `clear_id` clear cleanly after *Save* + card close and *Open Vocab*.
-
-**SHA-256 (`FloatDict.koplugin.zip`):** `36a071b17ce4217c62c699ec22e48b1fcb91e04fd80d73bce02d1d559ed6a1b9`

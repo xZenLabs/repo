@@ -91,7 +91,7 @@ Each line opens to a short description with pictures.
 
 - Words, lines and passages are selected on the image of a page, where KOReader has no text to select; a tap takes a whole chart, table, formula or drawing, and a frame anything else.
 - What is selected is explained, looked up, translated, copied as text or asked about.
-- [Read Pages as Images](wiki/Select-from-Page-Image.md#a-long-press-on-the-page): words can also be selected on the scanned page itself. Off by default; for a book, a folder or all books.
+- [Read Pages as Images](wiki/Select-from-Page-Image.md#a-long-press-on-the-page): on a page without text, words are selected with a long-press on the page itself. It can be turned off for a book, a folder or all books.
 - For AI models that read images. In the wiki: [Select from Page Image](wiki/Select-from-Page-Image.md)
 
 <p align="center">
@@ -140,8 +140,8 @@ Each line opens to a short description with pictures.
 <summary><b>Images</b>: generated from the text, changed on request, kept in a gallery</summary>
 
 - From a passage, an X-Ray entry or a description: one scene, a storyboard, a map or a diagram, in any of eight styles or one of the reader's own.
-- An image can be [changed](https://github.com/zeeyado/koassistant.koplugin/wiki/Image-Generation#changing-a-picture) by saying what should be different; every version is kept.
-- A character can have [one look](https://github.com/zeeyado/koassistant.koplugin/wiki/Image-Generation#a-persons-look-in-every-picture) for every image of a book.
+- An image can be [changed](https://github.com/zeeyado/koassistant.koplugin/wiki/Image-Generation#changing-an-image) by saying what should be different; every version is kept.
+- A character can have [one look](https://github.com/zeeyado/koassistant.koplugin/wiki/Image-Generation#a-persons-look-in-every-image) for every image of a book.
 - A [gallery](https://github.com/zeeyado/koassistant.koplugin/wiki/Image-Generation#the-gallery) on the device, by book, person or style.
 
 <p align="center">

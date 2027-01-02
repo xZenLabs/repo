@@ -115,8 +115,8 @@ Quran texts, translations in 42 languages, tafsirs and word-by-word meanings, in
 
 | File | What is in it |
 |---|---|
-| `quran-texts-2027-01-02-1f9d6d.zip` (27 MB) | The Quran texts, translations and tafsir of the published books (54 texts) as the books print them: checked, with the corrections of the project, in one simple form. For an app, a website or a study. |
-| `quran-sources-2027-01-02-3124d4.zip` (81 MB) | 110 texts as their sources gave them, with nothing corrected; the word-by-word meanings are among them. For building the books and for comparing with a source. |
+| `quran-texts-2027-01-02-0dd094.zip` (27 MB) | The Quran texts, translations and tafsir of the published books (54 texts) as the books print them: checked, with the corrections of the project, in one simple form. For an app, a website or a study. |
+| `quran-sources-2027-01-02-358532.zip` (81 MB) | 110 texts as their sources gave them, with nothing corrected; the word-by-word meanings are among them. For building the books and for comparing with a source. |
 | `index.csv` | The list of the texts in both files, for a spreadsheet: language, translator, source, day, licence. |
 
 In each file a read-me says how it is read.

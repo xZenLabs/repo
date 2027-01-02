@@ -12,15 +12,13 @@ A KOReader plugin to synchronize your reading progress, notes, reviews, and read
 | Service | Progress | Statuses | Notes & Highlights | Reviews | Editions | Sign-in |
 | --- | --- | --- | --- | --- | --- | --- |
 | [StoryGraph](#storygraph) | Read & write | All 5 | Yes | Quarter-star | Yes | Email/password in KOReader, or browser cookies |
-| [Hardcover](#hardcover) | Read & write (pages) | All 5 | Yes | Half-star | Yes | OAuth (QR / device code), or API token fallback |
-| [Goodreads](#goodreads) | Write only¹ | All 5¹ | Yes | Quarter-star | No | Browser cookie, or self-hosted cookie refresher |
-| [Fable](#fable) | Read & write + streaks | No Paused | Highlights | Quarter-star | No | Email/password in KOReader |
+| [Hardcover](#hardcover) | Read & write | All 5 | Yes | Half-star | Yes | OAuth (QR / device code), or API token fallback |
+| [Goodreads](#goodreads) | Read & write | All 5 | Yes | Quarter-star | No | Browser cookie, or self-hosted cookie refresher |
+| [Fable](#fable) | Read & write | No Paused | Highlights | Quarter-star | No | Email/password in KOReader |
 | [Pagebound](#pagebound) | Read & write | All 5 | Forum notes & highlights | Half-star | No | Email/password in KOReader |
-| [LibraryThing](#librarything) | Status only² | To Read / Reading / Read² | No | Half-star | No | Username/password in KOReader, or browser cookies |
+| [LibraryThing](#librarything) | Status only¹ | To Read / Reading / Read¹ | No | Half-star | No | Username/password in KOReader, or browser cookies |
 
-¹ **Goodreads limitations**: Goodreads doesn't expose your current page position to read back, only your shelf (status), so **Jump to a service's position** isn't available and background sync can't tell when your local progress is behind Goodreads — it always pushes forward. Paused and Did Not Finish can be set, but aren't reliably read back.
-
-² **LibraryThing limitations**: LibraryThing doesn't track reading progress, so nothing is sent while you read. ShelfSync syncs status instead: *Currently reading* and *To read* are collections, and a book is *Read* once its latest reading date has a finished date (re-reading adds new reading dates while keeping earlier ones). Finishing a book sets the finished date and moves it to the collection chosen under **Tools > ShelfSync > Settings > Service-specific options > LibraryThing read collection** (*Your library* by default, or any custom collection such as *Read but unowned* — a book in a non-default collection also counts as *Read*). `librarything.com` is behind Cloudflare, which can occasionally block requests with a browser check until it clears.
+¹ **LibraryThing limitations**: LibraryThing doesn't track reading progress, so nothing is sent while you read. ShelfSync syncs status instead: *Currently reading* and *To read* are collections, and a book is *Read* once its latest reading date has a finished date (re-reading adds new reading dates while keeping earlier ones). Finishing a book sets the finished date and moves it to the collection chosen under **Tools > ShelfSync > Settings > Service-specific options > LibraryThing read collection** (*Your library* by default, or any custom collection such as *Read but unowned* — a book in a non-default collection also counts as *Read*). `librarything.com` is behind Cloudflare, which can occasionally block requests with a browser check until it clears.
 
 ## Installation
 
@@ -130,6 +128,7 @@ Open **Reading status** on the dashboard to update all linked services, a chosen
 - **Sync progress** sends your current reading position to all eligible linked services.
 - **Edit progress** lists each linked service with its current progress. Update all eligible services together or pick a single service to enter a local page, a percentage, or (when the edition's page count is known) an exact edition page. Before sending, ShelfSync previews each service's target value and warns if an update would move progress backward or overwrite an unknown position. Manual edits work even when automatic tracking is disabled.
 - **Notes & highlights**: Highlighting text in KOReader lets you send quotes/notes with the current **Chapter, Page, and Percentage** attached. Enable **Include location info in regular notes** under **Settings** to include location info in regular notes as well. Service-specific note forms live under **Book options > Service-specific book actions** (StoryGraph and Pagebound note dialogs also let you adjust the recorded position; Pagebound notes are posted publicly to the book's forum).
+- **Annotation sync (manual & automatic)**: Use **Book options > Sync annotations** (or bind the **ShelfSync: Sync annotations** gesture) to send KOReader highlights and notes to Hardcover, StoryGraph, and Goodreads. All services start **disabled by default** under **Settings > Annotation sync** so neither manual nor automatic sync sends anything until you explicitly enable the services you want. Highlights become quotes and highlights with notes become note entries (`> quote` followed by the note). Already-synced entries are remembered per book; long-press **Sync annotations** to reset that history and re-send all annotations. Enable **Automatically sync annotations** (off by default) to sync ~45 seconds after adding, editing, or deleting an annotation when online, with a 30-minute background cycle otherwise (using Wi-Fi on demand when enabled). On StoryGraph and Goodreads, entries always include the quote's original page/% in the note text, and delayed entries clamp progress to your current remote position so it never moves backward. Removing a previously synced highlight in KOReader also deletes the corresponding entry on **Hardcover** and **StoryGraph**; **Goodreads** does not return entry IDs to support deletion. Fable (drops note text), Pagebound (posts publicly to community forums), and LibraryThing (no notes) are excluded.
 
 ### Reviews
 Choose **Write a review** on the dashboard (or accept the prompt when finishing a book) to open the shared review composer.
@@ -141,15 +140,15 @@ Choose **Write a review** on the dashboard (or accept the prompt when finishing 
 ### Automatically Track Progress
 When automatic tracking is enabled for a book and service, ShelfSync syncs progress in the background as you read:
 
-- **Sync triggers** (configured under **Tools > ShelfSync > Settings > Progress tracking settings**):
-  - **Update periodically** — syncs while paging, at most once per configured minute interval (1 minute default).
-  - **Update by percentage** or **edition page interval** — syncs after advancing by the configured threshold.
-  - **Sync only when a reading session ends** — records a single update with your final position when closing the book or putting the device to sleep, with no minimum threshold (and nothing sent if your position didn't change).
+- **Sync triggers** (configured under **Tools > ShelfSync > Settings > Progress tracking settings** — each can be enabled independently):
+  - **Sync when opening a book** — tries syncing progress as soon as a book is opened.
+  - **Sync while reading** — choose **Off**, **Periodically** (at most once per configured minute interval), **By progress** (percentage threshold), or **By edition pages** (edition page threshold).
+  - **Sync when a reading session ends** — records your final position when closing the book or putting the device to sleep, with no minimum threshold (and nothing sent if your position didn't change). Set **Sync while reading** to **Off** to sync only at session end.
 - **Finishing a book**: Reaching the end of a document automatically marks the book as Read/Finished.
 - **Offline queue & retries**:
   - If progress can't be sent because there is no network, your latest position is queued for up to 4 weeks and sent once online, even after closing the book.
   - A finished status triggered by KOReader (e.g. end-of-book action) is also queued and retried if offline or rejected. (Statuses chosen manually in ShelfSync's menus are not queued.)
-  - Queued progress isn't sent if the service already has you further ahead or if the book isn't *Currently Reading*. For Goodreads (which doesn't expose remote progress) and Fable (which can't distinguish a reread), queued progress expires after 1 day to avoid overwriting newer progress.
+  - Queued progress isn't sent if the service already has you further ahead or if the book isn't *Currently Reading*. For Fable (which can't distinguish a reread), queued progress expires after 1 day to avoid overwriting newer progress.
   - If Goodreads accepts a Finished status but fails to save the finish date, ShelfSync retries the date up to 3 times while online (at least 1 hour apart).
 - **Service notes**:
   - **Fable streaks** are recorded separately on page turns using your device's time zone (or UTC if unavailable). Failed/offline streaks retry on the same day while the book stays open; earlier offline days can't be backdated.
@@ -160,6 +159,7 @@ Two ShelfSync actions are available in KOReader's **Gesture manager** under **Ge
 
 - **ShelfSync: Open dashboard** — opens the dashboard directly while reading.
 - **ShelfSync: Update progress for all linked books** — immediately pushes your current progress to every active linked service without waiting for the configured interval, showing per-service success/failure feedback (automatic background syncs remain silent).
+- **ShelfSync: Sync annotations** — syncs new KOReader highlights and notes (and deletes removed entries on Hardcover) across active linked services that support annotation sync.
 
 ## Settings
 
@@ -169,10 +169,11 @@ Two ShelfSync actions are available in KOReader's **Gesture manager** under **Ge
   - **Automatically link by provider identifier / ISBN / Title**: When opening a new document, ShelfSync tries each enabled method in that order (all enabled by default). Identifier tags in book metadata are supported for Goodreads (`goodreads:`), Hardcover (`hardcover:`, `hardcover-slug:`, `hardcover-edition:`), StoryGraph (`storygraph:`, `storygraph-edition:`), and LibraryThing (`librarything:` work ID).
   - **Never link automatically**: Comma-separated file types (e.g. `cbz, cbr`) that are never auto-linked; they can still be linked manually via **Link or relink**.
 - **Shared settings** (**Tools > ShelfSync > Settings**):
-  - **Progress tracking settings**: Choose between time, percentage, edition-page, or session-end syncing, default tracking on new books, and sync-on-open.
+  - **Progress tracking settings**: Independently configure **Sync when opening a book**, **Sync while reading** (**Off**, **Periodically**, **By progress**, or **By edition pages**), and **Sync when a reading session ends**, plus default tracking on new books and edition-page syncing.
   - **Enable wifi on demand**: Briefly turn Wi-Fi on for background syncs to save battery (on supported devices).
   - **Confirm changes to book read status**: Ask before changing or removing a status (enabled by default).
   - **Include location info in regular notes**: Append Chapter, Page, and % info to regular notes.
+  - **Annotation sync**: Choose which services receive annotations (Hardcover, StoryGraph, and Goodreads — all **disabled by default** for both manual and automatic sync) and toggle **Automatically sync annotations** (off by default; ~45s online debounce plus 30-minute background cycle). StoryGraph/Goodreads entries always include the original page/% and clamp to current remote progress instead of regressing it; removed entries are deleted on Hardcover and StoryGraph.
   - **Verbose logging**: Write extra diagnostic details to KOReader's log file for troubleshooting.
 
 ## Versioning & Mandatory Updates
